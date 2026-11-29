@@ -1,20 +1,24 @@
 # Yagnavalkkya Smriti – XML Tagging Project (PGDSCL)
 
-XML tagging of the **Yājñavalkya Smṛti** (याज्ञवल्क्यस्मृतिः) for easy learning and understanding: all 1,011 verses in Devanagari with a draft word split, a fully tagged model section (verses 1.1–1.9), Python tools, tree diagrams and a web reader.
+XML tagging of the **Yājñavalkya Smṛti** (याज्ञवल्क्यस्मृतिः) for easy learning and understanding: all 1,011 verses in Devanagari with word split (padaccheda) and anvaya, a fully tagged model section (verses 1.1–1.9), Python tools, tree diagrams and a **verse-by-verse study app** (`app/`).
 
 ## Status
 
 | Part | Status |
 | --- | --- |
 | Mūla (मूलम्), all 1,011 verses | done, converted from a digital e-text; to be proofread against a printed edition |
-| Padaccheda (पदच्छेदः), all verses | **draft** made automatically; 504 of 10,882 words marked `check="yes"` |
-| Anvaya (अन्वयः) | done for 1.1–1.9; to be written for 1.10–3.334 |
+| Padaccheda (पदच्छेदः), all verses | done for all 1,011 verses (11,379 words) in `data/Yajnavalkya_Smriti_full.xml`; to be reviewed |
+| Anvaya (अन्वयः) | done for all 1,011 verses; to be reviewed |
+| Study app | built from the full XML; see [docs/STUDY_APP_STATUS.md](docs/STUDY_APP_STATUS.md) |
 | Grammar attributes, lakāra analysis, trees, web reader | done for 1.1–1.9 |
 
 ## Repository layout
 
 ```
+app/                                  study app (static web site): index.html, app.js, style.css, data/verses.json
 data/
+  Yajnavalkya_Smriti_full.xml         all 1,011 verses: mūla + padaccheda + anvaya (current master file)
+  verse_ids.csv                       stable verse ids (ys-0001 …) – never change existing rows
   yajnavalkya_prakarana1_tagged.xml   verses 1.1–1.9 fully tagged (the model)
   Yajnavalkya_Smriti_Mulam.txt        Sanskrit text only, all verses
   source/yajnavalkyasmrti_iast.txt   digital e-text (IAST) used as the source
@@ -25,12 +29,16 @@ starter_files/
 scripts/
   yajnavalkya.py      validate · stats · search · lakara · trees · html
   template.html       web page template
+  build_app.py        build app/data/verses.json from the XML
   autopada.py, mkxml2.py   build the Devanagari files and the draft word split from the e-text
 output/
   index.html          web reader for verses 1.1–1.9
   lakara_report.csv   lakāra analysis
   trees/              structure and kāraka tree diagrams (.png, .svg, .dot)
-docs/HOW_TO_RUN.txt
+docs/
+  HOW_TO_RUN.txt
+  REQUIREMENTS_study_app.md           requirements for the study app
+  STUDY_APP_STATUS.md                 what is done, data notes, decisions to make
 ```
 
 ## XML scheme
@@ -64,7 +72,17 @@ python scripts/yajnavalkya.py search starter_files/00_Full_Yajnavalkya_Smriti.xm
 python scripts/yajnavalkya.py html starter_files/01_Rooma_1.1-1.181.xml --out rooma_output
 ```
 
-`validate` lists each member's unfinished verses. To rebuild the starter files from the source text:
+`validate` lists each member's unfinished verses.
+
+### Study app
+
+```bash
+pip install indic_transliteration
+python scripts/build_app.py            # after any change to the XML
+python -m http.server -d app           # then open http://localhost:8000
+```
+
+The app shows each verse in the required order (मूल श्लोक, अन्वय, हिन्दी पदक्रम, हिन्दी अर्थ, English, grammar, verbs, sandhi/samāsa). Parts not yet prepared are marked *Pending*. To publish it online, turn on **Settings → Pages → Source: GitHub Actions** once; the workflow in `.github/workflows/pages.yml` then publishes it on every push to `main`. To rebuild the starter files from the source text:
 
 ```bash
 pip install indic_transliteration
