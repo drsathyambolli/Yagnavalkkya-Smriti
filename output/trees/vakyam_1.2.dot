@@ -1,0 +1,38 @@
+digraph G {
+  graph [rankdir=LR, nodesep=0.12, ranksep=0.5, bgcolor="white"];
+  node [fontname="Noto Sans Devanagari", fontsize=13, shape=box, style="rounded,filled", fillcolor="#FFFFFF", color="#7A2020"];
+  edge [color="#7A2020", arrowsize=0.6];
+  root [label="वाक्यम् 1.2", fillcolor="#7A2020", fontcolor="white", fontsize=15];
+  mulam [label="मूलम्\nमिथिलास्थः स योगीन्द्रः क्षणं ध्यात्वाब्रवीन्मुनीन्।\nयस्मिन्देशे मृगः कृष्णस्तस्मिन्धर्मान्निबोधत॥", fillcolor="#FFF7E6"];
+  pc [label="पदच्छेदः", fillcolor="#F4F6F8"];
+  anv [label="अन्वयः\nमिथिलास्थः सः योगीन्द्रः क्षणं\nध्यात्वा मुनीन् अब्रवीत् –\n“यस्मिन् देशे कृष्णः मृगः (चरति),\nतस्मिन् (देशे) धर्मान् निबोधत”\nइति।", fillcolor="#FFF7E6"];
+  root -> mulam; root -> pc; root -> anv;
+  p0 [label="मिथिलास्थः\nसुबन्त\nप्रथमा एक", fontsize=11, width=2.6, fillcolor="#DCEBFA"];
+  pc -> p0;
+  p1 [label="सः\nसुबन्त\nप्रथमा एक", fontsize=11, width=2.6, fillcolor="#DCEBFA"];
+  pc -> p1;
+  p2 [label="योगीन्द्रः\nसुबन्त\nप्रथमा एक", fontsize=11, width=2.6, fillcolor="#DCEBFA"];
+  pc -> p2;
+  p3 [label="क्षणम्\nसुबन्त\nद्वितीया एक", fontsize=11, width=2.6, fillcolor="#DCEBFA"];
+  pc -> p3;
+  p4 [label="ध्यात्वा\nकृदन्त\nध्यै + क्त्वा", fontsize=11, width=2.6, fillcolor="#E4F2DC"];
+  pc -> p4;
+  p5 [label="अब्रवीत्\nतिङन्त\nब्रू · लङ्", fontsize=11, width=2.6, fillcolor="#FBE3C9"];
+  pc -> p5;
+  p6 [label="मुनीन्\nसुबन्त\nद्वितीया बहु", fontsize=11, width=2.6, fillcolor="#DCEBFA"];
+  pc -> p6;
+  p7 [label="यस्मिन्\nसुबन्त\nसप्तमी एक", fontsize=11, width=2.6, fillcolor="#DCEBFA"];
+  pc -> p7;
+  p8 [label="देशे\nसुबन्त\nसप्तमी एक", fontsize=11, width=2.6, fillcolor="#DCEBFA"];
+  pc -> p8;
+  p9 [label="मृगः\nसुबन्त\nप्रथमा एक", fontsize=11, width=2.6, fillcolor="#DCEBFA"];
+  pc -> p9;
+  p10 [label="कृष्णः\nसुबन्त\nप्रथमा एक", fontsize=11, width=2.6, fillcolor="#DCEBFA"];
+  pc -> p10;
+  p11 [label="तस्मिन्\nसुबन्त\nसप्तमी एक", fontsize=11, width=2.6, fillcolor="#DCEBFA"];
+  pc -> p11;
+  p12 [label="धर्मान्\nसुबन्त\nद्वितीया बहु", fontsize=11, width=2.6, fillcolor="#DCEBFA"];
+  pc -> p12;
+  p13 [label="निबोधत\nतिङन्त\nनि+बुध् · लोट्", fontsize=11, width=2.6, fillcolor="#FBE3C9"];
+  pc -> p13;
+}
