@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Yajnavalkya Smriti XML tagging project (PGDSCL)
      Member: Vishnu Narayana   Portion: 3.1–3.167   Verses: 167
-     Source: GRETIL e-text, converted from IAST to Devanagari. Proofread every <mulam> against the printed edition.
-     <padacheda auto="yes"> = draft word split made automatically from GRETIL word divisions. Check every one;
+     Source: digital e-text, converted from IAST to Devanagari. Proofread every <mulam> against the printed edition.
+     <padacheda auto="yes"> = draft word split made automatically from the e-text word divisions. Check every one;
      words marked check="yes" have an ending the rules could not decide (-a: -e or -aḥ? / -ā: -ā or -āḥ?).
      Vowel-sandhi joins and compounds are left as one word: split them where needed. Then write the <anvaya>.
      Verses 1.1-1.9 are fully tagged by hand as the model. -->

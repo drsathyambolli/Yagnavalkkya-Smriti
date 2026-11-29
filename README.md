@@ -6,7 +6,7 @@ XML tagging of the **Yājñavalkya Smṛti** (याज्ञवल्क्य�
 
 | Part | Status |
 | --- | --- |
-| Mūla (मूलम्), all 1,011 verses | done, converted from the GRETIL e-text; to be proofread against a printed edition |
+| Mūla (मूलम्), all 1,011 verses | done, converted from a digital e-text; to be proofread against a printed edition |
 | Padaccheda (पदच्छेदः), all verses | **draft** made automatically; 504 of 10,882 words marked `check="yes"` |
 | Anvaya (अन्वयः) | done for 1.1–1.9; to be written for 1.10–3.334 |
 | Grammar attributes, lakāra analysis, trees, web reader | done for 1.1–1.9 |
@@ -17,7 +17,7 @@ XML tagging of the **Yājñavalkya Smṛti** (याज्ञवल्क्य�
 data/
   yajnavalkya_prakarana1_tagged.xml   verses 1.1–1.9 fully tagged (the model)
   Yajnavalkya_Smriti_Mulam.txt        Sanskrit text only, all verses
-  source/gretil_yajnavalkyasmrti_iast.txt   GRETIL e-text used as the source
+  source/yajnavalkyasmrti_iast.txt   digital e-text (IAST) used as the source
 starter_files/
   00_Full_Yajnavalkya_Smriti.xml      all 1,011 verses: mūla + draft padaccheda
   01_Rooma_1.1-1.181.xml … 06_G_Naveen_Chary_3.168-3.334.xml   one file per member
@@ -25,7 +25,7 @@ starter_files/
 scripts/
   yajnavalkya.py      validate · stats · search · lakara · trees · html
   template.html       web page template
-  autopada.py, mkxml2.py   build the Devanagari files and the draft word split from GRETIL
+  autopada.py, mkxml2.py   build the Devanagari files and the draft word split from the e-text
 output/
   index.html          web reader for verses 1.1–1.9
   lakara_report.csv   lakāra analysis
@@ -68,7 +68,7 @@ python scripts/yajnavalkya.py html starter_files/01_Rooma_1.1-1.181.xml --out ro
 
 ```bash
 pip install indic_transliteration
-python scripts/mkxml2.py data/source/gretil_yajnavalkyasmrti_iast.txt starter_files data/yajnavalkya_prakarana1_tagged.xml
+python scripts/mkxml2.py data/source/yajnavalkyasmrti_iast.txt starter_files data/yajnavalkya_prakarana1_tagged.xml
 ```
 
 ## Team and division of work
@@ -91,6 +91,6 @@ python scripts/mkxml2.py data/source/gretil_yajnavalkyasmrti_iast.txt starter_fi
 
 ## Source and credits
 
-- Text: Yājñavalkyasmṛti, GRETIL – Göttingen Register of Electronic Texts in Indian Languages (gretil.sub.uni-goettingen.de). Six clear typing errors and one word break were corrected; see `starter_files/README_starter_files.txt`.
+- Text: Yājñavalkyasmṛti, plain-text digital edition in Roman (IAST) script. Six clear typing errors and one word break were corrected; see `starter_files/README_starter_files.txt`.
 - Printed edition used for proofreading: to be named by the team.
 - Conversion: indic_transliteration (Python). Diagrams: Graphviz.
