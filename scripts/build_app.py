@@ -1,27 +1,14 @@
 #!/usr/bin/env python3
 """
-build_app.py - build the data file for the study app (app/) from the project XML.
+build_app.py - build app/data/verses.json from the project master XML.
 
-Usage
-  python scripts/build_app.py
-  python scripts/build_app.py --full data/Yajnavalkya_Smriti_full.xml \
-                              --model data/yajnavalkya_prakarana1_tagged.xml \
-                              --ids data/verse_ids.csv --out app/data/verses.json
+  pip install indic_transliteration
+  python scripts/build_app.py                 # reads data/Yajnavalkya_Smriti.xml
 
-What it does
-  * reads every <vakyam> from the full XML (mulam, padacheda, anvaya);
-  * merges in grammar attributes on <padam> and <artha> from the model file
-    wherever the model file has the same verse and the same words;
-  * gives each verse a STABLE internal id from data/verse_ids.csv. New verses
-    get a new id appended to that file; existing ids are never changed, so
-    links keep working even if the display numbering changes later;
-  * adds IAST transliteration and accent-free search keys
-    (needs:  pip install indic_transliteration).
-
-The app is a static site: after running this, open app/index.html through any
-web server (e.g.  python -m http.server -d app) or publish app/ with GitHub Pages.
+Run it after every change to the XML. Then open the app with
+  python -m http.server -d app      and visit http://localhost:8000
 """
-import argparse, csv, json, os, re, sys, unicodedata
+import argparse, json, os, re, sys, unicodedata
 import xml.etree.ElementTree as ET
 from datetime import date
 
@@ -34,127 +21,82 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def iast(s):
-    t = sanscript.transliterate(s, sanscript.DEVANAGARI, sanscript.IAST)
-    return t.replace('||', '॥').replace('|', '।')
+    return sanscript.transliterate(s, sanscript.DEVANAGARI, sanscript.IAST).replace('||', '॥').replace('|', '।')
 
 
 def fold(s):
-    """Search key: lower-case ASCII without diacritics (jñ -> jn, ṛ -> r ...)."""
+    """Roman search key: lower-case ASCII without diacritics (jñ -> jn, ṛ -> r ...)."""
     s = unicodedata.normalize('NFD', s.lower())
-    s = ''.join(c for c in s if not unicodedata.combining(c))
-    return re.sub(r"[^a-z0-9 ]", '', s.replace("'", ''))
+    return re.sub(r"[^a-z0-9 ]", '', ''.join(c for c in s if not unicodedata.combining(c)))
 
 
 def deva_key(s):
-    """Devanagari search key: drop punctuation, nukta and anusvara/visarga variation."""
-    s = unicodedata.normalize('NFC', s)
-    s = re.sub(r'[।॥|\-—–“”‘’"()\[\],;:.!?]', ' ', s)
-    s = s.replace('ं', 'म्').replace('ँ', 'म्')  # anusvara ~ m (simple normalisation)
-    return re.sub(r'\s+', ' ', s).strip()
+    """Devanagari search key: no punctuation; anusvara treated as m."""
+    s = re.sub(r'[।॥|\-—–“”‘’"()\[\],;:.!?=]', ' ', unicodedata.normalize('NFC', s))
+    return re.sub(r'\s+', ' ', s.replace('ं', 'म्').replace('ँ', 'म्')).strip()
 
 
-def txt(el, tag):
-    x = el.find(tag)
-    return (x.text or '').strip() if x is not None else ''
-
-
-def read(path):
-    root = ET.parse(path).getroot()
+def padartha_pairs(s):
+    """'मनुम् = मनु के पास; एकाग्रम् = एकाग्रचित्त' -> [[word, meaning], ...]"""
     out = []
-    for adh in root.iter('adhyayah'):
-        for prak in adh.iter('prakaranam'):
-            for v in prak.iter('vakyam'):
-                pc = v.find('padacheda')
-                padas = []
-                if pc is not None:
-                    for p in pc.findall('padam'):
-                        w = (p.text or '').strip()
-                        if w:
-                            padas.append(dict(w=w, **p.attrib))
-                out.append(dict(
-                    a=int(v.get('adhyaya')), n=v.get('sankhya'),
-                    adh_nama=adh.get('nama', ''),
-                    pk=int(prak.get('sankhya')), pk_nama=prak.get('nama', ''),
-                    mulam=txt(v, 'mulam'), anvaya=txt(v, 'anvaya'),
-                    artha=txt(v, 'artha'), padas=padas))
-    return root.get('nama', ''), out
+    for part in re.split(r'[;\n]', s or ''):
+        if '=' in part:
+            w, m = part.split('=', 1)
+            if w.strip():
+                out.append([w.strip(), m.strip()])
+    return out
 
 
-def load_ids(path):
-    ids = {}
-    if os.path.exists(path):
-        with open(path, encoding='utf-8') as f:
-            for row in csv.DictReader(f):
-                ids[row['edition_label']] = row['id']
-    return ids
+def text(sh, tag, lang=None):
+    for el in sh.findall(tag):
+        if lang is None or el.get('lang') == lang:
+            return (el.text or '').strip(), el.attrib
+    return '', {}
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--full', default=os.path.join(ROOT, 'data', 'Yajnavalkya_Smriti_full.xml'))
-    ap.add_argument('--model', default=os.path.join(ROOT, 'data', 'yajnavalkya_prakarana1_tagged.xml'))
-    ap.add_argument('--ids', default=os.path.join(ROOT, 'data', 'verse_ids.csv'))
+    ap.add_argument('--xml', default=os.path.join(ROOT, 'data', 'Yajnavalkya_Smriti.xml'))
     ap.add_argument('--out', default=os.path.join(ROOT, 'app', 'data', 'verses.json'))
     a = ap.parse_args()
+    root = ET.parse(a.xml).getroot()
 
-    title, verses = read(a.full)
-    model = {}
-    if a.model and os.path.exists(a.model):
-        for v in read(a.model)[1]:
-            model[(v['a'], v['n'])] = v
+    verses, topics = [], {}
+    for ch in root.findall('Chapter'):
+        for sec in ch.findall('Section'):
+            for sh in sec.findall('Shloka'):
+                label = f"{ch.get('number')}.{sh.get('number')}"
+                mulam = text(sh, 'SanskritText')[0]
+                anvaya = text(sh, 'Anvaya')[0]
+                padas = [(p.text or '').strip() for p in sh.iter('Pada') if (p.text or '').strip()]
+                padartha = padartha_pairs(text(sh, 'Padartha')[0])
+                hi, hi_at = text(sh, 'Meaning', 'hi')
+                en, en_at = text(sh, 'Meaning', 'en')
+                expl = text(sh, 'Explanation')[0]
+                tel = sh.find('Topic')
+                tkey = tel.get('key', '') if tel is not None else ''
+                tname = (tel.text or '').strip() if tel is not None else ''
+                if tkey:
+                    topics.setdefault(tkey, dict(key=tkey, name=tname, count=0))['count'] += 1
+                verses.append(dict(
+                    id=sh.get('id'), label=label, a=int(ch.get('number')), n=sh.get('number'),
+                    adh_nama=ch.get('name', ''), pk=int(sec.get('number')), pk_nama=sec.get('name', ''),
+                    subject=sec.get('subject', ''),
+                    mulam=mulam, iast=iast(mulam), anvaya=anvaya, anvaya_iast=iast(anvaya) if anvaya else '',
+                    padas=[[w, iast(w)] for w in padas], padartha=padartha,
+                    hi=hi, hi_src=hi_at.get('source', ''), en=en, en_src=en_at.get('source', ''),
+                    expl=expl, topic=tkey,
+                    xref=[x.get('ref') for x in sh.findall('CrossRef') if x.get('ref')],
+                    k_deva=deva_key(' '.join([mulam, anvaya, ' '.join(padas), ' '.join(w for w, _ in padartha)])),
+                    k_rom=fold(' '.join([iast(mulam), iast(anvaya) if anvaya else '', ' '.join(iast(w) for w in padas)])),
+                    k_mean=' '.join([hi, en, expl, ' '.join(m for _, m in padartha)]).lower()))
 
-    ids = load_ids(a.ids)
-    new_ids = []
-    nxt = max([int(i.split('-')[1]) for i in ids.values()] or [0]) + 1
-    merged = 0
-    for v in verses:
-        label = f"{v['a']}.{v['n']}"
-        if label not in ids:
-            ids[label] = f"ys-{nxt:04d}"
-            new_ids.append((ids[label], label))
-            nxt += 1
-        v['id'] = ids[label]
-        v['label'] = label
-        m = model.get((v['a'], v['n']))
-        if m:
-            if [p['w'] for p in m['padas']] == [p['w'] for p in v['padas']]:
-                v['padas'] = m['padas']
-                merged += 1
-            else:
-                print(f"  note: {label} word split differs from the model file; grammar not merged")
-            if m['artha'] and not v['artha']:
-                v['artha'] = m['artha']
-        v['iast'] = iast(v['mulam'])
-        v['anvaya_iast'] = iast(v['anvaya']) if v['anvaya'] else ''
-        for p in v['padas']:
-            p['t'] = iast(p['w'])
-        v['k_deva'] = deva_key(' '.join([v['mulam'], v['anvaya'], ' '.join(p['w'] for p in v['padas'])]))
-        v['k_rom'] = fold(' '.join([v['iast'], v['anvaya_iast'], ' '.join(p['t'] for p in v['padas'])]))
-
-    if new_ids:
-        exists = os.path.exists(a.ids)
-        with open(a.ids, 'a', encoding='utf-8', newline='') as f:
-            w = csv.writer(f)
-            if not exists:
-                w.writerow(['id', 'edition_label'])
-            w.writerows(new_ids)
-
-    doc = dict(
-        title=title,
-        title_iast=iast(title),
-        built=date.today().isoformat(),
-        source_file=os.path.basename(a.full),
-        edition=dict(
-            declared=False,
-            note="Base printed edition not yet declared by the team. Verse text is from a digital e-text "
-                 "converted to Devanagari; numbering follows that e-text.",
-            numbering="adhyaya.verse (e-text numbering)"),
-        verses=verses)
+    doc = dict(title=root.findtext('TextName'), title_iast=iast(root.findtext('TextName')),
+               built=date.today().isoformat(), topics=list(topics.values()), verses=verses)
     os.makedirs(os.path.dirname(a.out), exist_ok=True)
     with open(a.out, 'w', encoding='utf-8') as f:
         json.dump(doc, f, ensure_ascii=False, separators=(',', ':'))
-    print(f"{len(verses)} verses -> {a.out}")
-    print(f"grammar merged from model file for {merged} verses; {len(new_ids)} new stable ids")
+    print(f"{len(verses)} shlokas, {len(topics)} topics -> {a.out}")
 
 
 if __name__ == '__main__':
