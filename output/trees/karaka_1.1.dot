@@ -1,0 +1,15 @@
+digraph K {
+  graph [rankdir=TB, nodesep=0.4, ranksep=0.55, bgcolor="white"];
+  node [fontname="Noto Sans Devanagari", fontsize=14, shape=box, style="rounded,filled", fillcolor="#DCEBFA", color="#2C3E50"];
+  edge [fontname="Noto Sans Devanagari", fontsize=11, color="#2C3E50", fontcolor="#7A2020", arrowsize=0.6];
+  "अब्रुवन्" [label="अब्रुवन्\nक्रिया (लङ्)", fillcolor="#FBE3C9"];
+  "अब्रुवन्" -> "मुनयः" [label=" कर्ता"];
+  "अब्रुवन्" -> "संपूज्य" [label=" पूर्वकालिकक्रिया"];
+  "अब्रुवन्" -> "ब्रूहि" [label=" उक्तवाक्यम् (कर्म)"];
+  "संपूज्य" -> "याज्ञवल्क्यम्" [label=" कर्म"];
+  "याज्ञवल्क्यम्" -> "योगीश्वरम्" [label=" विशेषणम्"];
+  "ब्रूहि" -> "धर्मान्" [label=" कर्म"];
+  "ब्रूहि" -> "नः" [label=" सम्प्रदानम्"];
+  "ब्रूहि" -> "अशेषतः" [label=" क्रियाविशेषणम्"];
+  "धर्मान्" -> "वर्णाश्रमेतराणाम्" [label=" सम्बन्धः (षष्ठी)"];
+}

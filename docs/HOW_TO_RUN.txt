@@ -1,0 +1,41 @@
+YAJNAVALKYA SMRITI - XML TAGGING PROJECT (PGDSCL)
+Complete working demo
+==================================================
+
+WHAT IS HERE
+  data/yajnavalkya_prakarana1_tagged.xml   Verses 1.1-1.9 fully tagged (mulam, padacheda/padam,
+                                           anvaya, meaning, grammatical attributes) - the model to copy
+  starter_files/                           All 1,011 verses with mulam + draft padaccheda, one file per member (see README inside)
+  scripts/autopada.py, scripts/mkxml2.py   How the draft word split was made (see README.md)
+  scripts/yajnavalkya.py                   The Python program (validate, stats, search, lakara, trees, html)
+  scripts/template.html                    Template the program uses for the web page
+  output/index.html                        Web reader for verses 1.1-1.9 (open in any browser)
+  output/lakara_report.csv                 Lakara analysis (opens in Excel)
+  output/trees/                            Tree diagrams: vakyam_1.x (structure), karaka_1.1 (grammar)
+                                           as .png, .svg and .dot
+
+HOW TO RUN (Windows, Mac or Linux)
+  1. Install Python 3 (python.org). Nothing else is needed for the main commands.
+  2. For tree pictures, also install Graphviz (graphviz.org/download) and tick
+     "add to PATH" during setup. Without it, .dot files are still made.
+  3. Open a terminal in this folder and run, for example:
+
+     python scripts/yajnavalkya.py all data/yajnavalkya_prakarana1_tagged.xml
+
+     python scripts/yajnavalkya.py validate starter_files/01_Rooma_1.1-1.181.xml
+     python scripts/yajnavalkya.py search   data/yajnavalkya_prakarana1_tagged.xml धर्म
+     python scripts/yajnavalkya.py html     starter_files/01_Rooma_1.1-1.181.xml --out rooma_output
+
+  "validate" tells each member which of their verses are still unfinished.
+  Run "all" on your own file after tagging to get your trees, analysis and web page.
+
+ADDING GRAMMAR ATTRIBUTES (optional, needed for the lakara analysis)
+  <padam prakara="सुबन्त" vibhakti="द्वितीया" vachana="एक">योगीश्वरम्</padam>
+  <padam prakara="तिङन्त" dhatu="ब्रू" lakara="लङ्" purusha="प्रथम" vachana="बहु">अब्रुवन्</padam>
+  <padam prakara="कृदन्त" dhatu="ध्यै" pratyaya="क्त्वा">ध्यात्वा</padam>
+  <padam prakara="अव्यय">च</padam>
+  Use exactly these Devanagari values so the counts add up.
+
+KARAKA TREES
+  Verse 1.1 has a karaka tree as a worked example. To add one for another verse,
+  copy the '1.1' entry in the KARAKA table near the middle of yajnavalkya.py.
