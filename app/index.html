@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>याज्ञवल्क्यस्मृतिः — Study App</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;600&family=Noto+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%E0%A5%90%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#verse">Skip to verse</a>
+<header class="top">
+  <div class="brand">
+    <button class="icon-btn menu-btn" id="menuBtn" aria-controls="nav" aria-expanded="false" title="Contents">☰<span class="sr">Contents</span></button>
+    <div>
+      <h1 lang="sa">याज्ञवल्क्यस्मृतिः</h1>
+      <p class="sub">Yājñavalkya Smṛti · verse-by-verse study</p>
+    </div>
+  </div>
+  <form class="search" id="searchForm" role="search">
+    <label for="q" class="sr">Search</label>
+    <input id="q" type="search" placeholder="खोजें / Search: धर्म, dharma, 2.1 …" autocomplete="off">
+    <button type="submit">Search</button>
+  </form>
+  <div class="controls">
+    <fieldset class="seg" aria-label="Sanskrit script">
+      <legend class="sr">Sanskrit script</legend>
+      <label><input type="radio" name="script" value="deva" checked><span>देव</span></label>
+      <label><input type="radio" name="script" value="iast"><span>IAST</span></label>
+      <label><input type="radio" name="script" value="both"><span>Both</span></label>
+    </fieldset>
+    <fieldset class="seg" aria-label="View">
+      <legend class="sr">View</legend>
+      <label><input type="radio" name="view" value="compact"><span>Compact</span></label>
+      <label><input type="radio" name="view" value="expanded" checked><span>Expanded</span></label>
+    </fieldset>
+    <button class="icon-btn" id="glossBtn" type="button">Glossary</button>
+    <button class="icon-btn" id="aboutBtn" type="button">About</button>
+  </div>
+</header>
+
+<div class="layout">
+  <nav id="nav" class="nav" aria-label="Contents"></nav>
+  <main id="main">
+    <div id="status" class="state" role="status" aria-live="polite">Loading text…</div>
+    <section id="results" class="results" hidden aria-label="Search results"></section>
+    <article id="verse" class="verse" hidden tabindex="-1"></article>
+  </main>
+</div>
+
+<dialog id="glossary" aria-labelledby="glossTitle">
+  <h2 id="glossTitle">Glossary · शब्दावली</h2>
+  <dl class="gloss">
+    <dt lang="sa">मूलम् / मूल श्लोक</dt><dd>The verse as given in the base text.</dd>
+    <dt lang="sa">पदच्छेदः</dt><dd>The verse split into separate words, undoing sandhi.</dd>
+    <dt lang="sa">अन्वयः</dt><dd>The words rearranged in prose order. Words in (round brackets) are supplied to complete the sense; they are not in the verse.</dd>
+    <dt lang="sa">सन्धिः</dt><dd>Sound changes where words meet; the split shows each word in its separate form.</dd>
+    <dt lang="sa">समासः / विग्रहः</dt><dd>Compound word / the phrase that analyses the compound.</dd>
+    <dt lang="sa">सुबन्त</dt><dd>Inflected nominal form (noun, adjective, pronoun).</dd>
+    <dt lang="sa">तिङन्त</dt><dd>Finite verb form.</dd>
+    <dt lang="sa">कृदन्त</dt><dd>Form built with a primary (kṛt) affix: participle, gerund, infinitive.</dd>
+    <dt lang="sa">अव्यय</dt><dd>Indeclinable.</dd>
+    <dt lang="sa">प्रातिपदिक</dt><dd>Nominal base (stem).</dd>
+    <dt lang="sa">धातु</dt><dd>Verbal root.</dd>
+    <dt lang="sa">गण / पद</dt><dd>Conjugation class / voice (परस्मैपद, आत्मनेपद).</dd>
+    <dt lang="sa">विभक्ति</dt><dd>Case: प्रथमा (nom.), द्वितीया (acc.), तृतीया (instr.), चतुर्थी (dat.), पञ्चमी (abl.), षष्ठी (gen.), सप्तमी (loc.), सम्बोधन (voc.).</dd>
+    <dt lang="sa">वचन</dt><dd>Number: एक (singular), द्वि (dual), बहु (plural).</dd>
+    <dt lang="sa">लिङ्ग</dt><dd>Gender: पुं (m.), स्त्री (f.), नपुं (n.).</dd>
+    <dt lang="sa">पुरुष</dt><dd>Person: प्रथम (3rd), मध्यम (2nd), उत्तम (1st).</dd>
+    <dt lang="sa">लकार</dt><dd>Tense/mood: लट् (present), लङ् (imperfect), लिट् (perfect), लुङ् (aorist), लृट् (future), लोट् (imperative), विधिलिङ् (optative) …</dd>
+    <dt>Draft / Reviewed / Published</dt><dd>Review state of each verse's content. Nothing is shown as reviewed until a Sanskrit-qualified reviewer signs it off.</dd>
+    <dt>Pending</dt><dd>That part of the analysis has not been prepared yet. The app never fills gaps with guesses.</dd>
+  </dl>
+  <form method="dialog"><button>Close</button></form>
+</dialog>
+
+<dialog id="about" aria-labelledby="aboutTitle">
+  <h2 id="aboutTitle">About this text</h2>
+  <div id="aboutBody"></div>
+  <form method="dialog"><button>Close</button></form>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
