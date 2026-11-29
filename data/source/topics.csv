@@ -1,0 +1,44 @@
+adhyaya,prakarana,prakarana_nama,subject_en,topic_key,topic_sa,topic_en
+1,1,उपोद्घातप्रकरणम्,Introduction and sources of Dharma,dharma,धर्मः,Dharma
+1,2,ब्रह्मचारिप्रकरणम्,Duties of the student,duties,वर्णाश्रमधर्मः,Duties (varṇa and āśrama)
+1,3,विवाहप्रकरणम्,Marriage,family,विवाहः कुटुम्बं च,Marriage and family
+1,4,वर्णजातिविवेकप्रकरणम्,Varṇas and mixed castes,family,विवाहः कुटुम्बं च,Marriage and family
+1,5,गृहस्थधर्मप्रकरणम्,Duties of the householder,duties,वर्णाश्रमधर्मः,Duties (varṇa and āśrama)
+1,6,स्नातकधर्मप्रकरणम्,Conduct of the snātaka,duties,वर्णाश्रमधर्मः,Duties (varṇa and āśrama)
+1,7,भक्ष्याभक्ष्यप्रकरणम्,Permitted and forbidden food,purity,शौचम्,Purity and food
+1,8,द्रव्यशुद्धिप्रकरणम्,Purification of things,purity,शौचम्,Purity and food
+1,9,दानप्रकरणम्,Gifts and charity,ethics,सदाचारः,Social ethics and charity
+1,10,श्राद्धप्रकरणम्,Śrāddha rites for ancestors,rites,कर्मकाण्डम्,Rites and rituals
+1,11,गणपतिकल्पप्रकरणम्,Worship of Gaṇapati,rites,कर्मकाण्डम्,Rites and rituals
+1,12,ग्रहशान्तिप्रकरणम्,Propitiation of the planets,rites,कर्मकाण्डम्,Rites and rituals
+1,13,राजधर्मप्रकरणम्,Duties of the king,rajadharma,राजधर्मः,Rājadharma (governance)
+2,1,साधारणव्यवहारमातृकाप्रकरणम्,General rules of legal procedure,vyavahara,व्यवहारः,Vyavahāra (law and procedure)
+2,2,असाधारणव्यवहारमातृकाप्रकरणम्,Special rules of legal procedure,vyavahara,व्यवहारः,Vyavahāra (law and procedure)
+2,3,ऋणादानप्रकरणम्,Recovery of debts,vyavahara,व्यवहारः,Vyavahāra (law and procedure)
+2,4,उपनिधिप्रकरणम्,Deposits,vyavahara,व्यवहारः,Vyavahāra (law and procedure)
+2,5,साक्षिप्रकरणम्,Witnesses,vyavahara,व्यवहारः,Vyavahāra (law and procedure)
+2,6,लेख्यप्रकरणम्,Written documents,vyavahara,व्यवहारः,Vyavahāra (law and procedure)
+2,7,दिव्यप्रकरणम्,Ordeals,vyavahara,व्यवहारः,Vyavahāra (law and procedure)
+2,8,दायविभागप्रकरणम्,Partition of inheritance,inheritance,दायविभागः,Inheritance
+2,9,सीमाविवादप्रकरणम्,Boundary disputes,vyavahara,व्यवहारः,Vyavahāra (law and procedure)
+2,10,स्वामिपालविवादप्रकरणम्,Disputes between owner and herdsman,vyavahara,व्यवहारः,Vyavahāra (law and procedure)
+2,11,अस्वामिविक्रयप्रकरणम्,Sale without ownership,vyavahara,व्यवहारः,Vyavahāra (law and procedure)
+2,12,दत्ताप्रदानिकप्रकरणम्,Resumption of gifts,vyavahara,व्यवहारः,Vyavahāra (law and procedure)
+2,13,क्रीतानुशयप्रकरणम्,Rescission of purchase,vyavahara,व्यवहारः,Vyavahāra (law and procedure)
+2,14,अभ्युपेत्याशुश्रूषाप्रकरणम्,Breach of agreed service,vyavahara,व्यवहारः,Vyavahāra (law and procedure)
+2,15,संविद्व्यतिक्रमप्रकरणम्,Breach of convention,vyavahara,व्यवहारः,Vyavahāra (law and procedure)
+2,16,वेतनादानप्रकरणम्,Non-payment of wages,vyavahara,व्यवहारः,Vyavahāra (law and procedure)
+2,17,द्यूतसमाह्वयप्रकरणम्,Gambling and betting,offences,दण्डः,Offences and punishment
+2,18,वाक्पारुष्यप्रकरणम्,Verbal abuse and defamation,offences,दण्डः,Offences and punishment
+2,19,दण्डपारुष्यप्रकरणम्,Assault,offences,दण्डः,Offences and punishment
+2,20,साहसप्रकरणम्,Violent crime,offences,दण्डः,Offences and punishment
+2,21,विक्रीयासंप्रदानप्रकरणम्,Non-delivery after sale,vyavahara,व्यवहारः,Vyavahāra (law and procedure)
+2,22,संभूयसमुत्थानप्रकरणम्,Partnership,vyavahara,व्यवहारः,Vyavahāra (law and procedure)
+2,23,स्तेयप्रकरणम्,Theft,offences,दण्डः,Offences and punishment
+2,24,स्त्रीसंग्रहणप्रकरणम्,Offences against women,offences,दण्डः,Offences and punishment
+2,25,प्रकीर्णकप्रकरणम्,Miscellaneous legal matters,vyavahara,व्यवहारः,Vyavahāra (law and procedure)
+3,1,आशौचप्रकरणम्,Impurity after birth and death,purity,शौचम्,Purity and food
+3,2,आपद्धर्मप्रकरणम्,Conduct in times of distress,duties,वर्णाश्रमधर्मः,Duties (varṇa and āśrama)
+3,3,वानप्रस्थधर्मप्रकरणम्,Duties of the forest-dweller,duties,वर्णाश्रमधर्मः,Duties (varṇa and āśrama)
+3,4,यतिधर्मप्रकरणम्,Duties of the renunciant,duties,वर्णाश्रमधर्मः,Duties (varṇa and āśrama)
+3,5,प्रायश्चित्तप्रकरणम्,Expiation,prayascitta,प्रायश्चित्तम्,Prāyaścitta (expiation)
