@@ -1,0 +1,22 @@
+digraph G {
+  graph [rankdir=LR, nodesep=0.12, ranksep=0.5, bgcolor="white"];
+  node [fontname="Noto Sans Devanagari", fontsize=13, shape=box, style="rounded,filled", fillcolor="#FFFFFF", color="#7A2020"];
+  edge [color="#7A2020", arrowsize=0.6];
+  root [label="वाक्यम् 1.5", fillcolor="#7A2020", fontcolor="white", fontsize=15];
+  mulam [label="मूलम्\nपराशरव्यासशङ्खलिखिता दक्षगौतमौ।\nशातातपो वसिष्ठश्च धर्मशास्त्रप्रयोजकाः॥", fillcolor="#FFF7E6"];
+  pc [label="पदच्छेदः", fillcolor="#F4F6F8"];
+  anv [label="अन्वयः\n(पूर्वश्लोकोक्ताः)\nपराशरव्यासशङ्खलिखिताः दक्षगौतमौ\nशातातपः वसिष्ठः च – (एते)\nधर्मशास्त्रप्रयोजकाः (सन्ति)।", fillcolor="#FFF7E6"];
+  root -> mulam; root -> pc; root -> anv;
+  p0 [label="पराशरव्यासशङ्खलिखिताः\nसुबन्त\nप्रथमा बहु", fontsize=11, width=2.6, fillcolor="#DCEBFA"];
+  pc -> p0;
+  p1 [label="दक्षगौतमौ\nसुबन्त\nप्रथमा द्वि", fontsize=11, width=2.6, fillcolor="#DCEBFA"];
+  pc -> p1;
+  p2 [label="शातातपः\nसुबन्त\nप्रथमा एक", fontsize=11, width=2.6, fillcolor="#DCEBFA"];
+  pc -> p2;
+  p3 [label="वसिष्ठः\nसुबन्त\nप्रथमा एक", fontsize=11, width=2.6, fillcolor="#DCEBFA"];
+  pc -> p3;
+  p4 [label="च\nअव्यय", fontsize=11, width=2.6, fillcolor="#EDE7F6"];
+  pc -> p4;
+  p5 [label="धर्मशास्त्रप्रयोजकाः\nसुबन्त\nप्रथमा बहु", fontsize=11, width=2.6, fillcolor="#DCEBFA"];
+  pc -> p5;
+}

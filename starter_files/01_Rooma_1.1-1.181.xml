@@ -1,0 +1,2951 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Yajnavalkya Smriti XML tagging project (PGDSCL)
+     Member: Rooma   Portion: 1.1–1.181   Verses: 181
+     Source: GRETIL e-text, converted from IAST to Devanagari. Proofread every <mulam> against the printed edition.
+     <padacheda auto="yes"> = draft word split made automatically from GRETIL word divisions. Check every one;
+     words marked check="yes" have an ending the rules could not decide (-a: -e or -aḥ? / -ā: -ā or -āḥ?).
+     Vowel-sandhi joins and compounds are left as one word: split them where needed. Then write the <anvaya>.
+     Verses 1.1-1.9 are fully tagged by hand as the model. -->
+<grantha nama="याज्ञवल्क्यस्मृतिः">
+  <adhyayah sankhya="1" nama="आचाराध्यायः">
+    <prakaranam sankhya="1" nama="उपोद्घातप्रकरणम्">
+      <vakyam adhyaya="1" sankhya="1">
+        <mulam>योगीश्वरं याज्ञवल्क्यं संपूज्य मुनयोऽब्रुवन्। वर्णाश्रमेतराणां नो ब्रूहि धर्मानशेषतः॥</mulam>
+        <padacheda>
+          <padam prakara="सुबन्त" vibhakti="द्वितीया" vachana="एक">योगीश्वरम्</padam>
+          <padam prakara="सुबन्त" vibhakti="द्वितीया" vachana="एक">याज्ञवल्क्यम्</padam>
+          <padam prakara="कृदन्त" dhatu="सम्+पूज्" pratyaya="ल्यप्">संपूज्य</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="बहु">मुनयः</padam>
+          <padam prakara="तिङन्त" dhatu="ब्रू" lakara="लङ्" purusha="प्रथम" vachana="बहु">अब्रुवन्</padam>
+          <padam prakara="सुबन्त" vibhakti="षष्ठी" vachana="बहु">वर्णाश्रमेतराणाम्</padam>
+          <padam prakara="सुबन्त" vibhakti="चतुर्थी" vachana="बहु">नः</padam>
+          <padam prakara="तिङन्त" dhatu="ब्रू" lakara="लोट्" purusha="मध्यम" vachana="एक">ब्रूहि</padam>
+          <padam prakara="सुबन्त" vibhakti="द्वितीया" vachana="बहु">धर्मान्</padam>
+          <padam prakara="अव्यय">अशेषतः</padam>
+        </padacheda>
+        <anvaya>मुनयः योगीश्वरं याज्ञवल्क्यं संपूज्य अब्रुवन् – “वर्णाश्रमेतराणां धर्मान् नः अशेषतः ब्रूहि” इति।</anvaya>
+        <artha>The sages honoured Yajnavalkya, lord of yogins, and said: “Tell us in full the duties of the varnas, the ashramas and the others.”</artha>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="2">
+        <mulam>मिथिलास्थः स योगीन्द्रः क्षणं ध्यात्वाब्रवीन्मुनीन्। यस्मिन्देशे मृगः कृष्णस्तस्मिन्धर्मान्निबोधत॥</mulam>
+        <padacheda>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">मिथिलास्थः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">सः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">योगीन्द्रः</padam>
+          <padam prakara="सुबन्त" vibhakti="द्वितीया" vachana="एक">क्षणम्</padam>
+          <padam prakara="कृदन्त" dhatu="ध्यै" pratyaya="क्त्वा">ध्यात्वा</padam>
+          <padam prakara="तिङन्त" dhatu="ब्रू" lakara="लङ्" purusha="प्रथम" vachana="एक">अब्रवीत्</padam>
+          <padam prakara="सुबन्त" vibhakti="द्वितीया" vachana="बहु">मुनीन्</padam>
+          <padam prakara="सुबन्त" vibhakti="सप्तमी" vachana="एक">यस्मिन्</padam>
+          <padam prakara="सुबन्त" vibhakti="सप्तमी" vachana="एक">देशे</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">मृगः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">कृष्णः</padam>
+          <padam prakara="सुबन्त" vibhakti="सप्तमी" vachana="एक">तस्मिन्</padam>
+          <padam prakara="सुबन्त" vibhakti="द्वितीया" vachana="बहु">धर्मान्</padam>
+          <padam prakara="तिङन्त" dhatu="नि+बुध्" lakara="लोट्" purusha="मध्यम" vachana="बहु">निबोधत</padam>
+        </padacheda>
+        <anvaya>मिथिलास्थः सः योगीन्द्रः क्षणं ध्यात्वा मुनीन् अब्रवीत् – “यस्मिन् देशे कृष्णः मृगः (चरति), तस्मिन् (देशे) धर्मान् निबोधत” इति।</anvaya>
+        <artha>That chief of yogins, who lived in Mithila, meditated for a moment and said to the sages: “Learn the duties that hold in the land where the black antelope roams.”</artha>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="3">
+        <mulam>पुराणन्यायमीमांसाधर्मशास्त्राङ्गमिश्रिताः। वेदाः स्थानानि विद्यानां धर्मस्य च चतुर्दश॥</mulam>
+        <padacheda>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="बहु">पुराणन्यायमीमांसाधर्मशास्त्राङ्गमिश्रिताः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="बहु">वेदाः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="बहु">स्थानानि</padam>
+          <padam prakara="सुबन्त" vibhakti="षष्ठी" vachana="बहु">विद्यानाम्</padam>
+          <padam prakara="सुबन्त" vibhakti="षष्ठी" vachana="एक">धर्मस्य</padam>
+          <padam prakara="अव्यय">च</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="बहु">चतुर्दश</padam>
+        </padacheda>
+        <anvaya>पुराणन्यायमीमांसाधर्मशास्त्राङ्गमिश्रिताः वेदाः विद्यानां धर्मस्य च चतुर्दश स्थानानि (भवन्ति)।</anvaya>
+        <artha>The Vedas together with the Puranas, Nyaya, Mimamsa, the Dharmashastras and the Vedangas are the fourteen sources of knowledge and of dharma.</artha>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="4">
+        <mulam>मन्वत्रिविष्णुहारीतयाज्ञवल्क्योशनोऽङ्गिराः। यमापस्तम्बसंवर्ताः कात्यायनबृहस्पती॥</mulam>
+        <padacheda>
+          
+          <padam prakara="सुबन्त" vibhakti="प्रथमा">मन्वत्रिविष्णुहारीतयाज्ञवल्क्योशनः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">अङ्गिराः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="बहु">यमापस्तम्बसंवर्ताः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="द्वि">कात्यायनबृहस्पती</padam>
+        </padacheda>
+        <anvaya>मन्वत्रिविष्णुहारीतयाज्ञवल्क्योशनः अङ्गिराः यमापस्तम्बसंवर्ताः कात्यायनबृहस्पती – (अग्रिमश्लोकेन सह अन्वयः)।</anvaya>
+        <artha>Manu, Atri, Vishnu, Harita, Yajnavalkya, Ushanas, Angiras, Yama, Apastamba, Samvarta, Katyayana and Brihaspati… (continued in 1.5)</artha>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="5">
+        <mulam>पराशरव्यासशङ्खलिखिता दक्षगौतमौ। शातातपो वसिष्ठश्च धर्मशास्त्रप्रयोजकाः॥</mulam>
+        <padacheda>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="बहु">पराशरव्यासशङ्खलिखिताः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="द्वि">दक्षगौतमौ</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">शातातपः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">वसिष्ठः</padam>
+          <padam prakara="अव्यय">च</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="बहु">धर्मशास्त्रप्रयोजकाः</padam>
+        </padacheda>
+        <anvaya>(पूर्वश्लोकोक्ताः) पराशरव्यासशङ्खलिखिताः दक्षगौतमौ शातातपः वसिष्ठः च – (एते) धर्मशास्त्रप्रयोजकाः (सन्ति)।</anvaya>
+        <artha>…Parashara, Vyasa, Shankha, Likhita, Daksha, Gautama, Shatatapa and Vasishtha are the authors of the Dharmashastras.</artha>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="6">
+        <mulam>देशे काल उपायेन द्रव्यं श्रद्धासमन्वितम्। पात्रे प्रदीयते यत्तत्सकलं धर्मलक्षणम्॥</mulam>
+        <padacheda>
+          <padam prakara="सुबन्त" vibhakti="सप्तमी" vachana="एक">देशे</padam>
+          <padam prakara="सुबन्त" vibhakti="सप्तमी" vachana="एक">काले</padam>
+          <padam prakara="सुबन्त" vibhakti="तृतीया" vachana="एक">उपायेन</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">द्रव्यम्</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">श्रद्धासमन्वितम्</padam>
+          <padam prakara="सुबन्त" vibhakti="सप्तमी" vachana="एक">पात्रे</padam>
+          <padam prakara="तिङन्त" dhatu="प्र+दा" lakara="लट्" purusha="प्रथम" vachana="एक" prayoga="कर्मणि">प्रदीयते</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">यत्</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">तत्</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">सकलम्</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">धर्मलक्षणम्</padam>
+        </padacheda>
+        <anvaya>देशे काले उपायेन पात्रे श्रद्धासमन्वितं यत् द्रव्यं प्रदीयते, तत् सकलं धर्मलक्षणम् (भवति)।</anvaya>
+        <artha>Whatever wealth is given with faith to a worthy recipient, at the right place and time and by the proper means – all of this is the mark of dharma.</artha>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="7">
+        <mulam>श्रुतिः स्मृतिः सदाचारः स्वस्य च प्रियमात्मनः। सम्यक्संकल्पजः कामो धर्ममूलमिदं स्मृतम्॥</mulam>
+        <padacheda>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">श्रुतिः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">स्मृतिः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">सदाचारः</padam>
+          <padam prakara="सुबन्त" vibhakti="षष्ठी" vachana="एक">स्वस्य</padam>
+          <padam prakara="अव्यय">च</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">प्रियम्</padam>
+          <padam prakara="सुबन्त" vibhakti="षष्ठी" vachana="एक">आत्मनः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">सम्यक्संकल्पजः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">कामः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">धर्ममूलम्</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">इदम्</padam>
+          <padam prakara="कृदन्त" dhatu="स्मृ" pratyaya="क्त">स्मृतम्</padam>
+        </padacheda>
+        <anvaya>श्रुतिः स्मृतिः सदाचारः स्वस्य आत्मनः प्रियं च सम्यक्संकल्पजः कामः (च) – इदं धर्ममूलं स्मृतम्।</anvaya>
+        <artha>The Veda (shruti), the smriti, the conduct of good people, what is pleasing to oneself, and desire born of right resolve – this is declared to be the root of dharma.</artha>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="8">
+        <mulam>इज्याचारदमाहिंसादानस्वाध्यायकर्मणाम्। अयं तु परमो धर्मो यद्योगेनात्मदर्शनम्॥</mulam>
+        <padacheda>
+          <padam prakara="सुबन्त" vibhakti="षष्ठी" vachana="बहु">इज्याचारदमाहिंसादानस्वाध्यायकर्मणाम्</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">अयम्</padam>
+          <padam prakara="अव्यय">तु</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">परमः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">धर्मः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">यत्</padam>
+          <padam prakara="सुबन्त" vibhakti="तृतीया" vachana="एक">योगेन</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">आत्मदर्शनम्</padam>
+        </padacheda>
+        <anvaya>इज्याचारदमाहिंसादानस्वाध्यायकर्मणां (मध्ये) यत् योगेन आत्मदर्शनम्, अयं तु परमः धर्मः।</anvaya>
+        <artha>Of sacrifice, good conduct, self-restraint, non-violence, charity, Vedic study and ritual action, the highest dharma is this: seeing the Self through yoga.</artha>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="9">
+        <mulam>चत्वारो वेदधर्मज्ञाः पर्षत्त्रैविद्यमेव वा। सा ब्रूते यं स धर्मः स्यादेको वाध्यात्मवित्तमः॥</mulam>
+        <padacheda>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="बहु">चत्वारः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="बहु">वेदधर्मज्ञाः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">पर्षत्</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">त्रैविद्यम्</padam>
+          <padam prakara="अव्यय">एव</padam>
+          <padam prakara="अव्यय">वा</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">सा</padam>
+          <padam prakara="तिङन्त" dhatu="ब्रू" lakara="लट्" purusha="प्रथम" vachana="एक">ब्रूते</padam>
+          <padam prakara="सुबन्त" vibhakti="द्वितीया" vachana="एक">यम्</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">सः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">धर्मः</padam>
+          <padam prakara="तिङन्त" dhatu="अस्" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक">स्यात्</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">एकः</padam>
+          <padam prakara="अव्यय">वा</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">अध्यात्मवित्तमः</padam>
+        </padacheda>
+        <anvaya>वेदधर्मज्ञाः चत्वारः, त्रैविद्यम् एव वा, एकः अध्यात्मवित्तमः वा पर्षत् (भवति); सा यं ब्रूते, सः धर्मः स्यात्।</anvaya>
+        <artha>Four men who know the Veda and dharma, or those learned in the three Vedas, or even one supreme knower of the Self, form an assembly (parishad); whatever it declares is dharma.</artha>
+      </vakyam>
+    </prakaranam>
+    <prakaranam sankhya="2" nama="ब्रह्मचारिप्रकरणम्">
+      <vakyam adhyaya="1" sankhya="10">
+        <mulam>ब्रह्मक्षत्रियविट्शूद्रा वर्णास्त्वाद्यास्त्रयो द्विजाः। निषेकाद्याः श्मशानान्तास्तेषां वै मन्त्रतः क्रियाः॥</mulam>
+        <padacheda auto="yes">
+          <padam check="yes">ब्रह्मक्षत्रियविट्शूद्रा</padam>
+          <padam>वर्णाः</padam>
+          <padam>तु</padam>
+          <padam>आद्याः</padam>
+          <padam>त्रयः</padam>
+          <padam>द्विजाः</padam>
+          <padam>निषेकाद्याः</padam>
+          <padam>श्मशानान्ताः</padam>
+          <padam>तेषाम्</padam>
+          <padam>वै</padam>
+          <padam>मन्त्रतः</padam>
+          <padam>क्रियाः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="11">
+        <mulam>गर्भाधानमृतौ पुंसः सवनं स्पन्दनात्पुरा। षष्ठेऽष्टमे वा सीमन्तो मास्येते जातकर्म च॥</mulam>
+        <padacheda auto="yes">
+          <padam>गर्भाधानम्</padam>
+          <padam>ऋतौ</padam>
+          <padam>पुंसः</padam>
+          <padam>सवनम्</padam>
+          <padam>स्पन्दनात्</padam>
+          <padam>पुरा</padam>
+          <padam>षष्ठे</padam>
+          <padam>अष्टमे</padam>
+          <padam>वा</padam>
+          <padam>सीमन्तः</padam>
+          <padam>मासि</padam>
+          <padam>एते</padam>
+          <padam>जातकर्म</padam>
+          <padam>च</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="12">
+        <mulam>अहन्येकादशे नाम चतुर्थे मासि निष्क्रमः। षष्ठेऽन्नप्राशनं मासि चूडा कार्या यथाकुलम्॥</mulam>
+        <padacheda auto="yes">
+          <padam>अहनि</padam>
+          <padam>एकादशे</padam>
+          <padam>नाम</padam>
+          <padam>चतुर्थे</padam>
+          <padam>मासि</padam>
+          <padam>निष्क्रमः</padam>
+          <padam>षष्ठे</padam>
+          <padam>अन्नप्राशनम्</padam>
+          <padam>मासि</padam>
+          <padam>चूडा</padam>
+          <padam check="yes">कार्या</padam>
+          <padam>यथाकुलम्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="13">
+        <mulam>एवमेनः शमं याति बीजगर्भसमुद्भवम्। तूष्णीमेताः क्रियाः स्त्रीणां विवाहस्तु समन्त्रकः॥</mulam>
+        <padacheda auto="yes">
+          <padam>एवम्</padam>
+          <padam>एनः</padam>
+          <padam>शमम्</padam>
+          <padam>याति</padam>
+          <padam>बीजगर्भसमुद्भवम्</padam>
+          <padam>तूष्णीम्</padam>
+          <padam>एताः</padam>
+          <padam>क्रियाः</padam>
+          <padam>स्त्रीणाम्</padam>
+          <padam>विवाहः</padam>
+          <padam>तु</padam>
+          <padam>समन्त्रकः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="14">
+        <mulam>गर्भाष्टमेऽष्टमे वाब्दे ब्राह्मणस्योपनायनम्। राज्ञामेकादशे सैके विशामेके यथाकुलम्॥</mulam>
+        <padacheda auto="yes">
+          <padam>गर्भाष्टमे</padam>
+          <padam>अष्टमे</padam>
+          <padam>वाब्दे</padam>
+          <padam>ब्राह्मणस्योपनायनम्</padam>
+          <padam>राज्ञाम्</padam>
+          <padam>एकादशे</padam>
+          <padam>सैके</padam>
+          <padam>विशाम्</padam>
+          <padam>एके</padam>
+          <padam>यथाकुलम्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="15">
+        <mulam>उपनीय गुरुः शिष्यं महाव्याहृतिपूर्वकम्। वेदमध्यापयेदेनं शौचाचारांश्च शिक्षयेत्॥</mulam>
+        <padacheda auto="yes">
+          <padam>उपनीय</padam>
+          <padam>गुरुः</padam>
+          <padam>शिष्यम्</padam>
+          <padam>महाव्याहृतिपूर्वकम्</padam>
+          <padam>वेदम्</padam>
+          <padam>अध्यापयेत्</padam>
+          <padam>एनम्</padam>
+          <padam>शौचाचारान्</padam>
+          <padam>च</padam>
+          <padam>शिक्षयेत्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="16">
+        <mulam>दिवासंध्यासु कर्णस्थब्रह्मसूत्रोदङ्मुखः। कुर्यान्मूत्रपुरीषे च रात्रौ चेद्दक्षिणामुखः॥</mulam>
+        <padacheda auto="yes">
+          <padam>दिवासंध्यासु</padam>
+          <padam>कर्णस्थब्रह्मसूत्रोदङ्मुखः</padam>
+          <padam check="yes">कुर्यान्</padam>
+          <padam>मूत्रपुरीषे</padam>
+          <padam>च</padam>
+          <padam>रात्रौ</padam>
+          <padam>चेत्</padam>
+          <padam>दक्षिणामुखः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="17">
+        <mulam>गृहीतशिश्नश्चोत्थाय मृद्भिरभ्युद्धृतैर्जलैः। गन्धलेपक्षयकरं शौचं कुर्यादतन्द्रितः॥</mulam>
+        <padacheda auto="yes">
+          <padam>गृहीतशिश्नः</padam>
+          <padam>चोत्थाय</padam>
+          <padam>मृद्भिः</padam>
+          <padam>अभ्युद्धृतैः</padam>
+          <padam>जलैः</padam>
+          <padam>गन्धलेपक्षयकरम्</padam>
+          <padam>शौचम्</padam>
+          <padam>कुर्यात्</padam>
+          <padam>अतन्द्रितः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="18">
+        <mulam>अन्तर्जानु शुचौ देश उपविष्ट उदङ्मुखः। प्राग्वा ब्राह्मेण तीर्थेन द्विजो नित्यमुपस्पृशेत्॥</mulam>
+        <padacheda auto="yes">
+          <padam>अन्तर्जानु</padam>
+          <padam>शुचौ</padam>
+          <padam check="yes">देश</padam>
+          <padam check="yes">उपविष्ट</padam>
+          <padam>उदङ्मुखः</padam>
+          <padam>प्राक्</padam>
+          <padam check="yes">वा</padam>
+          <padam>ब्राह्मेण</padam>
+          <padam>तीर्थेन</padam>
+          <padam>द्विजः</padam>
+          <padam>नित्यम्</padam>
+          <padam>उपस्पृशेत्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="19">
+        <mulam>कनिष्ठादेशिन्यङ्गुष्ठमूलान्यग्रं करस्य च। प्रजापतिपितृब्रह्मदेवतीर्थान्यनुक्रमात्॥</mulam>
+        <padacheda auto="yes">
+          <padam>कनिष्ठादेशिन्यङ्गुष्ठमूलानि</padam>
+          <padam>अग्रम्</padam>
+          <padam>करस्य</padam>
+          <padam>च</padam>
+          <padam>प्रजापतिपितृब्रह्मदेवतीर्थानि</padam>
+          <padam>अनुक्रमात्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="20">
+        <mulam>त्रिः प्राश्यापो द्विरुन्मृज्य खान्यद्भिः समुपस्पृशेत्। अद्भिस्तु प्रकृतिस्थाभिर्हीनाभिः फेनबुद्बुदैः॥</mulam>
+        <padacheda auto="yes">
+          <padam>त्रिः</padam>
+          <padam>प्राश्यापः</padam>
+          <padam>द्विः</padam>
+          <padam>उन्मृज्य</padam>
+          <padam>खानि</padam>
+          <padam>अद्भिः</padam>
+          <padam>समुपस्पृशेत्</padam>
+          <padam>अद्भिः</padam>
+          <padam>तु</padam>
+          <padam>प्रकृतिस्थाभिः</padam>
+          <padam>हीनाभिः</padam>
+          <padam>फेनबुद्बुदैः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="21">
+        <mulam>हृत्कण्ठतालुगाभिस्तु यथासंख्यं द्विजातयः। शुध्येरन्स्त्री च शूद्रश्च सकृत्स्पृष्टाभिरन्ततः॥</mulam>
+        <padacheda auto="yes">
+          <padam>हृत्कण्ठतालुगाभिः</padam>
+          <padam>तु</padam>
+          <padam>यथासंख्यम्</padam>
+          <padam>द्विजातयः</padam>
+          <padam>शुध्येरन्</padam>
+          <padam>स्त्री</padam>
+          <padam>च</padam>
+          <padam>शूद्रः</padam>
+          <padam>च</padam>
+          <padam>सकृत्</padam>
+          <padam>स्पृष्टाभिः</padam>
+          <padam>अन्ततः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="22">
+        <mulam>स्नानमब्दैवतैर्मन्त्रैर्मार्जनं प्राणसंयमः। सूर्यस्य चाप्युपस्थानं गायत्र्याः प्रत्यहं जपः॥</mulam>
+        <padacheda auto="yes">
+          <padam>स्नानम्</padam>
+          <padam>अब्दैवतैः</padam>
+          <padam>मन्त्रैः</padam>
+          <padam>मार्जनम्</padam>
+          <padam>प्राणसंयमः</padam>
+          <padam>सूर्यस्य</padam>
+          <padam>च</padam>
+          <padam>अपि</padam>
+          <padam>उपस्थानम्</padam>
+          <padam>गायत्र्याः</padam>
+          <padam>प्रत्यहम्</padam>
+          <padam>जपः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="23">
+        <mulam>गायत्रीं शिरसा सार्धं जपेद्व्याहृतिपूर्विकाम्। प्रतिप्रणवसंयुक्तां त्रिरयं प्राणसंयमः॥</mulam>
+        <padacheda auto="yes">
+          <padam>गायत्रीम्</padam>
+          <padam>शिरसा</padam>
+          <padam>सार्धम्</padam>
+          <padam>जपेत्</padam>
+          <padam>व्याहृतिपूर्विकाम्</padam>
+          <padam>प्रतिप्रणवसंयुक्ताम्</padam>
+          <padam>त्रिः</padam>
+          <padam>अयम्</padam>
+          <padam>प्राणसंयमः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="24">
+        <mulam>प्राणानायम्य संप्रोक्ष्य तृचेनाब्दैवतेन तु। जपन्नासीत सावित्रीं प्रत्यगातारकोदयात्॥</mulam>
+        <padacheda auto="yes">
+          <padam>प्राणान्</padam>
+          <padam>आयम्य</padam>
+          <padam>संप्रोक्ष्य</padam>
+          <padam>तृचेनाब्दैवतेन</padam>
+          <padam>तु</padam>
+          <padam>जपन्</padam>
+          <padam>आसीत</padam>
+          <padam>सावित्रीम्</padam>
+          <padam>प्रत्यक्</padam>
+          <padam>आतारकोदयात्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="25">
+        <mulam>संध्यां प्राक्प्रातरेवं हि तिष्ठेदासूर्यदर्शनात्। अग्निकार्यं ततः कुर्यात्संध्ययोरुभयोरपि॥</mulam>
+        <padacheda auto="yes">
+          <padam>संध्याम्</padam>
+          <padam>प्राक्</padam>
+          <padam>प्रातर्</padam>
+          <padam>एवम्</padam>
+          <padam>हि</padam>
+          <padam>तिष्ठेत्</padam>
+          <padam>आसूर्यदर्शनात्</padam>
+          <padam>अग्निकार्यम्</padam>
+          <padam>ततः</padam>
+          <padam>कुर्यात्</padam>
+          <padam>संध्ययोः</padam>
+          <padam>उभयोः</padam>
+          <padam>अपि</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="26">
+        <mulam>ततोऽभिवादयेद्वृद्धानसावहमिति ब्रुवन्। गुरुं चैवाप्युपासीत स्वाध्यायार्थं समाहितः॥</mulam>
+        <padacheda auto="yes">
+          <padam>ततः</padam>
+          <padam>अभिवादयेत्</padam>
+          <padam>वृद्धान्</padam>
+          <padam>असौ</padam>
+          <padam>अहम्</padam>
+          <padam>इति</padam>
+          <padam>ब्रुवन्</padam>
+          <padam>गुरुम्</padam>
+          <padam>च</padam>
+          <padam>एव</padam>
+          <padam>अपि</padam>
+          <padam>उपासीत</padam>
+          <padam>स्वाध्यायार्थम्</padam>
+          <padam>समाहितः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="27">
+        <mulam>आहूतश्चाप्यधीयीत लब्धं चास्मै निवेदयेत्। हितं तस्याचरेन्नित्यं मनोवाक्कायकर्मभिः॥</mulam>
+        <padacheda auto="yes">
+          <padam>आहूतः</padam>
+          <padam>च</padam>
+          <padam>अपि</padam>
+          <padam>अधीयीत</padam>
+          <padam>लब्धम्</padam>
+          <padam>चास्मै</padam>
+          <padam>निवेदयेत्</padam>
+          <padam>हितम्</padam>
+          <padam check="yes">तस्याचरेन्</padam>
+          <padam>नित्यम्</padam>
+          <padam>मनोवाक्कायकर्मभिः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="28">
+        <mulam>कृतज्ञाद्रोहिमेधाविशुचिकल्यानसूयकाः। अध्याप्या धर्मतः साधु शक्ताप्तज्ञानवित्तदाः॥</mulam>
+        <padacheda auto="yes">
+          <padam>कृतज्ञाद्रोहिमेधाविशुचिकल्यानसूयकाः</padam>
+          <padam check="yes">अध्याप्या</padam>
+          <padam>धर्मतः</padam>
+          <padam>साधु</padam>
+          <padam>शक्ताप्तज्ञानवित्तदाः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="29">
+        <mulam>दण्डाजिनोपवीतानि मेखलां चैव धारयेत्। ब्राह्मणेषु चरेद्भैक्षमनिन्द्येष्वात्मवृत्तये॥</mulam>
+        <padacheda auto="yes">
+          <padam>दण्डाजिनोपवीतानि</padam>
+          <padam>मेखलाम्</padam>
+          <padam>च</padam>
+          <padam>एव</padam>
+          <padam>धारयेत्</padam>
+          <padam>ब्राह्मणेषु</padam>
+          <padam>चरेत्</padam>
+          <padam>भैक्षम्</padam>
+          <padam>अनिन्द्येषु</padam>
+          <padam>आत्मवृत्तये</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="30">
+        <mulam>आदिमध्यावसानेषु भवच्छब्दोपलक्षिता। ब्राह्मणक्षत्रियविशां भैक्षचर्या यथाक्रमम्॥</mulam>
+        <padacheda auto="yes">
+          <padam>आदिमध्यावसानेषु</padam>
+          <padam>भवच्छब्दोपलक्षिता</padam>
+          <padam>ब्राह्मणक्षत्रियविशाम्</padam>
+          <padam check="yes">भैक्षचर्या</padam>
+          <padam>यथाक्रमम्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="31">
+        <mulam>कृताग्निकार्यो भुञ्जीत वाग्यतो गुर्वनुज्ञया। आपोशानक्रियापूर्वं सत्कृत्यान्नमकुत्सयन्॥</mulam>
+        <padacheda auto="yes">
+          <padam>कृताग्निकार्यः</padam>
+          <padam>भुञ्जीत</padam>
+          <padam>वाग्यतः</padam>
+          <padam>गुर्वनुज्ञया</padam>
+          <padam>आपोशानक्रियापूर्वम्</padam>
+          <padam>सत्कृत्यान्नम्</padam>
+          <padam>अकुत्सयन्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="32">
+        <mulam>ब्रह्मचर्ये स्थितो नैकमन्नमद्यादनापदि। ब्राह्मणः काममश्नीयाच्छ्राद्धे व्रतमपीडयन्॥</mulam>
+        <padacheda auto="yes">
+          <padam>ब्रह्मचर्ये</padam>
+          <padam>स्थितः</padam>
+          <padam>नैकम्</padam>
+          <padam>अन्नम्</padam>
+          <padam>अद्यात्</padam>
+          <padam>अनापदि</padam>
+          <padam>ब्राह्मणः</padam>
+          <padam>कामम्</padam>
+          <padam>अश्नीयात्</padam>
+          <padam>श्राद्धे</padam>
+          <padam>व्रतम्</padam>
+          <padam>अपीडयन्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="33">
+        <mulam>मधुमांसाञ्जनोच्छिष्टशुक्तस्त्रीप्राणिहिंसनम्। भास्करालोकनाश्लीलपरिवादादि वर्जयेत्॥</mulam>
+        <padacheda auto="yes">
+          <padam>मधुमांसाञ्जनोच्छिष्टशुक्तस्त्रीप्राणिहिंसनम्</padam>
+          <padam>भास्करालोकनाश्लीलपरिवादादि</padam>
+          <padam>वर्जयेत्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="34">
+        <mulam>स गुरुर्यः क्रियाः कृत्वा वेदमस्मै प्रयच्छति। उपनीय ददद्वेदमाचार्यः स उदाहृतः॥</mulam>
+        <padacheda auto="yes">
+          <padam>सः</padam>
+          <padam>गुरुः</padam>
+          <padam>यः</padam>
+          <padam>क्रियाः</padam>
+          <padam>कृत्वा</padam>
+          <padam>वेदम्</padam>
+          <padam>अस्मै</padam>
+          <padam>प्रयच्छति</padam>
+          <padam>उपनीय</padam>
+          <padam>ददत्</padam>
+          <padam>वेदम्</padam>
+          <padam>आचार्यः</padam>
+          <padam check="yes">स</padam>
+          <padam>उदाहृतः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="35">
+        <mulam>एकदेशमुपाध्याय ऋत्विग्यज्ञकृदुच्यते। एते मान्या यथापूर्वमेभ्यो माता गरीयसी॥</mulam>
+        <padacheda auto="yes">
+          <padam>एकदेशम्</padam>
+          <padam check="yes">उपाध्याय</padam>
+          <padam>ऋत्विक्</padam>
+          <padam>यज्ञकृत्</padam>
+          <padam>उच्यते</padam>
+          <padam>एते</padam>
+          <padam check="yes">मान्या</padam>
+          <padam>यथापूर्वम्</padam>
+          <padam>एभ्यः</padam>
+          <padam check="yes">माता</padam>
+          <padam>गरीयसी</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="36">
+        <mulam>प्रतिवेदं ब्रह्मचर्यं द्वादशाब्दानि पञ्च वा। ग्रहणान्तिकमित्येके केशान्तश्चैव षोडशे॥</mulam>
+        <padacheda auto="yes">
+          <padam>प्रतिवेदम्</padam>
+          <padam>ब्रह्मचर्यम्</padam>
+          <padam>द्वादशाब्दानि</padam>
+          <padam>पञ्च</padam>
+          <padam>वा</padam>
+          <padam>ग्रहणान्तिकम्</padam>
+          <padam>इति</padam>
+          <padam>एके</padam>
+          <padam>केशान्तः</padam>
+          <padam>च</padam>
+          <padam>एव</padam>
+          <padam>षोडशे</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="37">
+        <mulam>आषोडशादाद्वाविंशाच्चतुर्विंशाच्च वत्सरात्। ब्रह्मक्षत्रविशां कालौपनायनिकः परः॥</mulam>
+        <padacheda auto="yes">
+          <padam>आषोडशात्</padam>
+          <padam>आद्वाविंशात्</padam>
+          <padam>चतुर्विंशात्</padam>
+          <padam>च</padam>
+          <padam>वत्सरात्</padam>
+          <padam>ब्रह्मक्षत्रविशाम्</padam>
+          <padam>कालौपनायनिकः</padam>
+          <padam>परः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="38">
+        <mulam>अत ऊर्ध्वं पतन्त्येते सर्वधर्मबहिष्कृताः। सावित्रीपतिता व्रात्या व्रात्यस्तोमादृते क्रतोः॥</mulam>
+        <padacheda auto="yes">
+          <padam check="yes">अत</padam>
+          <padam>ऊर्ध्वम्</padam>
+          <padam>पतन्ति</padam>
+          <padam>एते</padam>
+          <padam>सर्वधर्मबहिष्कृताः</padam>
+          <padam check="yes">सावित्रीपतिता</padam>
+          <padam check="yes">व्रात्या</padam>
+          <padam>व्रात्यस्तोमात्</padam>
+          <padam>ऋते</padam>
+          <padam>क्रतोः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="39">
+        <mulam>मातुर्यदग्रे जायन्ते द्वितीयं मौञ्जिबन्धनात्। ब्राह्मणक्षत्रियविशस्तस्मादेते द्विजाः स्मृताः॥</mulam>
+        <padacheda auto="yes">
+          <padam>मातुः</padam>
+          <padam>यत्</padam>
+          <padam>अग्रे</padam>
+          <padam>जायन्ते</padam>
+          <padam>द्वितीयम्</padam>
+          <padam>मौञ्जिबन्धनात्</padam>
+          <padam>ब्राह्मणक्षत्रियविशः</padam>
+          <padam>तस्मात्</padam>
+          <padam>एते</padam>
+          <padam>द्विजाः</padam>
+          <padam>स्मृताः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="40">
+        <mulam>यज्ञानां तपसां चैव शुभानां चैव कर्मणाम्। वेद एव द्विजातीनां निःश्रेयसकरः परः॥</mulam>
+        <padacheda auto="yes">
+          <padam>यज्ञानाम्</padam>
+          <padam>तपसाम्</padam>
+          <padam>च</padam>
+          <padam>एव</padam>
+          <padam>शुभानाम्</padam>
+          <padam>च</padam>
+          <padam>एव</padam>
+          <padam>कर्मणाम्</padam>
+          <padam check="yes">वेद</padam>
+          <padam>एव</padam>
+          <padam>द्विजातीनाम्</padam>
+          <padam>निःश्रेयसकरः</padam>
+          <padam>परः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="41">
+        <mulam>मधुना पयसा चैव स देवांस्तर्पयेद्द्विजः। पितॄन्मधुघृताभ्यां च ऋचोऽधीते च योऽन्वहम्॥</mulam>
+        <padacheda auto="yes">
+          <padam>मधुना</padam>
+          <padam>पयसा</padam>
+          <padam>च</padam>
+          <padam>एव</padam>
+          <padam>सः</padam>
+          <padam>देवान्</padam>
+          <padam>तर्पयेत्</padam>
+          <padam>द्विजः</padam>
+          <padam check="yes">पितॄन्</padam>
+          <padam>मधुघृताभ्याम्</padam>
+          <padam check="yes">च</padam>
+          <padam>ऋचः</padam>
+          <padam>अधीते</padam>
+          <padam>च</padam>
+          <padam>यः</padam>
+          <padam>अन्वहम्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="42">
+        <mulam>यजूंषि शक्तितोऽधीते योऽन्वहं स घृतामृतैः। प्रीणाति देवानाज्येन मधुना च पितॄंस्तथा॥</mulam>
+        <padacheda auto="yes">
+          <padam>यजूंषि</padam>
+          <padam>शक्तितः</padam>
+          <padam>अधीते</padam>
+          <padam>यः</padam>
+          <padam>अन्वहम्</padam>
+          <padam>सः</padam>
+          <padam>घृतामृतैः</padam>
+          <padam>प्रीणाति</padam>
+          <padam>देवान्</padam>
+          <padam>आज्येन</padam>
+          <padam>मधुना</padam>
+          <padam>च</padam>
+          <padam>पितॄन्</padam>
+          <padam>तथा</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="43">
+        <mulam>स तु सोमघृतैर्देवांस्तर्पयेद्योऽन्वहं पठेत्। सामानि तृप्तिं कुर्याच्च पितॄणां मधुसर्पिषा॥</mulam>
+        <padacheda auto="yes">
+          <padam>सः</padam>
+          <padam>तु</padam>
+          <padam>सोमघृतैः</padam>
+          <padam>देवान्</padam>
+          <padam>तर्पयेत्</padam>
+          <padam>यः</padam>
+          <padam>अन्वहम्</padam>
+          <padam>पठेत्</padam>
+          <padam>सामानि</padam>
+          <padam>तृप्तिम्</padam>
+          <padam>कुर्यात्</padam>
+          <padam>च</padam>
+          <padam>पितॄणाम्</padam>
+          <padam>मधुसर्पिषा</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="44">
+        <mulam>मेदसा तर्पयेद्देवानथर्वाङ्गिरसः पठन्। पितॄंश्च मधुसर्पिर्भ्यामन्वहं शक्तितो द्विजः॥</mulam>
+        <padacheda auto="yes">
+          <padam>मेदसा</padam>
+          <padam>तर्पयेत्</padam>
+          <padam>देवान्</padam>
+          <padam>अथर्वाङ्गिरसः</padam>
+          <padam>पठन्</padam>
+          <padam>पितॄन्</padam>
+          <padam>च</padam>
+          <padam>मधुसर्पिर्भ्याम्</padam>
+          <padam>अन्वहम्</padam>
+          <padam>शक्तितः</padam>
+          <padam>द्विजः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="45">
+        <mulam>वाकोवाक्यं पुराणं च नाराशंसीश्च गाथिकाः। इतिहासांस्तथा विद्याः शक्त्याधीते हि योऽन्वहम्॥</mulam>
+        <padacheda auto="yes">
+          <padam>वाकोवाक्यम्</padam>
+          <padam>पुराणम्</padam>
+          <padam>च</padam>
+          <padam>नाराशंसीः</padam>
+          <padam>च</padam>
+          <padam>गाथिकाः</padam>
+          <padam>इतिहासान्</padam>
+          <padam check="yes">तथा</padam>
+          <padam>विद्याः</padam>
+          <padam>शक्त्याधीते</padam>
+          <padam>हि</padam>
+          <padam>यः</padam>
+          <padam>अन्वहम्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="46">
+        <mulam>मांसक्षीरौदनमधुतर्पणं स दिवौकसाम्। करोति तृप्तिं कुर्याच्च पितॄणां मधुसर्पिषा॥</mulam>
+        <padacheda auto="yes">
+          <padam>मांसक्षीरौदनमधुतर्पणम्</padam>
+          <padam>सः</padam>
+          <padam>दिवौकसाम्</padam>
+          <padam>करोति</padam>
+          <padam>तृप्तिम्</padam>
+          <padam>कुर्यात्</padam>
+          <padam>च</padam>
+          <padam>पितॄणाम्</padam>
+          <padam>मधुसर्पिषा</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="47">
+        <mulam>ते तृप्तास्तर्पयन्त्येनं सर्वकामफलैः शुभैः। यं यं क्रतुमधीते च तस्य तस्याप्नुयात्फलम्॥</mulam>
+        <padacheda auto="yes">
+          <padam>ते</padam>
+          <padam>तृप्ताः</padam>
+          <padam>तर्पयन्ति</padam>
+          <padam>एनम्</padam>
+          <padam>सर्वकामफलैः</padam>
+          <padam>शुभैः</padam>
+          <padam>यम्</padam>
+          <padam>यम्</padam>
+          <padam>क्रतुम्</padam>
+          <padam>अधीते</padam>
+          <padam>च</padam>
+          <padam>तस्य</padam>
+          <padam>तस्याप्नुयात्</padam>
+          <padam>फलम्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="48">
+        <mulam>त्रिर्वित्तपूर्णपृथिवीदानस्य फलमश्नुते। तपसश्च परस्येह नित्यं स्वाध्यायवान्द्विजः॥</mulam>
+        <padacheda auto="yes">
+          <padam>त्रिः</padam>
+          <padam>वित्तपूर्णपृथिवीदानस्य</padam>
+          <padam>फलम्</padam>
+          <padam>अश्नुते</padam>
+          <padam>तपसः</padam>
+          <padam>च</padam>
+          <padam>परस्येह</padam>
+          <padam>नित्यम्</padam>
+          <padam>स्वाध्यायवान्</padam>
+          <padam>द्विजः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="49">
+        <mulam>नैष्ठिको ब्रह्मचारी तु वसेदाचार्यसंनिधौ। तदभावेऽस्य तनये पत्न्यां वैश्वानरेऽपि वा॥</mulam>
+        <padacheda auto="yes">
+          <padam>नैष्ठिकः</padam>
+          <padam>ब्रह्मचारी</padam>
+          <padam>तु</padam>
+          <padam>वसेत्</padam>
+          <padam>आचार्यसंनिधौ</padam>
+          <padam>तदभावे</padam>
+          <padam>अस्य</padam>
+          <padam>तनये</padam>
+          <padam>पत्न्याम्</padam>
+          <padam>वैश्वानरे</padam>
+          <padam>अपि</padam>
+          <padam>वा</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="50">
+        <mulam>अनेन विधिना देहं सादयन्विजितेन्द्रियः। ब्रह्मलोकमवाप्नोति न चेहाजायते पुनः॥</mulam>
+        <padacheda auto="yes">
+          <padam>अनेन</padam>
+          <padam check="yes">विधिना</padam>
+          <padam>देहम्</padam>
+          <padam>सादयन्</padam>
+          <padam>विजितेन्द्रियः</padam>
+          <padam>ब्रह्मलोकम्</padam>
+          <padam>अवाप्नोति</padam>
+          <padam>न</padam>
+          <padam>चेहाजायते</padam>
+          <padam>पुनः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+    </prakaranam>
+    <prakaranam sankhya="3" nama="विवाहप्रकरणम्">
+      <vakyam adhyaya="1" sankhya="51">
+        <mulam>गुरवे तु वरं दत्त्वा स्नायाद्वा तदनुज्ञया। वेदं व्रतानि वा पारं नीत्वा ह्युभयमेव वा॥</mulam>
+        <padacheda auto="yes">
+          <padam>गुरवे</padam>
+          <padam>तु</padam>
+          <padam>वरम्</padam>
+          <padam>दत्त्वा</padam>
+          <padam>स्नायात्</padam>
+          <padam>वा</padam>
+          <padam>तदनुज्ञया</padam>
+          <padam>वेदम्</padam>
+          <padam>व्रतानि</padam>
+          <padam>वा</padam>
+          <padam>पारम्</padam>
+          <padam>नीत्वा</padam>
+          <padam>हि</padam>
+          <padam>उभयम्</padam>
+          <padam>एव</padam>
+          <padam>वा</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="52">
+        <mulam>अविप्लुतब्रह्मचर्यो लक्षण्यां स्त्रियमुद्वहेत्। अनन्यपूर्विकां कान्तामसपिण्डां यवीयसीम्॥</mulam>
+        <padacheda auto="yes">
+          <padam>अविप्लुतब्रह्मचर्यः</padam>
+          <padam>लक्षण्याम्</padam>
+          <padam>स्त्रियम्</padam>
+          <padam>उद्वहेत्</padam>
+          <padam>अनन्यपूर्विकाम्</padam>
+          <padam>कान्ताम्</padam>
+          <padam>असपिण्डाम्</padam>
+          <padam>यवीयसीम्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="53">
+        <mulam>अरोगिणीं भ्रातृमतीमसमानार्षगोत्रजान्। पञ्चमात्सप्तमादूर्ध्वं मातृतः पितृतस्तथा॥</mulam>
+        <padacheda auto="yes">
+          <padam>अरोगिणीम्</padam>
+          <padam>भ्रातृमतीम्</padam>
+          <padam>असमानार्षगोत्रजान्</padam>
+          <padam>पञ्चमात्</padam>
+          <padam>सप्तमात्</padam>
+          <padam>ऊर्ध्वम्</padam>
+          <padam>मातृतः</padam>
+          <padam>पितृतः</padam>
+          <padam>तथा</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="54">
+        <mulam>दशपूरुषविख्याताच्छ्रोत्रियाणां महाकुलात्। स्फीतादपि न संचारिरोगदोषसमन्वितात्॥</mulam>
+        <padacheda auto="yes">
+          <padam>दशपूरुषविख्यातात्</padam>
+          <padam>श्रोत्रियाणाम्</padam>
+          <padam>महाकुलात्</padam>
+          <padam>स्फीतात्</padam>
+          <padam>अपि</padam>
+          <padam>न</padam>
+          <padam>संचारिरोगदोषसमन्वितात्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="55">
+        <mulam>एतैरेव गुणैर्युक्तः सवर्णः श्रोत्रियो वरः। यत्नात्परीक्षितः पुंस्त्वे युवा धीमान्जनप्रियः॥</mulam>
+        <padacheda auto="yes">
+          <padam>एतैः</padam>
+          <padam>एव</padam>
+          <padam>गुणैः</padam>
+          <padam>युक्तः</padam>
+          <padam>सवर्णः</padam>
+          <padam>श्रोत्रियः</padam>
+          <padam>वरः</padam>
+          <padam>यत्नात्</padam>
+          <padam>परीक्षितः</padam>
+          <padam>पुंस्त्वे</padam>
+          <padam check="yes">युवा</padam>
+          <padam>धीमान्</padam>
+          <padam>जनप्रियः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="56">
+        <mulam>यदुच्यते द्विजातीनां शूद्राद्दारोपसंग्रहः। नैतन्मम मतं यस्मात्तत्रायं जायते स्वयम्॥</mulam>
+        <padacheda auto="yes">
+          <padam>यत्</padam>
+          <padam>उच्यते</padam>
+          <padam>द्विजातीनाम्</padam>
+          <padam>शूद्रात्</padam>
+          <padam>दारोपसंग्रहः</padam>
+          <padam check="yes">नैतन्</padam>
+          <padam>मम</padam>
+          <padam>मतम्</padam>
+          <padam>यस्मात्</padam>
+          <padam>तत्रायम्</padam>
+          <padam>जायते</padam>
+          <padam>स्वयम्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="57">
+        <mulam>तिस्रो वर्णानुपूर्व्येण द्वे तथैका यथाक्रमम्। ब्राह्मणक्षत्रियविशां भार्या स्वा शूद्रजन्मनः॥</mulam>
+        <padacheda auto="yes">
+          <padam>तिस्रः</padam>
+          <padam>वर्णानुपूर्व्येण</padam>
+          <padam>द्वे</padam>
+          <padam check="yes">तथैका</padam>
+          <padam>यथाक्रमम्</padam>
+          <padam>ब्राह्मणक्षत्रियविशाम्</padam>
+          <padam>भार्या</padam>
+          <padam>स्वा</padam>
+          <padam>शूद्रजन्मनः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="58">
+        <mulam>ब्राह्मो विवाह आहूय दीयते शक्त्यलंकृता। तज्जः पुनात्युभयतः पुरुषानेकविंशतिम्॥</mulam>
+        <padacheda auto="yes">
+          <padam>ब्राह्मः</padam>
+          <padam check="yes">विवाह</padam>
+          <padam>आहूय</padam>
+          <padam>दीयते</padam>
+          <padam>शक्त्यलंकृता</padam>
+          <padam>तज्जः</padam>
+          <padam>पुनाति</padam>
+          <padam>उभयतः</padam>
+          <padam>पुरुषान्</padam>
+          <padam>एकविंशतिम्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="59">
+        <mulam>यज्ञस्थ ऋत्विजे दैव आदायार्षस्तु गोद्वयम्। चतुर्दश प्रथमजः पुनात्युत्तरजश्च षट्॥</mulam>
+        <padacheda auto="yes">
+          <padam check="yes">यज्ञस्थ</padam>
+          <padam>ऋत्विजे</padam>
+          <padam check="yes">दैव</padam>
+          <padam>आदायार्षः</padam>
+          <padam>तु</padam>
+          <padam>गोद्वयम्</padam>
+          <padam>चतुर्दश</padam>
+          <padam>प्रथमजः</padam>
+          <padam>पुनाति</padam>
+          <padam>उत्तरजः</padam>
+          <padam>च</padam>
+          <padam>षट्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="60">
+        <mulam>इत्युक्त्वा चरतां धर्मं सह या दीयतेऽर्थिने। स कायः पावयेत्तज्जः षट्षड्वंश्यान्सहात्मना॥</mulam>
+        <padacheda auto="yes">
+          <padam>इति</padam>
+          <padam>उक्त्वा</padam>
+          <padam>चरताम्</padam>
+          <padam>धर्मम्</padam>
+          <padam>सह</padam>
+          <padam check="yes">या</padam>
+          <padam>दीयते</padam>
+          <padam>अर्थिने</padam>
+          <padam>सः</padam>
+          <padam>कायः</padam>
+          <padam>पावयेत्</padam>
+          <padam>तज्जः</padam>
+          <padam>षट्</padam>
+          <padam>षड्वंश्यान्</padam>
+          <padam>सहात्मना</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="61">
+        <mulam>आसुरो द्रविणादानाद्गान्धर्वः समयान्मिथः। राक्षसो युद्धहरणात्पैशाचः कन्यकाछलात्॥</mulam>
+        <padacheda auto="yes">
+          <padam>आसुरः</padam>
+          <padam>द्रविणादानात्</padam>
+          <padam>गान्धर्वः</padam>
+          <padam check="yes">समयान्</padam>
+          <padam>मिथः</padam>
+          <padam>राक्षसः</padam>
+          <padam>युद्धहरणात्</padam>
+          <padam>पैशाचः</padam>
+          <padam>कन्यकाछलात्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="62">
+        <mulam>पाणिर्ग्राह्यः सवर्णासु गृह्णीयात्क्षत्रिया शरम्। वैश्या प्रतोदमादद्याद्वेदने त्वग्रजन्मनः॥</mulam>
+        <padacheda auto="yes">
+          <padam>पाणिः</padam>
+          <padam>ग्राह्यः</padam>
+          <padam>सवर्णासु</padam>
+          <padam>गृह्णीयात्</padam>
+          <padam>क्षत्रिया</padam>
+          <padam>शरम्</padam>
+          <padam>वैश्या</padam>
+          <padam>प्रतोदम्</padam>
+          <padam>आदद्यात्</padam>
+          <padam>वेदने</padam>
+          <padam>तु</padam>
+          <padam>अग्रजन्मनः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="63">
+        <mulam>पिता पितामहो भ्राता सकुल्यो जननी तथा। कन्याप्रदः पूर्वनाशे प्रकृतिस्थः परः परः॥</mulam>
+        <padacheda auto="yes">
+          <padam>पिता</padam>
+          <padam>पितामहः</padam>
+          <padam>भ्राता</padam>
+          <padam>सकुल्यः</padam>
+          <padam>जननी</padam>
+          <padam>तथा</padam>
+          <padam>कन्याप्रदः</padam>
+          <padam>पूर्वनाशे</padam>
+          <padam>प्रकृतिस्थः</padam>
+          <padam>परः</padam>
+          <padam>परः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="64">
+        <mulam>अप्रयच्छन्समाप्नोति भ्रूणहत्यामृतावृतौ। गम्यं त्वभावे दातॄणां कन्या कुर्यात्स्वयंवरम्॥</mulam>
+        <padacheda auto="yes">
+          <padam>अप्रयच्छन्</padam>
+          <padam>समाप्नोति</padam>
+          <padam>भ्रूणहत्याम्</padam>
+          <padam>ऋतौ</padam>
+          <padam>ऋतौ</padam>
+          <padam>गम्यम्</padam>
+          <padam>तु</padam>
+          <padam>अभावे</padam>
+          <padam>दातॄणाम्</padam>
+          <padam>कन्या</padam>
+          <padam>कुर्यात्</padam>
+          <padam>स्वयंवरम्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="65">
+        <mulam>सकृत्प्रदीयते कन्या हरंस्तां चोरदण्डभाक्। दत्तामपि हरेत्पूर्वाच्छ्रेयांश्चेद्वर आव्रजेत्॥</mulam>
+        <padacheda auto="yes">
+          <padam>सकृत्</padam>
+          <padam>प्रदीयते</padam>
+          <padam check="yes">कन्या</padam>
+          <padam>हरन्</padam>
+          <padam>ताम्</padam>
+          <padam>चोरदण्डभाक्</padam>
+          <padam>दत्ताम्</padam>
+          <padam>अपि</padam>
+          <padam>हरेत्</padam>
+          <padam>पूर्वात्</padam>
+          <padam>श्रेयान्</padam>
+          <padam>चेत्</padam>
+          <padam check="yes">वर</padam>
+          <padam>आव्रजेत्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="66">
+        <mulam>अनाख्याय ददद्दोषं दण्ड्य उत्तमसाहसम्। अदुष्टां तु त्यजन्दण्ड्यो दूषयंस्तु मृषा शतम्॥</mulam>
+        <padacheda auto="yes">
+          <padam>अनाख्याय</padam>
+          <padam>ददत्</padam>
+          <padam>दोषम्</padam>
+          <padam check="yes">दण्ड्य</padam>
+          <padam>उत्तमसाहसम्</padam>
+          <padam>अदुष्टाम्</padam>
+          <padam>तु</padam>
+          <padam>त्यजन्</padam>
+          <padam>दण्ड्यः</padam>
+          <padam>दूषयन्</padam>
+          <padam>तु</padam>
+          <padam>मृषा</padam>
+          <padam>शतम्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="67">
+        <mulam>अक्षता च क्षता चैव पुनर्भूः संस्कृता पुनः। स्वैरिणी या पतिं हित्वा सवर्णं कामतः श्रयेत्॥</mulam>
+        <padacheda auto="yes">
+          <padam>अक्षता</padam>
+          <padam>च</padam>
+          <padam>क्षता</padam>
+          <padam>च</padam>
+          <padam>एव</padam>
+          <padam>पुनर्भूः</padam>
+          <padam>संस्कृता</padam>
+          <padam>पुनः</padam>
+          <padam>स्वैरिणी</padam>
+          <padam>या</padam>
+          <padam>पतिम्</padam>
+          <padam>हित्वा</padam>
+          <padam>सवर्णम्</padam>
+          <padam>कामतः</padam>
+          <padam>श्रयेत्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="68">
+        <mulam>अपुत्रां गुर्वनुज्ञातो देवरः पुत्रकाम्यया। सपिण्डो वा सगोत्रो वा घृताभ्यक्त ऋतावियात्॥</mulam>
+        <padacheda auto="yes">
+          <padam>अपुत्राम्</padam>
+          <padam>गुर्वनुज्ञातः</padam>
+          <padam>देवरः</padam>
+          <padam>पुत्रकाम्यया</padam>
+          <padam>सपिण्डः</padam>
+          <padam>वा</padam>
+          <padam>सगोत्रः</padam>
+          <padam check="yes">वा</padam>
+          <padam check="yes">घृताभ्यक्त</padam>
+          <padam>ऋतौ</padam>
+          <padam>इयात्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="69">
+        <mulam>आगर्भसंभवाद्गच्छेत्पतितस्त्वन्यथा भवेत्। अनेन विधिना जातः क्षेत्रजोऽस्य भवेत्सुतः॥</mulam>
+        <padacheda auto="yes">
+          <padam>आगर्भसंभवात्</padam>
+          <padam>गच्छेत्</padam>
+          <padam>पतितः</padam>
+          <padam>तु</padam>
+          <padam check="yes">अन्यथा</padam>
+          <padam>भवेत्</padam>
+          <padam>अनेन</padam>
+          <padam check="yes">विधिना</padam>
+          <padam>जातः</padam>
+          <padam>क्षेत्रजः</padam>
+          <padam>अस्य</padam>
+          <padam>भवेत्</padam>
+          <padam>सुतः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="70">
+        <mulam>हृताधिकारां मलिनां पिण्डमात्रोपजीविनाम्। परिभूतामधःशय्यां वासयेद्व्यभिचारिणीम्॥</mulam>
+        <padacheda auto="yes">
+          <padam>हृताधिकाराम्</padam>
+          <padam>मलिनाम्</padam>
+          <padam>पिण्डमात्रोपजीविनाम्</padam>
+          <padam>परिभूताम्</padam>
+          <padam>अधःशय्याम्</padam>
+          <padam>वासयेत्</padam>
+          <padam>व्यभिचारिणीम्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="71">
+        <mulam>सोमः शौचं ददावासां गन्धर्वश्च शुभां गिरम्। पावकः सर्वमेध्यत्वं मेध्या वै योषितो ह्यतः॥</mulam>
+        <padacheda auto="yes">
+          <padam>सोमः</padam>
+          <padam>शौचम्</padam>
+          <padam>ददौ</padam>
+          <padam>आसाम्</padam>
+          <padam>गन्धर्वः</padam>
+          <padam>च</padam>
+          <padam>शुभाम्</padam>
+          <padam>गिरम्</padam>
+          <padam>पावकः</padam>
+          <padam>सर्वमेध्यत्वम्</padam>
+          <padam check="yes">मेध्या</padam>
+          <padam>वै</padam>
+          <padam>योषितः</padam>
+          <padam>हि</padam>
+          <padam>अतः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="72">
+        <mulam>व्यभिचारादृतौ शुद्धिर्गर्भे त्यागो विधीयते। गर्भभर्तृवधादौ च तथा महति पातके॥</mulam>
+        <padacheda auto="yes">
+          <padam>व्यभिचारात्</padam>
+          <padam>ऋतौ</padam>
+          <padam>शुद्धिः</padam>
+          <padam>गर्भे</padam>
+          <padam>त्यागः</padam>
+          <padam>विधीयते</padam>
+          <padam>गर्भभर्तृवधादौ</padam>
+          <padam>च</padam>
+          <padam check="yes">तथा</padam>
+          <padam>महति</padam>
+          <padam>पातके</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="73">
+        <mulam>सुरापी व्याधिता धूर्ता वन्ध्यार्थघ्न्यप्रियंवदा। स्त्रीप्रसूश्चाधिवेत्तव्या पुरुषद्वेषिणी तथा॥</mulam>
+        <padacheda auto="yes">
+          <padam>सुरापी</padam>
+          <padam check="yes">व्याधिता</padam>
+          <padam check="yes">धूर्ता</padam>
+          <padam>वन्ध्यार्थघ्नि</padam>
+          <padam>अप्रियंवदा</padam>
+          <padam>स्त्रीप्रसूः</padam>
+          <padam>चाधिवेत्तव्या</padam>
+          <padam>पुरुषद्वेषिणी</padam>
+          <padam>तथा</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="74">
+        <mulam>अधिविन्ना तु भर्तव्या महदेनोऽन्यथा भवेत्। यत्रानुकूल्यं दंपत्योस्त्रिवर्गस्तत्र वर्धते॥</mulam>
+        <padacheda auto="yes">
+          <padam>अधिविन्ना</padam>
+          <padam>तु</padam>
+          <padam check="yes">भर्तव्या</padam>
+          <padam>महत्</padam>
+          <padam>एनः</padam>
+          <padam check="yes">अन्यथा</padam>
+          <padam>भवेत्</padam>
+          <padam>यत्रानुकूल्यम्</padam>
+          <padam>दंपत्योः</padam>
+          <padam>त्रिवर्गः</padam>
+          <padam>तत्र</padam>
+          <padam>वर्धते</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="75">
+        <mulam>मृते जीवति वा पत्यौ या नान्यमुपगच्छति। सेह कीर्तिमवाप्नोति मोदते चोमया सह॥</mulam>
+        <padacheda auto="yes">
+          <padam>मृते</padam>
+          <padam>जीवति</padam>
+          <padam>वा</padam>
+          <padam>पत्यौ</padam>
+          <padam check="yes">या</padam>
+          <padam>नान्यम्</padam>
+          <padam>उपगच्छति</padam>
+          <padam>सेह</padam>
+          <padam>कीर्तिम्</padam>
+          <padam>अवाप्नोति</padam>
+          <padam>मोदते</padam>
+          <padam>चोमया</padam>
+          <padam>सह</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="76">
+        <mulam>आज्ञासंपादिनीं दक्षां वीरसूं प्रियवादिनीम्। त्यजन्दाप्यस्तृतीयांशमद्रव्यो भरणं स्त्रियाः॥</mulam>
+        <padacheda auto="yes">
+          <padam>आज्ञासंपादिनीम्</padam>
+          <padam>दक्षाम्</padam>
+          <padam>वीरसूम्</padam>
+          <padam>प्रियवादिनीम्</padam>
+          <padam>त्यजन्</padam>
+          <padam>दाप्यः</padam>
+          <padam>तृतीयांशम्</padam>
+          <padam>अद्रव्यः</padam>
+          <padam>भरणम्</padam>
+          <padam>स्त्रियाः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="77">
+        <mulam>स्त्रीभिर्भर्तृवचः कार्यमेष धर्मः परः स्त्रियाः। आशुद्धेः संप्रतीक्ष्यो हि महापातकदूषितः॥</mulam>
+        <padacheda auto="yes">
+          <padam>स्त्रीभिः</padam>
+          <padam>भर्तृवचः</padam>
+          <padam>कार्यम्</padam>
+          <padam>एषः</padam>
+          <padam>धर्मः</padam>
+          <padam>परः</padam>
+          <padam>स्त्रियाः</padam>
+          <padam>आशुद्धेः</padam>
+          <padam>संप्रतीक्ष्यः</padam>
+          <padam>हि</padam>
+          <padam>महापातकदूषितः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="78">
+        <mulam>लोकानन्त्यं दिवः प्राप्तिः पुत्रपौत्रप्रपौत्रकैः। यस्मात्तस्मात्स्त्रियः सेव्याः कर्तव्याश्च सुरक्षिताः॥</mulam>
+        <padacheda auto="yes">
+          <padam>लोकानन्त्यम्</padam>
+          <padam>दिवः</padam>
+          <padam>प्राप्तिः</padam>
+          <padam>पुत्रपौत्रप्रपौत्रकैः</padam>
+          <padam>यस्मात्</padam>
+          <padam>तस्मात्</padam>
+          <padam>स्त्रियः</padam>
+          <padam>सेव्याः</padam>
+          <padam>कर्तव्याः</padam>
+          <padam>च</padam>
+          <padam>सुरक्षिताः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="79">
+        <mulam>षोडशर्तुनिशाः स्त्रीणां तस्मिन्युग्मासु संविशेत्। ब्रह्मचार्येव पर्वाण्याद्याश्चतस्रस्तु वर्जयेत्॥</mulam>
+        <padacheda auto="yes">
+          <padam>षोडशर्तुनिशाः</padam>
+          <padam>स्त्रीणाम्</padam>
+          <padam>तस्मिन्</padam>
+          <padam>युग्मासु</padam>
+          <padam>संविशेत्</padam>
+          <padam>ब्रह्मचारि</padam>
+          <padam>एव</padam>
+          <padam>पर्वाणि</padam>
+          <padam>आद्याः</padam>
+          <padam>चतस्रः</padam>
+          <padam>तु</padam>
+          <padam>वर्जयेत्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="80">
+        <mulam>एवं गच्छन्स्त्रियं क्षामां मघां मूलं च वर्जयेत्। सुस्थ इन्दौ सकृत्पुत्रं लक्षण्यं जनयेत्पुमान्॥</mulam>
+        <padacheda auto="yes">
+          <padam>एवम्</padam>
+          <padam>गच्छन्</padam>
+          <padam>स्त्रियम्</padam>
+          <padam>क्षामाम्</padam>
+          <padam>मघाम्</padam>
+          <padam>मूलम्</padam>
+          <padam>च</padam>
+          <padam>वर्जयेत्</padam>
+          <padam check="yes">सुस्थ</padam>
+          <padam>इन्दौ</padam>
+          <padam>सकृत्</padam>
+          <padam>पुत्रम्</padam>
+          <padam>लक्षण्यम्</padam>
+          <padam>जनयेत्</padam>
+          <padam>पुमान्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="81">
+        <mulam>यथाकामी भवेद्वापि स्त्रीणां वरमनुस्मरन्। स्वदारनिरतश्चैव स्त्रियो रक्ष्या यतः स्मृताः॥</mulam>
+        <padacheda auto="yes">
+          <padam>यथाकामी</padam>
+          <padam>भवेत्</padam>
+          <padam>वा</padam>
+          <padam>अपि</padam>
+          <padam>स्त्रीणाम्</padam>
+          <padam>वरम्</padam>
+          <padam>अनुस्मरन्</padam>
+          <padam>स्वदारनिरतः</padam>
+          <padam>च</padam>
+          <padam>एव</padam>
+          <padam>स्त्रियः</padam>
+          <padam check="yes">रक्ष्या</padam>
+          <padam>यतः</padam>
+          <padam>स्मृताः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="82">
+        <mulam>भर्तृभ्रातृपितृज्ञातिश्वश्रूश्वशुरदेवरैः। बन्धुभिश्च स्त्रियः पूज्या भूषणाच्छादनाशनैः॥</mulam>
+        <padacheda auto="yes">
+          <padam>भर्तृभ्रातृपितृज्ञातिश्वश्रूश्वशुरदेवरैः</padam>
+          <padam>बन्धुभिः</padam>
+          <padam>च</padam>
+          <padam>स्त्रियः</padam>
+          <padam check="yes">पूज्या</padam>
+          <padam>भूषणाच्छादनाशनैः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="83">
+        <mulam>संयतोपस्करा दक्षा हृष्टा व्ययपराङ्मुखी। कुर्याच्छ्वशुरयोः पादवन्दनं भर्तृतत्परा॥</mulam>
+        <padacheda auto="yes">
+          <padam check="yes">संयतोपस्करा</padam>
+          <padam check="yes">दक्षा</padam>
+          <padam check="yes">हृष्टा</padam>
+          <padam>व्ययपराङ्मुखी</padam>
+          <padam>कुर्यात्</padam>
+          <padam>श्वशुरयोः</padam>
+          <padam>पादवन्दनम्</padam>
+          <padam>भर्तृतत्परा</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="84">
+        <mulam>क्रीडां शरीरसंस्कारं समाजोत्सवदर्शनम्। हास्यं परगृहे यानं त्यजेत्प्रोषितभर्तृका॥</mulam>
+        <padacheda auto="yes">
+          <padam>क्रीडाम्</padam>
+          <padam>शरीरसंस्कारम्</padam>
+          <padam>समाजोत्सवदर्शनम्</padam>
+          <padam>हास्यम्</padam>
+          <padam>परगृहे</padam>
+          <padam>यानम्</padam>
+          <padam>त्यजेत्</padam>
+          <padam>प्रोषितभर्तृका</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="85">
+        <mulam>रक्षेत्कन्यां पिता विन्नां पतिः पुत्रास्तु वार्धके। अभावे ज्ञातयस्तेषां न स्वातन्त्र्यं क्वचित्स्त्रियाः॥</mulam>
+        <padacheda auto="yes">
+          <padam>रक्षेत्</padam>
+          <padam>कन्याम्</padam>
+          <padam check="yes">पिता</padam>
+          <padam>विन्नाम्</padam>
+          <padam>पतिः</padam>
+          <padam>पुत्राः</padam>
+          <padam>तु</padam>
+          <padam>वार्धके</padam>
+          <padam>अभावे</padam>
+          <padam>ज्ञातयः</padam>
+          <padam>तेषाम्</padam>
+          <padam>न</padam>
+          <padam>स्वातन्त्र्यम्</padam>
+          <padam>क्वचित्</padam>
+          <padam>स्त्रियाः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="86">
+        <mulam>पितृमातृसुतभ्रातृश्वश्रूश्वशुरमातुलैः। हीना न स्याद्विना भर्त्रा गर्हणीयान्यथा भवेत्॥</mulam>
+        <padacheda auto="yes">
+          <padam>पितृमातृसुतभ्रातृश्वश्रूश्वशुरमातुलैः</padam>
+          <padam check="yes">हीना</padam>
+          <padam>न</padam>
+          <padam>स्यात्</padam>
+          <padam check="yes">विना</padam>
+          <padam check="yes">भर्त्रा</padam>
+          <padam check="yes">गर्हणीयान्यथा</padam>
+          <padam>भवेत्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="87">
+        <mulam>पतिप्रियहिते युक्ता स्वाचारा विजितेन्द्रिया। सेह कीर्तिमवाप्नोति प्रेत्य चानुत्तमां गतिम्॥</mulam>
+        <padacheda auto="yes">
+          <padam>पतिप्रियहिते</padam>
+          <padam>युक्ता</padam>
+          <padam check="yes">स्वाचारा</padam>
+          <padam>विजितेन्द्रिया</padam>
+          <padam>सेह</padam>
+          <padam>कीर्तिम्</padam>
+          <padam>अवाप्नोति</padam>
+          <padam>प्रेत्य</padam>
+          <padam>चानुत्तमाम्</padam>
+          <padam>गतिम्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="88">
+        <mulam>सत्यामन्यां सवर्णायां धर्मकार्यं न कारयेत्। सवर्णासु विधौ धर्म्ये ज्येष्ठया न विनेतरा॥</mulam>
+        <padacheda auto="yes">
+          <padam>सत्याम्</padam>
+          <padam>अन्याम्</padam>
+          <padam>सवर्णायाम्</padam>
+          <padam>धर्मकार्यम्</padam>
+          <padam>न</padam>
+          <padam>कारयेत्</padam>
+          <padam>सवर्णासु</padam>
+          <padam>विधौ</padam>
+          <padam>धर्म्ये</padam>
+          <padam check="yes">ज्येष्ठया</padam>
+          <padam>न</padam>
+          <padam>विनेतरा</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="89">
+        <mulam>दाहयित्वाग्निहोत्रेण स्त्रियं वृत्तवतीं पतिः। आहरेद्विधिवद्दारानग्नींश्चैवाविलम्बयन्॥</mulam>
+        <padacheda auto="yes">
+          <padam>दाहयित्वाग्निहोत्रेण</padam>
+          <padam>स्त्रियम्</padam>
+          <padam>वृत्तवतीम्</padam>
+          <padam>पतिः</padam>
+          <padam>आहरेत्</padam>
+          <padam>विधिवत्</padam>
+          <padam>दारान्</padam>
+          <padam>अग्नीन्</padam>
+          <padam>चैवाविलम्बयन्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+    </prakaranam>
+    <prakaranam sankhya="4" nama="वर्णजातिविवेकप्रकरणम्">
+      <vakyam adhyaya="1" sankhya="90">
+        <mulam>सवर्णेभ्यः सवर्णासु जायन्ते हि सजातयः। अनिन्द्येषु विवाहेषु पुत्राः संतानवर्धनाः॥</mulam>
+        <padacheda auto="yes">
+          <padam>सवर्णेभ्यः</padam>
+          <padam>सवर्णासु</padam>
+          <padam>जायन्ते</padam>
+          <padam>हि</padam>
+          <padam>सजातयः</padam>
+          <padam>अनिन्द्येषु</padam>
+          <padam>विवाहेषु</padam>
+          <padam>पुत्राः</padam>
+          <padam>संतानवर्धनाः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="91">
+        <mulam>विप्रान्मूर्धावसिक्तो हि क्षत्रियायां विशः स्त्रियाम्। अम्बष्ठः शूद्र्यां निषादो जातः पारशवोऽपि वा॥</mulam>
+        <padacheda auto="yes">
+          <padam check="yes">विप्रान्</padam>
+          <padam>मूर्धावसिक्तः</padam>
+          <padam>हि</padam>
+          <padam>क्षत्रियायाम्</padam>
+          <padam>विशः</padam>
+          <padam>स्त्रियाम्</padam>
+          <padam>अम्बष्ठः</padam>
+          <padam>शूद्र्याम्</padam>
+          <padam>निषादः</padam>
+          <padam>जातः</padam>
+          <padam>पारशवः</padam>
+          <padam>अपि</padam>
+          <padam>वा</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="92">
+        <mulam>वैश्याशूद्र्योस्तु राजन्यान्माहिष्योग्रौ सुतौ स्मृतौ। वैश्यात्तु करणः शूद्र्यां विन्नास्वेष विधिः स्मृतः॥</mulam>
+        <padacheda auto="yes">
+          <padam>वैश्याशूद्र्योः</padam>
+          <padam>तु</padam>
+          <padam check="yes">राजन्यान्</padam>
+          <padam>माहिष्योग्रौ</padam>
+          <padam>सुतौ</padam>
+          <padam>स्मृतौ</padam>
+          <padam>वैश्यात्</padam>
+          <padam>तु</padam>
+          <padam>करणः</padam>
+          <padam>शूद्र्याम्</padam>
+          <padam>विन्नासु</padam>
+          <padam>एषः</padam>
+          <padam>विधिः</padam>
+          <padam>स्मृतः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="93">
+        <mulam>ब्राह्मण्यां क्षत्रियात्सूतो वैश्याद्वैदेहकस्तथा। शूद्राज्जातस्तु चण्डालः सर्वधर्मबहिष्कृतः॥</mulam>
+        <padacheda auto="yes">
+          <padam>ब्राह्मण्याम्</padam>
+          <padam>क्षत्रियात्</padam>
+          <padam>सूतः</padam>
+          <padam>वैश्यात्</padam>
+          <padam>वैदेहकः</padam>
+          <padam>तथा</padam>
+          <padam>शूद्रात्</padam>
+          <padam>जातः</padam>
+          <padam>तु</padam>
+          <padam>चण्डालः</padam>
+          <padam>सर्वधर्मबहिष्कृतः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="94">
+        <mulam>क्षत्रिया मागधं वैश्याच्छूद्रात्क्षत्तारमेव च। शूद्रादायोगवं वैश्या जनयामास वै सुतम्॥</mulam>
+        <padacheda auto="yes">
+          <padam check="yes">क्षत्रिया</padam>
+          <padam>मागधम्</padam>
+          <padam>वैश्यात्</padam>
+          <padam>शूद्रात्</padam>
+          <padam>क्षत्तारम्</padam>
+          <padam>एव</padam>
+          <padam>च</padam>
+          <padam>शूद्रात्</padam>
+          <padam>आयोगवम्</padam>
+          <padam check="yes">वैश्या</padam>
+          <padam>जनयामास</padam>
+          <padam>वै</padam>
+          <padam>सुतम्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="95">
+        <mulam>माहिष्येण करण्यां तु रथकारः प्रजायते। असत्सन्तस्तु विज्ञेयाः प्रतिलोमानुलोमजाः॥</mulam>
+        <padacheda auto="yes">
+          <padam>माहिष्येण</padam>
+          <padam>करण्याम्</padam>
+          <padam>तु</padam>
+          <padam>रथकारः</padam>
+          <padam>प्रजायते</padam>
+          <padam>असत्सन्तः</padam>
+          <padam>तु</padam>
+          <padam>विज्ञेयाः</padam>
+          <padam>प्रतिलोमानुलोमजाः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="96">
+        <mulam>जात्युत्कर्षो युगे ज्ञेयः सप्तमे पञ्चमेऽपि वा। व्यत्यये कर्मणां साम्यं पूर्ववच्चाधरोत्तरम्॥</mulam>
+        <padacheda auto="yes">
+          <padam>जात्युत्कर्षः</padam>
+          <padam>युगे</padam>
+          <padam>ज्ञेयः</padam>
+          <padam>सप्तमे</padam>
+          <padam>पञ्चमे</padam>
+          <padam>अपि</padam>
+          <padam>वा</padam>
+          <padam>व्यत्यये</padam>
+          <padam>कर्मणाम्</padam>
+          <padam>साम्यम्</padam>
+          <padam>पूर्ववत्</padam>
+          <padam>चाधरोत्तरम्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+    </prakaranam>
+    <prakaranam sankhya="5" nama="गृहस्थधर्मप्रकरणम्">
+      <vakyam adhyaya="1" sankhya="97">
+        <mulam>कर्म स्मार्तं विवाहाग्नौ कुर्वीत प्रत्यहं गृही। दायकालाहृते वापि श्रौतं वैतानिकाग्निषु॥</mulam>
+        <padacheda auto="yes">
+          <padam>कर्म</padam>
+          <padam>स्मार्तम्</padam>
+          <padam>विवाहाग्नौ</padam>
+          <padam>कुर्वीत</padam>
+          <padam>प्रत्यहम्</padam>
+          <padam>गृही</padam>
+          <padam>दायकालाहृते</padam>
+          <padam>वा</padam>
+          <padam>अपि</padam>
+          <padam>श्रौतम्</padam>
+          <padam>वैतानिकाग्निषु</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="98">
+        <mulam>शरीरचिन्तां निर्वर्त्य कृतशौचविधिर्द्विजः। प्रातःसंध्यामुपासीत दन्तधावनपूर्वकम्॥</mulam>
+        <padacheda auto="yes">
+          <padam>शरीरचिन्ताम्</padam>
+          <padam>निर्वर्त्य</padam>
+          <padam>कृतशौचविधिः</padam>
+          <padam>द्विजः</padam>
+          <padam>प्रातःसंध्याम्</padam>
+          <padam>उपासीत</padam>
+          <padam>दन्तधावनपूर्वकम्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="99">
+        <mulam>हुत्वाग्नीन्सूर्यदैवत्यान्जपेन्मन्त्रान्समाहितः। वेदार्थानधिगच्छेच्च शास्त्राणि विविधानि च॥</mulam>
+        <padacheda auto="yes">
+          <padam>हुत्वाग्नीन्</padam>
+          <padam>सूर्यदैवत्यान्</padam>
+          <padam check="yes">जपेन्</padam>
+          <padam>मन्त्रान्</padam>
+          <padam>समाहितः</padam>
+          <padam>वेदार्थान्</padam>
+          <padam>अधिगच्छेत्</padam>
+          <padam>च</padam>
+          <padam>शास्त्राणि</padam>
+          <padam>विविधानि</padam>
+          <padam>च</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="100">
+        <mulam>उपेयादीश्वरं चैव योगक्षेमार्थसिद्धये। स्नात्वा देवान्पितॄंश्चैव तर्पयेदर्चयेत्तथा॥</mulam>
+        <padacheda auto="yes">
+          <padam>उपेयात्</padam>
+          <padam>ईश्वरम्</padam>
+          <padam>च</padam>
+          <padam>एव</padam>
+          <padam>योगक्षेमार्थसिद्धये</padam>
+          <padam>स्नात्वा</padam>
+          <padam>देवान्</padam>
+          <padam>पितॄन्</padam>
+          <padam>च</padam>
+          <padam>एव</padam>
+          <padam>तर्पयेत्</padam>
+          <padam>अर्चयेत्</padam>
+          <padam>तथा</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="101">
+        <mulam>वेदाथर्वपुराणानि सेतिहासानि शक्तितः। जपयज्ञप्रसिद्ध्यर्थं विद्यां चाध्यात्मिकीं जपेत्॥</mulam>
+        <padacheda auto="yes">
+          <padam>वेदाथर्वपुराणानि</padam>
+          <padam>सेतिहासानि</padam>
+          <padam>शक्तितः</padam>
+          <padam>जपयज्ञप्रसिद्ध्यर्थम्</padam>
+          <padam>विद्याम्</padam>
+          <padam>चाध्यात्मिकीम्</padam>
+          <padam>जपेत्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="102">
+        <mulam>बलिकर्मस्वधाहोमस्वाध्यायातिथिसत्क्रियाः। भूतपित्रमरब्रह्ममनुष्याणां महामखाः॥</mulam>
+        <padacheda auto="yes">
+          <padam>बलिकर्मस्वधाहोमस्वाध्यायातिथिसत्क्रियाः</padam>
+          <padam>भूतपित्रमरब्रह्ममनुष्याणाम्</padam>
+          <padam>महामखाः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="103">
+        <mulam>देवेभ्यश्च हुतादन्नाच्छेषाद्भूतबलिं हरेत्। अन्नं भूमौ श्वचाण्डालवायसेभ्यश्च निक्षिपेत्॥</mulam>
+        <padacheda auto="yes">
+          <padam>देवेभ्यः</padam>
+          <padam>च</padam>
+          <padam>हुतात्</padam>
+          <padam>अन्नात्</padam>
+          <padam>शेषात्</padam>
+          <padam>भूतबलिम्</padam>
+          <padam>हरेत्</padam>
+          <padam>अन्नम्</padam>
+          <padam>भूमौ</padam>
+          <padam>श्वचाण्डालवायसेभ्यः</padam>
+          <padam>च</padam>
+          <padam>निक्षिपेत्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="104">
+        <mulam>अन्नं पितृमनुष्येभ्यो देयमप्यन्वहं जलम्। स्वाध्यायं सततं कुर्यान्न पचेदन्नमात्मने॥</mulam>
+        <padacheda auto="yes">
+          <padam>अन्नम्</padam>
+          <padam>पितृमनुष्येभ्यः</padam>
+          <padam>देयम्</padam>
+          <padam>अपि</padam>
+          <padam>अन्वहम्</padam>
+          <padam>जलम्</padam>
+          <padam>स्वाध्यायम्</padam>
+          <padam>सततम्</padam>
+          <padam check="yes">कुर्यान्</padam>
+          <padam>न</padam>
+          <padam>पचेत्</padam>
+          <padam>अन्नम्</padam>
+          <padam>आत्मने</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="105">
+        <mulam>बालस्ववासिनीवृद्धगर्भिण्यातुरकन्यकाः। संभोज्यातिथिभृत्यांश्च दंपत्योः शेषभोजनम्॥</mulam>
+        <padacheda auto="yes">
+          <padam>बालस्ववासिनीवृद्धगर्भिण्यातुरकन्यकाः</padam>
+          <padam>संभोज्यातिथिभृत्यान्</padam>
+          <padam>च</padam>
+          <padam>दंपत्योः</padam>
+          <padam>शेषभोजनम्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="106">
+        <mulam>आपोशनेनोपरिष्टादधस्तादश्नता तथा। अनग्नममृतं चैव कार्यमन्नं द्विजन्मना॥</mulam>
+        <padacheda auto="yes">
+          <padam>आपोशनेनोपरिष्टात्</padam>
+          <padam>अधस्तात्</padam>
+          <padam>अश्नता</padam>
+          <padam>तथा</padam>
+          <padam>अनग्नम्</padam>
+          <padam>अमृतम्</padam>
+          <padam>च</padam>
+          <padam>एव</padam>
+          <padam>कार्यम्</padam>
+          <padam>अन्नम्</padam>
+          <padam>द्विजन्मना</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="107">
+        <mulam>अतिथित्वेन वर्णानां देयं शक्त्यानुपूर्वशः। अप्रणोद्योऽतिथिः सायमपि वाग्भूतृणोदकैः॥</mulam>
+        <padacheda auto="yes">
+          <padam>अतिथित्वेन</padam>
+          <padam>वर्णानाम्</padam>
+          <padam>देयम्</padam>
+          <padam>शक्त्यानुपूर्वशः</padam>
+          <padam>अप्रणोद्यः</padam>
+          <padam>अतिथिः</padam>
+          <padam>सायम्</padam>
+          <padam>अपि</padam>
+          <padam>वाग्भूतृणोदकैः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="108">
+        <mulam>सत्कृत्य भिक्षवे भिक्षा दातव्या सव्रताय च। भोजयेच्चागतान्काले सखिसंबन्धिबान्धवान्॥</mulam>
+        <padacheda auto="yes">
+          <padam>सत्कृत्य</padam>
+          <padam>भिक्षवे</padam>
+          <padam check="yes">भिक्षा</padam>
+          <padam>दातव्या</padam>
+          <padam>सव्रताय</padam>
+          <padam>च</padam>
+          <padam>भोजयेत्</padam>
+          <padam>चागतान्</padam>
+          <padam>काले</padam>
+          <padam>सखिसंबन्धिबान्धवान्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="109">
+        <mulam>महोक्षं वा महाजं वा श्रोत्रियायोपकल्पयेत्। सत्क्रियान्वासनं स्वादु भोजनं सूनृतं वचः॥</mulam>
+        <padacheda auto="yes">
+          <padam>महोक्षम्</padam>
+          <padam check="yes">वा</padam>
+          <padam>महाजम्</padam>
+          <padam>वा</padam>
+          <padam>श्रोत्रियायोपकल्पयेत्</padam>
+          <padam>सत्क्रियान्वासनम्</padam>
+          <padam>स्वादु</padam>
+          <padam>भोजनम्</padam>
+          <padam>सूनृतम्</padam>
+          <padam>वचः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="110">
+        <mulam>प्रतिसंवत्सरं त्वर्घ्याः स्नातकाचार्यपार्थिवाः। प्रियो विवाह्यश्च तथा यज्ञं प्रत्यृत्विजः पुनः॥</mulam>
+        <padacheda auto="yes">
+          <padam>प्रतिसंवत्सरम्</padam>
+          <padam>तु</padam>
+          <padam>अर्घ्याः</padam>
+          <padam>स्नातकाचार्यपार्थिवाः</padam>
+          <padam>प्रियः</padam>
+          <padam>विवाह्यः</padam>
+          <padam>च</padam>
+          <padam check="yes">तथा</padam>
+          <padam>यज्ञम्</padam>
+          <padam>प्रति</padam>
+          <padam>ऋत्विजः</padam>
+          <padam>पुनः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="111">
+        <mulam>अध्वनीनोऽतिथिर्ज्ञेयः श्रोत्रियो वेदपारगः। मान्यावेतौ गृहस्थस्य ब्रह्मलोकमभीप्सतः॥</mulam>
+        <padacheda auto="yes">
+          <padam>अध्वनीनः</padam>
+          <padam>अतिथिः</padam>
+          <padam>ज्ञेयः</padam>
+          <padam>श्रोत्रियः</padam>
+          <padam>वेदपारगः</padam>
+          <padam>मान्यौ</padam>
+          <padam>एतौ</padam>
+          <padam>गृहस्थस्य</padam>
+          <padam>ब्रह्मलोकम्</padam>
+          <padam>अभीप्सतः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="112">
+        <mulam>परपाकरुचिर्न स्यादनिन्द्यामन्त्रणादृते। वाक्पाणिपादचापल्यं वर्जयेच्चातिभोजनम्॥</mulam>
+        <padacheda auto="yes">
+          <padam>परपाकरुचिः</padam>
+          <padam>न</padam>
+          <padam>स्यात्</padam>
+          <padam>अनिन्द्यामन्त्रणात्</padam>
+          <padam>ऋते</padam>
+          <padam>वाक्पाणिपादचापल्यम्</padam>
+          <padam>वर्जयेत्</padam>
+          <padam>चातिभोजनम्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="113">
+        <mulam>अतिथिं श्रोत्रियं तृप्तमासीमन्तमनुव्रजेत्। अहःशेषं सहासीत शिष्टैरिष्टैश्च बन्धुभिः॥</mulam>
+        <padacheda auto="yes">
+          <padam>अतिथिम्</padam>
+          <padam>श्रोत्रियम्</padam>
+          <padam>तृप्तम्</padam>
+          <padam>आसीमन्तम्</padam>
+          <padam>अनुव्रजेत्</padam>
+          <padam>अहःशेषम्</padam>
+          <padam>सहासीत</padam>
+          <padam>शिष्टैः</padam>
+          <padam>इष्टैः</padam>
+          <padam>च</padam>
+          <padam>बन्धुभिः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="114">
+        <mulam>उपास्य पश्चिमां संध्यां हुत्वाग्नींस्तानुपास्य च। भृत्यैः परिवृतो भुक्त्वा नातितृप्त्याथ संविशेत्॥</mulam>
+        <padacheda auto="yes">
+          <padam>उपास्य</padam>
+          <padam>पश्चिमाम्</padam>
+          <padam>संध्याम्</padam>
+          <padam>हुत्वाग्नीन्</padam>
+          <padam>तान्</padam>
+          <padam>उपास्य</padam>
+          <padam>च</padam>
+          <padam>भृत्यैः</padam>
+          <padam>परिवृतः</padam>
+          <padam>भुक्त्वा</padam>
+          <padam>नातितृप्त्याथ</padam>
+          <padam>संविशेत्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="115">
+        <mulam>ब्राह्मे मुहूर्ते चोत्थाय चिन्तयेदात्मनो हितम्। धर्मार्थकामान्स्वे काले यथाशक्ति न हापयेत्॥</mulam>
+        <padacheda auto="yes">
+          <padam>ब्राह्मे</padam>
+          <padam>मुहूर्ते</padam>
+          <padam>चोत्थाय</padam>
+          <padam>चिन्तयेत्</padam>
+          <padam>आत्मनः</padam>
+          <padam>हितम्</padam>
+          <padam>धर्मार्थकामान्</padam>
+          <padam>स्वे</padam>
+          <padam>काले</padam>
+          <padam>यथाशक्ति</padam>
+          <padam>न</padam>
+          <padam>हापयेत्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="116">
+        <mulam>विद्याकर्मवयोबन्धुवित्तैर्मान्या यथाक्रमम्। एतैः प्रभूतैः शूद्रोऽपि वार्धके मानमर्हति॥</mulam>
+        <padacheda auto="yes">
+          <padam>विद्याकर्मवयोबन्धुवित्तैः</padam>
+          <padam check="yes">मान्या</padam>
+          <padam>यथाक्रमम्</padam>
+          <padam>एतैः</padam>
+          <padam>प्रभूतैः</padam>
+          <padam>शूद्रः</padam>
+          <padam>अपि</padam>
+          <padam>वार्धके</padam>
+          <padam>मानम्</padam>
+          <padam>अर्हति</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="117">
+        <mulam>वृद्धभारिनृपस्नातस्त्रीरोगिवरचक्रिणाम्। पन्था देयो नृपस्तेषां मान्यः स्नातश्च भूपतेः॥</mulam>
+        <padacheda auto="yes">
+          <padam>वृद्धभारिनृपस्नातस्त्रीरोगिवरचक्रिणाम्</padam>
+          <padam check="yes">पन्था</padam>
+          <padam>देयः</padam>
+          <padam>नृपः</padam>
+          <padam>तेषाम्</padam>
+          <padam>मान्यः</padam>
+          <padam>स्नातः</padam>
+          <padam>च</padam>
+          <padam>भूपतेः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="118">
+        <mulam>इज्याध्ययनदानानि वैश्यस्य क्षत्रियस्य च। प्रतिग्रहोऽधिको विप्रे याजनाध्यापने तथा॥</mulam>
+        <padacheda auto="yes">
+          <padam>इज्याध्ययनदानानि</padam>
+          <padam>वैश्यस्य</padam>
+          <padam>क्षत्रियस्य</padam>
+          <padam>च</padam>
+          <padam>प्रतिग्रहः</padam>
+          <padam>अधिकः</padam>
+          <padam>विप्रे</padam>
+          <padam>याजनाध्यापने</padam>
+          <padam>तथा</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="119">
+        <mulam>प्रधानं क्षत्रिये कर्म प्रजानां परिपालनम्। कुसीदकृषिवाणिज्यपाशुपाल्यं विशः स्मृतम्॥</mulam>
+        <padacheda auto="yes">
+          <padam>प्रधानम्</padam>
+          <padam>क्षत्रिये</padam>
+          <padam>कर्म</padam>
+          <padam>प्रजानाम्</padam>
+          <padam>परिपालनम्</padam>
+          <padam>कुसीदकृषिवाणिज्यपाशुपाल्यम्</padam>
+          <padam>विशः</padam>
+          <padam>स्मृतम्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="120">
+        <mulam>शूद्रस्य द्विजशुश्रूषा तयाजीवन्वणिग्भवेत्। शिल्पैर्वा विविधैर्जीवेद्द्विजातिहितमाचरन्॥</mulam>
+        <padacheda auto="yes">
+          <padam>शूद्रस्य</padam>
+          <padam>द्विजशुश्रूषा</padam>
+          <padam>तयाजीवन्</padam>
+          <padam>वणिक्</padam>
+          <padam>भवेत्</padam>
+          <padam>शिल्पैः</padam>
+          <padam check="yes">वा</padam>
+          <padam>विविधैः</padam>
+          <padam>जीवेत्</padam>
+          <padam>द्विजातिहितम्</padam>
+          <padam>आचरन्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="121">
+        <mulam>भार्यारतिः शुचिर्भृत्यभर्ता श्राद्धक्रियारतः। नमस्कारेण मन्त्रेण पञ्चयज्ञान्न हापयेत्॥</mulam>
+        <padacheda auto="yes">
+          <padam>भार्यारतिः</padam>
+          <padam>शुचिः</padam>
+          <padam>भृत्यभर्ता</padam>
+          <padam>श्राद्धक्रियारतः</padam>
+          <padam>नमस्कारेण</padam>
+          <padam>मन्त्रेण</padam>
+          <padam check="yes">पञ्चयज्ञान्</padam>
+          <padam>न</padam>
+          <padam>हापयेत्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="122">
+        <mulam>अहिंसा सत्यमस्तेयं शौचमिन्द्रियनिग्रहः। दानं दमो दया क्षान्तिः सर्वेषां धर्मसाधनम्॥</mulam>
+        <padacheda auto="yes">
+          <padam>अहिंसा</padam>
+          <padam>सत्यम्</padam>
+          <padam>अस्तेयम्</padam>
+          <padam>शौचम्</padam>
+          <padam>इन्द्रियनिग्रहः</padam>
+          <padam>दानम्</padam>
+          <padam>दमः</padam>
+          <padam>दया</padam>
+          <padam>क्षान्तिः</padam>
+          <padam>सर्वेषाम्</padam>
+          <padam>धर्मसाधनम्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="123">
+        <mulam>वयोबुद्ध्यर्थवाग्वेषश्रुताभिजनकर्मणाम्। आचरेत्सदृशीं वृत्तिमजिह्मामशठां तथा॥</mulam>
+        <padacheda auto="yes">
+          <padam>वयोबुद्ध्यर्थवाग्वेषश्रुताभिजनकर्मणाम्</padam>
+          <padam>आचरेत्</padam>
+          <padam>सदृशीम्</padam>
+          <padam>वृत्तिम्</padam>
+          <padam>अजिह्माम्</padam>
+          <padam>अशठाम्</padam>
+          <padam>तथा</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="124">
+        <mulam>त्रैवार्षिकाधिकान्नो यः स हि सोमं पिबेद्द्विजः। प्राक्सौमिकीः क्रियाः कुर्याद्यस्यान्नं वार्षिकं भवेत्॥</mulam>
+        <padacheda auto="yes">
+          <padam>त्रैवार्षिकाधिकान्नः</padam>
+          <padam>यः</padam>
+          <padam>सः</padam>
+          <padam>हि</padam>
+          <padam>सोमम्</padam>
+          <padam>पिबेत्</padam>
+          <padam>द्विजः</padam>
+          <padam>प्राक्सौमिकीः</padam>
+          <padam>क्रियाः</padam>
+          <padam>कुर्यात्</padam>
+          <padam>यस्यान्नम्</padam>
+          <padam>वार्षिकम्</padam>
+          <padam>भवेत्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="125">
+        <mulam>प्रतिसंवत्सरं सोमः पशुः प्रत्ययनं तथा। कर्तव्याग्रयणेष्टिश्च चातुर्मास्यानि चैव हि॥</mulam>
+        <padacheda auto="yes">
+          <padam>प्रतिसंवत्सरम्</padam>
+          <padam>सोमः</padam>
+          <padam>पशुः</padam>
+          <padam>प्रत्ययनम्</padam>
+          <padam>तथा</padam>
+          <padam>कर्तव्याग्रयणेष्टिः</padam>
+          <padam>च</padam>
+          <padam>चातुर्मास्यानि</padam>
+          <padam>च</padam>
+          <padam>एव</padam>
+          <padam>हि</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="126">
+        <mulam>एषामसंभवे कुर्यादिष्टिं वैश्वानरीं द्विजः। हीनकल्पं न कुर्वीत सति द्रव्ये फलप्रदम्॥</mulam>
+        <padacheda auto="yes">
+          <padam>एषाम्</padam>
+          <padam>असंभवे</padam>
+          <padam>कुर्यात्</padam>
+          <padam>इष्टिम्</padam>
+          <padam>वैश्वानरीम्</padam>
+          <padam>द्विजः</padam>
+          <padam>हीनकल्पम्</padam>
+          <padam>न</padam>
+          <padam>कुर्वीत</padam>
+          <padam>सति</padam>
+          <padam>द्रव्ये</padam>
+          <padam>फलप्रदम्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="127">
+        <mulam>चाण्डालो जायते यज्ञकरणाच्छूद्रभिक्षितात्। यज्ञार्थं लब्धमददद्भासः काकोऽपि वा भवेत्॥</mulam>
+        <padacheda auto="yes">
+          <padam>चाण्डालः</padam>
+          <padam>जायते</padam>
+          <padam>यज्ञकरणात्</padam>
+          <padam>शूद्रभिक्षितात्</padam>
+          <padam>यज्ञार्थम्</padam>
+          <padam>लब्धम्</padam>
+          <padam>अददत्</padam>
+          <padam>भासः</padam>
+          <padam>काकः</padam>
+          <padam>अपि</padam>
+          <padam check="yes">वा</padam>
+          <padam>भवेत्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="128">
+        <mulam>कुशूलकुम्भीधान्यो वा त्र्याहिकोऽश्वस्तनोऽपि वा। जीवेद्वापि शिलोञ्छेन श्रेयानेषां परः परः॥</mulam>
+        <padacheda auto="yes">
+          <padam>कुशूलकुम्भीधान्यः</padam>
+          <padam>वा</padam>
+          <padam>त्र्याहिकः</padam>
+          <padam>अश्वस्तनः</padam>
+          <padam>अपि</padam>
+          <padam>वा</padam>
+          <padam>जीवेत्</padam>
+          <padam>वा</padam>
+          <padam>अपि</padam>
+          <padam>शिलोञ्छेन</padam>
+          <padam>श्रेयान्</padam>
+          <padam>एषाम्</padam>
+          <padam>परः</padam>
+          <padam>परः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+    </prakaranam>
+    <prakaranam sankhya="6" nama="स्नातकधर्मप्रकरणम्">
+      <vakyam adhyaya="1" sankhya="129">
+        <mulam>न स्वाध्यायविरोध्यर्थमीहेत न यतस्ततः। न विरुद्धप्रसङ्गेन संतोषी च भवेत्सदा॥</mulam>
+        <padacheda auto="yes">
+          <padam>न</padam>
+          <padam>स्वाध्यायविरोध्यर्थम्</padam>
+          <padam>ईहेत</padam>
+          <padam>न</padam>
+          <padam>यतः</padam>
+          <padam>ततः</padam>
+          <padam>न</padam>
+          <padam>विरुद्धप्रसङ्गेन</padam>
+          <padam>संतोषी</padam>
+          <padam>च</padam>
+          <padam>भवेत्</padam>
+          <padam>सदा</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="130">
+        <mulam>राजान्तेवासियाज्येभ्यः सीदन्निच्छेद्धनं क्षुधा। दम्भिहैतुकपाखण्डिबकवृत्तींश्च वर्जयेत्॥</mulam>
+        <padacheda auto="yes">
+          <padam>राजान्तेवासियाज्येभ्यः</padam>
+          <padam>सीदन्</padam>
+          <padam>इच्छेत्</padam>
+          <padam>धनम्</padam>
+          <padam>क्षुधा</padam>
+          <padam>दम्भिहैतुकपाखण्डिबकवृत्तीन्</padam>
+          <padam>च</padam>
+          <padam>वर्जयेत्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="131">
+        <mulam>शुक्लाम्बरधरो नीचकेशश्मश्रुनखः शुचिः। न भार्यादर्शनेऽश्नीयान्नैकवासा न संस्थितः॥</mulam>
+        <padacheda auto="yes">
+          <padam>शुक्लाम्बरधरः</padam>
+          <padam>नीचकेशश्मश्रुनखः</padam>
+          <padam>शुचिः</padam>
+          <padam>न</padam>
+          <padam>भार्यादर्शने</padam>
+          <padam check="yes">अश्नीयान्</padam>
+          <padam check="yes">नैकवासा</padam>
+          <padam>न</padam>
+          <padam>संस्थितः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="132">
+        <mulam>न संशयं प्रपद्येत नाकस्मादप्रियं वदेत्। नाहितं नानृतं चैव न स्तेनः स्यान्न वार्धुषी॥</mulam>
+        <padacheda auto="yes">
+          <padam>न</padam>
+          <padam>संशयम्</padam>
+          <padam>प्रपद्येत</padam>
+          <padam>नाकस्मात्</padam>
+          <padam>अप्रियम्</padam>
+          <padam>वदेत्</padam>
+          <padam>नाहितम्</padam>
+          <padam>नानृतम्</padam>
+          <padam>च</padam>
+          <padam>एव</padam>
+          <padam>न</padam>
+          <padam>स्तेनः</padam>
+          <padam check="yes">स्यान्</padam>
+          <padam>न</padam>
+          <padam>वार्धुषी</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="133">
+        <mulam>दाक्षायणी ब्रह्मसूत्री वेणुमान्सकमण्डलुः। कुर्यात्प्रदक्षिणं देवमृद्गोविप्रवनस्पतीन्॥</mulam>
+        <padacheda auto="yes">
+          <padam>दाक्षायणी</padam>
+          <padam>ब्रह्मसूत्री</padam>
+          <padam>वेणुमान्</padam>
+          <padam>सकमण्डलुः</padam>
+          <padam>कुर्यात्</padam>
+          <padam>प्रदक्षिणम्</padam>
+          <padam>देवमृद्गोविप्रवनस्पतीन्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="134">
+        <mulam>न तु मेहेन्नदीछायावर्त्मगोष्ठाम्बुभस्मसु। न प्रत्यग्न्यर्कगोसोमसंध्याम्बुस्त्रीद्विजन्मनः॥</mulam>
+        <padacheda auto="yes">
+          <padam>न</padam>
+          <padam>तु</padam>
+          <padam check="yes">मेहेन्</padam>
+          <padam>नदीछायावर्त्मगोष्ठाम्बुभस्मसु</padam>
+          <padam>न</padam>
+          <padam>प्रत्यग्न्यर्कगोसोमसंध्याम्बुस्त्रीद्विजन्मनः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="135">
+        <mulam>नेक्षेतार्कं न नग्नां स्त्रीं न च संसृष्टमैथुनाम्। न च मूत्रं पुरीषं वा नाशुची राहुतारकाः॥</mulam>
+        <padacheda auto="yes">
+          <padam>नेक्षेतार्कम्</padam>
+          <padam>न</padam>
+          <padam>नग्नाम्</padam>
+          <padam>स्त्रीम्</padam>
+          <padam>न</padam>
+          <padam>च</padam>
+          <padam>संसृष्टमैथुनाम्</padam>
+          <padam>न</padam>
+          <padam>च</padam>
+          <padam>मूत्रम्</padam>
+          <padam>पुरीषम्</padam>
+          <padam check="yes">वा</padam>
+          <padam>नाशुची</padam>
+          <padam>राहुतारकाः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="136">
+        <mulam>अयं मे वज्र इत्येवं सर्वं मन्त्रमुदीरयेत्। वर्षत्यप्रावृतो गच्छेत्स्वपेत्प्रत्यक्शिरा न च॥</mulam>
+        <padacheda auto="yes">
+          <padam>अयम्</padam>
+          <padam>मे</padam>
+          <padam check="yes">वज्र</padam>
+          <padam>इति</padam>
+          <padam>एवम्</padam>
+          <padam>सर्वम्</padam>
+          <padam>मन्त्रम्</padam>
+          <padam>उदीरयेत्</padam>
+          <padam>वर्षति</padam>
+          <padam>अप्रावृतः</padam>
+          <padam>गच्छेत्</padam>
+          <padam>स्वपेत्</padam>
+          <padam check="yes">प्रत्यक्शिरा</padam>
+          <padam>न</padam>
+          <padam>च</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="137">
+        <mulam>ष्ठीवनासृक्शकृन्मूत्ररेतांस्यप्सु न निक्षिपेत्। पादौ प्रतापयेन्नाग्नौ न चैनमभिलङ्घयेत्॥</mulam>
+        <padacheda auto="yes">
+          <padam>ष्ठीवनासृक्शकृन्मूत्ररेतांसि</padam>
+          <padam>अप्सु</padam>
+          <padam>न</padam>
+          <padam>निक्षिपेत्</padam>
+          <padam>पादौ</padam>
+          <padam check="yes">प्रतापयेन्</padam>
+          <padam>नाग्नौ</padam>
+          <padam>न</padam>
+          <padam>चैनम्</padam>
+          <padam>अभिलङ्घयेत्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="138">
+        <mulam>जलं पिबेन्नाञ्जलिना न शयानं प्रबोधयेत्। नाक्षैः क्रीडेन्न धर्मघ्नैर्व्याधितैर्वा न संविशेत्॥</mulam>
+        <padacheda auto="yes">
+          <padam>जलम्</padam>
+          <padam check="yes">पिबेन्</padam>
+          <padam check="yes">नाञ्जलिना</padam>
+          <padam>न</padam>
+          <padam>शयानम्</padam>
+          <padam>प्रबोधयेत्</padam>
+          <padam>नाक्षैः</padam>
+          <padam check="yes">क्रीडेन्</padam>
+          <padam>न</padam>
+          <padam>धर्मघ्नैः</padam>
+          <padam>व्याधितैः</padam>
+          <padam check="yes">वा</padam>
+          <padam>न</padam>
+          <padam>संविशेत्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="139">
+        <mulam>विरुद्धं वर्जयेत्कर्म प्रेतधूमं नदीतरम्। केशभस्मतुषाङ्गारकपालेषु च संस्थितिम्॥</mulam>
+        <padacheda auto="yes">
+          <padam>विरुद्धम्</padam>
+          <padam>वर्जयेत्</padam>
+          <padam>कर्म</padam>
+          <padam>प्रेतधूमम्</padam>
+          <padam>नदीतरम्</padam>
+          <padam>केशभस्मतुषाङ्गारकपालेषु</padam>
+          <padam>च</padam>
+          <padam>संस्थितिम्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="140">
+        <mulam>नाचक्षीत धयन्तीं गां नाद्वारेण विशेत्क्वचित्। न राज्ञः प्रतिगृह्णीयाल्लुब्धस्योच्छास्त्रवर्तिनः॥</mulam>
+        <padacheda auto="yes">
+          <padam>नाचक्षीत</padam>
+          <padam>धयन्तीम्</padam>
+          <padam>गाम्</padam>
+          <padam>नाद्वारेण</padam>
+          <padam>विशेत्</padam>
+          <padam>क्वचित्</padam>
+          <padam>न</padam>
+          <padam>राज्ञः</padam>
+          <padam>प्रतिगृह्णीयात्</padam>
+          <padam>लुब्धस्योच्छास्त्रवर्तिनः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="141">
+        <mulam>प्रतिग्रहे सूनिचक्रिध्वजिवेश्यानराधिपाः। दुष्टा दशगुणं पूर्वात्पूर्वादेते यथाक्रमम्॥</mulam>
+        <padacheda auto="yes">
+          <padam>प्रतिग्रहे</padam>
+          <padam>सूनिचक्रिध्वजिवेश्यानराधिपाः</padam>
+          <padam check="yes">दुष्टा</padam>
+          <padam>दशगुणम्</padam>
+          <padam>पूर्वात्</padam>
+          <padam>पूर्वात्</padam>
+          <padam>एते</padam>
+          <padam>यथाक्रमम्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="142">
+        <mulam>अध्यायानामुपाकर्म श्रावण्यां श्रवणेन वा। हस्तेनौषधिभावे वा पञ्चम्यां श्रावणस्य तु॥</mulam>
+        <padacheda auto="yes">
+          <padam>अध्यायानाम्</padam>
+          <padam>उपाकर्म</padam>
+          <padam>श्रावण्याम्</padam>
+          <padam>श्रवणेन</padam>
+          <padam>वा</padam>
+          <padam>हस्तेनौषधिभावे</padam>
+          <padam>वा</padam>
+          <padam>पञ्चम्याम्</padam>
+          <padam>श्रावणस्य</padam>
+          <padam>तु</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="143">
+        <mulam>पौषमासस्य रोहिण्यामष्टकायामथापि वा। जलान्ते छन्दसां कुर्यादुत्सर्गं विधिवद्बहिः॥</mulam>
+        <padacheda auto="yes">
+          <padam>पौषमासस्य</padam>
+          <padam>रोहिण्याम्</padam>
+          <padam>अष्टकायाम्</padam>
+          <padam>अथापि</padam>
+          <padam>वा</padam>
+          <padam>जलान्ते</padam>
+          <padam>छन्दसाम्</padam>
+          <padam>कुर्यात्</padam>
+          <padam>उत्सर्गम्</padam>
+          <padam>विधिवत्</padam>
+          <padam>बहिः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="144">
+        <mulam>त्र्यहं प्रेतेष्वनध्यायः शिष्यर्त्विग्गुरुबन्धुषु। उपाकर्मणि चोत्सर्गे स्वशाखाश्रोत्रिये तथा॥</mulam>
+        <padacheda auto="yes">
+          <padam>त्र्यहम्</padam>
+          <padam>प्रेतेषु</padam>
+          <padam>अनध्यायः</padam>
+          <padam>शिष्यर्त्विग्गुरुबन्धुषु</padam>
+          <padam>उपाकर्मणि</padam>
+          <padam>चोत्सर्गे</padam>
+          <padam>स्वशाखाश्रोत्रिये</padam>
+          <padam>तथा</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="145">
+        <mulam>संध्यागर्जितनिर्घातभूकंपोल्कानिपातने। समाप्य वेदं द्युनिशमारण्यकमधीत्य च॥</mulam>
+        <padacheda auto="yes">
+          <padam>संध्यागर्जितनिर्घातभूकंपोल्कानिपातने</padam>
+          <padam>समाप्य</padam>
+          <padam>वेदम्</padam>
+          <padam>द्युनिशम्</padam>
+          <padam>आरण्यकम्</padam>
+          <padam>अधीत्य</padam>
+          <padam>च</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="146">
+        <mulam>पञ्चदश्यां चतुर्दश्यामष्टम्यां राहुसूतके। ऋतुसंधिषु भुक्त्वा वा श्राद्धिकं प्रतिगृह्य च॥</mulam>
+        <padacheda auto="yes">
+          <padam>पञ्चदश्याम्</padam>
+          <padam>चतुर्दश्याम्</padam>
+          <padam>अष्टम्याम्</padam>
+          <padam>राहुसूतके</padam>
+          <padam>ऋतुसंधिषु</padam>
+          <padam>भुक्त्वा</padam>
+          <padam>वा</padam>
+          <padam>श्राद्धिकम्</padam>
+          <padam>प्रतिगृह्य</padam>
+          <padam>च</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="147">
+        <mulam>पशुमण्डूकनकुलश्वाहिमार्जारमूषकैः। कृतेऽनन्तरे त्वहोरात्रं शक्रपाते तथोच्छ्रये॥</mulam>
+        <padacheda auto="yes">
+          <padam>पशुमण्डूकनकुलश्वाहिमार्जारमूषकैः</padam>
+          <padam>कृते</padam>
+          <padam>अनन्तरे</padam>
+          <padam>तु</padam>
+          <padam>अहोरात्रम्</padam>
+          <padam>शक्रपाते</padam>
+          <padam>तथोच्छ्रये</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="148">
+        <mulam>श्वक्रोष्टृगर्दभोलूकसामबाणार्तनिःस्वने। अमेध्यशवशूद्रान्त्यश्मशानपतितान्तिके॥</mulam>
+        <padacheda auto="yes">
+          <padam>श्वक्रोष्टृगर्दभोलूकसामबाणार्तनिःस्वने</padam>
+          <padam>अमेध्यशवशूद्रान्त्यश्मशानपतितान्तिके</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="149">
+        <mulam>देशेऽशुचावात्मनि च विद्युत्स्तनितसंप्लवे। भुक्त्वार्द्रपाणिरम्भोऽन्तरर्धरात्रेऽतिमारुते॥</mulam>
+        <padacheda auto="yes">
+          <padam>देशे</padam>
+          <padam>अशुचौ</padam>
+          <padam>आत्मनि</padam>
+          <padam>च</padam>
+          <padam>विद्युत्स्तनितसंप्लवे</padam>
+          <padam>भुक्त्वार्द्रपाणिः</padam>
+          <padam>अम्भः</padam>
+          <padam>अन्तर्</padam>
+          <padam>अर्धरात्रे</padam>
+          <padam>अतिमारुते</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="150">
+        <mulam>पांसुप्रवर्षे दिग्दाहे संध्यानीहारभीतिषु। धावतः पूतिगन्धे च शिष्टे च गृहमागते॥</mulam>
+        <padacheda auto="yes">
+          <padam>पांसुप्रवर्षे</padam>
+          <padam>दिग्दाहे</padam>
+          <padam>संध्यानीहारभीतिषु</padam>
+          <padam>धावतः</padam>
+          <padam>पूतिगन्धे</padam>
+          <padam>च</padam>
+          <padam>शिष्टे</padam>
+          <padam>च</padam>
+          <padam>गृहम्</padam>
+          <padam>आगते</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="151">
+        <mulam>खरोष्ट्रयानहस्त्यश्वनौवृक्षेरिणरोहणे। सप्तत्रिंशदनध्यायानेतांस्तात्कालिकान्विदुः॥</mulam>
+        <padacheda auto="yes">
+          <padam>खरोष्ट्रयानहस्त्यश्वनौवृक्षेरिणरोहणे</padam>
+          <padam>सप्तत्रिंशदनध्यायान्</padam>
+          <padam>एतान्</padam>
+          <padam>तात्कालिकान्</padam>
+          <padam>विदुः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="152">
+        <mulam>देवर्त्विक्स्नातकाचार्यराज्ञां छायां परस्त्रियाः। नाक्रामेद्रक्तविण्मूत्रष्ठीवनोद्वर्तनादि च॥</mulam>
+        <padacheda auto="yes">
+          <padam>देवर्त्विक्स्नातकाचार्यराज्ञाम्</padam>
+          <padam>छायाम्</padam>
+          <padam>परस्त्रियाः</padam>
+          <padam>नाक्रामेत्</padam>
+          <padam>रक्तविण्मूत्रष्ठीवनोद्वर्तनादि</padam>
+          <padam>च</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="153">
+        <mulam>विप्राहिक्षत्रियात्मानो नावज्ञेयाः कदाचन। आमृत्योः श्रियमाकाङ्क्षेन्न कंचिन्मर्मणि स्पृशेत्॥</mulam>
+        <padacheda auto="yes">
+          <padam>विप्राहिक्षत्रियात्मानः</padam>
+          <padam>नावज्ञेयाः</padam>
+          <padam>कदाचन</padam>
+          <padam>आमृत्योः</padam>
+          <padam>श्रियम्</padam>
+          <padam check="yes">आकाङ्क्षेन्</padam>
+          <padam>न</padam>
+          <padam check="yes">कंचिन्</padam>
+          <padam>मर्मणि</padam>
+          <padam>स्पृशेत्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="154">
+        <mulam>दूरादुच्छिष्टविण्मूत्रपादाम्भांसि समुत्सृजेत्। श्रुतिस्मृत्युदितं सम्यङ्नित्यमाचारमाचरेत्॥</mulam>
+        <padacheda auto="yes">
+          <padam>दूरात्</padam>
+          <padam>उच्छिष्टविण्मूत्रपादाम्भांसि</padam>
+          <padam>समुत्सृजेत्</padam>
+          <padam>श्रुतिस्मृत्युदितम्</padam>
+          <padam>सम्यङ्</padam>
+          <padam>नित्यम्</padam>
+          <padam>आचारम्</padam>
+          <padam>आचरेत्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="155">
+        <mulam>गोब्राह्मणानलान्नानि नोच्छिष्टो न पदा स्पृशेत्। न निन्दाताडने कुर्यात्पुत्रं शिष्यं च ताडयेत्॥</mulam>
+        <padacheda auto="yes">
+          <padam>गोब्राह्मणानलान्नानि</padam>
+          <padam>नोच्छिष्टः</padam>
+          <padam>न</padam>
+          <padam>पदा</padam>
+          <padam>स्पृशेत्</padam>
+          <padam>न</padam>
+          <padam>निन्दाताडने</padam>
+          <padam>कुर्यात्</padam>
+          <padam>पुत्रम्</padam>
+          <padam>शिष्यम्</padam>
+          <padam>च</padam>
+          <padam>ताडयेत्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="156">
+        <mulam>कर्मणा मनसा वाचा यत्नाद्धर्मं समाचरेत्। अस्वर्ग्यं लोकविद्विष्टं धर्म्यमप्याचरेन्न तु॥</mulam>
+        <padacheda auto="yes">
+          <padam check="yes">कर्मणा</padam>
+          <padam check="yes">मनसा</padam>
+          <padam check="yes">वाचा</padam>
+          <padam>यत्नात्</padam>
+          <padam>धर्मम्</padam>
+          <padam>समाचरेत्</padam>
+          <padam>अस्वर्ग्यम्</padam>
+          <padam>लोकविद्विष्टम्</padam>
+          <padam>धर्म्यम्</padam>
+          <padam>अपि</padam>
+          <padam check="yes">आचरेन्</padam>
+          <padam>न</padam>
+          <padam>तु</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="157">
+        <mulam>मातृपित्रतिथिभ्रातृजामिसंबन्धिमातुलैः। वृद्धबालातुराचार्यवैद्यसंश्रितबान्धवैः॥</mulam>
+        <padacheda auto="yes">
+          <padam>मातृपित्रतिथिभ्रातृजामिसंबन्धिमातुलैः</padam>
+          <padam>वृद्धबालातुराचार्यवैद्यसंश्रितबान्धवैः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="158">
+        <mulam>ऋत्विक्पुरोहितापत्यभार्यादाससनाभिभिः। विवादं वर्जयित्वा तु सर्वांल्लोकाञ्जयेद्गृही॥</mulam>
+        <padacheda auto="yes">
+          <padam>ऋत्विक्पुरोहितापत्यभार्यादाससनाभिभिः</padam>
+          <padam>विवादम्</padam>
+          <padam>वर्जयित्वा</padam>
+          <padam>तु</padam>
+          <padam>सर्वांत्</padam>
+          <padam>लोकान्</padam>
+          <padam>जयेत्</padam>
+          <padam>गृही</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="159">
+        <mulam>पञ्च पिण्डाननुद्धृत्य न स्नायात्परवारिषु। स्नायान्नदीदेवखातह्रदप्रस्रवणेषु च॥</mulam>
+        <padacheda auto="yes">
+          <padam>पञ्च</padam>
+          <padam>पिण्डान्</padam>
+          <padam>अनुद्धृत्य</padam>
+          <padam>न</padam>
+          <padam>स्नायात्</padam>
+          <padam>परवारिषु</padam>
+          <padam check="yes">स्नायान्</padam>
+          <padam>नदीदेवखातह्रदप्रस्रवणेषु</padam>
+          <padam>च</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="160">
+        <mulam>परशय्यासनोद्यानगृहयानानि वर्जयेत्। अदत्तान्यग्निहीनस्य नान्नमद्यादनापदि॥</mulam>
+        <padacheda auto="yes">
+          <padam>परशय्यासनोद्यानगृहयानानि</padam>
+          <padam>वर्जयेत्</padam>
+          <padam>अदत्तानि</padam>
+          <padam>अग्निहीनस्य</padam>
+          <padam>नान्नम्</padam>
+          <padam>अद्यात्</padam>
+          <padam>अनापदि</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="161">
+        <mulam>कदर्यबद्धचौराणां क्लीबरङ्गावतारिणाम्। वैणाभिशस्तवार्धुष्यगणिकागणदीक्षिणाम्॥</mulam>
+        <padacheda auto="yes">
+          <padam>कदर्यबद्धचौराणाम्</padam>
+          <padam>क्लीबरङ्गावतारिणाम्</padam>
+          <padam>वैणाभिशस्तवार्धुष्यगणिकागणदीक्षिणाम्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="162">
+        <mulam>चिकित्सकातुरक्रुद्धपुंश्चलीमत्तविद्विषाम्। क्रूरोग्रपतितव्रात्यदाम्भिकोच्छिष्टभोजिनाम्॥</mulam>
+        <padacheda auto="yes">
+          <padam>चिकित्सकातुरक्रुद्धपुंश्चलीमत्तविद्विषाम्</padam>
+          <padam>क्रूरोग्रपतितव्रात्यदाम्भिकोच्छिष्टभोजिनाम्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="163">
+        <mulam>अवीरास्त्रीस्वर्णकारस्त्रीजितग्रामयाजिनाम्। शस्त्रविक्रयिकर्मारतन्तुवायश्ववृत्तिनाम्॥</mulam>
+        <padacheda auto="yes">
+          <padam>अवीरास्त्रीस्वर्णकारस्त्रीजितग्रामयाजिनाम्</padam>
+          <padam>शस्त्रविक्रयिकर्मारतन्तुवायश्ववृत्तिनाम्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="164">
+        <mulam>नृशंसराजरजककृतघ्नवधजीविनाम्। चैलधावसुराजीवसहोपपतिवेश्मनाम्॥</mulam>
+        <padacheda auto="yes">
+          <padam>नृशंसराजरजककृतघ्नवधजीविनाम्</padam>
+          <padam>चैलधावसुराजीवसहोपपतिवेश्मनाम्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="165">
+        <mulam>पिशुनानृतिनोश्चैव तथा चाक्रिकबन्दिनाम्। एषामन्नं न भोक्तव्यं सोमविक्रयिणस्तथा॥</mulam>
+        <padacheda auto="yes">
+          <padam>पिशुनानृतिनोः</padam>
+          <padam>च</padam>
+          <padam>एव</padam>
+          <padam>तथा</padam>
+          <padam>चाक्रिकबन्दिनाम्</padam>
+          <padam>एषाम्</padam>
+          <padam>अन्नम्</padam>
+          <padam>न</padam>
+          <padam>भोक्तव्यम्</padam>
+          <padam>सोमविक्रयिणः</padam>
+          <padam>तथा</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="166">
+        <mulam>शूद्रेषु दासगोपालकुलमित्रार्धसीरिणः। भोज्यान्नाः नापितश्चैव यश्चात्मानं निवेदयेत्॥</mulam>
+        <padacheda auto="yes">
+          <padam>शूद्रेषु</padam>
+          <padam>दासगोपालकुलमित्रार्धसीरिणः</padam>
+          <padam>भोज्यान्नाः</padam>
+          <padam>नापितः</padam>
+          <padam>च</padam>
+          <padam>एव</padam>
+          <padam>यः</padam>
+          <padam>चात्मानम्</padam>
+          <padam>निवेदयेत्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+    </prakaranam>
+    <prakaranam sankhya="7" nama="भक्ष्याभक्ष्यप्रकरणम्">
+      <vakyam adhyaya="1" sankhya="167">
+        <mulam>अनर्चितं वृथामांसं केशकीटसमन्वितम्। शुक्तं पर्युषितोच्छिष्टं श्वस्पृष्टं पतितेक्षितम्॥</mulam>
+        <padacheda auto="yes">
+          <padam>अनर्चितम्</padam>
+          <padam>वृथामांसम्</padam>
+          <padam>केशकीटसमन्वितम्</padam>
+          <padam>शुक्तम्</padam>
+          <padam>पर्युषितोच्छिष्टम्</padam>
+          <padam>श्वस्पृष्टम्</padam>
+          <padam>पतितेक्षितम्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="168">
+        <mulam>उदक्यास्पृष्टसंघुष्टं पर्यायान्नं च वर्जयेत्। गोघ्रातं शकुनोच्छिष्टं पदा स्पृष्टं च कामतः॥</mulam>
+        <padacheda auto="yes">
+          <padam>उदक्यास्पृष्टसंघुष्टम्</padam>
+          <padam>पर्यायान्नम्</padam>
+          <padam>च</padam>
+          <padam>वर्जयेत्</padam>
+          <padam>गोघ्रातम्</padam>
+          <padam>शकुनोच्छिष्टम्</padam>
+          <padam>पदा</padam>
+          <padam>स्पृष्टम्</padam>
+          <padam>च</padam>
+          <padam>कामतः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="169">
+        <mulam>अन्नं पर्युषितं भोज्यं स्नेहाक्तं चिरसंस्थितम्। अस्नेहा अपि गोधूमयवगोरसविक्रियाः॥</mulam>
+        <padacheda auto="yes">
+          <padam>अन्नम्</padam>
+          <padam>पर्युषितम्</padam>
+          <padam>भोज्यम्</padam>
+          <padam>स्नेहाक्तम्</padam>
+          <padam>चिरसंस्थितम्</padam>
+          <padam>अस्नेहाः</padam>
+          <padam>अपि</padam>
+          <padam>गोधूमयवगोरसविक्रियाः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="170">
+        <mulam>संधिन्यनिर्दशावत्सागोपयः परिवर्जयेत्। औष्ट्रमैकशफं स्त्रैणमारण्यकमथाविकम्॥</mulam>
+        <padacheda auto="yes">
+          <padam>संधिन्यनिर्दशावत्सागोपयः</padam>
+          <padam>परिवर्जयेत्</padam>
+          <padam>औष्ट्रम्</padam>
+          <padam>ऐकशफम्</padam>
+          <padam>स्त्रैणम्</padam>
+          <padam>आरण्यकम्</padam>
+          <padam>अथाविकम्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="171">
+        <mulam>देवतार्थं हविः शिग्रुं लोहितान्व्रश्चनांस्तथा। अनुपाकृतमांसानि विड्जानि कवकानि च॥</mulam>
+        <padacheda auto="yes">
+          <padam>देवतार्थम्</padam>
+          <padam>हविः</padam>
+          <padam>शिग्रुम्</padam>
+          <padam>लोहितान्</padam>
+          <padam>व्रश्चनान्</padam>
+          <padam>तथा</padam>
+          <padam>अनुपाकृतमांसानि</padam>
+          <padam>विड्जानि</padam>
+          <padam>कवकानि</padam>
+          <padam>च</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="172">
+        <mulam>क्रव्यादपक्षिदात्यूहशुकप्रतुदटिट्टिभान्। सारसैकशफान्हंसान्सर्वांश्च ग्रामवासिनः॥</mulam>
+        <padacheda auto="yes">
+          <padam>क्रव्यादपक्षिदात्यूहशुकप्रतुदटिट्टिभान्</padam>
+          <padam>सारसैकशफान्</padam>
+          <padam>हंसान्</padam>
+          <padam>सर्वान्</padam>
+          <padam>च</padam>
+          <padam>ग्रामवासिनः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="173">
+        <mulam>कोयष्टिप्लवचक्राह्वबलाकाबकविष्किरान्। वृथाकृसरसम्यावपायसापूपशष्कुलीः॥</mulam>
+        <padacheda auto="yes">
+          <padam>कोयष्टिप्लवचक्राह्वबलाकाबकविष्किरान्</padam>
+          <padam>वृथाकृसरसम्यावपायसापूपशष्कुलीः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="174">
+        <mulam>कलविङ्कं सकाकोलं कुररं रज्जुदालकम्। जालपादान्खञ्जरीटानज्ञातांश्च मृगद्विजान्॥</mulam>
+        <padacheda auto="yes">
+          <padam>कलविङ्कम्</padam>
+          <padam>सकाकोलम्</padam>
+          <padam>कुररम्</padam>
+          <padam>रज्जुदालकम्</padam>
+          <padam>जालपादान्</padam>
+          <padam>खञ्जरीटान्</padam>
+          <padam>अज्ञातान्</padam>
+          <padam>च</padam>
+          <padam>मृगद्विजान्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="175">
+        <mulam>चाषांश्च रक्तपादांश्च सौनं वल्लूरमेव च। मत्स्यांश्च कामतो जग्ध्वा सोपवासस्त्र्यहं वसेत्॥</mulam>
+        <padacheda auto="yes">
+          <padam>चाषान्</padam>
+          <padam>च</padam>
+          <padam>रक्तपादान्</padam>
+          <padam>च</padam>
+          <padam>सौनम्</padam>
+          <padam>वल्लूरम्</padam>
+          <padam>एव</padam>
+          <padam>च</padam>
+          <padam>मत्स्यान्</padam>
+          <padam>च</padam>
+          <padam>कामतः</padam>
+          <padam>जग्ध्वा</padam>
+          <padam>सोपवासः</padam>
+          <padam>त्र्यहम्</padam>
+          <padam>वसेत्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="176">
+        <mulam>पलाण्डुं विड्वराहं च छत्राकं ग्रामकुक्कुटम्। लशुनं गृञ्जनं चैव जग्ध्वा चान्द्रायणं चरेत्॥</mulam>
+        <padacheda auto="yes">
+          <padam>पलाण्डुम्</padam>
+          <padam>विड्वराहम्</padam>
+          <padam>च</padam>
+          <padam>छत्राकम्</padam>
+          <padam>ग्रामकुक्कुटम्</padam>
+          <padam>लशुनम्</padam>
+          <padam>गृञ्जनम्</padam>
+          <padam>च</padam>
+          <padam>एव</padam>
+          <padam>जग्ध्वा</padam>
+          <padam>चान्द्रायणम्</padam>
+          <padam>चरेत्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="177">
+        <mulam>भक्ष्याः पञ्चनखाः सेधागोधाकच्छपशल्लकाः। शशश्च मत्स्येष्वपि हि सिंहतुण्डकरोहिताः॥</mulam>
+        <padacheda auto="yes">
+          <padam>भक्ष्याः</padam>
+          <padam>पञ्चनखाः</padam>
+          <padam>सेधागोधाकच्छपशल्लकाः</padam>
+          <padam>शशः</padam>
+          <padam>च</padam>
+          <padam>मत्स्येषु</padam>
+          <padam>अपि</padam>
+          <padam>हि</padam>
+          <padam>सिंहतुण्डकरोहिताः</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="178">
+        <mulam>तथा पाठीनराजीवसशल्काश्च द्विजातिभिः। अतः शृणुध्वं मांसस्य विधिं भक्षणवर्जने॥</mulam>
+        <padacheda auto="yes">
+          <padam>तथा</padam>
+          <padam>पाठीनराजीवसशल्काः</padam>
+          <padam>च</padam>
+          <padam>द्विजातिभिः</padam>
+          <padam>अतः</padam>
+          <padam>शृणुध्वम्</padam>
+          <padam>मांसस्य</padam>
+          <padam>विधिम्</padam>
+          <padam>भक्षणवर्जने</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="179">
+        <mulam>प्राणात्यये तथा श्राद्धे प्रोक्षिते द्विजकाम्यया। देवान्पितॄन्समभ्यर्च्य खादन्मांसं न दोषभाक्॥</mulam>
+        <padacheda auto="yes">
+          <padam>प्राणात्यये</padam>
+          <padam>तथा</padam>
+          <padam>श्राद्धे</padam>
+          <padam>प्रोक्षिते</padam>
+          <padam>द्विजकाम्यया</padam>
+          <padam>देवान्</padam>
+          <padam>पितॄन्</padam>
+          <padam>समभ्यर्च्य</padam>
+          <padam check="yes">खादन्</padam>
+          <padam>मांसम्</padam>
+          <padam>न</padam>
+          <padam>दोषभाक्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="180">
+        <mulam>वसेत्स नरके घोरे दिनानि पशुरोमभिः। सम्मितानि दुराचारो यो हन्त्यविधिना पशून्॥</mulam>
+        <padacheda auto="yes">
+          <padam>वसेत्</padam>
+          <padam>सः</padam>
+          <padam>नरके</padam>
+          <padam>घोरे</padam>
+          <padam>दिनानि</padam>
+          <padam>पशुरोमभिः</padam>
+          <padam>सम्मितानि</padam>
+          <padam>दुराचारः</padam>
+          <padam>यः</padam>
+          <padam>हन्ति</padam>
+          <padam>अविधिना</padam>
+          <padam>पशून्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+      <vakyam adhyaya="1" sankhya="181">
+        <mulam>सर्वान्कामानवाप्नोति हयमेधफलं तथा। गृहेऽपि निवसन्विप्रो मुनिर्मांसविवर्जनात्॥</mulam>
+        <padacheda auto="yes">
+          <padam>सर्वान्</padam>
+          <padam>कामान्</padam>
+          <padam>अवाप्नोति</padam>
+          <padam>हयमेधफलम्</padam>
+          <padam>तथा</padam>
+          <padam>गृहे</padam>
+          <padam>अपि</padam>
+          <padam>निवसन्</padam>
+          <padam>विप्रः</padam>
+          <padam>मुनिः</padam>
+          <padam>मांसविवर्जनात्</padam>
+        </padacheda>
+        <anvaya></anvaya>
+      </vakyam>
+    </prakaranam>
+  </adhyayah>
+</grantha>

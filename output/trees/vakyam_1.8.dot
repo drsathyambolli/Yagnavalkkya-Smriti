@@ -1,0 +1,26 @@
+digraph G {
+  graph [rankdir=LR, nodesep=0.12, ranksep=0.5, bgcolor="white"];
+  node [fontname="Noto Sans Devanagari", fontsize=13, shape=box, style="rounded,filled", fillcolor="#FFFFFF", color="#7A2020"];
+  edge [color="#7A2020", arrowsize=0.6];
+  root [label="वाक्यम् 1.8", fillcolor="#7A2020", fontcolor="white", fontsize=15];
+  mulam [label="मूलम्\nइज्याचारदमाहिंसादानस्वाध्यायकर्मणाम्।\nअयं तु परमो धर्मो यद्योगेनात्मदर्शनम्॥", fillcolor="#FFF7E6"];
+  pc [label="पदच्छेदः", fillcolor="#F4F6F8"];
+  anv [label="अन्वयः\nइज्याचारदमाहिंसादानस्वाध्यायकर्मणां\n(मध्ये) यत् योगेन आत्मदर्शनम्, अयं\nतु परमः धर्मः।", fillcolor="#FFF7E6"];
+  root -> mulam; root -> pc; root -> anv;
+  p0 [label="इज्याचारदमाहिंसादानस्वाध्यायकर्मणाम्\nसुबन्त\nषष्ठी बहु", fontsize=11, width=2.6, fillcolor="#DCEBFA"];
+  pc -> p0;
+  p1 [label="अयम्\nसुबन्त\nप्रथमा एक", fontsize=11, width=2.6, fillcolor="#DCEBFA"];
+  pc -> p1;
+  p2 [label="तु\nअव्यय", fontsize=11, width=2.6, fillcolor="#EDE7F6"];
+  pc -> p2;
+  p3 [label="परमः\nसुबन्त\nप्रथमा एक", fontsize=11, width=2.6, fillcolor="#DCEBFA"];
+  pc -> p3;
+  p4 [label="धर्मः\nसुबन्त\nप्रथमा एक", fontsize=11, width=2.6, fillcolor="#DCEBFA"];
+  pc -> p4;
+  p5 [label="यत्\nसुबन्त\nप्रथमा एक", fontsize=11, width=2.6, fillcolor="#DCEBFA"];
+  pc -> p5;
+  p6 [label="योगेन\nसुबन्त\nतृतीया एक", fontsize=11, width=2.6, fillcolor="#DCEBFA"];
+  pc -> p6;
+  p7 [label="आत्मदर्शनम्\nसुबन्त\nप्रथमा एक", fontsize=11, width=2.6, fillcolor="#DCEBFA"];
+  pc -> p7;
+}

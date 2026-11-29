@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Yajnavalkya Smriti XML Tagging Project (PGDSCL) - COMPLETED DEMO SECTION
+  Acharadhyaya, Prakarana 1 (Upodghata), verses 1.1-1.9, fully tagged.
+
+  Required tags (project scheme):
+    <vakyam>     one verse (root of each unit)
+    <mulam>      original verse
+    <padacheda>  word split, holding one <padam> per word
+    <anvaya>     prose order
+
+  Optional extensions used in this demo:
+    <artha>      English meaning (for learners)
+    <padam> attributes for morphological analysis:
+      prakara  = सुबन्त | तिङन्त | कृदन्त | अव्यय
+      subanta  : vibhakti, vachana
+      tinanta  : dhatu, lakara, purusha, vachana, prayoga (कर्तरि default)
+      kridanta : dhatu, pratyaya
+-->
+<grantha nama="याज्ञवल्क्यस्मृतिः">
+  <adhyayah sankhya="1" nama="आचाराध्यायः">
+    <prakaranam sankhya="1" nama="उपोद्घातप्रकरणम्">
+
+      <vakyam adhyaya="1" sankhya="1">
+        <mulam>योगीश्वरं याज्ञवल्क्यं संपूज्य मुनयोऽब्रुवन्। वर्णाश्रमेतराणां नो ब्रूहि धर्मानशेषतः॥</mulam>
+        <padacheda>
+          <padam prakara="सुबन्त" vibhakti="द्वितीया" vachana="एक">योगीश्वरम्</padam>
+          <padam prakara="सुबन्त" vibhakti="द्वितीया" vachana="एक">याज्ञवल्क्यम्</padam>
+          <padam prakara="कृदन्त" dhatu="सम्+पूज्" pratyaya="ल्यप्">संपूज्य</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="बहु">मुनयः</padam>
+          <padam prakara="तिङन्त" dhatu="ब्रू" lakara="लङ्" purusha="प्रथम" vachana="बहु">अब्रुवन्</padam>
+          <padam prakara="सुबन्त" vibhakti="षष्ठी" vachana="बहु">वर्णाश्रमेतराणाम्</padam>
+          <padam prakara="सुबन्त" vibhakti="चतुर्थी" vachana="बहु">नः</padam>
+          <padam prakara="तिङन्त" dhatu="ब्रू" lakara="लोट्" purusha="मध्यम" vachana="एक">ब्रूहि</padam>
+          <padam prakara="सुबन्त" vibhakti="द्वितीया" vachana="बहु">धर्मान्</padam>
+          <padam prakara="अव्यय">अशेषतः</padam>
+        </padacheda>
+        <anvaya>मुनयः योगीश्वरं याज्ञवल्क्यं संपूज्य अब्रुवन् – “वर्णाश्रमेतराणां धर्मान् नः अशेषतः ब्रूहि” इति।</anvaya>
+        <artha>The sages honoured Yajnavalkya, lord of yogins, and said: “Tell us in full the duties of the varnas, the ashramas and the others.”</artha>
+      </vakyam>
+
+      <vakyam adhyaya="1" sankhya="2">
+        <mulam>मिथिलास्थः स योगीन्द्रः क्षणं ध्यात्वाब्रवीन्मुनीन्। यस्मिन्देशे मृगः कृष्णस्तस्मिन्धर्मान्निबोधत॥</mulam>
+        <padacheda>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">मिथिलास्थः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">सः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">योगीन्द्रः</padam>
+          <padam prakara="सुबन्त" vibhakti="द्वितीया" vachana="एक">क्षणम्</padam>
+          <padam prakara="कृदन्त" dhatu="ध्यै" pratyaya="क्त्वा">ध्यात्वा</padam>
+          <padam prakara="तिङन्त" dhatu="ब्रू" lakara="लङ्" purusha="प्रथम" vachana="एक">अब्रवीत्</padam>
+          <padam prakara="सुबन्त" vibhakti="द्वितीया" vachana="बहु">मुनीन्</padam>
+          <padam prakara="सुबन्त" vibhakti="सप्तमी" vachana="एक">यस्मिन्</padam>
+          <padam prakara="सुबन्त" vibhakti="सप्तमी" vachana="एक">देशे</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">मृगः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">कृष्णः</padam>
+          <padam prakara="सुबन्त" vibhakti="सप्तमी" vachana="एक">तस्मिन्</padam>
+          <padam prakara="सुबन्त" vibhakti="द्वितीया" vachana="बहु">धर्मान्</padam>
+          <padam prakara="तिङन्त" dhatu="नि+बुध्" lakara="लोट्" purusha="मध्यम" vachana="बहु">निबोधत</padam>
+        </padacheda>
+        <anvaya>मिथिलास्थः सः योगीन्द्रः क्षणं ध्यात्वा मुनीन् अब्रवीत् – “यस्मिन् देशे कृष्णः मृगः (चरति), तस्मिन् (देशे) धर्मान् निबोधत” इति।</anvaya>
+        <artha>That chief of yogins, who lived in Mithila, meditated for a moment and said to the sages: “Learn the duties that hold in the land where the black antelope roams.”</artha>
+      </vakyam>
+
+      <vakyam adhyaya="1" sankhya="3">
+        <mulam>पुराणन्यायमीमांसाधर्मशास्त्राङ्गमिश्रिताः। वेदाः स्थानानि विद्यानां धर्मस्य च चतुर्दश॥</mulam>
+        <padacheda>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="बहु">पुराणन्यायमीमांसाधर्मशास्त्राङ्गमिश्रिताः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="बहु">वेदाः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="बहु">स्थानानि</padam>
+          <padam prakara="सुबन्त" vibhakti="षष्ठी" vachana="बहु">विद्यानाम्</padam>
+          <padam prakara="सुबन्त" vibhakti="षष्ठी" vachana="एक">धर्मस्य</padam>
+          <padam prakara="अव्यय">च</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="बहु">चतुर्दश</padam>
+        </padacheda>
+        <anvaya>पुराणन्यायमीमांसाधर्मशास्त्राङ्गमिश्रिताः वेदाः विद्यानां धर्मस्य च चतुर्दश स्थानानि (भवन्ति)।</anvaya>
+        <artha>The Vedas together with the Puranas, Nyaya, Mimamsa, the Dharmashastras and the Vedangas are the fourteen sources of knowledge and of dharma.</artha>
+      </vakyam>
+
+      <vakyam adhyaya="1" sankhya="4">
+        <mulam>मन्वत्रिविष्णुहारीतयाज्ञवल्क्योशनोऽङ्गिराः। यमापस्तम्बसंवर्ताः कात्यायनबृहस्पती॥</mulam>
+        <padacheda>
+          <!-- समासः: मनुः अत्रिः विष्णुः हारीतः याज्ञवल्क्यः उशनाः -->
+          <padam prakara="सुबन्त" vibhakti="प्रथमा">मन्वत्रिविष्णुहारीतयाज्ञवल्क्योशनः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">अङ्गिराः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="बहु">यमापस्तम्बसंवर्ताः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="द्वि">कात्यायनबृहस्पती</padam>
+        </padacheda>
+        <anvaya>मन्वत्रिविष्णुहारीतयाज्ञवल्क्योशनः अङ्गिराः यमापस्तम्बसंवर्ताः कात्यायनबृहस्पती – (अग्रिमश्लोकेन सह अन्वयः)।</anvaya>
+        <artha>Manu, Atri, Vishnu, Harita, Yajnavalkya, Ushanas, Angiras, Yama, Apastamba, Samvarta, Katyayana and Brihaspati… (continued in 1.5)</artha>
+      </vakyam>
+
+      <vakyam adhyaya="1" sankhya="5">
+        <mulam>पराशरव्यासशङ्खलिखिता दक्षगौतमौ। शातातपो वसिष्ठश्च धर्मशास्त्रप्रयोजकाः॥</mulam>
+        <padacheda>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="बहु">पराशरव्यासशङ्खलिखिताः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="द्वि">दक्षगौतमौ</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">शातातपः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">वसिष्ठः</padam>
+          <padam prakara="अव्यय">च</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="बहु">धर्मशास्त्रप्रयोजकाः</padam>
+        </padacheda>
+        <anvaya>(पूर्वश्लोकोक्ताः) पराशरव्यासशङ्खलिखिताः दक्षगौतमौ शातातपः वसिष्ठः च – (एते) धर्मशास्त्रप्रयोजकाः (सन्ति)।</anvaya>
+        <artha>…Parashara, Vyasa, Shankha, Likhita, Daksha, Gautama, Shatatapa and Vasishtha are the authors of the Dharmashastras.</artha>
+      </vakyam>
+
+      <vakyam adhyaya="1" sankhya="6">
+        <mulam>देशे काल उपायेन द्रव्यं श्रद्धासमन्वितम्। पात्रे प्रदीयते यत्तत्सकलं धर्मलक्षणम्॥</mulam>
+        <padacheda>
+          <padam prakara="सुबन्त" vibhakti="सप्तमी" vachana="एक">देशे</padam>
+          <padam prakara="सुबन्त" vibhakti="सप्तमी" vachana="एक">काले</padam>
+          <padam prakara="सुबन्त" vibhakti="तृतीया" vachana="एक">उपायेन</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">द्रव्यम्</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">श्रद्धासमन्वितम्</padam>
+          <padam prakara="सुबन्त" vibhakti="सप्तमी" vachana="एक">पात्रे</padam>
+          <padam prakara="तिङन्त" dhatu="प्र+दा" lakara="लट्" purusha="प्रथम" vachana="एक" prayoga="कर्मणि">प्रदीयते</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">यत्</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">तत्</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">सकलम्</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">धर्मलक्षणम्</padam>
+        </padacheda>
+        <anvaya>देशे काले उपायेन पात्रे श्रद्धासमन्वितं यत् द्रव्यं प्रदीयते, तत् सकलं धर्मलक्षणम् (भवति)।</anvaya>
+        <artha>Whatever wealth is given with faith to a worthy recipient, at the right place and time and by the proper means – all of this is the mark of dharma.</artha>
+      </vakyam>
+
+      <vakyam adhyaya="1" sankhya="7">
+        <mulam>श्रुतिः स्मृतिः सदाचारः स्वस्य च प्रियमात्मनः। सम्यक्संकल्पजः कामो धर्ममूलमिदं स्मृतम्॥</mulam>
+        <padacheda>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">श्रुतिः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">स्मृतिः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">सदाचारः</padam>
+          <padam prakara="सुबन्त" vibhakti="षष्ठी" vachana="एक">स्वस्य</padam>
+          <padam prakara="अव्यय">च</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">प्रियम्</padam>
+          <padam prakara="सुबन्त" vibhakti="षष्ठी" vachana="एक">आत्मनः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">सम्यक्संकल्पजः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">कामः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">धर्ममूलम्</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">इदम्</padam>
+          <padam prakara="कृदन्त" dhatu="स्मृ" pratyaya="क्त">स्मृतम्</padam>
+        </padacheda>
+        <anvaya>श्रुतिः स्मृतिः सदाचारः स्वस्य आत्मनः प्रियं च सम्यक्संकल्पजः कामः (च) – इदं धर्ममूलं स्मृतम्।</anvaya>
+        <artha>The Veda (shruti), the smriti, the conduct of good people, what is pleasing to oneself, and desire born of right resolve – this is declared to be the root of dharma.</artha>
+      </vakyam>
+
+      <vakyam adhyaya="1" sankhya="8">
+        <mulam>इज्याचारदमाहिंसादानस्वाध्यायकर्मणाम्। अयं तु परमो धर्मो यद्योगेनात्मदर्शनम्॥</mulam>
+        <padacheda>
+          <padam prakara="सुबन्त" vibhakti="षष्ठी" vachana="बहु">इज्याचारदमाहिंसादानस्वाध्यायकर्मणाम्</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">अयम्</padam>
+          <padam prakara="अव्यय">तु</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">परमः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">धर्मः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">यत्</padam>
+          <padam prakara="सुबन्त" vibhakti="तृतीया" vachana="एक">योगेन</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">आत्मदर्शनम्</padam>
+        </padacheda>
+        <anvaya>इज्याचारदमाहिंसादानस्वाध्यायकर्मणां (मध्ये) यत् योगेन आत्मदर्शनम्, अयं तु परमः धर्मः।</anvaya>
+        <artha>Of sacrifice, good conduct, self-restraint, non-violence, charity, Vedic study and ritual action, the highest dharma is this: seeing the Self through yoga.</artha>
+      </vakyam>
+
+      <vakyam adhyaya="1" sankhya="9">
+        <mulam>चत्वारो वेदधर्मज्ञाः पर्षत्त्रैविद्यमेव वा। सा ब्रूते यं स धर्मः स्यादेको वाध्यात्मवित्तमः॥</mulam>
+        <padacheda>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="बहु">चत्वारः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="बहु">वेदधर्मज्ञाः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">पर्षत्</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">त्रैविद्यम्</padam>
+          <padam prakara="अव्यय">एव</padam>
+          <padam prakara="अव्यय">वा</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">सा</padam>
+          <padam prakara="तिङन्त" dhatu="ब्रू" lakara="लट्" purusha="प्रथम" vachana="एक">ब्रूते</padam>
+          <padam prakara="सुबन्त" vibhakti="द्वितीया" vachana="एक">यम्</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">सः</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">धर्मः</padam>
+          <padam prakara="तिङन्त" dhatu="अस्" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक">स्यात्</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">एकः</padam>
+          <padam prakara="अव्यय">वा</padam>
+          <padam prakara="सुबन्त" vibhakti="प्रथमा" vachana="एक">अध्यात्मवित्तमः</padam>
+        </padacheda>
+        <anvaya>वेदधर्मज्ञाः चत्वारः, त्रैविद्यम् एव वा, एकः अध्यात्मवित्तमः वा पर्षत् (भवति); सा यं ब्रूते, सः धर्मः स्यात्।</anvaya>
+        <artha>Four men who know the Veda and dharma, or those learned in the three Vedas, or even one supreme knower of the Self, form an assembly (parishad); whatever it declares is dharma.</artha>
+      </vakyam>
+
+    </prakaranam>
+  </adhyayah>
+</grantha>
