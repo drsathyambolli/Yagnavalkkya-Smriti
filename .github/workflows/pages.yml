@@ -4,7 +4,7 @@ name: Publish study app
 on:
   push:
     branches: [main]
-    paths: ['app/**', 'data/**', 'scripts/build_app.py', '.github/workflows/pages.yml']
+    paths: ['app/**', 'data/**', 'scripts/**', '.github/workflows/pages.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -20,7 +20,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: pip install indic_transliteration
-      - run: python scripts/yajnavalkya.py validate data/Yajnavalkya_Smriti_full.xml
+      - run: python scripts/dharmashastra.py validate data/Yajnavalkya_Smriti.xml
       - run: python scripts/build_app.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
