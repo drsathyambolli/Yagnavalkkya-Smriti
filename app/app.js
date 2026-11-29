@@ -210,7 +210,11 @@
 
       <section class="block"><h2>Topics</h2>${topicTiles()}</section>
       <section class="block"><h2>Project team</h2>${teamCards()}</section>
-      <section class="block"><h2>Expected outcomes</h2><ul class="ticks">${OUTCOMES.map(o => `<li>${o}</li>`).join('')}</ul></section>`;
+      <section class="block"><h2>Expected outcomes</h2><ul class="ticks">${OUTCOMES.map(o => `<li>${o}</li>`).join('')}</ul></section>
+      <section class="block"><h2>Conclusion</h2>
+        <p>This project establishes a meaningful synthesis between ancient Indian intellectual heritage and modern information technology. Through structured XML tagging, selected Dharmashastra texts will be transformed into a searchable, well-documented digital corpus. Ultimately, this initiative ensures not only the digital preservation of classical Sanskrit literature, but also its broad pedagogical accessibility for students, scholars, and curious readers worldwide.</p>
+        <p class="prov">PGDSCL Project Team · Project proposal submitted 30 November 2026 · <a href="${REPO}/blob/main/docs/Dharmshastra_Project_Proposal.pdf">Read the proposal (PDF)</a></p>
+      </section>`;
   }
   function sampleXml() {
     const v = DATA.verses[0];
