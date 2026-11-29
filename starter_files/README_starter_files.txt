@@ -50,7 +50,7 @@ EXAMPLE (verse 1.1, filled in)
   </vakyam>
 
 HOW THE DRAFT WORD SPLIT WAS MADE
-  GRETIL already writes words apart wherever the sandhi allows. The script splits on
+  The e-text already writes words apart wherever the sandhi allows. The script splits on
   those spaces and restores each word's pausal form: ṃ->म्, -s/-ś->ः (कृष्णस्->कृष्णः),
   -o before a voiced sound->-अः (मुनयो->मुनयः), -d->-त्, 'X->अX (अब्रुवन्), ity->इति,
   tv->तु, asāv->असौ, and splits common joins (चैव->च एव, तथैव->तथा एव, वापि->वा अपि).
@@ -58,11 +58,11 @@ HOW THE DRAFT WORD SPLIT WAS MADE
   10,882 words in all; 504 (about 5%) are marked check="yes".
 
 ABOUT THE TEXT
-  - Source: GRETIL e-text of the Yajnavalkya Smriti (mula only, no commentary),
-    converted automatically from Roman (IAST) to Devanagari. Words that GRETIL
+  - Source: digital e-text of the Yajnavalkya Smriti (mula only, no commentary),
+    converted automatically from Roman (IAST) to Devanagari. Words that the e-text
     splits for searching (e.g. कृष्णस् तस्मिन्) are joined as in printed
-    editions (कृष्णस्तस्मिन्). Anusvara is kept as in GRETIL (संपूज्य, not सम्पूज्य).
-  - Two verses carry special numbers from GRETIL: 1.308A and 3.283:1.
+    editions (कृष्णस्तस्मिन्). Anusvara is kept as in the e-text (संपूज्य, not सम्पूज्य).
+  - Two verses carry special numbers in the e-text: 1.308A and 3.283:1.
     Check how your printed edition numbers them.
   - Obvious typing errors in the e-text that were already corrected:
       1.155  noccchiṣṭo          -> nocchiṣṭo          (नोच्छिष्टो)
@@ -71,8 +71,8 @@ ABOUT THE TEXT
       3.297  strīmām             -> strīṇām
       3.323  kṛṣne               -> kṛṣṇe
       3.334  yājñavaklyo         -> yājñavalkyo
-      2.238  ādhānay āciteṣu     -> ādhānayāciteṣu (wrong word break in GRETIL)
+      2.238  ādhānay āciteṣu     -> ādhānayāciteṣu (wrong word break in the e-text)
     Other errors may remain - that is what step 1 (proofreading) is for.
-  - Two GRETIL notes were left out: a variant reading after 1.144
+  - Two editorial notes in the e-text were left out: a variant reading after 1.144
     ("svāśākhāśrotriye Txt") and the sub-heading "rahasyaprāyaścittam"
     inside verse 3.300.
