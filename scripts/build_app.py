@@ -8,7 +8,7 @@ build_app.py - build app/data/verses.json from the project master XML.
 Run it after every change to the XML. Then open the app with
   python -m http.server -d app      and visit http://localhost:8000
 """
-import argparse, json, os, re, sys, unicodedata
+import argparse, csv, json, os, re, sys, unicodedata
 import xml.etree.ElementTree as ET
 from datetime import date
 
@@ -72,7 +72,15 @@ def main():
                 padartha = padartha_pairs(text(sh, 'Padartha')[0])
                 hi, hi_at = text(sh, 'Meaning', 'hi')
                 en, en_at = text(sh, 'Meaning', 'en')
-                expl = text(sh, 'Explanation')[0]
+                expl, expl_at = text(sh, 'Explanation', 'hi')
+                expl_en, _ = text(sh, 'Explanation', 'en')
+                ch_el = sh.find('Chandas')
+                chandas = dict(ch_el.attrib) if ch_el is not None else None
+                lists = {}
+                for tag in ('Vyakarana', 'Sandhi', 'Samasa'):
+                    el = sh.find(tag)
+                    lists[tag] = [dict(c.attrib) for c in el] if el is not None else []
+                srcs = {e.get('source') for e in sh if e.get('source')}
                 tel = sh.find('Topic')
                 tkey = tel.get('key', '') if tel is not None else ''
                 tname = (tel.text or '').strip() if tel is not None else ''
@@ -85,14 +93,30 @@ def main():
                     mulam=mulam, iast=iast(mulam), anvaya=anvaya, anvaya_iast=iast(anvaya) if anvaya else '',
                     padas=[[w, iast(w)] for w in padas], padartha=padartha,
                     hi=hi, hi_src=hi_at.get('source', ''), en=en, en_src=en_at.get('source', ''),
-                    expl=expl, topic=tkey,
+                    expl=expl, expl_en=expl_en, topic=tkey, chandas=chandas,
+                    vyak=lists['Vyakarana'], sandhi=lists['Sandhi'], samasa=lists['Samasa'],
+                    draft='ai-draft' in srcs, padartha_src=text(sh, 'Padartha')[1].get('source', ''),
                     xref=[x.get('ref') for x in sh.findall('CrossRef') if x.get('ref')],
                     k_deva=deva_key(' '.join([mulam, anvaya, ' '.join(padas), ' '.join(w for w, _ in padartha)])),
                     k_rom=fold(' '.join([iast(mulam), iast(anvaya) if anvaya else '', ' '.join(iast(w) for w in padas)])),
-                    k_mean=' '.join([hi, en, expl, ' '.join(m for _, m in padartha)]).lower()))
+                    k_mean=' '.join([hi, en, expl, expl_en, ' '.join(m for _, m in padartha)]).lower(),
+                    k_gram=' '.join(' '.join([g.get('base', ''), g.get('dhatu', ''), g.get('lakara', ''), g.get('vibhakti', '')])
+                                    for g in lists['Vyakarana'])))
 
+    src_dir = os.path.join(ROOT, 'data', 'source')
+    glossary = []
+    gpath = os.path.join(src_dir, 'glossary.csv')
+    if os.path.exists(gpath):
+        for r in csv.DictReader(open(gpath, encoding='utf-8')):
+            key = deva_key(r['search'])
+            r['count'] = sum(1 for v in verses if key in v['k_deva'])
+            r['iast'] = iast(r['term'])
+            glossary.append(r)
+    rpath = os.path.join(src_dir, 'references.json')
+    refs = json.load(open(rpath, encoding='utf-8')) if os.path.exists(rpath) else {}
     doc = dict(title=root.findtext('TextName'), title_iast=iast(root.findtext('TextName')),
-               built=date.today().isoformat(), topics=list(topics.values()), verses=verses)
+               built=date.today().isoformat(), topics=list(topics.values()), glossary=glossary,
+               references={k: v for k, v in refs.items() if not k.startswith('_')}, verses=verses)
     os.makedirs(os.path.dirname(a.out), exist_ok=True)
     with open(a.out, 'w', encoding='utf-8') as f:
         json.dump(doc, f, ensure_ascii=False, separators=(',', ':'))
