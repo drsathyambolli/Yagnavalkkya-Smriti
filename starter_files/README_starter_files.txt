@@ -6,7 +6,7 @@ FILES
   00_Full_Yajnavalkya_Smriti.xml      All 1,011 verses (for reference / final merge)
   01_Rooma_1.1-1.181.xml              Acharadhyaya, Prakaranas 1-7        181 verses
   02_Tejaswini_1.182-1.368.xml        Acharadhyaya, Prakaranas 8-13       188 verses
-  03_Bolli_Satyam_2.1-2.149.xml       Vyavaharadhyaya, Prakaranas 1-8     149 verses
+  03_Bolli_Sathyam_2.1-2.149.xml       Vyavaharadhyaya, Prakaranas 1-8     149 verses
   04_Ravi_Sharma_2.150-2.307.xml      Vyavaharadhyaya, Prakaranas 9-25    158 verses
   05_Vishnu_Narayana_3.1-3.167.xml    Prayashchittadhyaya 3.1-3.167       167 verses
   06_G_Naveen_Chary_3.168-3.334.xml   Prayashchittadhyaya 3.168-3.334     168 verses

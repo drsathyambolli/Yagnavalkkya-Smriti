@@ -98,7 +98,7 @@ def build(vs, member, label):
 def idx(vid): return next(i for i,v in enumerate(verses) if v['id']==vid)
 parts = [('01_Rooma','Rooma','Yj_1.1','Yj_1.181'),
  ('02_Tejaswini','Tejaswini','Yj_1.182','Yj_1.368'),
- ('03_Bolli_Satyam','Bolli Satyam','Yj_2.1','Yj_2.149'),
+ ('03_Bolli_Sathyam','Bolli Sathyam','Yj_2.1','Yj_2.149'),
  ('04_Ravi_Sharma','Ravi Sharma','Yj_2.150','Yj_2.307'),
  ('05_Vishnu_Narayana','Vishnu Narayana','Yj_3.1','Yj_3.167'),
  ('06_G_Naveen_Chary','G. Naveen Chary','Yj_3.168','Yj_3.334')]
