@@ -6,6 +6,10 @@
 
 ॥ याज्ञवल्क्यस्मृतिः — धर्मशास्त्रस्य डिजिटल-संरक्षणं विश्लेषणं च ॥
 
+📄 **Project proposal:** [PDF](docs/Dharmshastra_Project_Proposal.pdf) · [Word](docs/Dharmshastra_Project_Proposal.docx) — submitted 30 November 2026
+
+🌐 **Web app:** https://drsathyambolli.github.io/Yagnavalkkya-Smriti/
+
 All 1,011 shlokas of the Yājñavalkya Smṛti (3 adhyāyas, 43 prakaraṇas) encoded in XML, with Python tools to validate and query the corpus and a web app to read, search and browse the text by topic.
 
 ## Project team
@@ -36,6 +40,8 @@ Run `python scripts/dharmashastra.py validate data/Yajnavalkya_Smriti.xml` for t
 ## Repository
 
 ```
+docs/
+  Dharmshastra_Project_Proposal.pdf / .docx   the project proposal
 data/
   Yajnavalkya_Smriti.xml        MASTER FILE – all 1,011 shlokas; the team edits this file
   verse_ids.csv                 stable shloka ids (ys-0001 …) – never change existing rows
@@ -101,3 +107,7 @@ Project page (anubandha-catuṣṭaya, objectives, methodology, progress, team),
 ## Source
 
 Text: Yājñavalkyasmṛti, plain-text digital edition in Roman (IAST) script, converted to Devanagari; to be proofread against a printed edition (to be named by the team). Conversion: indic_transliteration (Python).
+
+## How to cite
+
+PGDSCL Project Team (Rooma, Tejaswini, Bolli Sathyam, Ravi Sharma, Vishnu Narayana, G. Naveen Chary). *Digital Encoding and Computational Analysis of Yajnavalkya Smriti Using XML and Python.* 2026. https://github.com/drsathyambolli/Yagnavalkkya-Smriti
