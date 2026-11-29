@@ -7,7 +7,7 @@ from indic_transliteration import sanscript as s
 src, outdir, demo = sys.argv[1], sys.argv[2], sys.argv[3]
 lines = open(src, encoding='utf8').read().splitlines()
 
-FIXES = {  # obvious typos in the GRETIL e-text, corrected (listed in README)
+FIXES = {  # obvious typos in the e-text, corrected (listed in README)
  'Yj_1.155': ('noccchiṣṭo','nocchiṣṭo'),
  'Yj_1.216': ('devātithiarcanakṛte','devātithyarcanakṛte'),
  'Yj_3.178': ('īśravaḥ','īśvaraḥ'),
@@ -74,8 +74,8 @@ def build(vs, member, label):
     o = ['<?xml version="1.0" encoding="UTF-8"?>',
          f'<!-- Yajnavalkya Smriti XML tagging project (PGDSCL)',
          f'     Member: {member}   Portion: {label}   Verses: {len(vs)}',
-         '     Source: GRETIL e-text, converted from IAST to Devanagari. Proofread every <mulam> against the printed edition.',
-         '     <padacheda auto="yes"> = draft word split made automatically from GRETIL word divisions. Check every one;',
+         '     Source: digital e-text, converted from IAST to Devanagari. Proofread every <mulam> against the printed edition.',
+         '     <padacheda auto="yes"> = draft word split made automatically from the e-text word divisions. Check every one;',
          '     words marked check="yes" have an ending the rules could not decide (-a: -e or -aḥ? / -ā: -ā or -āḥ?).',
          '     Vowel-sandhi joins and compounds are left as one word: split them where needed. Then write the <anvaya>.',
          '     Verses 1.1-1.9 are fully tagged by hand as the model. -->',

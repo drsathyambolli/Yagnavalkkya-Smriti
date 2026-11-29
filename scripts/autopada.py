@@ -1,5 +1,5 @@
-"""Draft padaccheda for every verse from the GRETIL e-text.
-GRETIL already separates words wherever the sandhi allows; this script splits on
+"""Draft padaccheda for every verse from the digital e-text.
+The e-text already separates words wherever the sandhi allows; this script splits on
 those spaces and undoes the regular word-final sandhi changes (pausal forms)."""
 import re
 from indic_transliteration import sanscript as s
