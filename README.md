@@ -77,7 +77,7 @@ python scripts/mkxml2.py data/source/yajnavalkyasmrti_iast.txt starter_files dat
 | --- | --- | --- | --- |
 | Rooma | आचार 1.1–1.181 | 181 | Source text collection |
 | Tejaswini | आचार 1.182–1.368 | 188 | Proofreading and segmentation |
-| Bolli Satyam | व्यवहार 2.1–2.149 | 149 | Tag design and Python processing |
+| Bolli Sathyam | व्यवहार 2.1–2.149 | 149 | Tag design and Python processing |
 | Ravi Sharma | व्यवहार 2.150–2.307 | 158 | Padaccheda and anvaya review |
 | Vishnu Narayana | प्रायश्चित्त 3.1–3.167 | 167 | Morphological analysis and tree diagrams |
 | G. Naveen Chary | प्रायश्चित्त 3.168–3.334 | 168 | Validation, web display and documentation |
