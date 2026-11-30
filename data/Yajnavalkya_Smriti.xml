@@ -17194,11 +17194,32 @@
         </Padaccheda>
         <Anvaya>नृपः क्रोधलोभविवर्जितः (सन्) विद्वद्भिः ब्राह्मणैः सह धर्मशास्त्रानुसारेण व्यवहारान् पश्येत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।।ऽऽ।ऽऽऽ | ऽऽऽऽ।ऽ।। | ऽ।ऽऽ।ऽऽऽ | ऽ।ऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">नृपः = राजा; क्रोधलोभविवर्जितः = क्रोध और लोभ से रहित होकर; विद्वद्भिः ब्राह्मणैः सह = विद्वान् ब्राह्मणों के साथ; धर्मशास्त्रानुसारेण = धर्मशास्त्र के अनुसार; व्यवहारान् पश्येत् = मुकदमों को देखे (निर्णय करे)</Padartha>
+        <Meaning lang="hi" source="ai-draft">राजा क्रोध और लोभ से रहित होकर, विद्वान् ब्राह्मणों के साथ, धर्मशास्त्र के अनुसार मुकदमों का निर्णय करे।</Meaning>
+        <Meaning lang="en" source="ai-draft">The king, free from anger and greed, should try lawsuits together with learned Brāhmaṇas, in accordance with the dharmaśāstra.</Meaning>
+        <Meaning lang="te" source="ai-draft">రాజు క్రోధలోభాలు లేకుండా, విద్వాంసులైన బ్రాహ్మణులతో కలిసి, ధర్మశాస్త్రం ప్రకారం వ్యాజ్యాలను విచారించాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">व्यवहार (न्याय-प्रक्रिया) अध्याय का आरम्भ। न्यायाधीश के गुण — निष्पक्षता (क्रोध-लोभ से मुक्ति) और शास्त्रज्ञ सलाहकार।</Explanation>
+        <Explanation lang="en" source="ai-draft">The chapter on legal procedure (vyavahāra) begins. The judge must be impartial (free from anger and greed) and advised by experts in law.</Explanation>
+        <Explanation lang="te" source="ai-draft">వ్యవహార (న్యాయ ప్రక్రియ) అధ్యాయం ప్రారంభం. న్యాయాధిపతి గుణాలు — నిష్పక్షపాతం (క్రోధలోభాల నుండి విముక్తి), శాస్త్రజ్ఞులైన సలహాదారులు.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="व्यवहारान्" type="सुबन्त" base="व्यवहार" linga="पुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="नृपः" type="सुबन्त" base="नृप" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="पश्येत्" type="तिङन्त" base="दृश्" dhatu="दृशिर् प्रेक्षणे" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१); पाघ्राध्मा… पश्य (७.३.७८)" />
+          <Pada form="विद्वद्भिः" type="सुबन्त" base="विद्वस्" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="विशेषण (ब्राह्मणैः)" note="वसोः सम्प्रसारणम् (६.४.१३१) से पूर्व — भ्याम्/भिस् में ‘विद्वद्’।" />
+          <Pada form="ब्राह्मणैः" type="सुबन्त" base="ब्राह्मण" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="सहार्थ" sutra="सहयुक्तेऽप्रधाने (२.३.१९)" />
+          <Pada form="सह" type="अव्यय" base="सह" karaka="सहार्थ" />
+          <Pada form="धर्मशास्त्रानुसारेण" type="सुबन्त" base="धर्मशास्त्रानुसार" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="प्रकार" sutra="प्रकृत्यादिभ्य उपसंख्यानम् (वार्तिक)" />
+          <Pada form="क्रोधलोभविवर्जितः" type="सुबन्त" base="क्रोधलोभविवर्जित" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (नृपः)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="पश्येद्विद्वद्भिर्ब्राह्मणैः" split="पश्येत् + विद्वद्भिः + ब्राह्मणैः" type="जश्त्व; र्" sutra="झलां जशोऽन्ते (८.२.३९); ससजुषो रुः (८.२.६६) — र् शेष" />
+          <Sandhiccheda result="धर्मशास्त्रानुसारेण" split="धर्मशास्त्र + अनुसारेण" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="धर्मशास्त्रानुसारः" vigraha="धर्मशास्त्रस्य अनुसारः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="क्रोधलोभविवर्जितः" vigraha="क्रोधेन लोभेन च विवर्जितः" type="तृतीया तत्पुरुष (द्वन्द्वगर्भ)" sutra="कर्तृकरणे कृता बहुलम् (२.१.३२)" />
+        </Samasa>
       </Shloka>
       <Shloka number="2" id="ys-0371">
         <SanskritText>श्रुताध्ययनसंपन्ना धर्मज्ञाः सत्यवादिनः। राज्ञा सभासदः कार्या रिपौ मित्रे च ये समाः॥</SanskritText>
@@ -17217,11 +17238,38 @@
         </Padaccheda>
         <Anvaya>श्रुताध्ययनसंपन्नाः धर्मज्ञाः सत्यवादिनः, ये रिपौ मित्रे च समाः, (ते) राज्ञा सभासदः कार्याः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽ।।।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ | ऽऽ।ऽ।ऽऽऽ | ।ऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">श्रुताध्ययनसंपन्नाः = वेद-अध्ययन और ज्ञान से सम्पन्न; धर्मज्ञाः = धर्म के ज्ञाता; सत्यवादिनः = सत्य बोलने वाले; ये रिपौ मित्रे च समाः = जो शत्रु और मित्र में समान (निष्पक्ष) हों; राज्ञा सभासदः कार्याः = (उन्हें) राजा सभासद बनाए</Padartha>
+        <Meaning lang="hi" source="ai-draft">जो वेद-अध्ययन और ज्ञान से सम्पन्न, धर्म के ज्ञाता, सत्यवादी और शत्रु-मित्र में समान (निष्पक्ष) हों, उन्हें राजा सभासद (न्याय-सभा के सदस्य) बनाए।</Meaning>
+        <Meaning lang="en" source="ai-draft">Men learned in the Veda, knowing the law, truthful, and impartial between enemy and friend should be made assessors (members of the court) by the king.</Meaning>
+        <Meaning lang="te" source="ai-draft">వేదాధ్యయనం, జ్ఞానం కలవారు, ధర్మజ్ఞులు, సత్యవాదులు, శత్రువు మిత్రుడు అని భేదం చూపనివారు — వారిని రాజు సభాసదులుగా (న్యాయసభ సభ్యులుగా) నియమించాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">न्याय-सभा के सदस्यों की योग्यता: विद्या, धर्मज्ञान, सत्यनिष्ठा, निष्पक्षता।</Explanation>
+        <Explanation lang="en" source="ai-draft">The qualifications of court assessors: learning, knowledge of law, truthfulness, impartiality.</Explanation>
+        <Explanation lang="te" source="ai-draft">న్యాయసభ సభ్యుల అర్హతలు: విద్య, ధర్మజ్ఞానం, సత్యనిష్ఠ, నిష్పక్షపాతం.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="श्रुताध्ययनसंपन्नाः" type="सुबन्त" base="श्रुताध्ययनसंपन्न" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विशेषण (सभासदः)" />
+          <Pada form="धर्मज्ञाः" type="सुबन्त" base="धर्मज्ञ" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विशेषण" sutra="आतोऽनुपसर्गे कः (३.२.३)" />
+          <Pada form="सत्यवादिनः" type="सुबन्त" base="सत्यवादिन्" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विशेषण" />
+          <Pada form="राज्ञा" type="सुबन्त" base="राजन्" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="कर्ता (कृत्य-योग में अनुक्त)" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+          <Pada form="सभासदः" type="सुबन्त" base="सभासद्" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="कार्याः" type="कृदन्त" base="कृ" dhatu="डुकृञ् करणे" gana="तनादि" pratyaya="ण्यत्" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="ऋहलोर्ण्यत् (३.१.१२४); ऋहलोर्ण्यत् (३.१.१२४)" />
+          <Pada form="रिपौ" type="सुबन्त" base="रिपु" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="विषय" />
+          <Pada form="मित्रे" type="सुबन्त" base="मित्र" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="विषय" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="ये" type="सुबन्त (सर्वनाम)" base="यद्" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="समाः" type="सुबन्त" base="सम" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="श्रुताध्ययनसंपन्ना धर्मज्ञाः" split="श्रुत + अध्ययन…संपन्नाः + धर्मज्ञाः" type="दीर्घ; विसर्ग-लोप" sutra="अकः सवर्णे दीर्घः (६.१.१०१); भोभगोअघोअपूर्वस्य योऽशि (८.३.१७); हलि सर्वेषाम् (८.३.२२)" />
+          <Sandhiccheda result="सभासदः कार्याः" split="सभासदः + कार्याः" type="विसर्ग यथावत्" sutra="कुप्वोः ≍क≍पौ च (८.३.३७)" />
+          <Sandhiccheda result="कार्या रिपौ" split="कार्याः + रिपौ" type="विसर्ग-लोप" sutra="भोभगोअघोअपूर्वस्य योऽशि (८.३.१७); हलि सर्वेषाम् (८.३.२२)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="श्रुताध्ययनसंपन्नाः" vigraha="श्रुतेन अध्ययनेन च संपन्नाः" type="तृतीया तत्पुरुष (द्वन्द्वगर्भ)" sutra="कर्तृकरणे कृता बहुलम् (२.१.३२)" />
+          <Samasta word="धर्मज्ञाः" vigraha="धर्मं जानन्ति इति" type="उपपद तत्पुरुष" sutra="उपपदमतिङ् (२.२.१९)" />
+          <Samasta word="सत्यवादी" vigraha="सत्यं वदति इति" type="उपपद तत्पुरुष" sutra="उपपदमतिङ् (२.२.१९)" />
+          <Samasta word="सभासदः" vigraha="सभायां सीदन्ति इति" type="उपपद तत्पुरुष" sutra="सत्सूद्विष… क्विप् (३.२.६१)" />
+        </Samasa>
       </Shloka>
       <Shloka number="3" id="ys-0372">
         <SanskritText>अपश्यता कार्यवशाद्व्यवहारान्नृपेण तु। सभ्यैः सह नियोक्तव्यो ब्राह्मणः सर्वधर्मवित्॥</SanskritText>
@@ -17239,11 +17287,34 @@
         </Padaccheda>
         <Anvaya>कार्यवशात् व्यवहारान् अपश्यता नृपेण तु सभ्यैः सह सर्वधर्मवित् ब्राह्मणः नियोक्तव्यः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="भ-विपुला, पथ्या" source="computed" pattern="।ऽ।ऽऽ।।ऽ | ।।ऽऽ।ऽ।। | ऽऽ।।।ऽऽऽ | ऽ।ऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">कार्यवशात् = (अन्य) कार्यों के कारण; व्यवहारान् अपश्यता नृपेण तु = मुकदमे स्वयं न देख सकने वाले राजा द्वारा तो; सभ्यैः सह = सभासदों के साथ; सर्वधर्मवित् ब्राह्मणः = सब धर्मों का ज्ञाता ब्राह्मण; नियोक्तव्यः = नियुक्त किया जाना चाहिए</Padartha>
+        <Meaning lang="hi" source="ai-draft">(अन्य) कार्यों के कारण जो राजा स्वयं मुकदमे न देख सके, वह सभासदों के साथ सब धर्मों के ज्ञाता एक ब्राह्मण को (न्यायाधीश) नियुक्त करे।</Meaning>
+        <Meaning lang="en" source="ai-draft">A king who, because of other business, cannot try lawsuits himself should appoint a Brāhmaṇa learned in all law to do so, together with the assessors.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఇతర పనుల వల్ల స్వయంగా వ్యాజ్యాలను విచారించలేని రాజు, సభ్యులతో కలిసి, సమస్త ధర్మాలు తెలిసిన ఒక బ్రాహ్మణుని (న్యాయాధిపతిగా) నియమించాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">प्राड्विवाक (मुख्य न्यायाधीश) की नियुक्ति — न्याय-कार्य का प्रत्यायोजन।</Explanation>
+        <Explanation lang="en" source="ai-draft">Appointing a chief judge (prāḍvivāka) — delegating judicial work.</Explanation>
+        <Explanation lang="te" source="ai-draft">ప్రాడ్వివాకుని (ప్రధాన న్యాయాధిపతి) నియామకం — న్యాయ బాధ్యతను అప్పగించడం.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="अपश्यता" type="कृदन्त" base="नञ् + दृश्" dhatu="दृशिर् प्रेक्षणे" gana="भ्वादि" pratyaya="शतृ" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="विशेषण (नृपेण)" sutra="लटः शतृशानचावप्रथमासमानाधिकरणे (३.२.१२४)" />
+          <Pada form="कार्यवशात्" type="सुबन्त" base="कार्यवश" linga="पुं" vibhakti="पञ्चमी" vachana="एक" karaka="हेतु" sutra="विभाषा गुणेऽस्त्रियाम् (२.३.२५)" />
+          <Pada form="व्यवहारान्" type="सुबन्त" base="व्यवहार" linga="पुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="नृपेण" type="सुबन्त" base="नृप" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="कर्ता (कृत्य-योग में अनुक्त)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="विशेष" />
+          <Pada form="सभ्यैः" type="सुबन्त" base="सभ्य" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="सहार्थ" sutra="सहयुक्तेऽप्रधाने (२.३.१९)" />
+          <Pada form="सह" type="अव्यय" base="सह" karaka="सहार्थ" />
+          <Pada form="नियोक्तव्यः" type="कृदन्त" base="नि + युज्" dhatu="युजिर् योगे" gana="रुधादि" pratyaya="तव्य" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="तव्यत्तव्यानीयरः (३.१.९६); चोः कुः (८.२.३०)" />
+          <Pada form="ब्राह्मणः" type="सुबन्त" base="ब्राह्मण" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="सर्वधर्मवित्" type="सुबन्त" base="सर्वधर्मविद्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (ब्राह्मणः)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="कार्यवशाद्व्यवहारान्नृपेण" split="कार्यवशात् + व्यवहारान् + नृपेण" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="नियोक्तव्यो ब्राह्मणः" split="नियोक्तव्यः + ब्राह्मणः" type="उत्व" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="कार्यवशः" vigraha="कार्यस्य वशः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="सर्वधर्मवित्" vigraha="सर्वधर्मान् वेत्ति इति" type="उपपद तत्पुरुष" sutra="उपपदमतिङ् (२.२.१९)" />
+        </Samasa>
       </Shloka>
       <Shloka number="4" id="ys-0373">
         <SanskritText>रागाल्लोभाद्भयाद्वापि स्मृत्यपेतादिकारिणः। सभ्याः पृथक्पृथग्दण्ड्या विवादाद्द्विगुणं दमम्॥</SanskritText>
@@ -17264,11 +17335,39 @@
         </Padaccheda>
         <Anvaya>रागात् लोभात् भयात् वा अपि स्मृत्यपेतादिकारिणः सभ्याः पृथक् पृथक् विवादात् द्विगुणं दमं दण्ड्याः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽऽ।ऽऽऽ | ऽ।ऽऽ।ऽ।ऽ | ऽऽ।ऽ।ऽऽऽ | ।ऽऽ।।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">रागात् लोभात् भयात् वा अपि = प्रेम, लोभ या भय से; स्मृत्यपेतादिकारिणः = स्मृति के विरुद्ध आदि (निर्णय) करने वाले; सभ्याः = सभासद; पृथक् पृथक् = अलग-अलग; विवादात् द्विगुणम् दमम् = विवाद (की राशि) से दुगुना दण्ड; दण्ड्याः = दण्डित किए जाएँ</Padartha>
+        <Meaning lang="hi" source="ai-draft">प्रेम, लोभ या भय से स्मृति के विरुद्ध आदि (निर्णय) करने वाले सभासदों में से प्रत्येक को विवाद (की राशि) से दुगुना दण्ड दिया जाए।</Meaning>
+        <Meaning lang="en" source="ai-draft">Assessors who, out of affection, greed or fear, give (decisions) contrary to the smṛti and the like should each be fined twice the amount in dispute.</Meaning>
+        <Meaning lang="te" source="ai-draft">ప్రేమ, లోభం లేదా భయం వల్ల స్మృతికి విరుద్ధంగా (తీర్పు) ఇచ్చే సభ్యులలో ప్రతి ఒక్కరికీ వివాదపు మొత్తానికి రెట్టింపు జరిమానా విధించాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">न्यायाधीशों का उत्तरदायित्व — पक्षपात पर व्यक्तिगत दण्ड।</Explanation>
+        <Explanation lang="en" source="ai-draft">Accountability of judges — a personal fine for biased decisions.</Explanation>
+        <Explanation lang="te" source="ai-draft">న్యాయాధిపతుల జవాబుదారీతనం — పక్షపాతానికి వ్యక్తిగత జరిమానా.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="रागात्" type="सुबन्त" base="राग" linga="पुं" vibhakti="पञ्चमी" vachana="एक" karaka="हेतु" sutra="विभाषा गुणेऽस्त्रियाम् (२.३.२५)" />
+          <Pada form="लोभात्" type="सुबन्त" base="लोभ" linga="पुं" vibhakti="पञ्चमी" vachana="एक" karaka="हेतु" />
+          <Pada form="भयात्" type="सुबन्त" base="भय" linga="नपुं" vibhakti="पञ्चमी" vachana="एक" karaka="हेतु" sutra="भीत्रार्थानां भयहेतुः (१.४.२५)" />
+          <Pada form="वा" type="अव्यय" base="वा" karaka="विकल्प" />
+          <Pada form="अपि" type="अव्यय" base="अपि" karaka="समुच्चय" />
+          <Pada form="स्मृत्यपेतादिकारिणः" type="सुबन्त" base="स्मृत्यपेतादिकारिन्" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विशेषण (सभ्याः)" />
+          <Pada form="सभ्याः" type="सुबन्त" base="सभ्य" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="कर्म (कर्मवाच्य में उक्त)" />
+          <Pada form="पृथक्" type="अव्यय" base="पृथक्" karaka="प्रकार" />
+          <Pada form="पृथक्" type="अव्यय" base="पृथक्" karaka="प्रकार (वीप्सा)" />
+          <Pada form="दण्ड्याः" type="कृदन्त" base="दण्ड्" dhatu="दण्ड दण्डनिपातने" gana="चुरादि" pratyaya="यत्" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="अचो यत् (३.१.९७)" />
+          <Pada form="विवादात्" type="सुबन्त" base="विवाद" linga="पुं" vibhakti="पञ्चमी" vachana="एक" karaka="अवधि (तुलना)" sutra="पञ्चमी विभक्ते (२.३.४२)" />
+          <Pada form="द्विगुणम्" type="सुबन्त" base="द्विगुण" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (दमम्)" />
+          <Pada form="दमम्" type="सुबन्त" base="दम" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="गौण कर्म (दण्ड्-द्विकर्मक)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="रागाल्लोभाद्भयाद्वापि" split="रागात् + लोभात् + भयात् + वा + अपि" type="परसवर्ण (ल्); जश्त्व; दीर्घ" sutra="तोर्लि (८.४.६०); झलां जशोऽन्ते (८.२.३९); अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="स्मृत्यपेत" split="स्मृति + अपेत" type="यण्" sutra="इको यणचि (६.१.७७)" />
+          <Sandhiccheda result="विवादाद्द्विगुणम्" split="विवादात् + द्विगुणम्" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="स्मृत्यपेतम्" vigraha="स्मृतेः अपेतम्" type="पञ्चमी तत्पुरुष" sutra="पञ्चमी भयेन (२.१.३७)" />
+          <Samasta word="स्मृत्यपेतादिकारी" vigraha="स्मृत्यपेतादि करोति इति" type="उपपद तत्पुरुष" sutra="उपपदमतिङ् (२.२.१९)" />
+          <Samasta word="द्विगुणः" vigraha="द्वौ गुणौ यस्य सः" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+        </Samasa>
       </Shloka>
       <Shloka number="5" id="ys-0374">
         <SanskritText>स्मृत्याचारव्यपेतेन मार्गेणाधर्षितः परैः। आवेदयति चेद्राज्ञे व्यवहारपदं हि तत्॥</SanskritText>
@@ -17286,11 +17385,35 @@
         </Padaccheda>
         <Anvaya>स्मृत्याचारव्यपेतेन मार्गेण परैः आधर्षितः (जनः) चेत् राज्ञे आवेदयति, तत् हि व्यवहारपदम्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽऽ।ऽऽ। | ऽऽऽऽ।ऽ।ऽ | ऽऽ।।।ऽऽऽ | ।।ऽ।।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">स्मृत्याचारव्यपेतेन मार्गेण = स्मृति और आचार के विरुद्ध मार्ग से; परैः आधर्षितः = दूसरों द्वारा पीड़ित (व्यक्ति); चेत् राज्ञे आवेदयति = यदि राजा से निवेदन करता है; तत् हि व्यवहारपदम् = वही व्यवहार-पद (मुकदमे का विषय) है</Padartha>
+        <Meaning lang="hi" source="ai-draft">स्मृति और आचार के विरुद्ध ढंग से दूसरों द्वारा पीड़ित व्यक्ति यदि राजा से निवेदन करता है, तो वही ‘व्यवहार-पद’ (मुकदमे का विषय) है।</Meaning>
+        <Meaning lang="en" source="ai-draft">When a person wronged by others in a manner contrary to law and custom makes a complaint to the king, that is a title of law (vyavahāra-pada, a case).</Meaning>
+        <Meaning lang="te" source="ai-draft">స్మృతి, ఆచారాలకు విరుద్ధంగా ఇతరులచే పీడించబడిన వ్యక్తి రాజుకు విన్నవిస్తే — అదే ‘వ్యవహారపదం’ (వ్యాజ్య విషయం).</Meaning>
+        <Explanation lang="hi" source="ai-draft">मुकदमे की परिभाषा: विधि-विरुद्ध हानि + राजा से शिकायत।</Explanation>
+        <Explanation lang="en" source="ai-draft">Definition of a lawsuit: an unlawful wrong plus a complaint to the king.</Explanation>
+        <Explanation lang="te" source="ai-draft">వ్యాజ్యం నిర్వచనం: చట్టవిరుద్ధ హాని + రాజుకు ఫిర్యాదు.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="स्मृत्याचारव्यपेतेन" type="सुबन्त" base="स्मृत्याचारव्यपेत" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="विशेषण (मार्गेण)" />
+          <Pada form="मार्गेण" type="सुबन्त" base="मार्ग" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="करण/प्रकार" />
+          <Pada form="आधर्षितः" type="कृदन्त" base="आ + धृष् + णिच्" dhatu="ञिधृषा प्रागल्भ्ये" gana="स्वादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता (आवेदयति)" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="परैः" type="सुबन्त" base="पर" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="कर्ता (अनुक्त)" />
+          <Pada form="आवेदयति" type="तिङन्त" base="आ + विद् + णिच्" dhatu="विद ज्ञाने" gana="अदादि" pada="परस्मैपद" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३)" />
+          <Pada form="चेत्" type="अव्यय" base="चेत्" karaka="शर्त" />
+          <Pada form="राज्ञे" type="सुबन्त" base="राजन्" linga="पुं" vibhakti="चतुर्थी" vachana="एक" karaka="सम्प्रदान" sutra="क्रियाग्रहणमपि कर्तव्यम् (वार्तिक)" />
+          <Pada form="व्यवहारपदम्" type="सुबन्त" base="व्यवहारपद" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="हि" type="अव्यय" base="हि" karaka="अवधारण" />
+          <Pada form="तत्" type="सुबन्त (सर्वनाम)" base="तद्" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="मार्गेणाधर्षितः" split="मार्गेण + आधर्षितः" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="चेद्राज्ञे" split="चेत् + राज्ञे" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="स्मृत्याचार" split="स्मृति + आचार" type="यण्" sutra="इको यणचि (६.१.७७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="स्मृत्याचारव्यपेतः" vigraha="स्मृत्याचाराभ्यां व्यपेतः" type="पञ्चमी तत्पुरुष (द्वन्द्वगर्भ)" sutra="पञ्चमी भयेन (२.१.३७)" />
+          <Samasta word="व्यवहारपदम्" vigraha="व्यवहारस्य पदम्" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="6" id="ys-0375">
         <SanskritText>प्रत्यर्थिनोऽग्रतो लेख्यं यथावेदितमर्थिना। समामासतदर्धाहर्नामजात्यादिचिह्नितम्॥</SanskritText>
@@ -17304,11 +17427,31 @@
         </Padaccheda>
         <Anvaya>अर्थिना यथावेदितं समामासतदर्धाहर्नामजात्यादिचिह्नितं (वचः) प्रत्यर्थिनः अग्रतः लेख्यम्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽ।ऽ।ऽऽऽ | ।ऽऽ।।ऽ।ऽ | ।ऽऽ।।ऽऽऽ | ऽ।ऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">अर्थिना यथावेदितम् = वादी (अर्थी) ने जैसा निवेदन किया, वैसा; समामासतदर्धाहर्नामजात्यादिचिह्नितम् = वर्ष, मास, पक्ष, दिन, नाम, जाति आदि से अंकित (कथन); प्रत्यर्थिनः अग्रतः = प्रतिवादी के सामने; लेख्यम् = लिखा जाना चाहिए</Padartha>
+        <Meaning lang="hi" source="ai-draft">वादी (अर्थी) ने जैसा निवेदन किया, उसे वर्ष, मास, पक्ष, दिन, (दोनों पक्षों के) नाम, जाति आदि के साथ, प्रतिवादी (प्रत्यर्थी) के सामने लिखा जाना चाहिए।</Meaning>
+        <Meaning lang="en" source="ai-draft">The plaint, exactly as stated by the plaintiff, should be written down in the presence of the defendant, marked with the year, month, fortnight, day, names, caste and so on.</Meaning>
+        <Meaning lang="te" source="ai-draft">వాది (అర్థి) విన్నవించినదానిని యథాతథంగా — సంవత్సరం, నెల, పక్షం, రోజు, పేర్లు, జాతి మొదలైన వివరాలతో — ప్రతివాది (ప్రత్యర్థి) సమక్షంలో రాయాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">व्यवहार का पहला चरण — भाषा-पाद (लिखित वादपत्र)। मूल में ‘सम’ = वर्ष।</Explanation>
+        <Explanation lang="en" source="ai-draft">The first stage of a suit — the plaint (bhāṣā-pāda) in writing. In the text, ‘samā’ means year.</Explanation>
+        <Explanation lang="te" source="ai-draft">వ్యవహారపు మొదటి దశ — భాషాపాదం (లిఖిత ఫిర్యాదు). మూలంలో ‘సమా’ అంటే సంవత్సరం.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="प्रत्यर्थिनः" type="सुबन्त" base="प्रत्यर्थिन्" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="अग्रतः" type="अव्यय" base="अग्रतः" karaka="दिशा (समक्ष)" />
+          <Pada form="लेख्यम्" type="कृदन्त" base="लिख्" dhatu="लिख अक्षरविन्यासे" gana="तुदादि" pratyaya="ण्यत्" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="ऋहलोर्ण्यत् (३.१.१२४); ऋहलोर्ण्यत् (३.१.१२४)" />
+          <Pada form="यथावेदितम्" type="सुबन्त" base="यथावेदित" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="अर्थिना" type="सुबन्त" base="अर्थिन्" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="कर्ता (अनुक्त)" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+          <Pada form="समामासतदर्धाहर्नामजात्यादिचिह्नितम्" type="सुबन्त" base="समामासतदर्धाहर्नामजात्यादिचिह्नित" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="प्रत्यर्थिनोऽग्रतः" split="प्रत्यर्थिनः + अग्रतः" type="पूर्वरूप" sutra="ससजुषो रुः (८.२.६६); अतो रोरप्लुतादप्लुते (६.१.११३); आद्गुणः (६.१.८७); एङः पदान्तादति (६.१.१०९)" />
+          <Sandhiccheda result="यथावेदितमर्थिना" split="यथा + आवेदितम् + अर्थिना" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="तदर्धाहर्" split="तत् + अर्ध + अहः" type="जश्त्व; दीर्घ; र्" sutra="झलां जशोऽन्ते (८.२.३९); अकः सवर्णे दीर्घः (६.१.१०१); ससजुषो रुः (८.२.६६) — र् शेष" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="यथावेदितम्" vigraha="आवेदितम् अनतिक्रम्य" type="अव्ययीभाव" sutra="यथाऽसादृश्ये (२.१.७)" />
+          <Samasta word="समामास…चिह्नितम्" vigraha="समाभिः मासैः तदर्धैः अहोभिः नामभिः जात्यादिभिः च चिह्नितम्" type="तृतीया तत्पुरुष (द्वन्द्वगर्भ)" sutra="कर्तृकरणे कृता बहुलम् (२.१.३२)" />
+        </Samasa>
       </Shloka>
       <Shloka number="7" id="ys-0376">
         <SanskritText>श्रुतार्थस्योत्तरं लेख्यं पूर्वावेदकसंनिधौ। ततोऽर्थी लेखयेत्सद्यः प्रतिज्ञातार्थसाधनम्॥</SanskritText>
@@ -17325,11 +17468,35 @@
         </Padaccheda>
         <Anvaya>श्रुतार्थस्य (प्रत्यर्थिनः) उत्तरं पूर्वावेदकसंनिधौ लेख्यम्; ततः अर्थी सद्यः प्रतिज्ञातार्थसाधनं लेखयेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽऽऽ।ऽऽऽ | ऽऽऽ।।ऽ।ऽ | ।ऽऽऽ।ऽऽऽ | ।ऽऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">श्रुतार्थस्य = (वादपत्र का) विषय सुन चुके (प्रतिवादी) का; उत्तरम् = उत्तर; पूर्वावेदकसंनिधौ = पहले निवेदन करने वाले (वादी) के सामने; लेख्यम् = लिखा जाना चाहिए; ततः = फिर; अर्थी = वादी; सद्यः = तुरन्त; प्रतिज्ञातार्थसाधनम् = अपने दावे को सिद्ध करने वाला प्रमाण; लेखयेत् = लिखवाए</Padartha>
+        <Meaning lang="hi" source="ai-draft">वादपत्र सुन चुके प्रतिवादी का उत्तर वादी के सामने लिखा जाए; फिर वादी तुरन्त अपने दावे को सिद्ध करने वाले प्रमाण लिखवाए।</Meaning>
+        <Meaning lang="en" source="ai-draft">The defendant's answer, after he has heard the claim, should be written down in the presence of the plaintiff; then the plaintiff should at once have the proof of his claim recorded.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఫిర్యాదు విన్న ప్రతివాది సమాధానాన్ని వాది సమక్షంలో రాయాలి; తరువాత వాది వెంటనే తన వాదనను నిరూపించే సాక్ష్యాధారాలను రాయించాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">दूसरा और तीसरा चरण — उत्तर-पाद और क्रिया-पाद (प्रमाण)।</Explanation>
+        <Explanation lang="en" source="ai-draft">The second and third stages — the answer (uttara-pāda) and the proof (kriyā-pāda).</Explanation>
+        <Explanation lang="te" source="ai-draft">రెండవ, మూడవ దశలు — ఉత్తరపాదం (సమాధానం), క్రియాపాదం (నిరూపణ).</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="श्रुतार्थस्य" type="सुबन्त" base="श्रुतार्थ" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="उत्तरम्" type="सुबन्त" base="उत्तर" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="लेख्यम्" type="कृदन्त" base="लिख्" dhatu="लिख अक्षरविन्यासे" gana="तुदादि" pratyaya="ण्यत्" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="ऋहलोर्ण्यत् (३.१.१२४); ऋहलोर्ण्यत् (३.१.१२४)" />
+          <Pada form="पूर्वावेदकसंनिधौ" type="सुबन्त" base="पूर्वावेदकसंनिधि" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="ततः" type="अव्यय" base="ततः" karaka="अनन्तर" />
+          <Pada form="अर्थी" type="सुबन्त" base="अर्थिन्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="लेखयेत्" type="तिङन्त" base="लिख् + णिच्" dhatu="लिख अक्षरविन्यासे" gana="तुदादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="सद्यः" type="अव्यय" base="सद्यः" karaka="काल" />
+          <Pada form="प्रतिज्ञातार्थसाधनम्" type="सुबन्त" base="प्रतिज्ञातार्थसाधन" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="श्रुतार्थस्योत्तरम्" split="श्रुतार्थस्य + उत्तरम्" type="गुण" sutra="आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="ततोऽर्थी" split="ततः + अर्थी" type="पूर्वरूप" sutra="ससजुषो रुः (८.२.६६); अतो रोरप्लुतादप्लुते (६.१.११३); आद्गुणः (६.१.८७); एङः पदान्तादति (६.१.१०९)" />
+          <Sandhiccheda result="पूर्वावेदक" split="पूर्व + आवेदक" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="श्रुतार्थः" vigraha="श्रुतः अर्थः येन सः" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+          <Samasta word="पूर्वावेदकसंनिधिः" vigraha="पूर्वावेदकस्य संनिधिः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="प्रतिज्ञातार्थसाधनम्" vigraha="प्रतिज्ञातस्य अर्थस्य साधनम्" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="8" id="ys-0377">
         <SanskritText>तत्सिद्धौ सिद्धिमाप्नोति विपरीतमतोऽन्यथा। चतुष्पाद्व्यवहारोऽयं विवादेषूपदर्शितः॥</SanskritText>
@@ -17348,11 +17515,36 @@
         </Padaccheda>
         <Anvaya>तत्सिद्धौ सिद्धिम् आप्नोति; अन्यथा अतः विपरीतम्; अयं व्यवहारः विवादेषु चतुष्पात् उपदर्शितः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽऽ।ऽऽ। | ।।ऽ।।ऽ।ऽ | ।ऽऽ।।ऽऽऽ | ।ऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">तत्सिद्धौ = उस (प्रमाण) के सिद्ध होने पर; सिद्धिम् आप्नोति = (वादी) सफलता पाता है; अन्यथा = नहीं तो; अतः विपरीतम् = इसके विपरीत (हार); अयम् व्यवहारः = यह व्यवहार; विवादेषु = विवादों में; चतुष्पात् उपदर्शितः = चार पादों वाला बताया गया है</Padartha>
+        <Meaning lang="hi" source="ai-draft">प्रमाण सिद्ध होने पर (वादी) जीतता है, अन्यथा इसके विपरीत (हारता है)। विवादों में यह व्यवहार (न्याय-प्रक्रिया) चार पादों वाला बताया गया है।</Meaning>
+        <Meaning lang="en" source="ai-draft">If that (proof) is established, he succeeds; otherwise the opposite. Thus legal procedure in disputes is shown to have four stages.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఆ (నిరూపణ) సిద్ధిస్తే (వాది) విజయం పొందుతాడు; లేకపోతే దానికి విరుద్ధం (ఓటమి). వివాదాల్లో ఈ వ్యవహారం నాలుగు పాదాలు కలదిగా చెప్పబడింది.</Meaning>
+        <Explanation lang="hi" source="ai-draft">चतुष्पाद व्यवहार: भाषा (वादपत्र), उत्तर, क्रिया (प्रमाण), निर्णय (साध्य-सिद्धि)। साधारण-व्यवहारमातृका प्रकरण यहाँ पूरा होता है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The four stages of a suit: plaint, answer, proof, decision. This ends the section on the general rules of procedure.</Explanation>
+        <Explanation lang="te" source="ai-draft">నాలుగు పాదాల వ్యవహారం: భాష (ఫిర్యాదు), ఉత్తరం, క్రియ (నిరూపణ), నిర్ణయం. సాధారణ వ్యవహారమాతృకా ప్రకరణం ఇక్కడ పూర్తవుతుంది.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="तत्सिद्धौ" type="सुबन्त" base="तत्सिद्धि" linga="स्त्री" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="सिद्धिम्" type="सुबन्त" base="सिद्धि" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="आप्नोति" type="तिङन्त" base="आप्" dhatu="आप्लृ व्याप्तौ" gana="स्वादि" pada="परस्मैपद" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३)" />
+          <Pada form="विपरीतम्" type="सुबन्त" base="विपरीत" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="अतः" type="अव्यय" base="अतः" karaka="अपादान-अर्थ" />
+          <Pada form="अन्यथा" type="अव्यय" base="अन्यथा" karaka="प्रकार" />
+          <Pada form="चतुष्पात्" type="सुबन्त" base="चतुष्पाद्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" note="संख्यासुपूर्वस्य (५.४.१४०) — पाद् आदेश।" />
+          <Pada form="व्यवहारः" type="सुबन्त" base="व्यवहार" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="अयम्" type="सुबन्त (सर्वनाम)" base="इदम्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="विवादेषु" type="सुबन्त" base="विवाद" linga="पुं" vibhakti="सप्तमी" vachana="बहु" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="उपदर्शितः" type="कृदन्त" base="उप + दृश् + णिच्" dhatu="दृशिर् प्रेक्षणे" gana="भ्वादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="निष्ठा (३.२.१०२)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="विपरीतमतोऽन्यथा" split="विपरीतम् + अतः + अन्यथा" type="पूर्वरूप" sutra="ससजुषो रुः (८.२.६६); अतो रोरप्लुतादप्लुते (६.१.११३); आद्गुणः (६.१.८७); एङः पदान्तादति (६.१.१०९)" />
+          <Sandhiccheda result="चतुष्पाद्व्यवहारोऽयम्" split="चतुष्पात् + व्यवहारः + अयम्" type="जश्त्व; पूर्वरूप" sutra="झलां जशोऽन्ते (८.२.३९); ससजुषो रुः (८.२.६६); अतो रोरप्लुतादप्लुते (६.१.११३); आद्गुणः (६.१.८७); एङः पदान्तादति (६.१.१०९)" />
+          <Sandhiccheda result="विवादेषूपदर्शितः" split="विवादेषु + उपदर्शितः" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="तत्सिद्धिः" vigraha="तस्य सिद्धिः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="चतुष्पात्" vigraha="चत्वारः पादाः यस्य सः" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+        </Samasa>
       </Shloka>
     </Section>
     <Section number="2" name="असाधारणव्यवहारमातृकाप्रकरणम्" subject="Special rules of legal procedure">
@@ -17375,11 +17567,33 @@
         </Padaccheda>
         <Anvaya>अभियोगम् अनिस्तीर्य एनं न प्रत्यभियोजयेत्; अन्येन अभियुक्तं च न (अभियोजयेत्); उक्तं विप्रकृतिं न नयेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।।ऽ।।ऽऽ। | ऽऽऽ।।ऽ।ऽ | ।।ऽऽ।ऽऽ। | ऽऽऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">अभियोगम् अनिस्तीर्य = (पहले) अभियोग का निपटारा किए बिना; एनम् न प्रत्यभियोजयेत् = इस (वादी) पर प्रत्यभियोग (जवाबी मुकदमा) न करे; अन्येन अभियुक्तम् च न = और दूसरे द्वारा अभियुक्त (व्यक्ति) पर भी (नया मुकदमा) न करे; उक्तम् विप्रकृतिम् न नयेत् = कहे (लिखाए) हुए को बदले नहीं</Padartha>
+        <Meaning lang="hi" source="ai-draft">(पहले) अभियोग का निपटारा किए बिना प्रतिवादी वादी पर जवाबी मुकदमा न करे; जिस पर कोई और मुकदमा चल रहा हो उस पर भी (नया मुकदमा) न करे; और (वादपत्र में) एक बार कही गई बात को बदले नहीं।</Meaning>
+        <Meaning lang="en" source="ai-draft">Before the charge against him is settled, (the defendant) should not bring a counter-charge against (the plaintiff); one already sued by another should not be sued (again); and what has been stated should not be altered.</Meaning>
+        <Meaning lang="te" source="ai-draft">తనపై అభియోగం పరిష్కారం కాకముందే (ప్రతివాది) వాదిపై ప్రతి-అభియోగం చేయకూడదు; మరొకరిచే అభియోగం ఎదుర్కొంటున్నవానిపై (కొత్త) అభియోగం చేయకూడదు; ఒకసారి చెప్పినదానిని మార్చకూడదు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">असाधारण-व्यवहारमातृका प्रकरण का आरम्भ: प्रक्रिया के विशेष नियम — जवाबी मुकदमे और वादपत्र-परिवर्तन पर रोक।</Explanation>
+        <Explanation lang="en" source="ai-draft">The section on special rules of procedure begins: bars on counter-suits and on changing the plaint.</Explanation>
+        <Explanation lang="te" source="ai-draft">అసాధారణ వ్యవహారమాతృకా ప్రకరణం ప్రారంభం: ప్రక్రియకు ప్రత్యేక నియమాలు — ప్రతి-వ్యాజ్యం, ఫిర్యాదు మార్పుపై నిషేధం.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="अभियोगम्" type="सुबन्त" base="अभियोग" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="अनिस्तीर्य" type="कृदन्त" base="नञ् + निस् + तॄ" dhatu="तॄ प्लवनतरणयोः" gana="भ्वादि" pratyaya="ल्यप्" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१); समासेऽनञ्पूर्वे क्त्वो ल्यप् (७.१.३७); ॠत इद्धातोः (७.१.१००)" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="एनम्" type="सुबन्त (सर्वनाम)" base="एनद्" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" note="द्वितीयाटौस्स्वेनः (२.४.३४)।" />
+          <Pada form="प्रत्यभियोजयेत्" type="तिङन्त" base="प्रति + अभि + युज् + णिच्" dhatu="युजिर् योगे" gana="रुधादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="अभियुक्तम्" type="कृदन्त" base="अभि + युज्" dhatu="युजिर् योगे" gana="रुधादि" pratyaya="क्त" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="अन्येन" type="सुबन्त" base="अन्य" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="कर्ता (अनुक्त)" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="उक्तम्" type="कृदन्त" base="वच्" dhatu="वच परिभाषणे" gana="अदादि" pratyaya="क्त" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="निष्ठा (३.२.१०२); वचिस्वपि… (६.१.१५)" />
+          <Pada form="विप्रकृतिम्" type="सुबन्त" base="विप्रकृति" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="नयेत्" type="तिङन्त" base="नी" dhatu="णीञ् प्रापणे" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="नैनम्" split="न + एनम्" type="वृद्धि" sutra="वृद्धिरेचि (६.१.८८)" />
+          <Sandhiccheda result="नान्येन नोक्तम्" split="न + अन्येन; न + उक्तम्" type="दीर्घ; गुण" sutra="अकः सवर्णे दीर्घः (६.१.१०१); आद्गुणः (६.१.८७)" />
+        </Sandhi>
       </Shloka>
       <Shloka number="10" id="ys-0379">
         <SanskritText>कुर्यात्प्रत्यभियोगं च कलहे साहसेषु च। उभयोः प्रतिभूर्ग्राह्यः समर्थः कार्यनिर्णये॥</SanskritText>
@@ -17398,11 +17612,34 @@
         </Padaccheda>
         <Anvaya>कलहे साहसेषु च प्रत्यभियोगं च कुर्यात्; उभयोः कार्यनिर्णये समर्थः प्रतिभूः ग्राह्यः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽ।।ऽऽ। | ।।ऽऽ।ऽ।। | ।।ऽ।।ऽऽऽ | ।ऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">कलहे = झगड़े (मारपीट) में; साहसेषु च = और हिंसक अपराधों में; प्रत्यभियोगम् च कुर्यात् = जवाबी मुकदमा भी कर सकता है; उभयोः = दोनों (पक्षों) का; कार्यनिर्णये समर्थः = निर्णय (के पालन) में समर्थ; प्रतिभूः ग्राह्यः = जमानतदार लेना चाहिए</Padartha>
+        <Meaning lang="hi" source="ai-draft">झगड़े और हिंसक अपराधों में जवाबी मुकदमा किया जा सकता है; और दोनों पक्षों से ऐसा जमानतदार लिया जाए जो निर्णय (के पालन) में समर्थ हो।</Meaning>
+        <Meaning lang="en" source="ai-draft">In quarrels and violent offences a counter-charge may be brought; and from both parties a surety able to meet the judgment should be taken.</Meaning>
+        <Meaning lang="te" source="ai-draft">కలహాలు, హింసాత్మక నేరాలలో ప్రతి-అభియోగం చేయవచ్చు; ఇద్దరు పక్షాల నుండి తీర్పును అమలు చేయగల సమర్థుడైన జామీనుదారుని తీసుకోవాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">पिछले नियम का अपवाद (हिंसा के मामले) और जमानत (प्रतिभू) की व्यवस्था।</Explanation>
+        <Explanation lang="en" source="ai-draft">An exception to the previous rule (cases of violence) and the requirement of sureties.</Explanation>
+        <Explanation lang="te" source="ai-draft">మునుపటి నియమానికి మినహాయింపు (హింస కేసులు), జామీను (ప్రతిభూ) ఏర్పాటు.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="कुर्यात्" type="तिङन्त" base="कृ" dhatu="डुकृञ् करणे" gana="तनादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१); ये च (६.४.१०९)" />
+          <Pada form="प्रत्यभियोगम्" type="सुबन्त" base="प्रत्यभियोग" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="कलहे" type="सुबन्त" base="कलह" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="साहसेषु" type="सुबन्त" base="साहस" linga="नपुं" vibhakti="सप्तमी" vachana="बहु" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="उभयोः" type="सुबन्त" base="उभ" linga="पुं" vibhakti="षष्ठी" vachana="द्वि" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="प्रतिभूः" type="सुबन्त" base="प्रतिभू" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्म (कर्मवाच्य में उक्त)" />
+          <Pada form="ग्राह्यः" type="कृदन्त" base="ग्रह्" dhatu="ग्रह उपादाने" gana="क्र्यादि" pratyaya="ण्यत्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="ऋहलोर्ण्यत् (३.१.१२४)" />
+          <Pada form="समर्थः" type="सुबन्त" base="समर्थ" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (प्रतिभूः)" />
+          <Pada form="कार्यनिर्णये" type="सुबन्त" base="कार्यनिर्णय" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="विषय" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="प्रतिभूर्ग्राह्यः" split="प्रतिभूः + ग्राह्यः" type="र्" sutra="ससजुषो रुः (८.२.६६) — र् शेष" />
+          <Sandhiccheda result="प्रत्यभियोगम्" split="प्रति + अभियोगम्" type="यण्" sutra="इको यणचि (६.१.७७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="कार्यनिर्णयः" vigraha="कार्यस्य निर्णयः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="11" id="ys-0380">
         <SanskritText>निह्नवे भावितो दद्याद्धनं राज्ञे च तत्समम्। मिथ्याभियोगी द्विगुणमभियोगाद्धनं वहेत्॥</SanskritText>
@@ -17422,11 +17659,37 @@
         </Padaccheda>
         <Anvaya>निह्नवे भावितः (धनिने) धनं राज्ञे च तत्समं दद्यात्; मिथ्याभियोगी अभियोगात् द्विगुणं धनं वहेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या, भ-विपुला" source="computed" pattern="ऽ।ऽऽ।ऽऽऽ | ।ऽऽऽ।ऽ।। | ऽऽ।ऽऽ।।। | ।।ऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">निह्नवे भावितः = (ऋण आदि से) मुकरने पर (प्रमाण से) दोषी सिद्ध (प्रतिवादी); धनम् = (वादी को) धन; राज्ञे च तत्समम् = और राजा को उतना ही (दण्ड); दद्यात् = दे; मिथ्याभियोगी = झूठा मुकदमा करने वाला; अभियोगात् द्विगुणम् धनम् वहेत् = दावे से दुगुना धन (दण्ड) दे</Padartha>
+        <Meaning lang="hi" source="ai-draft">(ऋण आदि से) मुकरने वाला प्रतिवादी यदि (प्रमाण से) दोषी सिद्ध हो, तो वह वादी को धन और राजा को उतना ही दण्ड दे; और झूठा मुकदमा करने वाला दावे की राशि से दुगुना दण्ड दे।</Meaning>
+        <Meaning lang="en" source="ai-draft">A defendant proved liable after denying (the claim) should pay the sum (to the plaintiff) and an equal amount to the king; one who brings a false suit should pay twice the amount claimed.</Meaning>
+        <Meaning lang="te" source="ai-draft">(రుణం మొదలైనవి) తిరస్కరించిన ప్రతివాది (సాక్ష్యంతో) దోషిగా నిరూపించబడితే, వాదికి ధనాన్ని, రాజుకు అంతే మొత్తాన్ని (జరిమానా) ఇవ్వాలి; తప్పుడు వ్యాజ్యం వేసినవాడు వాదించిన మొత్తానికి రెట్టింపు చెల్లించాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">झूठे इनकार और झूठे दावे — दोनों पर दण्ड।</Explanation>
+        <Explanation lang="en" source="ai-draft">Penalties for both false denial and false claims.</Explanation>
+        <Explanation lang="te" source="ai-draft">తప్పుడు తిరస్కారానికీ తప్పుడు వాదనకూ శిక్ష.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="निह्नवे" type="सुबन्त" base="निह्नव" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण (निमित्त)" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="भावितः" type="कृदन्त" base="भू + णिच्" dhatu="भू सत्तायाम्" gana="भ्वादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="दद्यात्" type="तिङन्त" base="दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="धनम्" type="सुबन्त" base="धन" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="राज्ञे" type="सुबन्त" base="राजन्" linga="पुं" vibhakti="चतुर्थी" vachana="एक" karaka="सम्प्रदान" sutra="चतुर्थी सम्प्रदाने (२.३.१३)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="तत्समम्" type="सुबन्त" base="तत्सम" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="मिथ्याभियोगी" type="सुबन्त" base="मिथ्याभियोगिन्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="द्विगुणम्" type="सुबन्त" base="द्विगुण" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (धनम्)" />
+          <Pada form="अभियोगात्" type="सुबन्त" base="अभियोग" linga="पुं" vibhakti="पञ्चमी" vachana="एक" karaka="अवधि (तुलना)" sutra="पञ्चमी विभक्ते (२.३.४२)" />
+          <Pada form="धनम्" type="सुबन्त" base="धन" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="वहेत्" type="तिङन्त" base="वह्" dhatu="वह प्रापणे" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="भावितो दद्याद्धनम्" split="भावितः + दद्यात् + धनम्" type="उत्व; जश्त्व-पूर्वसवर्ण" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७); झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="मिथ्याभियोगी" split="मिथ्या + अभियोगी" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="द्विगुणमभियोगाद्धनम्" split="द्विगुणम् + अभियोगात् + धनम्" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="तत्समम्" vigraha="तेन समम्" type="तृतीया तत्पुरुष" sutra="कर्तृकरणे कृता बहुलम् (२.१.३२)" />
+          <Samasta word="मिथ्याभियोगी" vigraha="मिथ्या अभियुङ्क्ते इति" type="उपपद तत्पुरुष" sutra="उपपदमतिङ् (२.२.१९)" />
+        </Samasa>
       </Shloka>
       <Shloka number="12" id="ys-0381">
         <SanskritText>साहसस्तेयपारुष्यगोऽभिशापात्यये स्त्रियाम्। विवादयेत्सद्य एव कालोऽन्यत्रेच्छया स्मृतः॥</SanskritText>
@@ -17443,11 +17706,33 @@
         </Padaccheda>
         <Anvaya>साहसस्तेयपारुष्यगोऽभिशापात्यये स्त्रियां (च) सद्यः एव विवादयेत्; अन्यत्र कालः इच्छया स्मृतः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या, र-विपुला" source="computed" pattern="ऽ।ऽऽ।ऽऽ। | ऽ।ऽऽ।ऽ।ऽ | ।ऽ।ऽऽ।ऽ। | ऽऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">साहस = हिंसा; स्तेय = चोरी; पारुष्य = कठोर वचन/मारपीट; गो-अभिशाप = गाय (से जुड़ा) अपराध व महापातक का आरोप; अत्यये = (प्राण आदि के) संकट में; स्त्रियाम् = स्त्री (से जुड़े मामले) में; सद्यः एव विवादयेत् = तुरन्त ही मुकदमा चलाए; अन्यत्र = अन्य मामलों में; कालः इच्छया स्मृतः = समय इच्छानुसार (दिया जा सकता है)</Padartha>
+        <Meaning lang="hi" source="ai-draft">हिंसा, चोरी, कठोर वचन/मारपीट, गाय से जुड़े अपराध, महापातक का आरोप, (प्राण आदि का) संकट और स्त्री से जुड़े मामलों में तुरन्त मुकदमा चलाए; अन्य मामलों में (उत्तर देने के लिए) समय इच्छानुसार दिया जा सकता है।</Meaning>
+        <Meaning lang="en" source="ai-draft">In cases of violence, theft, assault or abuse, offences concerning cows, accusations of grave sin, emergencies and cases concerning women, the trial should be held at once; in other cases time (to answer) may be allowed at discretion.</Meaning>
+        <Meaning lang="te" source="ai-draft">హింస, దొంగతనం, దూషణ/దాడి, గోవులకు సంబంధించిన నేరాలు, మహాపాతక ఆరోపణ, అత్యవసరం, స్త్రీలకు సంబంధించిన కేసులలో వెంటనే విచారణ జరపాలి; ఇతర కేసులలో (సమాధానానికి) ఇష్టానుసారం గడువు ఇవ్వవచ్చు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">शीघ्र सुनवाई वाले मामले — गम्भीर और आपातकालीन अपराध।</Explanation>
+        <Explanation lang="en" source="ai-draft">Cases requiring immediate hearing — serious and urgent matters.</Explanation>
+        <Explanation lang="te" source="ai-draft">తక్షణ విచారణ అవసరమైన కేసులు — తీవ్రమైన, అత్యవసర విషయాలు.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="साहसस्तेयपारुष्यगोऽभिशापात्यये" type="सुबन्त" base="साहसस्तेयपारुष्यगोऽभिशापात्यय" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" note="समाहार-द्वन्द्व; ‘गोऽभिशाप’ में पूर्वरूप-सन्धि।" />
+          <Pada form="स्त्रियाम्" type="सुबन्त" base="स्त्री" linga="स्त्री" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="विवादयेत्" type="तिङन्त" base="वि + वद् + णिच्" dhatu="वद व्यक्तायां वाचि" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="सद्यः" type="अव्यय" base="सद्यः" karaka="काल" />
+          <Pada form="एव" type="अव्यय" base="एव" karaka="अवधारण" />
+          <Pada form="कालः" type="सुबन्त" base="काल" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="अन्यत्र" type="अव्यय" base="अन्य + त्रल्" karaka="अधिकरण" />
+          <Pada form="इच्छया" type="सुबन्त" base="इच्छा" linga="स्त्री" vibhakti="तृतीया" vachana="एक" karaka="प्रकार" />
+          <Pada form="स्मृतः" type="कृदन्त" base="स्मृ" dhatu="स्मृ आध्याने" gana="भ्वादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="निष्ठा (३.२.१०२)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="गोऽभिशाप" split="गो + अभिशाप" type="पूर्वरूप" sutra="एङः पदान्तादति (६.१.१०९) (आर्ष; सामान्यतः ‘गवाभिशाप’)" />
+          <Sandhiccheda result="विवादयेत्सद्य एव" split="विवादयेत् + सद्यः + एव" type="विसर्ग-लोप" sutra="भोभगोअघोअपूर्वस्य योऽशि (८.३.१७); लोपः शाकल्यस्य (८.३.१९)" />
+          <Sandhiccheda result="कालोऽन्यत्रेच्छया" split="कालः + अन्यत्र + इच्छया" type="पूर्वरूप; गुण" sutra="ससजुषो रुः (८.२.६६); अतो रोरप्लुतादप्लुते (६.१.११३); आद्गुणः (६.१.८७); एङः पदान्तादति (६.१.१०९); आद्गुणः (६.१.८७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="साहस…अत्ययम्" vigraha="साहसं च स्तेयं च पारुष्यं च गोऽभिशापः च अत्ययः च" type="समाहार द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+        </Samasa>
       </Shloka>
       <Shloka number="13" id="ys-0382">
         <SanskritText>देशाद्देशान्तरं याति सृक्किणी परिलेढि च। ललाटं स्विद्यते चास्य मुखं वैवर्ण्यमेति च॥</SanskritText>
@@ -17469,11 +17754,37 @@
         </Padaccheda>
         <Anvaya>(२.१३–१५) देशात् देशान्तरं याति, सृक्किणी परिलेढि च, अस्य ललाटं स्विद्यते, मुखं च वैवर्ण्यम् एति —</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽऽ।ऽऽ। | ऽ।ऽ।।ऽ।। | ।ऽऽऽ।ऽऽ। | ।ऽऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">देशात् देशान्तरम् याति = (बार-बार) एक जगह से दूसरी जगह जाता है; सृक्किणी परिलेढि च = और होंठों के कोने चाटता है; अस्य ललाटम् स्विद्यते च = और इसका माथा पसीने से भीगता है; मुखम् वैवर्ण्यम् एति च = और मुख का रंग उड़ जाता है — (आगे जारी)</Padartha>
+        <Meaning lang="hi" source="ai-draft">जो (बार-बार) एक जगह से दूसरी जगह जाता है, होंठों के कोने चाटता है, जिसके माथे पर पसीना आता है और मुख का रंग उड़ जाता है — (आगे जारी)।</Meaning>
+        <Meaning lang="en" source="ai-draft">One who keeps moving from place to place, licks the corners of his mouth, whose forehead sweats and whose face changes colour — (continued).</Meaning>
+        <Meaning lang="te" source="ai-draft">(మాటిమాటికీ) ఒక చోటు నుండి మరో చోటుకు కదిలేవాడు, పెదవుల మూలలు నాకేవాడు, నుదుటిపై చెమట పట్టేవాడు, ముఖం రంగు మారేవాడు — (కొనసాగుతుంది).</Meaning>
+        <Explanation lang="hi" source="ai-draft">झूठे पक्षकार या साक्षी के लक्षण (२.१३–२.१५ एक वाक्य) — व्यवहार का मनोवैज्ञानिक निरीक्षण; ये केवल संकेत हैं, प्रमाण नहीं।</Explanation>
+        <Explanation lang="en" source="ai-draft">Signs of a false party or witness (2.13–2.15 are one sentence) — behavioural observation; these are only indications, not proof.</Explanation>
+        <Explanation lang="te" source="ai-draft">అసత్య పక్షకారుడు లేదా సాక్షి లక్షణాలు (2.13–2.15 ఒకే వాక్యం) — ప్రవర్తన పరిశీలన; ఇవి సూచనలు మాత్రమే, రుజువులు కావు.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="देशात्" type="सुबन्त" base="देश" linga="पुं" vibhakti="पञ्चमी" vachana="एक" karaka="अपादान" sutra="ध्रुवमपायेऽपादानम् (१.४.२४)" />
+          <Pada form="देशान्तरम्" type="सुबन्त" base="देशान्तर" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="याति" type="तिङन्त" base="या" dhatu="या प्रापणे" gana="अदादि" pada="परस्मैपद" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३)" />
+          <Pada form="सृक्किणी" type="सुबन्त" base="सृक्किन्" linga="नपुं" vibhakti="द्वितीया" vachana="द्वि" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="परिलेढि" type="तिङन्त" base="परि + लिह्" dhatu="लिह आस्वादने" gana="अदादि" pada="परस्मैपद" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३); हो ढः (८.२.३१); ढो ढे लोपः (८.३.१३)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="ललाटम्" type="सुबन्त" base="ललाट" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="स्विद्यते" type="तिङन्त" base="स्विद्" dhatu="ञिष्विदा गात्रप्रक्षरणे" gana="दिवादि" pada="आत्मनेपद" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="अस्य" type="सुबन्त (सर्वनाम)" base="इदम्" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="मुखम्" type="सुबन्त" base="मुख" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="वैवर्ण्यम्" type="सुबन्त" base="वैवर्ण्य" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="एति" type="तिङन्त" base="इ" dhatu="इण् गतौ" gana="अदादि" pada="परस्मैपद" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="देशाद्देशान्तरम्" split="देशात् + देश + अन्तरम्" type="जश्त्व; दीर्घ" sutra="झलां जशोऽन्ते (८.२.३९); अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="चास्य" split="च + अस्य" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="देशान्तरम्" vigraha="अन्यः देशः" type="मयूरव्यंसकादि समास" sutra="मयूरव्यंसकादयश्च (२.१.७२)" />
+        </Samasa>
       </Shloka>
       <Shloka number="14" id="ys-0383">
         <SanskritText>परिशुष्यत्स्खलद्वाक्यो विरुद्धं बहु भाषिते। वाक्चक्षुः पूजयति नो तथौष्ठौ निर्भुजत्यपि॥</SanskritText>
@@ -17492,11 +17803,36 @@
         </Padaccheda>
         <Anvaya>परिशुष्यत्स्खलद्वाक्यः, विरुद्धं बहु भाषते, वाक्चक्षुः नो पूजयति, तथा ओष्ठौ अपि निर्भुजति —</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या, न-विपुला" source="computed" pattern="।।ऽऽ।ऽऽऽ | ।ऽऽ।।ऽ।ऽ | ऽऽऽऽ।।।ऽ | ।ऽऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">परिशुष्यत्स्खलद्वाक्यः = जिसकी वाणी सूखती और लड़खड़ाती है; विरुद्धम् बहु भाषते = परस्पर-विरुद्ध बहुत बोलता है; वाक्चक्षुः नो पूजयति = (दूसरे की) बात और दृष्टि का सम्मान नहीं करता (आँख नहीं मिलाता); तथा ओष्ठौ अपि निर्भुजति = और होंठ भी टेढ़े करता है — (आगे जारी)</Padartha>
+        <Meaning lang="hi" source="ai-draft">जिसकी आवाज़ सूखती और लड़खड़ाती है, जो परस्पर-विरोधी बातें बहुत बोलता है, (पूछने वाले की) बात का उत्तर और आँख से आँख नहीं मिलाता, और होंठ टेढ़े करता है — (आगे जारी)।</Meaning>
+        <Meaning lang="en" source="ai-draft">Whose voice dries up and falters, who says much that is contradictory, who does not respond to (the questioner's) words or meet his eyes, and who twists his lips — (continued).</Meaning>
+        <Meaning lang="te" source="ai-draft">గొంతు ఎండిపోయి తడబడేవాడు, పరస్పర విరుద్ధంగా ఎక్కువ మాట్లాడేవాడు, (అడిగేవారి) మాటకు స్పందించనివాడు, కళ్లలోకి చూడనివాడు, పెదవులు వంకర చేసేవాడు — (కొనసాగుతుంది).</Meaning>
+        <Explanation lang="hi" source="ai-draft">झूठे पक्षकार या साक्षी के लक्षण (२.१३–२.१५ एक वाक्य) — व्यवहार का मनोवैज्ञानिक निरीक्षण; ये केवल संकेत हैं, प्रमाण नहीं। मूल पाठ ‘भाषिते’ है; पदच्छेद ‘भाषते’ देता है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Signs of a false party or witness (2.13–2.15 are one sentence) — behavioural observation; these are only indications, not proof. The text reads ‘bhāṣite’; the word split gives ‘bhāṣate’.</Explanation>
+        <Explanation lang="te" source="ai-draft">అసత్య పక్షకారుడు లేదా సాక్షి లక్షణాలు (2.13–2.15 ఒకే వాక్యం) — ప్రవర్తన పరిశీలన; ఇవి సూచనలు మాత్రమే, రుజువులు కావు. మూలపాఠం ‘భాషితే’; పదచ్ఛేదం ‘భాషతే’ అని ఇస్తుంది.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="परिशुष्यत्स्खलद्वाक्यः" type="सुबन्त" base="परिशुष्यत्स्खलद्वाक्य" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (कर्ता)" />
+          <Pada form="विरुद्धम्" type="सुबन्त" base="विरुद्ध" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="बहु" type="अव्यय" base="बहु" karaka="परिमाण (क्रियाविशेषण)" />
+          <Pada form="भाषते" type="तिङन्त" base="भाष्" dhatu="भाष व्यक्तायां वाचि" gana="भ्वादि" pada="आत्मनेपद" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३)" />
+          <Pada form="वाक्चक्षुः" type="सुबन्त" base="वाक्चक्षुस्" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="पूजयति" type="तिङन्त" base="पूज्" dhatu="पूज पूजायाम्" gana="चुरादि" pada="परस्मैपद" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३)" />
+          <Pada form="नो" type="अव्यय" base="नो" karaka="निषेध" />
+          <Pada form="तथा" type="अव्यय" base="तथा" karaka="समुच्चय" />
+          <Pada form="ओष्ठौ" type="सुबन्त" base="ओष्ठ" linga="पुं" vibhakti="द्वितीया" vachana="द्वि" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="निर्भुजति" type="तिङन्त" base="निर् + भुज्" dhatu="भुजो कौटिल्ये" gana="तुदादि" pada="परस्मैपद" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३)" />
+          <Pada form="अपि" type="अव्यय" base="अपि" karaka="समुच्चय" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="परिशुष्यत्स्खलद्वाक्यो विरुद्धम्" split="…वाक्यः + विरुद्धम्" type="उत्व" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="तथौष्ठौ" split="तथा + ओष्ठौ" type="वृद्धि" sutra="वृद्धिरेचि (६.१.८८)" />
+          <Sandhiccheda result="निर्भुजत्यपि" split="निर्भुजति + अपि" type="यण्" sutra="इको यणचि (६.१.७७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="परिशुष्यत्स्खलद्वाक्यः" vigraha="परिशुष्यत् स्खलत् च वाक्यं यस्य सः" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+          <Samasta word="वाक्चक्षुः" vigraha="वाक् च चक्षुः च" type="समाहार द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+        </Samasa>
       </Shloka>
       <Shloka number="15" id="ys-0384">
         <SanskritText>स्वभावाद्विकृतिं गच्छेन्मनोवाक्कायकर्मभिः। अभियोगेऽथ साक्ष्ये वा दुष्टः स परिकीर्तितः॥</SanskritText>
@@ -17515,11 +17851,36 @@
         </Padaccheda>
         <Anvaya>(यः) अभियोगे अथ साक्ष्ये वा मनोवाक्कायकर्मभिः स्वभावात् विकृतिं गच्छेत्, सः दुष्टः परिकीर्तितः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽऽ।।ऽऽऽ | ।ऽऽऽ।ऽ।ऽ | ।।ऽऽ।ऽऽऽ | ऽऽ।।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">अभियोगे अथ साक्ष्ये वा = मुकदमे में या गवाही में; मनोवाक्कायकर्मभिः = मन, वाणी, शरीर और कर्म से; स्वभावात् विकृतिम् गच्छेत् = स्वभाव से विकार को प्राप्त हो (बदल जाए); सः दुष्टः परिकीर्तितः = वह दुष्ट (झूठा) कहा गया है</Padartha>
+        <Meaning lang="hi" source="ai-draft">जो मुकदमे में या गवाही देते समय मन, वाणी, शरीर और आचरण में अपने स्वभाव से बदल जाए, वह दुष्ट (झूठा) कहा गया है।</Meaning>
+        <Meaning lang="en" source="ai-draft">One who, in a suit or in giving evidence, departs from his natural state in mind, speech, body and action is declared to be false.</Meaning>
+        <Meaning lang="te" source="ai-draft">వ్యాజ్యంలో గానీ సాక్ష్యం ఇచ్చేటప్పుడు గానీ మనసు, మాట, శరీరం, ప్రవర్తనలో తన సహజ స్థితి నుండి మారేవాడు దుష్టుడు (అసత్యవాది) అని చెప్పబడ్డాడు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">झूठे पक्षकार या साक्षी के लक्षण (२.१३–२.१५ एक वाक्य) — व्यवहार का मनोवैज्ञानिक निरीक्षण; ये केवल संकेत हैं, प्रमाण नहीं।</Explanation>
+        <Explanation lang="en" source="ai-draft">Signs of a false party or witness (2.13–2.15 are one sentence) — behavioural observation; these are only indications, not proof.</Explanation>
+        <Explanation lang="te" source="ai-draft">అసత్య పక్షకారుడు లేదా సాక్షి లక్షణాలు (2.13–2.15 ఒకే వాక్యం) — ప్రవర్తన పరిశీలన; ఇవి సూచనలు మాత్రమే, రుజువులు కావు.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="स्वभावात्" type="सुबन्त" base="स्वभाव" linga="पुं" vibhakti="पञ्चमी" vachana="एक" karaka="अपादान" sutra="ध्रुवमपायेऽपादानम् (१.४.२४)" />
+          <Pada form="विकृतिम्" type="सुबन्त" base="विकृति" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="गच्छेत्" type="तिङन्त" base="गम्" dhatu="गम्लृ गतौ" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१); इषुगमियमां छः (७.३.७७)" />
+          <Pada form="मनोवाक्कायकर्मभिः" type="सुबन्त" base="मनोवाक्कायकर्मन्" linga="नपुं" vibhakti="तृतीया" vachana="बहु" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+          <Pada form="अभियोगे" type="सुबन्त" base="अभियोग" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="अथ" type="अव्यय" base="अथ" karaka="समुच्चय" />
+          <Pada form="साक्ष्ये" type="सुबन्त" base="साक्ष्य" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="वा" type="अव्यय" base="वा" karaka="विकल्प" />
+          <Pada form="दुष्टः" type="सुबन्त" base="दुष्ट" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="सः" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="परिकीर्तितः" type="कृदन्त" base="परि + कीर्त्" dhatu="कॄत संशब्दने" gana="चुरादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="निष्ठा (३.२.१०२)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="स्वभावाद्विकृतिम्" split="स्वभावात् + विकृतिम्" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="गच्छेन्मनो" split="गच्छेत् + मनः" type="अनुनासिक" sutra="यरोऽनुनासिकेऽनुनासिको वा (८.४.४५)" />
+          <Sandhiccheda result="अभियोगेऽथ" split="अभियोगे + अथ" type="पूर्वरूप" sutra="एङः पदान्तादति (६.१.१०९)" />
+          <Sandhiccheda result="दुष्टः स परिकीर्तितः" split="सः + परिकीर्तितः" type="सु-लोप" sutra="एतत्तदोः सुलोपोऽकोरनञ्समासे हलि (६.१.१३२)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="मनोवाक्कायकर्माणि" vigraha="मनः च वाक् च कायः च कर्म च" type="इतरेतर द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+        </Samasa>
       </Shloka>
       <Shloka number="16" id="ys-0385">
         <SanskritText>संदिग्धार्थं स्वतन्त्रो यः साधयेद्यश्च निष्पतेत्। न चाहूतो वदेत्किंचिद्धीनो दण्ड्यश्च स स्मृतः॥</SanskritText>
@@ -17544,11 +17905,43 @@
         </Padaccheda>
         <Anvaya>यः संदिग्धार्थं स्वतन्त्रः साधयेत्, यः च निष्पतेत्, आहूतः च किंचित् न वदेत्, सः हीनः दण्ड्यः च स्मृतः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽऽ।ऽऽऽ | ऽ।ऽऽ।ऽ।ऽ | ।ऽऽऽ।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">यः संदिग्धार्थम् स्वतन्त्रः साधयेत् = जो विवादित वस्तु को स्वयं (बलपूर्वक, न्यायालय के बिना) वसूले; यः च निष्पतेत् = और जो (बुलाए जाने पर) भाग जाए; आहूतः च किंचित् न वदेत् = और बुलाए जाने पर कुछ न बोले; सः हीनः दण्ड्यः च स्मृतः = वह हारा हुआ और दण्डनीय माना गया है</Padartha>
+        <Meaning lang="hi" source="ai-draft">जो विवादित वस्तु को (न्यायालय के बिना) स्वयं बलपूर्वक वसूले, जो (बुलाए जाने पर) भाग जाए, और जो बुलाए जाने पर कुछ न बोले — वह मुकदमा हारा हुआ और दण्डनीय माना गया है।</Meaning>
+        <Meaning lang="en" source="ai-draft">One who recovers a disputed claim on his own authority, one who absconds, and one who says nothing when summoned is held to have lost the case and is liable to a fine.</Meaning>
+        <Meaning lang="te" source="ai-draft">వివాదాస్పద వస్తువును (న్యాయస్థానం లేకుండా) తానే బలవంతంగా వసూలు చేసేవాడు, (పిలిచినప్పుడు) పారిపోయేవాడు, పిలిచినా ఏమీ మాట్లాడనివాడు — వ్యాజ్యంలో ఓడినవాడిగా, శిక్షార్హుడిగా పరిగణించబడతాడు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">स्व-न्याय (कानून हाथ में लेना), पलायन और मौन — तीनों पराजय के कारण।</Explanation>
+        <Explanation lang="en" source="ai-draft">Self-help (taking the law into one's own hands), absconding and silence — each results in losing the case.</Explanation>
+        <Explanation lang="te" source="ai-draft">స్వయంగా న్యాయం చేసుకోవడం (చట్టాన్ని చేతుల్లోకి తీసుకోవడం), పలాయనం, మౌనం — మూడూ ఓటమికి కారణాలు.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="संदिग्धार्थम्" type="सुबन्त" base="संदिग्धार्थ" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="स्वतन्त्रः" type="सुबन्त" base="स्वतन्त्र" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (यः)" />
+          <Pada form="यः" type="सुबन्त (सर्वनाम)" base="यद्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="साधयेत्" type="तिङन्त" base="साध् + णिच्" dhatu="षाध संसिद्धौ" gana="स्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="यः" type="सुबन्त (सर्वनाम)" base="यद्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="निष्पतेत्" type="तिङन्त" base="निस् + पत्" dhatu="पत्लृ गतौ" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="आहूतः" type="कृदन्त" base="आ + ह्वे" dhatu="ह्वेञ् स्पर्धायां शब्दे च" gana="भ्वादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" sutra="निष्ठा (३.२.१०२); वचिस्वपि… (६.१.१५) — सम्प्रसारण" />
+          <Pada form="वदेत्" type="तिङन्त" base="वद्" dhatu="वद व्यक्तायां वाचि" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="किंचित्" type="सुबन्त (सर्वनाम)" base="किम् + चित्" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="हीनः" type="सुबन्त" base="हीन" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="दण्ड्यः" type="कृदन्त" base="दण्ड्" dhatu="दण्ड दण्डनिपातने" gana="चुरादि" pratyaya="यत्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="अचो यत् (३.१.९७)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="सः" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="स्मृतः" type="कृदन्त" base="स्मृ" dhatu="स्मृ आध्याने" gana="भ्वादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="निष्ठा (३.२.१०२)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="स्वतन्त्रो यः" split="स्वतन्त्रः + यः" type="उत्व" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="साधयेद्यश्च" split="साधयेत् + यः + च" type="जश्त्व; श्" sutra="झलां जशोऽन्ते (८.२.३९); विसर्जनीयस्य सः (८.३.३४); स्तोः श्चुना श्चुः (८.४.४०)" />
+          <Sandhiccheda result="चाहूतो वदेत्किंचिद्धीनो" split="च + आहूतः + वदेत् + किंचित् + हीनः" type="दीर्घ; उत्व; जश्त्व-पूर्वसवर्ण" sutra="अकः सवर्णे दीर्घः (६.१.१०१); ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७); झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="दण्ड्यश्च स स्मृतः" split="दण्ड्यः + च; सः + स्मृतः" type="श्; सु-लोप" sutra="विसर्जनीयस्य सः (८.३.३४); स्तोः श्चुना श्चुः (८.४.४०); एतत्तदोः सुलोपोऽकोरनञ्समासे हलि (६.१.१३२)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="संदिग्धार्थः" vigraha="संदिग्धः अर्थः" type="कर्मधारय" sutra="विशेषणं विशेष्येण बहुलम् (२.१.५७)" />
+          <Samasta word="स्वतन्त्रः" vigraha="स्वं तन्त्रं (अधीनत्वम्) यस्य सः" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+        </Samasa>
       </Shloka>
       <Shloka number="17" id="ys-0386">
         <SanskritText>साक्षिषूभयतः सत्सु साक्षिणः पूर्ववादिनः। पूर्वपक्षेऽधरीभूते भवन्त्युत्तरवादिनः॥</SanskritText>
@@ -17565,11 +17958,35 @@
         </Padaccheda>
         <Anvaya>उभयतः साक्षिषु सत्सु पूर्ववादिनः साक्षिणः (ग्राह्याः); पूर्वपक्षे अधरीभूते उत्तरवादिनः भवन्ति।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽ।ऽ।।ऽऽ। | ऽ।ऽऽ।ऽ।ऽ | ऽ।ऽऽ।ऽऽऽ | ।ऽऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">उभयतः साक्षिषु सत्सु = दोनों पक्षों के साक्षी होने पर; पूर्ववादिनः साक्षिणः = पहले दावा करने वाले (वादी) के साक्षी (पहले सुने जाएँ); पूर्वपक्षे अधरीभूते = पूर्वपक्ष (दावा) के कमज़ोर (असिद्ध) होने पर; उत्तरवादिनः भवन्ति = प्रतिवादी के (साक्षी सुने जाते) हैं</Padartha>
+        <Meaning lang="hi" source="ai-draft">जब दोनों पक्षों के साक्षी हों, तो पहले वादी के साक्षी सुने जाएँ; वादी का पक्ष कमज़ोर (असिद्ध) होने पर प्रतिवादी के साक्षी सुने जाते हैं।</Meaning>
+        <Meaning lang="en" source="ai-draft">When both parties have witnesses, the plaintiff's witnesses (are heard first); if the plaintiff's case is weakened, the defendant's witnesses are heard.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఇద్దరు పక్షాలకూ సాక్షులు ఉన్నప్పుడు ముందుగా వాది సాక్షులను విచారించాలి; వాది పక్షం బలహీనపడితే ప్రతివాది సాక్షులను విచారిస్తారు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">साक्ष्य का क्रम — सिद्ध करने का भार पहले वादी पर।</Explanation>
+        <Explanation lang="en" source="ai-draft">The order of evidence — the burden of proof lies first on the plaintiff.</Explanation>
+        <Explanation lang="te" source="ai-draft">సాక్ష్యాల క్రమం — నిరూపణ భారం మొదట వాదిపై.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="साक्षिषु" type="सुबन्त" base="साक्षिन्" linga="पुं" vibhakti="सप्तमी" vachana="बहु" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="उभयतः" type="अव्यय" base="उभ + तसिल्" karaka="दिशा" />
+          <Pada form="सत्सु" type="कृदन्त" base="अस्" dhatu="अस भुवि" gana="अदादि" pratyaya="शतृ" linga="पुं" vibhakti="सप्तमी" vachana="बहु" karaka="भावलक्षण" sutra="लटः शतृशानचावप्रथमासमानाधिकरणे (३.२.१२४)" />
+          <Pada form="साक्षिणः" type="सुबन्त" base="साक्षिन्" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="पूर्ववादिनः" type="सुबन्त" base="पूर्ववादिन्" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="पूर्वपक्षे" type="सुबन्त" base="पूर्वपक्ष" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="अधरीभूते" type="सुबन्त" base="अधरीभूत" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" note="अभूततद्भावे च्विः (५.४.५०)।" />
+          <Pada form="भवन्ति" type="तिङन्त" base="भू" dhatu="भू सत्तायाम्" gana="भ्वादि" pada="परस्मैपद" lakara="लट्" purusha="प्रथम" vachana="बहु" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३)" />
+          <Pada form="उत्तरवादिनः" type="सुबन्त" base="उत्तरवादिन्" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="साक्षिषूभयतः" split="साक्षिषु + उभयतः" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="पूर्वपक्षेऽधरीभूते" split="पूर्वपक्षे + अधरीभूते" type="पूर्वरूप" sutra="एङः पदान्तादति (६.१.१०९)" />
+          <Sandhiccheda result="भवन्त्युत्तरवादिनः" split="भवन्ति + उत्तरवादिनः" type="यण्" sutra="इको यणचि (६.१.७७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="पूर्ववादी" vigraha="पूर्वं वदति इति" type="उपपद तत्पुरुष" sutra="उपपदमतिङ् (२.२.१९)" />
+          <Samasta word="पूर्वपक्षः" vigraha="पूर्वः पक्षः" type="कर्मधारय" sutra="विशेषणं विशेष्येण बहुलम् (२.१.५७)" />
+          <Samasta word="उत्तरवादी" vigraha="उत्तरं वदति इति" type="उपपद तत्पुरुष" sutra="उपपदमतिङ् (२.२.१९)" />
+        </Samasa>
       </Shloka>
       <Shloka number="18" id="ys-0387">
         <SanskritText>सपणश्चेद्विवादः स्यात्तत्र हीनं तु दापयेत्। दण्डं च स्वपणं चैव धनिने धनमेव च॥</SanskritText>
@@ -17594,11 +18011,41 @@
         </Padaccheda>
         <Anvaya>विवादः सपणः चेत् स्यात्, तत्र हीनं तु दण्डं स्वपणं च एव, धनिने धनम् एव च दापयेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।।ऽऽ।ऽऽऽ | ऽ।ऽऽ।ऽ।ऽ | ऽऽऽ।।ऽऽ। | ।।ऽ।।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">विवादः सपणः चेत् स्यात् = यदि मुकदमा शर्त (पण) के साथ हो; तत्र = तो; हीनम् तु = हारने वाले से; दण्डम् = दण्ड; स्वपणम् च एव = और अपनी लगाई शर्त (की राशि); धनिने धनम् एव च = और (जीतने वाले) धनी को (विवादित) धन; दापयेत् = दिलवाए</Padartha>
+        <Meaning lang="hi" source="ai-draft">यदि मुकदमा शर्त (पण) लगाकर हुआ हो, तो हारने वाले से (राजा को) दण्ड, उसकी लगाई शर्त की राशि, और (जीतने वाले) धनी को विवादित धन — सब दिलवाए।</Meaning>
+        <Meaning lang="en" source="ai-draft">If the suit was brought with a wager, the loser should be made to pay the fine, the amount of his own wager, and the sum (in dispute) to the creditor.</Meaning>
+        <Meaning lang="te" source="ai-draft">వ్యాజ్యం పందెం (పణం) కట్టి జరిగితే, ఓడినవాని నుండి జరిమానా, అతడు కట్టిన పందెం మొత్తం, (గెలిచిన) ధనికునికి వివాదపు ధనం — అన్నీ ఇప్పించాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">‘सपण’ विवाद — दोनों पक्ष अपने दावे पर शर्त लगाते थे; हारने वाला शर्त भी खोता था।</Explanation>
+        <Explanation lang="en" source="ai-draft">A ‘wagered’ suit — each party staked an amount on his claim; the loser forfeited his stake as well.</Explanation>
+        <Explanation lang="te" source="ai-draft">‘సపణ’ వివాదం — ఇరుపక్షాలు తమ వాదనపై పందెం కట్టేవారు; ఓడినవాడు పందెం కూడా కోల్పోయేవాడు.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="सपणः" type="सुबन्त" base="सपण" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="चेत्" type="अव्यय" base="चेत्" karaka="शर्त" />
+          <Pada form="विवादः" type="सुबन्त" base="विवाद" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="स्यात्" type="तिङन्त" base="अस्" dhatu="अस भुवि" gana="अदादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="तत्र" type="अव्यय" base="तत्र" karaka="अधिकरण" />
+          <Pada form="हीनम्" type="सुबन्त" base="हीन" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="गौण कर्म (दापयेत्-द्विकर्मक)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="पादपूरण" />
+          <Pada form="दापयेत्" type="तिङन्त" base="दा + णिच्" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१); अर्तिह्री… पुक् (७.३.३६)" />
+          <Pada form="दण्डम्" type="सुबन्त" base="दण्ड" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="स्वपणम्" type="सुबन्त" base="स्वपण" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="एव" type="अव्यय" base="एव" karaka="अवधारण" />
+          <Pada form="धनिने" type="सुबन्त" base="धनिन्" linga="पुं" vibhakti="चतुर्थी" vachana="एक" karaka="सम्प्रदान" sutra="चतुर्थी सम्प्रदाने (२.३.१३)" />
+          <Pada form="धनम्" type="सुबन्त" base="धन" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="एव" type="अव्यय" base="एव" karaka="अवधारण" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="सपणश्चेद्विवादः" split="सपणः + चेत् + विवादः" type="श्; जश्त्व" sutra="विसर्जनीयस्य सः (८.३.३४); स्तोः श्चुना श्चुः (८.४.४०); झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="चैव" split="च + एव" type="वृद्धि" sutra="वृद्धिरेचि (६.१.८८)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="सपणः" vigraha="पणेन सह वर्तमानः" type="बहुव्रीहि" sutra="तेन सहेति तुल्ययोगे (२.२.२८)" />
+          <Samasta word="स्वपणः" vigraha="स्वस्य पणः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="19" id="ys-0388">
         <SanskritText>छलं निरस्य भूतेन व्यवहारान्नयेन्नृपः। भूतमप्यनुपन्यस्तं हीयते व्यवहारतः॥</SanskritText>
@@ -17617,11 +18064,34 @@
         </Padaccheda>
         <Anvaya>नृपः छलं निरस्य भूतेन व्यवहारान् नयेत्; अनुपन्यस्तं भूतम् अपि व्यवहारतः हीयते।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽ।ऽ।ऽऽऽ | ।।ऽऽ।ऽ।ऽ | ऽ।ऽ।।ऽऽऽ | ऽ।ऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">नृपः = राजा; छलम् निरस्य = छल (शब्दों की चालाकी) को हटाकर; भूतेन = वास्तविक तथ्य के आधार पर; व्यवहारान् नयेत् = मुकदमे चलाए; अनुपन्यस्तम् भूतम् अपि = (वादपत्र में) प्रस्तुत न किया गया तथ्य भी; व्यवहारतः हीयते = मुकदमे से छूट जाता है (विचार में नहीं आता)</Padartha>
+        <Meaning lang="hi" source="ai-draft">राजा शब्दों की चालाकी (छल) को छोड़कर वास्तविक तथ्य के आधार पर मुकदमे का निर्णय करे; पर जो तथ्य (वादपत्र में) प्रस्तुत नहीं किया गया, वह सच होने पर भी मुकदमे में विचार में नहीं आता।</Meaning>
+        <Meaning lang="en" source="ai-draft">The king should set aside verbal trickery and decide cases on the real facts; but even a true fact that has not been pleaded drops out of the suit.</Meaning>
+        <Meaning lang="te" source="ai-draft">రాజు మాటల మోసాన్ని (ఛలం) పక్కన పెట్టి వాస్తవ విషయాల ఆధారంగా వ్యాజ్యాలను నిర్ణయించాలి; కానీ (ఫిర్యాదులో) చెప్పని విషయం నిజమైనా వ్యాజ్యంలో పరిగణనలోకి రాదు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">दो सिद्धान्त: सार (तथ्य) रूप से ऊपर; और निर्णय केवल प्रस्तुत (pleaded) तथ्यों पर।</Explanation>
+        <Explanation lang="en" source="ai-draft">Two principles: substance over form; and decisions only on facts that have been pleaded.</Explanation>
+        <Explanation lang="te" source="ai-draft">రెండు సూత్రాలు: రూపం కంటే సారం (వాస్తవం) ముఖ్యం; నిర్ణయం సమర్పించిన విషయాలపైనే.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="छलम्" type="सुबन्त" base="छल" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="निरस्य" type="कृदन्त" base="निर् + अस्" dhatu="असु क्षेपणे" gana="दिवादि" pratyaya="ल्यप्" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१); समासेऽनञ्पूर्वे क्त्वो ल्यप् (७.१.३७)" />
+          <Pada form="भूतेन" type="सुबन्त" base="भूत" linga="नपुं" vibhakti="तृतीया" vachana="एक" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+          <Pada form="व्यवहारान्" type="सुबन्त" base="व्यवहार" linga="पुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="नयेत्" type="तिङन्त" base="नी" dhatu="णीञ् प्रापणे" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="नृपः" type="सुबन्त" base="नृप" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="भूतम्" type="सुबन्त" base="भूत" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="अपि" type="अव्यय" base="अपि" karaka="अतिशय" />
+          <Pada form="अनुपन्यस्तम्" type="कृदन्त" base="नञ् + उप + नि + अस्" dhatu="असु क्षेपणे" gana="दिवादि" pratyaya="क्त" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (भूतम्)" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="हीयते" type="तिङन्त" base="हा" dhatu="ओहाक् त्यागे" gana="जुहोत्यादि" pada="आत्मनेपद (कर्मवाच्य)" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३); घुमास्था… ईत् (६.४.६६)" />
+          <Pada form="व्यवहारतः" type="अव्यय" base="व्यवहार + तसिल्" karaka="अपादान-अर्थ" sutra="अपादाने चाहीयरुहोः (५.४.४५)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="व्यवहारान्नयेन्नृपः" split="व्यवहारान् + नयेत् + नृपः" type="अनुनासिक" sutra="यरोऽनुनासिकेऽनुनासिको वा (८.४.४५)" />
+          <Sandhiccheda result="भूतमप्यनुपन्यस्तम्" split="भूतम् + अपि + अनुपन्यस्तम्" type="यण्" sutra="इको यणचि (६.१.७७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="अनुपन्यस्तम्" vigraha="न उपन्यस्तम्" type="नञ् तत्पुरुष" sutra="नञ् (२.२.६)" />
+        </Samasa>
       </Shloka>
       <Shloka number="20" id="ys-0389">
         <SanskritText>निह्नुते लिखितं नैकमेकदेशे विभावितः। दाप्यः सर्वं नृपेणार्थं न ग्राह्यस्त्वनिवेदितः॥</SanskritText>
@@ -17643,11 +18113,39 @@
         </Padaccheda>
         <Anvaya>लिखितं न एकं निह्नुते, एकदेशे विभावितः (सः) नृपेण सर्वम् अर्थं दाप्यः; अनिवेदितः तु न ग्राह्यः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽ।ऽ।।ऽऽ। | ऽ।ऽऽ।ऽ।ऽ | ऽऽऽऽ।ऽऽऽ | ऽऽऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">लिखितम् = लिखे हुए (कई मदों वाले दावे) में से; न एकम् निह्नुते = (जो) एक भी (बात) से नहीं मुकरता, (अर्थात् सब से मुकरता है); एकदेशे विभावितः = (और) एक अंश में (झूठा) सिद्ध हो जाए; नृपेण सर्वम् अर्थम् दाप्यः = (तो) राजा द्वारा उससे पूरी राशि दिलवाई जाए; अनिवेदितः तु न ग्राह्यः = पर (वादपत्र में) न लिखा गया (दावा) स्वीकार नहीं किया जाए</Padartha>
+        <Meaning lang="hi" source="ai-draft">अनेक मदों वाले लिखित दावे को जो पूरी तरह नकारता है, पर एक अंश में भी झूठा सिद्ध हो जाए, उससे राजा पूरी राशि दिलवाए; परन्तु जो (मद) वादपत्र में लिखा नहीं गया, वह स्वीकार न किया जाए।</Meaning>
+        <Meaning lang="en" source="ai-draft">One who denies a written claim (of several items) entirely and is proved wrong on one part should be made by the king to pay the whole; but an item not stated in the plaint should not be admitted.</Meaning>
+        <Meaning lang="te" source="ai-draft">అనేక అంశాల లిఖిత వాదనను పూర్తిగా తిరస్కరించి, ఒక్క భాగంలో అసత్యవాదిగా నిరూపించబడినవాని నుండి రాజు మొత్తం సొమ్మును ఇప్పించాలి; కానీ ఫిర్యాదులో రాయని అంశాన్ని అంగీకరించకూడదు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">‘एकदेश-विभावित’ नियम — आंशिक झूठ से सम्पूर्ण इनकार अविश्वसनीय हो जाता है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The ‘partly proved’ rule — a blanket denial that is false in part loses all credibility.</Explanation>
+        <Explanation lang="te" source="ai-draft">‘ఏకదేశ విభావిత’ నియమం — పాక్షికంగా అసత్యమని తేలిన సంపూర్ణ తిరస్కారం విశ్వసనీయత కోల్పోతుంది.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="निह्नुते" type="तिङन्त" base="नि + ह्नु" dhatu="ह्नुङ् अपनयने" gana="अदादि" pada="आत्मनेपद" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३)" />
+          <Pada form="लिखितम्" type="सुबन्त" base="लिखित" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="एकम्" type="सुबन्त (संख्या)" base="एक" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="एकदेशे" type="सुबन्त" base="एकदेश" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="विभावितः" type="कृदन्त" base="वि + भू + णिच्" dhatu="भू सत्तायाम्" gana="भ्वादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="दाप्यः" type="कृदन्त" base="दा + णिच्" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pratyaya="ण्यत्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="ऋहलोर्ण्यत् (३.१.१२४); अर्तिह्री… पुक् (७.३.३६)" />
+          <Pada form="सर्वम्" type="सुबन्त (सर्वनाम)" base="सर्व" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (अर्थम्)" />
+          <Pada form="नृपेण" type="सुबन्त" base="नृप" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="कर्ता (अनुक्त)" />
+          <Pada form="अर्थम्" type="सुबन्त" base="अर्थ" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="ग्राह्यः" type="कृदन्त" base="ग्रह्" dhatu="ग्रह उपादाने" gana="क्र्यादि" pratyaya="ण्यत्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="ऋहलोर्ण्यत् (३.१.१२४)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="विशेष" />
+          <Pada form="अनिवेदितः" type="कृदन्त" base="नञ् + नि + विद् + णिच्" dhatu="विद ज्ञाने" gana="अदादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="निष्ठा (३.२.१०२)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="नैकमेकदेशे" split="न + एकम् + एकदेशे" type="वृद्धि" sutra="वृद्धिरेचि (६.१.८८)" />
+          <Sandhiccheda result="नृपेणार्थम्" split="नृपेण + अर्थम्" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="ग्राह्यस्त्वनिवेदितः" split="ग्राह्यः + तु + अनिवेदितः" type="स्; यण्" sutra="विसर्जनीयस्य सः (८.३.३४); इको यणचि (६.१.७७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="एकदेशः" vigraha="एकः देशः (अंशः)" type="कर्मधारय" sutra="विशेषणं विशेष्येण बहुलम् (२.१.५७)" />
+          <Samasta word="अनिवेदितः" vigraha="न निवेदितः" type="नञ् तत्पुरुष" sutra="नञ् (२.२.६)" />
+        </Samasa>
       </Shloka>
       <Shloka number="21" id="ys-0390">
         <SanskritText>स्मृत्योर्विरोधे न्यायस्तु बलवान्व्यवहारतः। अर्थशास्त्रात्तु बलवद्धर्मशास्त्रमिति स्थितिः॥</SanskritText>
@@ -17667,11 +18165,37 @@
         </Padaccheda>
         <Anvaya>स्मृत्योः विरोधे व्यवहारतः न्यायः तु बलवान्; अर्थशास्त्रात् तु धर्मशास्त्रं बलवत् इति स्थितिः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="म-विपुला, न-विपुला" source="computed" pattern="ऽऽ।ऽऽऽऽ। | ।।ऽ।।ऽ।ऽ | ऽ।ऽऽ।।।ऽ | ऽ।ऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">स्मृत्योः विरोधे = दो स्मृतियों (वचनों) में विरोध होने पर; व्यवहारतः = व्यवहार (परम्परा/प्रयोग) के अनुसार; न्यायः तु बलवान् = न्याय (युक्ति) बलवान् है; अर्थशास्त्रात् तु = पर अर्थशास्त्र की अपेक्षा; धर्मशास्त्रम् बलवत् = धर्मशास्त्र बलवान् है; इति स्थितिः = यह सिद्धान्त है</Padartha>
+        <Meaning lang="hi" source="ai-draft">दो स्मृति-वचनों में विरोध होने पर व्यवहार (प्रचलित प्रयोग) के अनुसार युक्ति (न्याय) बलवान् होती है; और अर्थशास्त्र की अपेक्षा धर्मशास्त्र बलवान् है — यह सिद्धान्त है।</Meaning>
+        <Meaning lang="en" source="ai-draft">When two smṛti texts conflict, reasoning based on usage prevails; and the dharmaśāstra prevails over the arthaśāstra — this is the settled rule.</Meaning>
+        <Meaning lang="te" source="ai-draft">రెండు స్మృతి వచనాలు విరుద్ధమైనప్పుడు వ్యవహారం (ఆచరణ) ఆధారిత యుక్తి (న్యాయం) బలమైనది; అర్థశాస్త్రం కంటే ధర్మశాస్త్రం బలమైనది — ఇదే సిద్ధాంతం.</Meaning>
+        <Explanation lang="hi" source="ai-draft">विधि-व्याख्या का नियम: परस्पर-विरोधी वचनों में तर्क निर्णायक; धर्मशास्त्र नीतिशास्त्र से ऊपर।</Explanation>
+        <Explanation lang="en" source="ai-draft">A rule of interpretation: in conflicting texts, reasoning decides; dharmaśāstra ranks above arthaśāstra (statecraft).</Explanation>
+        <Explanation lang="te" source="ai-draft">శాస్త్ర వ్యాఖ్యాన నియమం: పరస్పర విరుద్ధ వచనాలలో యుక్తే నిర్ణాయకం; అర్థశాస్త్రం (రాజనీతి) కంటే ధర్మశాస్త్రం ఉన్నతం.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="स्मृत्योः" type="सुबन्त" base="स्मृति" linga="स्त्री" vibhakti="षष्ठी" vachana="द्वि" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="विरोधे" type="सुबन्त" base="विरोध" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="न्यायः" type="सुबन्त" base="न्याय" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="विशेष" />
+          <Pada form="बलवान्" type="सुबन्त" base="बलवत्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="तदस्यास्त्यस्मिन्निति मतुप् (५.२.९४)" />
+          <Pada form="व्यवहारतः" type="अव्यय" base="व्यवहार + तसिल्" karaka="हेतु" />
+          <Pada form="अर्थशास्त्रात्" type="सुबन्त" base="अर्थशास्त्र" linga="नपुं" vibhakti="पञ्चमी" vachana="एक" karaka="अवधि (तुलना)" sutra="पञ्चमी विभक्ते (२.३.४२)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="विशेष" />
+          <Pada form="बलवत्" type="सुबन्त" base="बलवत्" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="धर्मशास्त्रम्" type="सुबन्त" base="धर्मशास्त्र" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="इति" type="अव्यय" base="इति" karaka="समाप्ति-सूचक" />
+          <Pada form="स्थितिः" type="सुबन्त" base="स्थिति" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="स्मृत्योर्विरोधे" split="स्मृत्योः + विरोधे" type="र्" sutra="ससजुषो रुः (८.२.६६) — र् शेष" />
+          <Sandhiccheda result="न्यायस्तु" split="न्यायः + तु" type="विसर्ग → स्" sutra="विसर्जनीयस्य सः (८.३.३४)" />
+          <Sandhiccheda result="अर्थशास्त्रात्तु बलवद्धर्मशास्त्रमिति" split="अर्थशास्त्रात् + तु; बलवत् + धर्मशास्त्रम् + इति" type="जश्त्व-पूर्वसवर्ण" sutra="झलां जशोऽन्ते (८.२.३९)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="अर्थशास्त्रम्" vigraha="अर्थस्य शास्त्रम्" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="धर्मशास्त्रम्" vigraha="धर्मस्य शास्त्रम्" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="22" id="ys-0391">
         <SanskritText>प्रमाणं लिखितं भुक्तिः साक्षिणश्चेति कीर्तितम्। एषामन्यतमाभावे दिव्यान्यतममुच्यते॥</SanskritText>
@@ -17690,11 +18214,36 @@
         </Padaccheda>
         <Anvaya>लिखितं, भुक्तिः, साक्षिणः च इति प्रमाणं कीर्तितम्; एषाम् अन्यतमाभावे दिव्यान्यतमम् उच्यते।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽऽ।।ऽऽऽ | ऽ।ऽऽ।ऽ।। | ऽऽऽ।।ऽऽऽ | ऽऽ।।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">लिखितम् = लिखित (दस्तावेज़); भुक्तिः = भुक्ति (कब्ज़ा); साक्षिणः च = और साक्षी; इति प्रमाणम् कीर्तितम् = ये प्रमाण कहे गए हैं; एषाम् अन्यतमाभावे = इनमें से किसी के न होने पर; दिव्यान्यतमम् उच्यते = (कोई एक) दिव्य (परीक्षा) कही जाती है</Padartha>
+        <Meaning lang="hi" source="ai-draft">लिखित दस्तावेज़, भुक्ति (कब्ज़ा) और साक्षी — ये प्रमाण कहे गए हैं; इनमें से किसी के भी न होने पर (कोई एक) दिव्य (परीक्षा) कही जाती है।</Meaning>
+        <Meaning lang="en" source="ai-draft">Documents, possession and witnesses are declared to be the means of proof; when none of these is available, one of the ordeals is prescribed.</Meaning>
+        <Meaning lang="te" source="ai-draft">లిఖిత పత్రం, భుక్తి (స్వాధీనం), సాక్షులు — ఇవి ప్రమాణాలుగా చెప్పబడ్డాయి; వీటిలో ఏదీ లేనప్పుడు (ఏదో ఒక) దివ్యం (పరీక్ష) చెప్పబడుతుంది.</Meaning>
+        <Explanation lang="hi" source="ai-draft">मानुष प्रमाण (लेख, भुक्ति, साक्षी) और दिव्य प्रमाण। ‘दिव्य’ (अग्नि, जल आदि परीक्षा) ग्रन्थ-काल की प्रथा थी; आधुनिक विधि में इसका स्थान नहीं।</Explanation>
+        <Explanation lang="en" source="ai-draft">Human proof (documents, possession, witnesses) and divine proof. Ordeals (by fire, water and so on) were a practice of the text's time; modern law has no place for them.</Explanation>
+        <Explanation lang="te" source="ai-draft">మానుష ప్రమాణాలు (లేఖ, భుక్తి, సాక్షి), దివ్య ప్రమాణం. ‘దివ్యం’ (అగ్ని, జల మొదలైన పరీక్షలు) గ్రంథకాలపు ఆచారం; ఆధునిక చట్టంలో దీనికి స్థానం లేదు.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="प्रमाणम्" type="सुबन्त" base="प्रमाण" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="लिखितम्" type="सुबन्त" base="लिखित" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="भुक्तिः" type="सुबन्त" base="भुक्ति" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="साक्षिणः" type="सुबन्त" base="साक्षिन्" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="इति" type="अव्यय" base="इति" karaka="समाप्ति-सूचक" />
+          <Pada form="कीर्तितम्" type="कृदन्त" base="कीर्त्" dhatu="कॄत संशब्दने" gana="चुरादि" pratyaya="क्त" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="एषाम्" type="सुबन्त (सर्वनाम)" base="इदम्" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="निर्धारण" sutra="यतश्च निर्धारणम् (२.३.४१)" />
+          <Pada form="अन्यतमाभावे" type="सुबन्त" base="अन्यतमाभाव" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="दिव्यान्यतमम्" type="सुबन्त" base="दिव्यान्यतम" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="उच्यते" type="तिङन्त" base="वच्" dhatu="वच परिभाषणे" gana="अदादि" pada="आत्मनेपद (कर्मवाच्य)" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३); वचिस्वपि… (६.१.१५)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="साक्षिणश्चेति" split="साक्षिणः + च + इति" type="श्; गुण" sutra="विसर्जनीयस्य सः (८.३.३४); स्तोः श्चुना श्चुः (८.४.४०); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="एषामन्यतमाभावे" split="एषाम् + अन्यतम + अभावे" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="दिव्यान्यतमम्" split="दिव्य + अन्यतमम्" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="अन्यतमाभावः" vigraha="अन्यतमस्य अभावः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="दिव्यान्यतमम्" vigraha="दिव्यानाम् अन्यतमम्" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="23" id="ys-0392">
         <SanskritText>सर्वेष्वर्थविवादेषु बलवत्युत्तराक्रिया। आधौ प्रतिग्रहे क्रीते पूर्वा तु बलवत्तरा॥</SanskritText>
@@ -17713,11 +18262,34 @@
         </Padaccheda>
         <Anvaya>सर्वेषु अर्थविवादेषु उत्तरा क्रिया बलवती; आधौ प्रतिग्रहे क्रीते (च) पूर्वा तु बलवत्तरा।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽ।।ऽऽ। | ।।ऽऽ।ऽ।ऽ | ऽऽ।ऽ।ऽऽऽ | ऽऽ।।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">सर्वेषु अर्थविवादेषु = सब धन-सम्बन्धी विवादों में; उत्तरा क्रिया बलवती = बाद की क्रिया (लेन-देन) बलवती है; आधौ = गिरवी में; प्रतिग्रहे = दान में; क्रीते = क्रय में; पूर्वा तु बलवत्तरा = पहली (क्रिया) अधिक बलवती है</Padartha>
+        <Meaning lang="hi" source="ai-draft">सब धन-सम्बन्धी विवादों में बाद का लेन-देन (जैसे भुगतान) बलवान् होता है; पर गिरवी, दान और क्रय में पहला लेन-देन अधिक बलवान् होता है।</Meaning>
+        <Meaning lang="en" source="ai-draft">In all disputes about money the later transaction prevails; but in a pledge, a gift or a sale, the earlier one is stronger.</Meaning>
+        <Meaning lang="te" source="ai-draft">ధన సంబంధమైన అన్ని వివాదాలలో తరువాతి లావాదేవీ (ఉదా. చెల్లింపు) బలమైనది; కానీ తాకట్టు, దానం, క్రయం విషయంలో ముందటి లావాదేవీ మరింత బలమైనది.</Meaning>
+        <Explanation lang="hi" source="ai-draft">उदाहरण: ऋण बाद में चुका दिया गया तो भुगतान मान्य; पर एक ही वस्तु दो बार गिरवी/बेची गई तो पहला लेन-देन मान्य।</Explanation>
+        <Explanation lang="en" source="ai-draft">E.g. a later repayment cancels a debt; but if the same thing was pledged or sold twice, the first transaction stands.</Explanation>
+        <Explanation lang="te" source="ai-draft">ఉదా: రుణం తరువాత తీర్చితే చెల్లింపు చెల్లుతుంది; కానీ ఒకే వస్తువును రెండుసార్లు తాకట్టు/అమ్మకం చేస్తే మొదటి లావాదేవీయే చెల్లుతుంది.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="सर्वेषु" type="सुबन्त (सर्वनाम)" base="सर्व" linga="पुं" vibhakti="सप्तमी" vachana="बहु" karaka="विशेषण (अर्थविवादेषु)" />
+          <Pada form="अर्थविवादेषु" type="सुबन्त" base="अर्थविवाद" linga="पुं" vibhakti="सप्तमी" vachana="बहु" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="बलवती" type="सुबन्त" base="बलवत्" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" note="उगितश्च (४.१.६) — ङीप्।" />
+          <Pada form="उत्तरा" type="सुबन्त" base="उत्तर" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (क्रिया)" />
+          <Pada form="क्रिया" type="सुबन्त" base="क्रिया" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="आधौ" type="सुबन्त" base="आधि" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="प्रतिग्रहे" type="सुबन्त" base="प्रतिग्रह" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="क्रीते" type="कृदन्त" base="क्री" dhatu="डुक्रीञ् द्रव्यविनिमये" gana="क्र्यादि" pratyaya="क्त" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="पूर्वा" type="सुबन्त" base="पूर्व" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="विशेष" />
+          <Pada form="बलवत्तरा" type="सुबन्त" base="बलवत्तर" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" note="तरप् (द्विवचनविभज्योपपदे तरबीयसुनौ, ५.३.५७)।" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="सर्वेष्वर्थविवादेषु" split="सर्वेषु + अर्थविवादेषु" type="यण्" sutra="इको यणचि (६.१.७७)" />
+          <Sandhiccheda result="बलवत्युत्तराक्रिया" split="बलवती + उत्तरा + क्रिया" type="यण्" sutra="इको यणचि (६.१.७७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="अर्थविवादः" vigraha="अर्थस्य विवादः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="24" id="ys-0393">
         <SanskritText>पश्यतोऽब्रुवतो भूमेर्हानिर्विंशतिवार्षिकी। परेण भुज्यमानाया धनस्य दशवार्षिकी॥</SanskritText>
@@ -17734,11 +18306,31 @@
         </Padaccheda>
         <Anvaya>परेण भुज्यमानायाः भूमेः पश्यतः अब्रुवतः (स्वामिनः) विंशतिवार्षिकी हानिः, धनस्य दशवार्षिकी।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽ।ऽ।।ऽऽऽ | ऽऽऽ।।ऽ।ऽ | ।ऽ।ऽ।ऽऽऽ | ।ऽ।।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">परेण भुज्यमानायाः भूमेः = दूसरे द्वारा भोगी जा रही भूमि की; पश्यतः अब्रुवतः = (स्वामी के) देखते हुए और कुछ न कहते हुए; विंशतिवार्षिकी हानिः = बीस वर्षों में हानि (स्वामित्व-नाश) होती है; धनस्य दशवार्षिकी = (चल) धन की दस वर्षों में</Padartha>
+        <Meaning lang="hi" source="ai-draft">यदि स्वामी के देखते हुए और कुछ न कहते हुए कोई दूसरा भूमि का भोग करता रहे, तो बीस वर्ष में (स्वामी का) अधिकार नष्ट हो जाता है; चल सम्पत्ति के लिए दस वर्ष में।</Meaning>
+        <Meaning lang="en" source="ai-draft">If land is enjoyed by another while the owner looks on and says nothing, his right is lost after twenty years; for movable property, after ten.</Meaning>
+        <Meaning lang="te" source="ai-draft">యజమాని చూస్తూ, ఏమీ అనకుండా ఉండగా మరొకరు భూమిని అనుభవిస్తే, ఇరవై సంవత్సరాలకు (యజమాని) హక్కు పోతుంది; చరాస్తికి పది సంవత్సరాలకు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">परिसीमा (limitation) / प्रतिकूल कब्ज़े का नियम: भूमि २० वर्ष, चल धन १० वर्ष। स्वामित्व-प्रमाण: ‘आगम’ (वैध अधिग्रहण) और ‘भुक्ति’ (कब्ज़ा/भोग) का सम्बन्ध (२.२४–२.२९)।</Explanation>
+        <Explanation lang="en" source="ai-draft">A rule of limitation / adverse possession: land 20 years, movables 10 years. Proof of ownership: the relation between title (āgama, lawful acquisition) and possession (bhukti) (2.24–2.29).</Explanation>
+        <Explanation lang="te" source="ai-draft">కాలపరిమితి / ప్రతికూల స్వాధీన నియమం: భూమి 20 సంవత్సరాలు, చరాస్తి 10 సంవత్సరాలు. యాజమాన్య నిరూపణ: ‘ఆగమం’ (చట్టబద్ధ సంపాదన), ‘భుక్తి’ (స్వాధీనం/అనుభవం) మధ్య సంబంధం (2.24–2.29).</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="पश्यतः" type="कृदन्त" base="दृश्" dhatu="दृशिर् प्रेक्षणे" gana="भ्वादि" pratyaya="शतृ" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध (स्वामिनः अध्याहृत)" sutra="लटः शतृशानचावप्रथमासमानाधिकरणे (३.२.१२४)" />
+          <Pada form="अब्रुवतः" type="कृदन्त" base="नञ् + ब्रू" dhatu="ब्रूञ् व्यक्तायां वाचि" gana="अदादि" pratyaya="शतृ" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="विशेषण" sutra="लटः शतृशानचावप्रथमासमानाधिकरणे (३.२.१२४)" />
+          <Pada form="भूमेः" type="सुबन्त" base="भूमि" linga="स्त्री" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="हानिः" type="सुबन्त" base="हानि" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="विंशतिवार्षिकी" type="सुबन्त" base="विंशतिवार्षिक" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="परेण" type="सुबन्त" base="पर" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="कर्ता (अनुक्त)" />
+          <Pada form="भुज्यमानायाः" type="कृदन्त" base="भुज्" dhatu="भुज पालनाभ्यवहारयोः" gana="रुधादि" pratyaya="शानच् (कर्मणि)" linga="स्त्री" vibhakti="षष्ठी" vachana="एक" karaka="विशेषण (भूमेः)" />
+          <Pada form="धनस्य" type="सुबन्त" base="धन" linga="नपुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="दशवार्षिकी" type="सुबन्त" base="दशवार्षिक" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="पश्यतोऽब्रुवतो भूमेर्हानिर्विंशति" split="पश्यतः + अब्रुवतः + भूमेः + हानिः + विंशति" type="पूर्वरूप; उत्व; र्" sutra="ससजुषो रुः (८.२.६६); अतो रोरप्लुतादप्लुते (६.१.११३); आद्गुणः (६.१.८७); एङः पदान्तादति (६.१.१०९); ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७); ससजुषो रुः (८.२.६६) — र् शेष" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="विंशतिवार्षिकी" vigraha="विंशतिः वर्षाणि भवा" type="तद्धित (ठञ्) — द्विगु-अर्थ" sutra="संख्यायाः संवत्सरसंख्यस्य च (७.३.१५)" />
+        </Samasa>
       </Shloka>
       <Shloka number="25" id="ys-0394">
         <SanskritText>आधिसीमोपनिक्षेपजडबालधनैर्विना। तथोपनिधिराजस्त्रीश्रोत्रियाणां धनैरपि॥</SanskritText>
@@ -17752,11 +18344,32 @@
         </Padaccheda>
         <Anvaya>(एषा हानिः) आधिसीमोपनिक्षेपजडबालधनैः विना, तथा उपनिधिराजस्त्रीश्रोत्रियाणां धनैः अपि (विना)।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽ।ऽऽ।ऽऽ। | ।।ऽ।।ऽ।ऽ | ।ऽ।।।ऽऽऽ | ऽ।ऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">आधिसीमोपनिक्षेपजडबालधनैः विना = गिरवी, सीमा, धरोहर, मानसिक रूप से असमर्थ और बालक के धन को छोड़कर; तथा उपनिधिराजस्त्रीश्रोत्रियाणाम् धनैः अपि (विना) = तथा बन्द धरोहर, राजा, स्त्री और वेदपाठी के धन को भी छोड़कर</Padartha>
+        <Meaning lang="hi" source="ai-draft">(पिछले श्लोक का नियम) गिरवी, सीमा, धरोहर, मानसिक रूप से असमर्थ व्यक्ति और बालक के धन पर लागू नहीं होता; और बन्द धरोहर (उपनिधि), राजा, स्त्री और वेदपाठी के धन पर भी नहीं।</Meaning>
+        <Meaning lang="en" source="ai-draft">(This loss of title does not apply to) pledges, boundaries, deposits, or the property of the mentally incapable and of minors; nor to sealed deposits, or the property of the king, of women and of Vedic scholars.</Meaning>
+        <Meaning lang="te" source="ai-draft">(మునుపటి శ్లోకపు నియమం) తాకట్టు, సరిహద్దులు, నిక్షేపం, మానసిక అసమర్థుల, బాలల ఆస్తికి వర్తించదు; అలాగే ముద్ర వేసిన నిక్షేపం, రాజు, స్త్రీ, వేదపండితుల ఆస్తికీ వర్తించదు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">परिसीमा-नियम के अपवाद — असमर्थ या विशेष संरक्षण वाले स्वामियों की रक्षा। स्वामित्व-प्रमाण: ‘आगम’ (वैध अधिग्रहण) और ‘भुक्ति’ (कब्ज़ा/भोग) का सम्बन्ध (२.२४–२.२९)।</Explanation>
+        <Explanation lang="en" source="ai-draft">Exceptions to the rule of limitation — protection for owners who are incapable or specially protected. Proof of ownership: the relation between title (āgama, lawful acquisition) and possession (bhukti) (2.24–2.29).</Explanation>
+        <Explanation lang="te" source="ai-draft">కాలపరిమితి నియమానికి మినహాయింపులు — అసమర్థులైన లేదా ప్రత్యేక రక్షణ ఉన్న యజమానుల రక్షణ. యాజమాన్య నిరూపణ: ‘ఆగమం’ (చట్టబద్ధ సంపాదన), ‘భుక్తి’ (స్వాధీనం/అనుభవం) మధ్య సంబంధం (2.24–2.29).</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="आधिसीमोपनिक्षेपजडबालधनैः" type="सुबन्त" base="आधिसीमोपनिक्षेपजडबालधन" linga="नपुं" vibhakti="तृतीया" vachana="बहु" karaka="वर्जन (विना-योग)" sutra="पृथग्विनानानाभिस्तृतीयान्यतरस्याम् (२.३.३२)" />
+          <Pada form="विना" type="अव्यय" base="विना" karaka="वर्जन" />
+          <Pada form="तथा" type="अव्यय" base="तथा" karaka="समुच्चय" />
+          <Pada form="उपनिधिराजस्त्रीश्रोत्रियाणाम्" type="सुबन्त" base="उपनिधिराजस्त्रीश्रोत्रिय" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="धनैः" type="सुबन्त" base="धन" linga="नपुं" vibhakti="तृतीया" vachana="बहु" karaka="वर्जन (विना-योग)" />
+          <Pada form="अपि" type="अव्यय" base="अपि" karaka="समुच्चय" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="आधिसीमोपनिक्षेप" split="आधि + सीमा + उपनिक्षेप" type="गुण" sutra="आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="धनैर्विना" split="धनैः + विना" type="र्" sutra="ससजुषो रुः (८.२.६६) — र् शेष" />
+          <Sandhiccheda result="तथोपनिधि" split="तथा + उपनिधि" type="गुण" sutra="आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="धनैरपि" split="धनैः + अपि" type="र्" sutra="ससजुषो रुः (८.२.६६) — र् शेष" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="आधि…बालधनानि" vigraha="आधिः च सीमा च उपनिक्षेपः च जडधनं च बालधनं च" type="इतरेतर द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+          <Samasta word="उपनिधि…श्रोत्रियाः" vigraha="उपनिधिः च राजा च स्त्री च श्रोत्रियः च" type="इतरेतर द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+        </Samasa>
       </Shloka>
       <Shloka number="26" id="ys-0395">
         <SanskritText>आध्यादीनां विहर्तारं धनिने दापयेद्धनम्। दण्डं च तत्समं राज्ञे शक्त्यपेक्षमथापि वा॥</SanskritText>
@@ -17777,11 +18390,39 @@
         </Padaccheda>
         <Anvaya>आध्यादीनां विहर्तारं धनिने धनं, राज्ञे च तत्समं शक्त्यपेक्षम् अथ अपि वा दण्डं दापयेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽऽ।ऽऽऽ | ।।ऽऽ।ऽ।। | ऽऽ।ऽ।ऽऽऽ | ऽ।ऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">आध्यादीनाम् विहर्तारम् = गिरवी आदि को हड़पने वाले से; धनिने धनम् = (असली) स्वामी को धन; राज्ञे च = और राजा को; तत्समम् = उसके बराबर; शक्त्यपेक्षम् अथ अपि वा = या (उसकी) सामर्थ्य के अनुसार; दण्डम् = दण्ड; दापयेत् = दिलवाए</Padartha>
+        <Meaning lang="hi" source="ai-draft">गिरवी आदि (पिछले श्लोक में कहे धन) को हड़पने वाले से स्वामी को (उसका) धन और राजा को उसके बराबर — या उसकी सामर्थ्य के अनुसार — दण्ड दिलवाए।</Meaning>
+        <Meaning lang="en" source="ai-draft">One who misappropriates pledges and the like should be made to restore the property to the owner, and to pay the king a fine equal to it, or according to his means.</Meaning>
+        <Meaning lang="te" source="ai-draft">తాకట్టు మొదలైనవాటిని (మునుపటి శ్లోకంలో చెప్పినవి) ఆక్రమించినవాని నుండి యజమానికి (అతని) ధనాన్ని, రాజుకు దానికి సమానమైన — లేదా అతని శక్తికి తగిన — జరిమానాను ఇప్పించాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">संरक्षित सम्पत्ति के अपहरण का दण्ड। स्वामित्व-प्रमाण: ‘आगम’ (वैध अधिग्रहण) और ‘भुक्ति’ (कब्ज़ा/भोग) का सम्बन्ध (२.२४–२.२९)।</Explanation>
+        <Explanation lang="en" source="ai-draft">The penalty for misappropriating protected property. Proof of ownership: the relation between title (āgama, lawful acquisition) and possession (bhukti) (2.24–2.29).</Explanation>
+        <Explanation lang="te" source="ai-draft">రక్షిత ఆస్తి ఆక్రమణకు శిక్ష. యాజమాన్య నిరూపణ: ‘ఆగమం’ (చట్టబద్ధ సంపాదన), ‘భుక్తి’ (స్వాధీనం/అనుభవం) మధ్య సంబంధం (2.24–2.29).</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="आध्यादीनाम्" type="सुबन्त" base="आध्यादि" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध (कृद्योगे कर्मणि)" sutra="कर्तृकर्मणोः कृति (२.३.६५)" />
+          <Pada form="विहर्तारम्" type="सुबन्त" base="विहर्तृ" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="गौण कर्म (दापयेत्-द्विकर्मक)" />
+          <Pada form="धनिने" type="सुबन्त" base="धनिन्" linga="पुं" vibhakti="चतुर्थी" vachana="एक" karaka="सम्प्रदान" sutra="चतुर्थी सम्प्रदाने (२.३.१३)" />
+          <Pada form="दापयेत्" type="तिङन्त" base="दा + णिच्" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१); अर्तिह्री… पुक् (७.३.३६)" />
+          <Pada form="धनम्" type="सुबन्त" base="धन" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="दण्डम्" type="सुबन्त" base="दण्ड" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="तत्समम्" type="सुबन्त" base="तत्सम" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (दण्डम्)" />
+          <Pada form="राज्ञे" type="सुबन्त" base="राजन्" linga="पुं" vibhakti="चतुर्थी" vachana="एक" karaka="सम्प्रदान" sutra="चतुर्थी सम्प्रदाने (२.३.१३)" />
+          <Pada form="शक्त्यपेक्षम्" type="अव्यय" base="शक्त्यपेक्षम्" karaka="प्रकार (क्रियाविशेषण)" />
+          <Pada form="अथ" type="अव्यय" base="अथ" karaka="समुच्चय" />
+          <Pada form="अपि" type="अव्यय" base="अपि" karaka="समुच्चय" />
+          <Pada form="वा" type="अव्यय" base="वा" karaka="विकल्प" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="आध्यादीनाम्" split="आधि + आदीनाम्" type="यण्" sutra="इको यणचि (६.१.७७)" />
+          <Sandhiccheda result="दापयेद्धनम्" split="दापयेत् + धनम्" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="शक्त्यपेक्षमथापि" split="शक्ति + अपेक्षम् + अथ + अपि" type="यण्; दीर्घ" sutra="इको यणचि (६.१.७७); अकः सवर्णे दीर्घः (६.१.१०१)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="आध्यादयः" vigraha="आधिः आदिः येषां ते" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+          <Samasta word="तत्समम्" vigraha="तेन समम्" type="तृतीया तत्पुरुष" sutra="कर्तृकरणे कृता बहुलम् (२.१.३२)" />
+          <Samasta word="शक्त्यपेक्षम्" vigraha="शक्तिम् अपेक्ष्य" type="सुप्सुपा/अव्ययीभाव-वत्" sutra="सह सुपा (२.१.४)" />
+        </Samasa>
       </Shloka>
       <Shloka number="27" id="ys-0396">
         <SanskritText>आगमोऽभ्यधिको भोगाद्विना पूर्वक्रमागतात्। आगमेऽपि बलं नैव भुक्तिः स्तोकापि यत्र नो॥</SanskritText>
@@ -17804,11 +18445,40 @@
         </Padaccheda>
         <Anvaya>पूर्वक्रमागतात् (भोगात्) विना आगमः भोगात् अभ्यधिकः; यत्र स्तोका अपि भुक्तिः नो, (तत्र) आगमे अपि बलं न एव।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽ।ऽ।।ऽऽऽ | ।ऽऽऽ।ऽ।ऽ | ऽ।ऽ।।ऽऽ। | ऽऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">पूर्वक्रमागतात् (भोगात्) विना = पीढ़ियों से चले आ रहे भोग के अतिरिक्त; आगमः भोगात् अभ्यधिकः = आगम (वैध अधिग्रहण-प्रमाण) भोग (कब्ज़े) से अधिक बलवान् है; यत्र स्तोका अपि भुक्तिः नो = जहाँ थोड़ा भी भोग (कब्ज़ा) नहीं है; आगमे अपि बलम् न एव = वहाँ आगम में भी बल नहीं है</Padartha>
+        <Meaning lang="hi" source="ai-draft">पीढ़ियों से चले आ रहे भोग को छोड़कर, आगम (वैध अधिग्रहण) भोग से अधिक बलवान् है; पर जहाँ थोड़ा भी भोग (कब्ज़ा) न हो, वहाँ आगम में भी बल नहीं रहता।</Meaning>
+        <Meaning lang="en" source="ai-draft">Title (āgama) is stronger than possession, except possession inherited over generations; but where there is not even a little possession, title too has no force.</Meaning>
+        <Meaning lang="te" source="ai-draft">తరతరాలుగా వస్తున్న అనుభవం తప్ప, ఆగమం (చట్టబద్ధ సంపాదన) భుక్తి కంటే బలమైనది; కానీ కొంచెం కూడా భుక్తి లేని చోట ఆగమానికి కూడా బలం లేదు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">आगम और भुक्ति एक-दूसरे को पुष्ट करते हैं — केवल कागज़ी अधिकार, बिना कब्ज़े के, कमज़ोर है। स्वामित्व-प्रमाण: ‘आगम’ (वैध अधिग्रहण) और ‘भुक्ति’ (कब्ज़ा/भोग) का सम्बन्ध (२.२४–२.२९)।</Explanation>
+        <Explanation lang="en" source="ai-draft">Title and possession support each other — a paper title with no possession at all is weak. Proof of ownership: the relation between title (āgama, lawful acquisition) and possession (bhukti) (2.24–2.29).</Explanation>
+        <Explanation lang="te" source="ai-draft">ఆగమం, భుక్తి పరస్పరం బలపరచుకుంటాయి — స్వాధీనం లేని కాగితపు హక్కు బలహీనం. యాజమాన్య నిరూపణ: ‘ఆగమం’ (చట్టబద్ధ సంపాదన), ‘భుక్తి’ (స్వాధీనం/అనుభవం) మధ్య సంబంధం (2.24–2.29).</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="आगमः" type="सुबन्त" base="आगम" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="अभ्यधिकः" type="सुबन्त" base="अभ्यधिक" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="भोगात्" type="सुबन्त" base="भोग" linga="पुं" vibhakti="पञ्चमी" vachana="एक" karaka="अवधि (तुलना)" sutra="पञ्चमी विभक्ते (२.३.४२)" />
+          <Pada form="विना" type="अव्यय" base="विना" karaka="वर्जन" />
+          <Pada form="पूर्वक्रमागतात्" type="सुबन्त" base="पूर्वक्रमागत" linga="पुं" vibhakti="पञ्चमी" vachana="एक" karaka="वर्जन (विना-योग)" sutra="पृथग्विनानानाभिस्तृतीयान्यतरस्याम् (२.३.३२) — पञ्चमी अपि" />
+          <Pada form="आगमे" type="सुबन्त" base="आगम" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="अपि" type="अव्यय" base="अपि" karaka="अतिशय" />
+          <Pada form="बलम्" type="सुबन्त" base="बल" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="एव" type="अव्यय" base="एव" karaka="अवधारण" />
+          <Pada form="भुक्तिः" type="सुबन्त" base="भुक्ति" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="स्तोका" type="सुबन्त" base="स्तोक" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (भुक्तिः)" />
+          <Pada form="अपि" type="अव्यय" base="अपि" karaka="अतिशय" />
+          <Pada form="यत्र" type="अव्यय" base="यद् + त्रल्" karaka="अधिकरण" />
+          <Pada form="नो" type="अव्यय" base="नो" karaka="निषेध" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="आगमोऽभ्यधिको भोगाद्विना" split="आगमः + अभ्यधिकः + भोगात् + विना" type="पूर्वरूप; उत्व; जश्त्व" sutra="ससजुषो रुः (८.२.६६); अतो रोरप्लुतादप्लुते (६.१.११३); आद्गुणः (६.१.८७); एङः पदान्तादति (६.१.१०९); ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७); झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="आगमेऽपि" split="आगमे + अपि" type="पूर्वरूप" sutra="एङः पदान्तादति (६.१.१०९)" />
+          <Sandhiccheda result="नैव" split="न + एव" type="वृद्धि" sutra="वृद्धिरेचि (६.१.८८)" />
+          <Sandhiccheda result="स्तोकापि" split="स्तोका + अपि" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="पूर्वक्रमागतः" vigraha="पूर्वक्रमेण आगतः" type="तृतीया तत्पुरुष" sutra="कर्तृकरणे कृता बहुलम् (२.१.३२)" />
+        </Samasa>
       </Shloka>
       <Shloka number="28" id="ys-0397">
         <SanskritText>आगमस्तु कृतो येन सोऽभियुक्तस्तमुद्धरेत्। न तत्सुतस्तत्सुतो वा भुक्तिस्तत्र गरीयसी॥</SanskritText>
@@ -17831,11 +18501,39 @@
         </Padaccheda>
         <Anvaya>येन तु आगमः कृतः, सः अभियुक्तः तम् उद्धरेत्; तत्सुतः तत्सुतः वा न (उद्धरेत्), तत्र भुक्तिः गरीयसी।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या, र-विपुला" source="computed" pattern="ऽ।ऽ।।ऽऽ। | ऽ।ऽऽ।ऽ।ऽ | ।ऽ।ऽऽ।ऽऽ | ऽऽऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">येन तु आगमः कृतः = जिसने (सम्पत्ति का) अधिग्रहण किया; सः अभियुक्तः = (यदि) उस पर मुकदमा हो; तम् उद्धरेत् = (तो) वह उस (आगम) को सिद्ध करे; तत्सुतः तत्सुतः वा न = उसका पुत्र या पौत्र नहीं (सिद्ध करने को बाध्य); तत्र भुक्तिः गरीयसी = वहाँ भोग (कब्ज़ा) अधिक महत्वपूर्ण है</Padartha>
+        <Meaning lang="hi" source="ai-draft">जिसने सम्पत्ति का अधिग्रहण (आगम) किया, उस पर मुकदमा हो तो वह (आगम का) प्रमाण दे; उसके पुत्र या पौत्र को ऐसा प्रमाण देना आवश्यक नहीं — उनके लिए भोग (कब्ज़ा) ही अधिक महत्वपूर्ण है।</Meaning>
+        <Meaning lang="en" source="ai-draft">The one who acquired (the property), if sued, must prove his title; not so his son or grandson — for them possession weighs more.</Meaning>
+        <Meaning lang="te" source="ai-draft">(ఆస్తిని) సంపాదించినవానిపై వ్యాజ్యం వేస్తే అతడు తన ఆగమాన్ని నిరూపించాలి; అతని కుమారుడు లేదా మనుమడు అలా నిరూపించనక్కర్లేదు — వారికి భుక్తే ఎక్కువ ముఖ్యం.</Meaning>
+        <Explanation lang="hi" source="ai-draft">प्रमाण का भार पीढ़ी के अनुसार बदलता है। मूल में ‘तत्सुतस्तत्सुतः’ — पुत्र और पुत्र का पुत्र। स्वामित्व-प्रमाण: ‘आगम’ (वैध अधिग्रहण) और ‘भुक्ति’ (कब्ज़ा/भोग) का सम्बन्ध (२.२४–२.२९)।</Explanation>
+        <Explanation lang="en" source="ai-draft">The burden of proof shifts with the generations. ‘Tatsutas tatsutaḥ’: his son and that son's son. Proof of ownership: the relation between title (āgama, lawful acquisition) and possession (bhukti) (2.24–2.29).</Explanation>
+        <Explanation lang="te" source="ai-draft">నిరూపణ భారం తరాన్ని బట్టి మారుతుంది. ‘తత్సుతస్తత్సుతః’ — కుమారుడు, అతని కుమారుడు. యాజమాన్య నిరూపణ: ‘ఆగమం’ (చట్టబద్ధ సంపాదన), ‘భుక్తి’ (స్వాధీనం/అనుభవం) మధ్య సంబంధం (2.24–2.29).</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="आगमः" type="सुबन्त" base="आगम" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता (कर्मवाच्य)" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="विशेष" />
+          <Pada form="कृतः" type="कृदन्त" base="कृ" dhatu="डुकृञ् करणे" gana="तनादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="येन" type="सुबन्त (सर्वनाम)" base="यद्" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="कर्ता (अनुक्त)" />
+          <Pada form="सः" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="अभियुक्तः" type="कृदन्त" base="अभि + युज्" dhatu="युजिर् योगे" gana="रुधादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (सः)" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="तम्" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="उद्धरेत्" type="तिङन्त" base="उत् + हृ" dhatu="हृञ् हरणे" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" note="उत्तरदायित्व निभाना/सिद्ध करना अर्थ।" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="तत्सुतः" type="सुबन्त" base="तत्सुत" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तत्सुतः" type="सुबन्त" base="तत्सुत" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="वा" type="अव्यय" base="वा" karaka="विकल्प" />
+          <Pada form="भुक्तिः" type="सुबन्त" base="भुक्ति" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तत्र" type="अव्यय" base="तत्र" karaka="अधिकरण" />
+          <Pada form="गरीयसी" type="सुबन्त" base="गरीयस्" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" note="गुरु + ईयसुन् (प्रियस्थिर… गर, ६.४.१५७); उगितश्च (४.१.६) — ङीप्।" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="आगमस्तु" split="आगमः + तु" type="विसर्ग → स्" sutra="विसर्जनीयस्य सः (८.३.३४)" />
+          <Sandhiccheda result="कृतो येन सोऽभियुक्तस्तमुद्धरेत्" split="कृतः + येन + सः + अभियुक्तः + तम् + उद्धरेत्" type="उत्व; पूर्वरूप; स्; जश्त्व-पूर्वसवर्ण" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७); ससजुषो रुः (८.२.६६); अतो रोरप्लुतादप्लुते (६.१.११३); आद्गुणः (६.१.८७); एङः पदान्तादति (६.१.१०९); विसर्जनीयस्य सः (८.३.३४)" />
+          <Sandhiccheda result="भुक्तिस्तत्र" split="भुक्तिः + तत्र" type="विसर्ग → स्" sutra="विसर्जनीयस्य सः (८.३.३४)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="तत्सुतः" vigraha="तस्य सुतः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="29" id="ys-0398">
         <SanskritText>योऽभियुक्तः परेतः स्यात्तस्य रिक्थी तमुद्धरेत्। न तत्र कारणं भुक्तिरागमेन विनाकृता॥</SanskritText>
@@ -17857,11 +18555,37 @@
         </Padaccheda>
         <Anvaya>यः अभियुक्तः परेतः स्यात्, तस्य रिक्थी तम् उद्धरेत्; तत्र आगमेन विनाकृता भुक्तिः कारणं न।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽ।ऽऽ।ऽऽऽ | ऽ।ऽऽ।ऽ।ऽ | ।ऽ।ऽ।ऽऽ। | ऽ।ऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">यः अभियुक्तः परेतः स्यात् = जिस पर मुकदमा है वह (बीच में) मर जाए; तस्य रिक्थी = (तो) उसका उत्तराधिकारी; तम् उद्धरेत् = उस (आगम) को सिद्ध करे; तत्र = उस (स्थिति) में; आगमेन विनाकृता भुक्तिः = आगम (प्रमाण) के बिना भोग; कारणम् न = आधार नहीं है</Padartha>
+        <Meaning lang="hi" source="ai-draft">जिस पर मुकदमा चल रहा हो वह यदि मर जाए, तो उसका उत्तराधिकारी (आगम का) प्रमाण दे; उस स्थिति में आगम के बिना केवल भोग (कब्ज़ा) पर्याप्त आधार नहीं है।</Meaning>
+        <Meaning lang="en" source="ai-draft">If the person sued dies (during the suit), his heir must prove the title; in that case possession without title is no ground.</Meaning>
+        <Meaning lang="te" source="ai-draft">వ్యాజ్యం ఎదుర్కొంటున్నవాడు మరణిస్తే అతని వారసుడు (ఆగమాన్ని) నిరూపించాలి; ఆ స్థితిలో ఆగమం లేని భుక్తి ఆధారం కాదు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">लम्बित मुकदमे में उत्तराधिकारी पर प्रमाण का भार। स्वामित्व-प्रमाण: ‘आगम’ (वैध अधिग्रहण) और ‘भुक्ति’ (कब्ज़ा/भोग) का सम्बन्ध (२.२४–२.२९)।</Explanation>
+        <Explanation lang="en" source="ai-draft">In a pending suit, the burden of proof passes to the heir. Proof of ownership: the relation between title (āgama, lawful acquisition) and possession (bhukti) (2.24–2.29).</Explanation>
+        <Explanation lang="te" source="ai-draft">పెండింగ్ వ్యాజ్యంలో నిరూపణ భారం వారసునిపై పడుతుంది. యాజమాన్య నిరూపణ: ‘ఆగమం’ (చట్టబద్ధ సంపాదన), ‘భుక్తి’ (స్వాధీనం/అనుభవం) మధ్య సంబంధం (2.24–2.29).</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="यः" type="सुबन्त (सर्वनाम)" base="यद्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="अभियुक्तः" type="कृदन्त" base="अभि + युज्" dhatu="युजिर् योगे" gana="रुधादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="परेतः" type="कृदन्त" base="परा + इ" dhatu="इण् गतौ" gana="अदादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="स्यात्" type="तिङन्त" base="अस्" dhatu="अस भुवि" gana="अदादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="तस्य" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="रिक्थी" type="सुबन्त" base="रिक्थिन्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तम्" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="उद्धरेत्" type="तिङन्त" base="उत् + हृ" dhatu="हृञ् हरणे" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" note="उत्तरदायित्व निभाना/सिद्ध करना अर्थ।" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="तत्र" type="अव्यय" base="तत्र" karaka="अधिकरण" />
+          <Pada form="कारणम्" type="सुबन्त" base="कारण" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="भुक्तिः" type="सुबन्त" base="भुक्ति" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="आगमेन" type="सुबन्त" base="आगम" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="वर्जन (विना-योग)" />
+          <Pada form="विनाकृता" type="सुबन्त" base="विनाकृत" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (भुक्तिः)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="योऽभियुक्तः परेतः" split="यः + अभियुक्तः" type="पूर्वरूप" sutra="ससजुषो रुः (८.२.६६); अतो रोरप्लुतादप्लुते (६.१.११३); आद्गुणः (६.१.८७); एङः पदान्तादति (६.१.१०९)" />
+          <Sandhiccheda result="भुक्तिरागमेन" split="भुक्तिः + आगमेन" type="र्" sutra="ससजुषो रुः (८.२.६६) — र् शेष" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="विनाकृता" vigraha="विना कृता" type="गति समास (साक्षात्प्रभृति)" sutra="कुगतिप्रादयः (२.२.१८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="30" id="ys-0399">
         <SanskritText>नृपेणाधिकृताः पूगाः श्रेणयोऽथ कुलानि च। पूर्वं पूर्वं गुरु ज्ञेयं व्यवहारविधौ नृणाम्॥</SanskritText>
@@ -17882,11 +18606,37 @@
         </Padaccheda>
         <Anvaya>नृपेण अधिकृताः, पूगाः, श्रेणयः, अथ कुलानि च — नृणां व्यवहारविधौ पूर्वं पूर्वं गुरु ज्ञेयम्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽऽ।।ऽऽऽ | ऽ।ऽ।।ऽ।। | ऽऽऽऽ।ऽऽऽ | ।।ऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">नृपेण अधिकृताः = राजा द्वारा नियुक्त (न्यायालय); पूगाः = पूग (एक स्थान पर रहने वाले विभिन्न जातियों के समूह); श्रेणयः = श्रेणियाँ (व्यापारी/शिल्पी संघ); अथ कुलानि च = और कुल (परिवार-पंचायत); नृणाम् व्यवहारविधौ = मनुष्यों के मुकदमों में; पूर्वम् पूर्वम् गुरु ज्ञेयम् = पहले-पहले वाला अधिक महत्वपूर्ण (उच्च) जानना चाहिए</Padartha>
+        <Meaning lang="hi" source="ai-draft">राजा द्वारा नियुक्त (न्यायालय), पूग (नगर/ग्राम-समूह), श्रेणी (व्यवसायी संघ) और कुल (परिवार-पंचायत) — मुकदमों में इनमें पहले-पहले वाले का निर्णय अधिक मान्य (उच्चतर) जानना चाहिए।</Meaning>
+        <Meaning lang="en" source="ai-draft">Courts appointed by the king, assemblies (pūga), guilds (śreṇī) and family councils (kula) — in legal proceedings each earlier one is to be regarded as higher in authority than the next.</Meaning>
+        <Meaning lang="te" source="ai-draft">రాజు నియమించిన (న్యాయస్థానం), పూగాలు (సముదాయ సభలు), శ్రేణులు (వృత్తి సంఘాలు), కులాలు (కుటుంబ పంచాయతీలు) — వ్యాజ్యాలలో వీటిలో ముందు చెప్పినది తరువాతిదానికంటే ఉన్నతమైనదిగా తెలుసుకోవాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">न्यायालयों का पदानुक्रम: कुल → श्रेणी → पूग → राजकीय न्यायालय (अपील का क्रम)।</Explanation>
+        <Explanation lang="en" source="ai-draft">A hierarchy of tribunals: family council → guild → assembly → royal court (the order of appeal).</Explanation>
+        <Explanation lang="te" source="ai-draft">న్యాయస్థానాల శ్రేణి: కులం → శ్రేణి → పూగం → రాజ న్యాయస్థానం (అప్పీలు క్రమం).</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="नृपेण" type="सुबन्त" base="नृप" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="कर्ता (अनुक्त)" />
+          <Pada form="अधिकृताः" type="सुबन्त" base="अधिकृत" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="पूगाः" type="सुबन्त" base="पूग" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="श्रेणयः" type="सुबन्त" base="श्रेणि" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="अथ" type="अव्यय" base="अथ" karaka="समुच्चय" />
+          <Pada form="कुलानि" type="सुबन्त" base="कुल" linga="नपुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="पूर्वम्" type="अव्यय" base="पूर्वम्" karaka="क्रम" />
+          <Pada form="पूर्वम्" type="अव्यय" base="पूर्वम्" karaka="क्रम (वीप्सा)" sutra="नित्यवीप्सयोः (८.१.४)" />
+          <Pada form="गुरु" type="सुबन्त" base="गुरु" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="ज्ञेयम्" type="कृदन्त" base="ज्ञा" dhatu="ज्ञा अवबोधने" gana="क्र्यादि" pratyaya="यत्" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="अचो यत् (३.१.९७); ईद्यति (६.४.६५)" />
+          <Pada form="व्यवहारविधौ" type="सुबन्त" base="व्यवहारविधि" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="नृणाम्" type="सुबन्त" base="नृ" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="नृ च (६.४.६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="नृपेणाधिकृताः" split="नृपेण + अधिकृताः" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="श्रेणयोऽथ" split="श्रेणयः + अथ" type="पूर्वरूप" sutra="ससजुषो रुः (८.२.६६); अतो रोरप्लुतादप्लुते (६.१.११३); आद्गुणः (६.१.८७); एङः पदान्तादति (६.१.१०९)" />
+          <Sandhiccheda result="पूर्वं पूर्वं गुरु" split="पूर्वम् + पूर्वम् + गुरु" type="अनुस्वार" sutra="मोऽनुस्वारः (८.३.२३)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="व्यवहारविधिः" vigraha="व्यवहारस्य विधिः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="31" id="ys-0400">
         <SanskritText>बलोपाधिविनिर्वृत्तान्व्यवहारान्निवर्तयेत्। स्त्रीनक्तमन्तरागारबहिःशत्रुकृतांस्तथा॥</SanskritText>
@@ -17899,11 +18649,29 @@
         </Padaccheda>
         <Anvaya>बलोपाधिविनिर्वृत्तान्, तथा स्त्रीनक्तमन्तरागारबहिःशत्रुकृतान् व्यवहारान् निवर्तयेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽऽ।।ऽऽऽ | ।।ऽऽ।ऽ।ऽ | ऽऽ।ऽ।ऽऽ। | ।ऽऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">बलोपाधिविनिर्वृत्तान् = बल-प्रयोग या छल-कपट से किए गए; तथा स्त्रीनक्तमन्तरागारबहिःशत्रुकृतान् = तथा स्त्री (असमर्थ) द्वारा, रात में, घर के भीतर (गुप्त रूप से), बाहर (एकान्त में) या शत्रु द्वारा किए गए; व्यवहारान् = लेन-देन को; निवर्तयेत् = रद्द कर दे</Padartha>
+        <Meaning lang="hi" source="ai-draft">बल-प्रयोग या छल से किए गए, तथा (असमर्थ) स्त्री द्वारा, रात में, घर के भीतर गुप्त रूप से, (गाँव से) बाहर एकान्त में या शत्रु द्वारा किए गए लेन-देन को (राजा) रद्द कर दे।</Meaning>
+        <Meaning lang="en" source="ai-draft">(The king) should annul transactions brought about by force or fraud, and those made by a (dependent) woman, at night, secretly inside a house, outside (in a lonely place), or by an enemy.</Meaning>
+        <Meaning lang="te" source="ai-draft">బలవంతంగా గానీ మోసంతో గానీ చేసిన లావాదేవీలను, అలాగే (ఆధారపడిన) స్త్రీ చేసినవి, రాత్రివేళ, ఇంటిలోపల రహస్యంగా, (ఊరి) బయట ఏకాంతంలో, శత్రువు చేసిన లావాదేవీలను (రాజు) రద్దు చేయాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">अमान्य अनुबन्ध: दबाव, धोखा, या संदिग्ध परिस्थितियाँ। स्त्री के विषय में नियम ग्रन्थ-काल की आश्रित-व्यवस्था का है; आधुनिक विधि में स्त्री पूर्ण अनुबन्ध-क्षमता रखती है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Void transactions: duress, fraud or suspicious circumstances. The rule about women reflects the dependency of women in the text's time; under modern law women have full capacity to contract.</Explanation>
+        <Explanation lang="te" source="ai-draft">చెల్లని లావాదేవీలు: బలవంతం, మోసం, అనుమానాస్పద పరిస్థితులు. స్త్రీల గురించిన నియమం గ్రంథకాలపు ఆశ్రిత వ్యవస్థకు చెందినది; ఆధునిక చట్టంలో స్త్రీలకు పూర్తి ఒప్పంద సామర్థ్యం ఉంది.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="बलोपाधिविनिर्वृत्तान्" type="सुबन्त" base="बलोपाधिविनिर्वृत्त" linga="पुं" vibhakti="द्वितीया" vachana="बहु" karaka="विशेषण (व्यवहारान्)" />
+          <Pada form="व्यवहारान्" type="सुबन्त" base="व्यवहार" linga="पुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="निवर्तयेत्" type="तिङन्त" base="नि + वृत् + णिच्" dhatu="वृतु वर्तने" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="स्त्रीनक्तमन्तरागारबहिःशत्रुकृतान्" type="सुबन्त" base="स्त्रीनक्तमन्तरागारबहिःशत्रुकृत" linga="पुं" vibhakti="द्वितीया" vachana="बहु" karaka="विशेषण (व्यवहारान्)" />
+          <Pada form="तथा" type="अव्यय" base="तथा" karaka="समुच्चय" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="बलोपाधि" split="बल + उपाधि" type="गुण" sutra="आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="बहिःशत्रु" split="बहिः + शत्रु" type="विसर्ग यथावत्" sutra="वा शरि (८.३.३६)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="बलोपाधिविनिर्वृत्ताः" vigraha="बलेन उपाधिना च विनिर्वृत्ताः" type="तृतीया तत्पुरुष (द्वन्द्वगर्भ)" sutra="कर्तृकरणे कृता बहुलम् (२.१.३२)" />
+          <Samasta word="स्त्री…शत्रुकृताः" vigraha="स्त्रिया नक्तम् अन्तरागारे बहिः शत्रुणा वा कृताः" type="तृतीया/सप्तमी तत्पुरुष (बहुपदगर्भ)" sutra="कर्तृकरणे कृता बहुलम् (२.१.३२)" />
+        </Samasa>
       </Shloka>
       <Shloka number="32" id="ys-0401">
         <SanskritText>मत्तोन्मत्तार्तव्यसनिबालभीतादियोजितः। असंबद्धकृतश्चैव व्यवहारो न सिध्यति॥</SanskritText>
@@ -17918,11 +18686,33 @@
         </Padaccheda>
         <Anvaya>मत्तोन्मत्तार्तव्यसनिबालभीतादियोजितः असंबद्धकृतः च एव व्यवहारः न सिध्यति।</Anvaya>
         <Chandas name="अनुष्टुप्" type="भ-विपुला, पथ्या" source="computed" pattern="ऽऽऽऽऽ।।। | ऽ।ऽऽ।ऽ।ऽ | ।ऽऽ।।ऽऽऽ | ।।ऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">मत्तोन्मत्तार्तव्यसनिबालभीतादियोजितः = नशे में धुत्त, उन्मत्त, पीड़ित, व्यसनी, बालक, डरे हुए आदि द्वारा किया गया; असंबद्धकृतः च एव = और असम्बद्ध (अधिकार-रहित) व्यक्ति द्वारा किया गया; व्यवहारः न सिध्यति = लेन-देन मान्य नहीं होता</Padartha>
+        <Meaning lang="hi" source="ai-draft">नशे में धुत्त, उन्मत्त, पीड़ित, व्यसनी, बालक, भयभीत आदि द्वारा किया गया, और अधिकार-रहित (असम्बद्ध) व्यक्ति द्वारा किया गया लेन-देन मान्य नहीं होता।</Meaning>
+        <Meaning lang="en" source="ai-draft">A transaction made by one who is intoxicated, insane, in distress, addicted, a minor, frightened and the like, or by an unauthorised person, is not valid.</Meaning>
+        <Meaning lang="te" source="ai-draft">మత్తులో ఉన్నవాడు, ఉన్మత్తుడు, బాధలో ఉన్నవాడు, వ్యసనపరుడు, బాలుడు, భయపడినవాడు మొదలైనవారు చేసిన, అలాగే అధికారం లేని వ్యక్తి చేసిన లావాదేవీ చెల్లదు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">अनुबन्ध-क्षमता का अभाव — आधुनिक संविदा-विधि के अनुरूप सिद्धान्त।</Explanation>
+        <Explanation lang="en" source="ai-draft">Lack of capacity to contract — a principle close to modern contract law.</Explanation>
+        <Explanation lang="te" source="ai-draft">ఒప్పంద సామర్థ్యం లేకపోవడం — ఆధునిక ఒప్పంద చట్టానికి దగ్గరగా ఉన్న సూత్రం.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="मत्तोन्मत्तार्तव्यसनिबालभीतादियोजितः" type="सुबन्त" base="मत्तोन्मत्तार्तव्यसनिबालभीतादियोजित" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (व्यवहारः)" />
+          <Pada form="असंबद्धकृतः" type="सुबन्त" base="असंबद्धकृत" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (व्यवहारः)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="एव" type="अव्यय" base="एव" karaka="अवधारण" />
+          <Pada form="व्यवहारः" type="सुबन्त" base="व्यवहार" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="सिध्यति" type="तिङन्त" base="सिध्" dhatu="षिधु संराद्धौ" gana="दिवादि" pada="परस्मैपद" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="मत्तोन्मत्तार्त" split="मत्त + उन्मत्त + आर्त" type="गुण; दीर्घ" sutra="आद्गुणः (६.१.८७); अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="असंबद्धकृतश्चैव" split="असंबद्धकृतः + च + एव" type="श्; वृद्धि" sutra="विसर्जनीयस्य सः (८.३.३४); स्तोः श्चुना श्चुः (८.४.४०); वृद्धिरेचि (६.१.८८)" />
+          <Sandhiccheda result="व्यवहारो न" split="व्यवहारः + न" type="उत्व" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="मत्त…भीतादयः" vigraha="मत्तः च उन्मत्तः च आर्तः च व्यसनी च बालः च भीतः च, ते आदयः येषां ते" type="बहुव्रीहि (द्वन्द्वगर्भ)" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+          <Samasta word="…योजितः" vigraha="मत्तादिभिः योजितः" type="तृतीया तत्पुरुष" sutra="कर्तृकरणे कृता बहुलम् (२.१.३२)" />
+          <Samasta word="असंबद्धकृतः" vigraha="असंबद्धेन कृतः" type="तृतीया तत्पुरुष" sutra="कर्तृकरणे कृता बहुलम् (२.१.३२)" />
+        </Samasa>
       </Shloka>
       <Shloka number="33" id="ys-0402">
         <SanskritText>प्रनष्टाधिगतं देयं नृपेण धनिने धनम्। विभावयेन्न चेल्लिङ्गैस्तत्समं दण्डमर्हति॥</SanskritText>
@@ -17942,11 +18732,36 @@
         </Padaccheda>
         <Anvaya>प्रनष्टाधिगतं धनं नृपेण धनिने देयम्; (सः) लिङ्गैः चेत् न विभावयेत्, तत्समं दण्डम् अर्हति।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽऽ।।ऽऽऽ | ।ऽ।।।ऽ।। | ।ऽ।ऽ।ऽऽऽ | ऽ।ऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">प्रनष्टाधिगतम् धनम् = खोया हुआ (और फिर) मिला धन; नृपेण धनिने देयम् = राजा द्वारा (उसके) स्वामी को लौटाया जाना चाहिए; चेत् लिङ्गैः न विभावयेत् = यदि (दावेदार) चिह्नों से (अपना स्वामित्व) सिद्ध न कर सके; तत्समम् दण्डम् अर्हति = (तो) उसके बराबर दण्ड का भागी है</Padartha>
+        <Meaning lang="hi" source="ai-draft">खोया हुआ और (राजकर्मचारियों को) मिला धन राजा उसके स्वामी को लौटाए; पर यदि दावेदार चिह्नों (पहचान) से अपना स्वामित्व सिद्ध न कर सके, तो वह उतने ही धन के दण्ड का भागी है।</Meaning>
+        <Meaning lang="en" source="ai-draft">Lost property that has been found should be returned by the king to its owner; but if the claimant cannot prove it by marks of identification, he deserves a fine equal to it.</Meaning>
+        <Meaning lang="te" source="ai-draft">పోగొట్టుకొని (రాజోద్యోగులకు) దొరికిన ధనాన్ని రాజు దాని యజమానికి తిరిగి ఇవ్వాలి; కానీ వాదించేవాడు గుర్తుల ద్వారా తన యాజమాన్యాన్ని నిరూపించలేకపోతే, అంతే మొత్తం జరిమానాకు అర్హుడు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">खोई सम्पत्ति (lost property) का नियम — झूठे दावे पर दण्ड।</Explanation>
+        <Explanation lang="en" source="ai-draft">The rule on lost property — with a penalty for false claims.</Explanation>
+        <Explanation lang="te" source="ai-draft">పోయిన ఆస్తి నియమం — తప్పుడు వాదనకు జరిమానా.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="प्रनष्टाधिगतम्" type="सुबन्त" base="प्रनष्टाधिगत" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (धनम्)" />
+          <Pada form="देयम्" type="कृदन्त" base="दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pratyaya="यत्" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="अचो यत् (३.१.९७); ईद्यति (६.४.६५)" />
+          <Pada form="नृपेण" type="सुबन्त" base="नृप" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="कर्ता (अनुक्त)" />
+          <Pada form="धनिने" type="सुबन्त" base="धनिन्" linga="पुं" vibhakti="चतुर्थी" vachana="एक" karaka="सम्प्रदान" sutra="चतुर्थी सम्प्रदाने (२.३.१३)" />
+          <Pada form="धनम्" type="सुबन्त" base="धन" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="विभावयेत्" type="तिङन्त" base="वि + भू + णिच्" dhatu="भू सत्तायाम्" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="चेत्" type="अव्यय" base="चेत्" karaka="शर्त" />
+          <Pada form="लिङ्गैः" type="सुबन्त" base="लिङ्ग" linga="नपुं" vibhakti="तृतीया" vachana="बहु" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+          <Pada form="तत्समम्" type="सुबन्त" base="तत्सम" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (दण्डम्)" />
+          <Pada form="दण्डम्" type="सुबन्त" base="दण्ड" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="अर्हति" type="तिङन्त" base="अर्ह्" dhatu="अर्ह पूजायाम्" gana="भ्वादि" pada="परस्मैपद" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="प्रनष्टाधिगतम्" split="प्रनष्ट + अधिगतम्" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="विभावयेन्न चेल्लिङ्गैस्तत्समम्" split="विभावयेत् + न + चेत् + लिङ्गैः + तत्समम्" type="अनुनासिक; परसवर्ण (ल्); स्" sutra="यरोऽनुनासिकेऽनुनासिको वा (८.४.४५); तोर्लि (८.४.६०); विसर्जनीयस्य सः (८.३.३४)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="प्रनष्टाधिगतम्" vigraha="प्रनष्टं (पश्चात्) अधिगतम्" type="कर्मधारय (पूर्वकाल)" sutra="पूर्वकालैकसर्वजरत्… (२.१.४९)" />
+          <Samasta word="तत्समः" vigraha="तेन समः" type="तृतीया तत्पुरुष" sutra="कर्तृकरणे कृता बहुलम् (२.१.३२)" />
+        </Samasa>
       </Shloka>
       <Shloka number="34" id="ys-0403">
         <SanskritText>राजा लब्ध्वा निधिं दद्याद्द्विजेभ्योऽर्धं द्विजः पुनः। विद्वानशेषमादद्यात्स सर्वस्य प्रभुर्यतः॥</SanskritText>
@@ -17969,11 +18784,38 @@
         </Padaccheda>
         <Anvaya>राजा निधिं लब्ध्वा द्विजेभ्यः अर्धं दद्यात्; विद्वान् द्विजः पुनः अशेषम् आदद्यात्, यतः सः सर्वस्य प्रभुः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽऽ।ऽऽऽ | ।ऽऽऽ।ऽ।ऽ | ऽऽ।ऽ।ऽऽऽ | ।ऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">राजा निधिम् लब्ध्वा = राजा (भूमि में गड़ा) खज़ाना पाकर; द्विजेभ्यः अर्धम् दद्यात् = आधा ब्राह्मणों को दे; विद्वान् द्विजः पुनः = पर विद्वान् ब्राह्मण (को मिले तो); अशेषम् आदद्यात् = (वह) पूरा ले ले; यतः सः सर्वस्य प्रभुः = क्योंकि वह सबका स्वामी (माना गया) है</Padartha>
+        <Meaning lang="hi" source="ai-draft">राजा को गड़ा खज़ाना मिले तो वह आधा ब्राह्मणों को दे; पर यदि विद्वान् ब्राह्मण को मिले तो वह पूरा रख ले, क्योंकि (ग्रन्थ के अनुसार) वह सबका स्वामी है।</Meaning>
+        <Meaning lang="en" source="ai-draft">A king who finds treasure-trove should give half to Brāhmaṇas; but a learned Brāhmaṇa who finds it may take all, since he is (held to be) lord of all.</Meaning>
+        <Meaning lang="te" source="ai-draft">రాజుకు నిధి దొరికితే సగాన్ని బ్రాహ్మణులకు ఇవ్వాలి; విద్వాంసుడైన బ్రాహ్మణునికి దొరికితే అతడు మొత్తాన్ని తీసుకోవచ్చు, ఎందుకంటే (గ్రంథం ప్రకారం) అతడు అందరికీ ప్రభువు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">निधि (treasure-trove) के नियम (२.३४–२.३५)। ब्राह्मण को विशेषाधिकार ग्रन्थ-काल की सामाजिक व्यवस्था है; यह श्लोक ग्रन्थ-काल की सामाजिक व्यवस्था का वर्णन करता है; आधुनिक विधि इससे भिन्न है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Rules on treasure-trove (2.34–2.35). The privilege given to Brāhmaṇas reflects the social order of the text's time; The verse describes the social order of its own time; modern law is different.</Explanation>
+        <Explanation lang="te" source="ai-draft">నిధి నియమాలు (2.34–2.35). బ్రాహ్మణులకు ప్రత్యేక హక్కు గ్రంథకాలపు సామాజిక వ్యవస్థ; ఆధునిక చట్టం దీనికి భిన్నం.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="राजा" type="सुबन्त" base="राजन्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="लब्ध्वा" type="कृदन्त" base="लभ्" dhatu="डुलभष् प्राप्तौ" gana="भ्वादि" pratyaya="क्त्वा" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१); झषस्तथोर्धोऽधः (८.२.४०)" />
+          <Pada form="निधिम्" type="सुबन्त" base="निधि" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="दद्यात्" type="तिङन्त" base="दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="द्विजेभ्यः" type="सुबन्त" base="द्विज" linga="पुं" vibhakti="चतुर्थी" vachana="बहु" karaka="सम्प्रदान" sutra="चतुर्थी सम्प्रदाने (२.३.१३)" />
+          <Pada form="अर्धम्" type="सुबन्त" base="अर्ध" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="द्विजः" type="सुबन्त" base="द्विज" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="पुनः" type="अव्यय" base="पुनः" karaka="विशेष" />
+          <Pada form="विद्वान्" type="सुबन्त" base="विद्वस्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (द्विजः)" />
+          <Pada form="अशेषम्" type="सुबन्त" base="अशेष" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="आदद्यात्" type="तिङन्त" base="आ + दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="सः" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="सर्वस्य" type="सुबन्त (सर्वनाम)" base="सर्व" linga="नपुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="प्रभुः" type="सुबन्त" base="प्रभु" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="यतः" type="अव्यय" base="यतः" karaka="हेतु" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="दद्याद्द्विजेभ्योऽर्धम्" split="दद्यात् + द्विजेभ्यः + अर्धम्" type="जश्त्व; पूर्वरूप" sutra="झलां जशोऽन्ते (८.२.३९); ससजुषो रुः (८.२.६६); अतो रोरप्लुतादप्लुते (६.१.११३); आद्गुणः (६.१.८७); एङः पदान्तादति (६.१.१०९)" />
+          <Sandhiccheda result="प्रभुर्यतः" split="प्रभुः + यतः" type="र्" sutra="ससजुषो रुः (८.२.६६) — र् शेष" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="अशेषम्" vigraha="न विद्यते शेषः यस्मिन्" type="नञ्-बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+        </Samasa>
       </Shloka>
       <Shloka number="35" id="ys-0404">
         <SanskritText>इतरेण निधौ लब्धे राजा षष्ठांशमाहरेत्। अनिवेदितविज्ञातो दाप्यस्तं दण्डमेव च॥</SanskritText>
@@ -17993,11 +18835,36 @@
         </Padaccheda>
         <Anvaya>इतरेण निधौ लब्धे राजा षष्ठांशम् आहरेत्; अनिवेदितविज्ञातः तं दण्डम् एव च दाप्यः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।।ऽ।।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ | ।।ऽ।।ऽऽऽ | ऽऽऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">इतरेण निधौ लब्धे = किसी अन्य को खज़ाना मिलने पर; राजा षष्ठांशम् आहरेत् = राजा (उसका) छठा भाग ले; अनिवेदितविज्ञातः = (जो) बिना सूचित किए (खज़ाना रखने वाला) पकड़ा जाए; तम् = वह (पूरा खज़ाना); दण्डम् एव च = और दण्ड भी; दाप्यः = (उससे) दिलवाया जाए</Padartha>
+        <Meaning lang="hi" source="ai-draft">किसी अन्य व्यक्ति को खज़ाना मिले तो राजा उसका छठा भाग ले; पर जो (राजा को) सूचित किए बिना खज़ाना रखे और पकड़ा जाए, उससे पूरा खज़ाना और दण्ड भी दिलवाया जाए।</Meaning>
+        <Meaning lang="en" source="ai-draft">When treasure is found by anyone else, the king should take a sixth part; one who is found out not to have reported it should be made to surrender it and pay a fine as well.</Meaning>
+        <Meaning lang="te" source="ai-draft">మరెవరికైనా నిధి దొరికితే రాజు అందులో ఆరవ భాగం తీసుకోవాలి; (రాజుకు) తెలియజేయకుండా నిధిని ఉంచుకొని పట్టుబడినవాని నుండి మొత్తం నిధినీ, జరిమానానూ ఇప్పించాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">सामान्य व्यक्ति के लिए निधि-नियम — सूचना देना अनिवार्य।</Explanation>
+        <Explanation lang="en" source="ai-draft">The treasure-trove rule for others — reporting is compulsory.</Explanation>
+        <Explanation lang="te" source="ai-draft">సాధారణ వ్యక్తులకు నిధి నియమం — తెలియజేయడం తప్పనిసరి.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="इतरेण" type="सुबन्त" base="इतर" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="कर्ता (अनुक्त)" />
+          <Pada form="निधौ" type="सुबन्त" base="निधि" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="लब्धे" type="कृदन्त" base="लभ्" dhatu="डुलभष् प्राप्तौ" gana="भ्वादि" pratyaya="क्त" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="राजा" type="सुबन्त" base="राजन्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="षष्ठांशम्" type="सुबन्त" base="षष्ठांश" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="आहरेत्" type="तिङन्त" base="आ + हृ" dhatu="हृञ् हरणे" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="अनिवेदितविज्ञातः" type="सुबन्त" base="अनिवेदितविज्ञात" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्म (कर्मवाच्य में उक्त)" />
+          <Pada form="दाप्यः" type="कृदन्त" base="दा + णिच्" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pratyaya="ण्यत्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="ऋहलोर्ण्यत् (३.१.१२४); अर्तिह्री… पुक् (७.३.३६)" />
+          <Pada form="तम्" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="दण्डम्" type="सुबन्त" base="दण्ड" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="एव" type="अव्यय" base="एव" karaka="अवधारण" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="षष्ठांशमाहरेत्" split="षष्ठ + अंशम् + आहरेत्" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="अनिवेदितविज्ञातो दाप्यस्तम्" split="अनिवेदितविज्ञातः + दाप्यः + तम्" type="उत्व; स्" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७); विसर्जनीयस्य सः (८.३.३४)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="षष्ठांशः" vigraha="षष्ठः अंशः" type="कर्मधारय" sutra="विशेषणं विशेष्येण बहुलम् (२.१.५७)" />
+          <Samasta word="अनिवेदितविज्ञातः" vigraha="अनिवेदितः (सन्) विज्ञातः" type="कर्मधारय (पूर्वकाल)" sutra="पूर्वकालैकसर्वजरत्… (२.१.४९)" />
+        </Samasa>
       </Shloka>
       <Shloka number="36" id="ys-0405">
         <SanskritText>देयं चौरहृतं द्रव्यं राज्ञा जानपदाय तु। अददद्धि समाप्नोति किल्बिषं यस्य तस्य तत्॥</SanskritText>
@@ -18018,11 +18885,36 @@
         </Padaccheda>
         <Anvaya>चौरहृतं द्रव्यं राज्ञा जानपदाय तु देयम्; अददत् हि यस्य (तत् द्रव्यं), तस्य तत् किल्बिषं समाप्नोति।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽ।।ऽऽऽ | ऽऽऽ।।ऽ।। | ।।ऽ।।ऽऽ। | ऽ।ऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">चौरहृतम् द्रव्यम् = चोरों द्वारा चुराया गया धन; राज्ञा जानपदाय तु देयम् = राजा को (उसके) प्रजाजन (स्वामी) को लौटाना चाहिए; अददत् हि = (लौटाता) न देने वाला (राजा); यस्य (तत् द्रव्यम्) = जिसका (वह धन है); तस्य तत् किल्बिषम् समाप्नोति = उसके पाप को प्राप्त करता है</Padartha>
+        <Meaning lang="hi" source="ai-draft">चोरों द्वारा चुराया गया धन राजा (चोर पकड़कर) अपने प्रजाजन को लौटाए; जो राजा नहीं लौटाता, वह उस (धन के स्वामी) का पाप अपने ऊपर लेता है।</Meaning>
+        <Meaning lang="en" source="ai-draft">Property stolen by thieves should be restored by the king to the subject (who owns it); a king who does not restore it takes upon himself the sin of the one whose property it was.</Meaning>
+        <Meaning lang="te" source="ai-draft">దొంగలు దోచుకున్న ధనాన్ని రాజు (దొంగను పట్టుకొని) తన ప్రజకు తిరిగి ఇవ్వాలి; ఇవ్వని రాజు ఆ (ధన యజమాని) పాపాన్ని తనపై వేసుకుంటాడు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">चोरी की सम्पत्ति लौटाना राजा का दायित्व — १.३३७ की तरह, रक्षा के बदले उत्तरदायित्व। असाधारण-व्यवहारमातृका प्रकरण यहाँ पूरा होता है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Restoring stolen property is the king's duty — as in 1.337, responsibility in return for protection. This ends the section on special rules of procedure.</Explanation>
+        <Explanation lang="te" source="ai-draft">దొంగిలించబడిన ఆస్తిని తిరిగి ఇవ్వడం రాజు బాధ్యత — 1.337లోలాగే, రక్షణకు ప్రతిగా జవాబుదారీతనం. అసాధారణ వ్యవహారమాతృకా ప్రకరణం ఇక్కడ పూర్తవుతుంది.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="देयम्" type="कृदन्त" base="दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pratyaya="यत्" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="अचो यत् (३.१.९७); ईद्यति (६.४.६५)" />
+          <Pada form="चौरहृतम्" type="सुबन्त" base="चौरहृत" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (द्रव्यम्)" />
+          <Pada form="द्रव्यम्" type="सुबन्त" base="द्रव्य" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="राज्ञा" type="सुबन्त" base="राजन्" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="कर्ता (अनुक्त)" />
+          <Pada form="जानपदाय" type="सुबन्त" base="जानपद" linga="पुं" vibhakti="चतुर्थी" vachana="एक" karaka="सम्प्रदान" sutra="चतुर्थी सम्प्रदाने (२.३.१३)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="पादपूरण" />
+          <Pada form="अददत्" type="कृदन्त" base="नञ् + दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pratyaya="शतृ" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="लटः शतृशानचावप्रथमासमानाधिकरणे (३.२.१२४); नाभ्यस्ताच्छतुः (७.१.७८)" />
+          <Pada form="हि" type="अव्यय" base="हि" karaka="हेतु" />
+          <Pada form="समाप्नोति" type="तिङन्त" base="सम् + आप्" dhatu="आप्लृ व्याप्तौ" gana="स्वादि" pada="परस्मैपद" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३)" />
+          <Pada form="किल्बिषम्" type="सुबन्त" base="किल्बिष" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="यस्य" type="सुबन्त (सर्वनाम)" base="यद्" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="तस्य" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="तत्" type="सुबन्त (सर्वनाम)" base="तद्" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (किल्बिषम्)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="देयं चौरहृतं द्रव्यं राज्ञा" split="देयम् + चौरहृतम् + द्रव्यम् + राज्ञा" type="अनुस्वार" sutra="मोऽनुस्वारः (८.३.२३)" />
+          <Sandhiccheda result="अददद्धि" split="अददत् + हि" type="जश्त्व; पूर्वसवर्ण" sutra="झलां जशोऽन्ते (८.२.३९); झयो होऽन्यतरस्याम् (८.४.६२)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="चौरहृतम्" vigraha="चौरैः हृतम्" type="तृतीया तत्पुरुष" sutra="कर्तृकरणे कृता बहुलम् (२.१.३२)" />
+        </Samasa>
       </Shloka>
     </Section>
     <Section number="3" name="ऋणादानप्रकरणम्" subject="Recovery of debts">
