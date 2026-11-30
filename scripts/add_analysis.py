@@ -6,7 +6,7 @@ add_analysis.py - merge study layers from data/source/analysis/*.json into the m
   python scripts/add_analysis.py --force    # also replace fields that already have text
 
 Each JSON file maps a shloka reference ("1.1") to any of:
-  padartha, hi, en, expl_hi, expl_en          text
+  padartha, hi, en, te, expl_hi, expl_en, expl_te   text (te = Telugu)
   vyakarana  [{form, type, base, linga, vibhakti, vachana, dhatu, gana, pada,
                lakara, purusha, pratyaya, karaka, sutra, note}]
   sandhi     [{result, split, type, sutra}]
@@ -60,7 +60,7 @@ def reorder(sh):
     for k in kids:
         sh.remove(k)
     rank = {t: i for i, t in enumerate(ORDER)}
-    for k in sorted(kids, key=lambda e: (rank.get(e.tag, 99), {'hi': 0, 'en': 1}.get(e.get('lang'), 2))):
+    for k in sorted(kids, key=lambda e: (rank.get(e.tag, 99), {'hi': 0, 'en': 1, 'te': 2}.get(e.get('lang'), 2))):
         sh.append(k)
 
 
@@ -94,6 +94,8 @@ def main():
             if d.get('en'): n += set_text(sh, 'Meaning', 'en', d['en'], a.force, s)
             if d.get('expl_hi'): n += set_text(sh, 'Explanation', 'hi', d['expl_hi'], a.force, s)
             if d.get('expl_en'): n += set_text(sh, 'Explanation', 'en', d['expl_en'], a.force, s)
+            if d.get('te'): n += set_text(sh, 'Meaning', 'te', d['te'], a.force, s)
+            if d.get('expl_te'): n += set_text(sh, 'Explanation', 'te', d['expl_te'], a.force, s)
             if d.get('vyakarana'): n += set_list(sh, 'Vyakarana', 'Pada', d['vyakarana'], a.force, s)
             if d.get('sandhi'): n += set_list(sh, 'Sandhi', 'Sandhiccheda', d['sandhi'], a.force, s)
             if d.get('samasa'): n += set_list(sh, 'Samasa', 'Samasta', d['samasa'], a.force, s)

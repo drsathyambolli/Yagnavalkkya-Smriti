@@ -32,6 +32,7 @@ All 1,011 shlokas of the Yājñavalkya Smṛti (3 adhyāyas, 43 prakaraṇas) en
 | Chandas (metre) | 1,011 / 1,011 (computed by `scripts/chandas.py`) | — |
 | Padartha, Hindi meaning, explanation | 369 / 1,011 (1.1–1.368 — chapter 1 complete, AI-assisted draft) | Ravi Sharma |
 | English meaning | 369 / 1,011 (1.1–1.9 team draft; 1.10–1.368 AI-assisted draft — chapter 1 complete) | Ravi Sharma |
+| Telugu meaning and explanation | 50 / 1,011 (1.1–1.50, AI-assisted draft) | Ravi Sharma |
 | Dhāturūpa / śabdarūpa, kāraka, Pāṇinian sūtras, sandhi, samāsa | 369 / 1,011 (1.1–1.368 — chapter 1 complete, AI-assisted draft) | Bolli Sathyam |
 
 Everything marked `source="ai-draft"` in the XML was written with AI assistance and **must be reviewed** before it is treated as the team's work. Run `python scripts/dharmashastra.py validate data/Yajnavalkya_Smriti.xml` for current numbers.
@@ -114,10 +115,17 @@ python -m http.server -d app        # then open http://localhost:8000
 
 ## Web app
 
-- **Project page:** anubandha-catuṣṭaya, objectives, methodology, progress, team, conclusion.
-- **Shloka reader:** मूलश्लोकः · पदच्छेदः · अन्वयः · पदार्थः · हिन्दी अर्थः · English meaning · व्याख्या · धातुरूप एवं शब्दरूप · कारक विश्लेषण · सन्धि एवं समास · पाणिनीय सूत्र संदर्भ · छन्द एवं श्लोक-विचार · टीका एवं भाष्य.
-- **Sanskrit search:** Devanagari, IAST, Harvard-Kyoto (`zAstra`), ITRANS (`shaastra`) or plain roman; also English/Hindi meanings and roots/stems (`ब्रू`).
-- **शब्दावली** (key terms), **संदर्भ** (commentaries and editions), **प्रश्नोत्तरी** (quiz generated from the text), **★ Saved** (bookmarks and notes, kept in the browser; export/import as JSON). It is published with GitHub Pages: turn on **Settings → Pages → Source: GitHub Actions** once, and every push to `main` updates it.
+A reading site in a traditional style — kumkum, turmeric-gold and parchment colours, ornamental borders, Devanagari numerals and a Sanskrit interface. The Sanskrit text is shown in Devanagari only; meanings and explanations are given in **हिन्दी, English and తెలుగు**.
+
+- **मुखपृष्ठम्:** the opening verse, search, the three adhyāyas with progress, a verse of the day, the list of all prakaraṇas, topics.
+- **ग्रन्थः:** every verse of an adhyāya, grouped by prakaraṇa, with a one-line meaning in the chosen language.
+- **श्लोकः:** मूलम् in an ornamental frame · पदच्छेदः · अन्वयः · अर्थः व्याख्या च (tabs: हिन्दी with पदार्थ, English, తెలుగు) · व्याकरणविश्लेषणम् (tabs: पदपरिचयः — धातुरूप/शब्दरूप, कारकम्, सन्धिः, समासः, सूत्राणि, छन्दः) · टीकाः · my notes. A side list shows the prakaraṇa; ← → keys move between verses.
+- **अन्वेषणम्:** Devanagari, IAST, Harvard-Kyoto (`zAstra`), ITRANS (`shaastra`) or plain roman, verse numbers (`2.1`), and Hindi/English/Telugu meanings; filters by adhyāya, topic and field.
+- **विषयाः**, **शब्दकोशः**, **प्रश्नोत्तरी** (quiz from the text, in the chosen language), **संग्रहः** (bookmarks and notes, export/import), **परिचयः** (project, team, progress, references, XML).
+- **विन्यासः (⚙):** default explanation language, font size, day/night colours — remembered in the browser.
+- Fonts (Tiro Devanagari Sanskrit, Noto Serif Devanagari, Noto Serif Telugu, EB Garamond; SIL OFL) are bundled in `app/fonts/`, so the site renders correctly offline and needs no outside service.
+
+It is published with GitHub Pages: turn on **Settings → Pages → Source: GitHub Actions** once, and every push to `main` updates it.
 
 ## Source
 
