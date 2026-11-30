@@ -27,15 +27,14 @@ All 1,011 shlokas of the Yājñavalkya Smṛti (3 adhyāyas, 43 prakaraṇas) en
 
 | Element | Done | Responsible |
 | --- | --- | --- |
-| SanskritText (mūla) | 1,011 / 1,011 | Rooma · Tejaswini |
-| Padaccheda and Anvaya | 1,011 / 1,011 | Bolli Sathyam |
+| SanskritText (mūla), Padaccheda, Anvaya | 1,011 / 1,011 | Rooma · Tejaswini · Bolli Sathyam |
 | Topic | 1,011 / 1,011 (assigned by prakaraṇa; to be refined) | Vishnu Narayana |
-| Padartha (word meanings) | 0 / 1,011 | Ravi Sharma |
-| Hindi meaning | 0 / 1,011 | Ravi Sharma |
-| English meaning | 9 / 1,011 (1.1–1.9) | Ravi Sharma |
-| Explanation | 0 / 1,011 | Ravi Sharma |
+| Chandas (metre) | 1,011 / 1,011 (computed by `scripts/chandas.py`) | — |
+| Padartha, Hindi meaning, explanation | 9 / 1,011 (1.1–1.9, AI-assisted draft) | Ravi Sharma |
+| English meaning | 9 / 1,011 (1.1–1.9, team draft) | Ravi Sharma |
+| Dhāturūpa / śabdarūpa, kāraka, Pāṇinian sūtras, sandhi, samāsa | 9 / 1,011 (1.1–1.9, AI-assisted draft) | Bolli Sathyam |
 
-Run `python scripts/dharmashastra.py validate data/Yajnavalkya_Smriti.xml` for the current numbers.
+Everything marked `source="ai-draft"` in the XML was written with AI assistance and **must be reviewed** before it is treated as the team's work. Run `python scripts/dharmashastra.py validate data/Yajnavalkya_Smriti.xml` for current numbers.
 
 ## Repository
 
@@ -50,10 +49,15 @@ data/
     Yajnavalkya_Smriti_padaccheda_anvaya.xml   verse text, word split and anvaya
     yajnavalkya_prakarana1_tagged.xml          model section 1.1–1.9 (English meanings)
     topics.csv                                 subject classification by prakaraṇa
+    analysis/*.json                            meanings, explanations and grammar, merged by add_analysis.py
+    glossary.csv                               महत्वपूर्ण शब्दावली (key terms)
+    references.json                            संदर्भ ग्रन्थ: commentaries, editions, translations
 scripts/
   dharmashastra.py      validate · stats · search · topic · csv   (standard library only)
   build_app.py          build app/data/verses.json from the master file
   make_master_xml.py    rebuild the master file from data/source (keeps the team's entries)
+  add_analysis.py       merge data/source/analysis/*.json into the master file (never overwrites without --force)
+  chandas.py            compute the metre of every shloka and store it as <Chandas>
 app/                    the web app (static site): index.html, app.js, style.css, data/verses.json
 ```
 
@@ -71,8 +75,16 @@ app/                    the web app (static site): index.html, app.js, style.css
         <Padartha lang="hi">योगीश्वरम् = योगियों के स्वामी को; याज्ञवल्क्यम् = याज्ञवल्क्य को; …</Padartha>
         <Meaning lang="hi">…</Meaning>
         <Meaning lang="en">The sages honoured Yajnavalkya, lord of yogins, and said: …</Meaning>
+        <Chandas name="अनुष्टुप्" type="र-विपुला, पथ्या" source="computed" pattern="ऽऽ।ऽऽ।ऽऽ | …"/>
         <Topic key="dharma">Dharma</Topic>
+        <Explanation lang="hi">…</Explanation>
         <Explanation lang="en">…</Explanation>
+        <Vyakarana source="ai-draft">
+          <Pada form="अब्रुवन्" type="तिङन्त" base="ब्रू" dhatu="ब्रूञ् व्यक्तायां वाचि" gana="अदादि" lakara="लङ्"
+                purusha="प्रथम" vachana="बहु" karaka="क्रिया" sutra="अनद्यतने लङ् (३.२.१११)"/>
+        </Vyakarana>
+        <Sandhi><Sandhiccheda result="मुनयोऽब्रुवन्" split="मुनयः + अब्रुवन्" type="…" sutra="…"/></Sandhi>
+        <Samasa><Samasta word="योगीश्वरः" vigraha="योगिनाम् ईश्वरः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)"/></Samasa>
         <CrossRef ref="1.5"/>                <!-- optional, any number -->
       </Shloka>
 ```
@@ -102,7 +114,10 @@ python -m http.server -d app        # then open http://localhost:8000
 
 ## Web app
 
-Project page (anubandha-catuṣṭaya, objectives, methodology, progress, team), a shloka reader (मूलश्लोकः, पदच्छेदः, अन्वयः, पदार्थः, Hindi and English meaning, topic and explanation), topic browsing, and search in Devanagari, roman (with or without diacritics) and English. It is published with GitHub Pages: turn on **Settings → Pages → Source: GitHub Actions** once, and every push to `main` updates it.
+- **Project page:** anubandha-catuṣṭaya, objectives, methodology, progress, team, conclusion.
+- **Shloka reader:** मूलश्लोकः · पदच्छेदः · अन्वयः · पदार्थः · हिन्दी अर्थः · English meaning · व्याख्या · धातुरूप एवं शब्दरूप · कारक विश्लेषण · सन्धि एवं समास · पाणिनीय सूत्र संदर्भ · छन्द एवं श्लोक-विचार · टीका एवं भाष्य.
+- **Sanskrit search:** Devanagari, IAST, Harvard-Kyoto (`zAstra`), ITRANS (`shaastra`) or plain roman; also English/Hindi meanings and roots/stems (`ब्रू`).
+- **शब्दावली** (key terms), **संदर्भ** (commentaries and editions), **प्रश्नोत्तरी** (quiz generated from the text), **★ Saved** (bookmarks and notes, kept in the browser; export/import as JSON). It is published with GitHub Pages: turn on **Settings → Pages → Source: GitHub Actions** once, and every push to `main` updates it.
 
 ## Source
 
