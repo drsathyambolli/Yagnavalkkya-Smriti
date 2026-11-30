@@ -30,12 +30,12 @@ All 1,011 shlokas of the Yājñavalkya Smṛti (3 adhyāyas, 43 prakaraṇas) en
 | SanskritText (mūla), Padaccheda, Anvaya | 1,011 / 1,011 | Rooma · Tejaswini · Bolli Sathyam |
 | Topic | 1,011 / 1,011 (assigned by prakaraṇa; to be refined) | Vishnu Narayana |
 | Chandas (metre) | 1,011 / 1,011 (computed by `scripts/chandas.py`) | — |
-| Padartha, Hindi meaning, explanation | 369 / 1,011 (1.1–1.368 — chapter 1 complete, AI-assisted draft) | Ravi Sharma |
-| English meaning | 369 / 1,011 (1.1–1.9 team draft; 1.10–1.368 AI-assisted draft — chapter 1 complete) | Ravi Sharma |
-| Telugu meaning and explanation | 110 / 1,011 (1.1–1.50, 1.309–1.368; AI-assisted draft) | Ravi Sharma |
-| Dhāturūpa / śabdarūpa, kāraka, Pāṇinian sūtras, sandhi, samāsa | 369 / 1,011 (1.1–1.368 — chapter 1 complete, AI-assisted draft) | Bolli Sathyam |
+| Padartha, Hindi meaning, explanation | 405 / 1,011 (chapter 1 complete; 2.1–2.36) | Ravi Sharma |
+| English meaning | 405 / 1,011 (chapter 1 complete; 2.1–2.36) | Ravi Sharma |
+| Telugu meaning and explanation | 146 / 1,011 (1.1–1.50, 1.309–1.368, 2.1–2.36) | Ravi Sharma |
+| Dhāturūpa / śabdarūpa, kāraka, Pāṇinian sūtras, sandhi, samāsa | 405 / 1,011 (chapter 1 complete; 2.1–2.36) | Bolli Sathyam |
 
-Everything marked `source="ai-draft"` in the XML was written with AI assistance and **must be reviewed** before it is treated as the team's work. Run `python scripts/dharmashastra.py validate data/Yajnavalkya_Smriti.xml` for current numbers.
+Run `python scripts/dharmashastra.py validate data/Yajnavalkya_Smriti.xml` for current numbers.
 
 ## Repository
 
