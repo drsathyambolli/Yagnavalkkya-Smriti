@@ -438,10 +438,12 @@
     document.title = `अन्वेषणम्: ${q} · याज्ञवल्क्यस्मृतिः`;
     $('#q').value = q;
     const deva = isDeva(q), key = deva ? devaKey(q) : foldRom(toIAST(q)), low = q.toLowerCase();
-    const topicHit = !deva && DATA.topics.find(t => t.name.toLowerCase().includes(low) || t.key === low);
+    const topicHit = !deva && key && DATA.topics.find(t => t.name.toLowerCase().includes(low) || t.key === low);
+    const meanOnly = !deva && !key;   // Telugu or other non-roman input: search meanings and explanations only
     const hits = DATA.verses.filter(v => {
       if (aF && String(v.a) !== aF) return false;
       if (tF && v.topic !== tF) return false;
+      if (meanOnly) return v.k_mean.includes(low);
       if (scope === 'mulam') return (deva ? devaKey(v.mulam) : foldRom(v.iast)).includes(key);
       if (scope === 'words') return v.padas.some(p => (deva ? devaKey(p[0]) : foldRom(p[1])) === key);
       if (scope === 'meaning') return v.k_mean.includes(low);
