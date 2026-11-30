@@ -21807,11 +21807,38 @@
         </Padaccheda>
         <Anvaya>तुला, अग्निः, आपः, विषं, कोशः — इह विशुद्धये दिव्यानि; एतानि महाभियोगेषु अभियोक्तरि शीर्षकस्थे (भवन्ति)।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या, म-विपुला" source="computed" pattern="।ऽऽऽ।ऽऽऽ | ऽऽऽ।।ऽ।ऽ | ।ऽ।ऽऽऽऽ। | ऽ।ऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">तुला = तराज़ू; अग्निः = अग्नि; आपः = जल; विषम् = विष; कोशः = कोश (देवता के स्नान-जल का पान); इह विशुद्धये दिव्यानि = यहाँ (अभियुक्त की) शुद्धि के लिए ‘दिव्य’ हैं; एतानि महाभियोगेषु = ये गम्भीर आरोपों में (होते हैं); अभियोक्तरि शीर्षकस्थे = जब अभियोक्ता (हारने पर) दण्ड स्वीकार करने को तैयार हो</Padartha>
+        <Meaning lang="hi" source="ai-draft">तुला, अग्नि, जल, विष और कोश — ये (अभियुक्त की) शुद्धि (निर्दोषता सिद्ध करने) के लिए ‘दिव्य’ हैं; ये गम्भीर आरोपों में तभी होते हैं जब अभियोक्ता (आरोप झूठा निकलने पर) दण्ड भुगतने को स्वीकार करे।</Meaning>
+        <Meaning lang="en" source="ai-draft">The balance, fire, water, poison and the sacred libation are the ordeals for clearing (the accused); they apply in grave charges, when the accuser has agreed to bear the penalty (if the charge fails).</Meaning>
+        <Meaning lang="te" source="ai-draft">తుల, అగ్ని, జలం, విషం, కోశం — ఇవి (నిందితుని) శుద్ధికి (నిర్దోషిత్వ నిరూపణకు) ‘దివ్యాలు’; తీవ్రమైన ఆరోపణలలో, ఆరోపణ తప్పయితే శిక్ష అనుభవించడానికి అభియోక్త అంగీకరించినప్పుడే ఇవి జరుగుతాయి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">‘शीर्षक’ = आरोप झूठा होने पर अभियोक्ता द्वारा स्वीकार किया गया दण्ड (शिरः वर्तयेत्, २.९६)। दिव्य प्रकरण (२.९५–२.११३): तुला, अग्नि, जल, विष और कोश — पाँच दिव्य (ordeals), जिन्हें प्रमाण के अभाव में ‘दैवी परीक्षा’ माना जाता था। ये ऐतिहासिक प्रथाएँ हैं; इनका कोई साक्ष्य-मूल्य नहीं, ये शारीरिक रूप से घातक हैं और आधुनिक विधि में पूर्णतः वर्जित हैं।</Explanation>
+        <Explanation lang="en" source="ai-draft">‘Śīrṣaka’ = the penalty the accuser accepts if his charge fails (‘śiraḥ vartayet’, 2.96). The section on ordeals (2.95–2.113): balance, fire, water, poison and sacred libation — five ordeals once treated as a "divine test" when evidence was lacking. They are historical practices; they have no evidential value, are physically dangerous, and are wholly prohibited in modern law.</Explanation>
+        <Explanation lang="te" source="ai-draft">‘శీర్షకం’ = ఆరోపణ తప్పయితే అభియోక్త అంగీకరించే శిక్ష (‘శిరః వర్తయేత్’, 2.96). దివ్య ప్రకరణం (2.95–2.113): తుల, అగ్ని, జలం, విషం, కోశం — ఐదు దివ్యాలు (ordeals), సాక్ష్యం లేనప్పుడు ‘దైవ పరీక్ష’గా భావించబడేవి. ఇవి చారిత్రక ఆచారాలు; వీటికి సాక్ష్య విలువ లేదు, శారీరకంగా ప్రమాదకరం, ఆధునిక చట్టంలో పూర్తిగా నిషిద్ధం.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="तुला" type="सुबन्त" base="तुला" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="अग्निः" type="सुबन्त" base="अग्नि" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="आपः" type="सुबन्त" base="अप्" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="विषम्" type="सुबन्त" base="विष" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="कोशः" type="सुबन्त" base="कोश" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="दिव्यानि" type="सुबन्त" base="दिव्य" linga="नपुं" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="इह" type="अव्यय" base="इह" karaka="स्थान" />
+          <Pada form="विशुद्धये" type="सुबन्त" base="विशुद्धि" linga="स्त्री" vibhakti="चतुर्थी" vachana="एक" karaka="तादर्थ्य" sutra="तादर्थ्ये चतुर्थी (वार्तिक)" />
+          <Pada form="महाभियोगेषु" type="सुबन्त" base="महाभियोग" linga="पुं" vibhakti="सप्तमी" vachana="बहु" karaka="विषय" />
+          <Pada form="एतानि" type="सुबन्त (सर्वनाम)" base="एतद्" linga="नपुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="शीर्षकस्थे" type="सुबन्त" base="शीर्षकस्थ" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण (विशेषण)" sutra="सुपि स्थः (३.२.४)" />
+          <Pada form="अभियोक्तरि" type="सुबन्त" base="अभियोक्तृ" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="तुलाग्न्यापो" split="तुला + अग्निः + आपः" type="दीर्घ; यण् (आर्ष समासवत्); उत्व" sutra="अकः सवर्णे दीर्घः (६.१.१०१); इको यणचि (६.१.७७); ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="विषं कोशो दिव्यानीह" split="विषम् + कोशः + दिव्यानि + इह" type="अनुस्वार; उत्व; दीर्घ" sutra="मोऽनुस्वारः (८.३.२३); ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७); अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="महाभियोगेष्वेतानि" split="महा + अभियोगेषु + एतानि" type="दीर्घ; यण्" sutra="अकः सवर्णे दीर्घः (६.१.१०१); इको यणचि (६.१.७७)" />
+          <Sandhiccheda result="शीर्षकस्थेऽभियोक्तरि" split="शीर्षकस्थे + अभियोक्तरि" type="पूर्वरूप" sutra="एङः पदान्तादति (६.१.१०९)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="महाभियोगः" vigraha="महान् अभियोगः" type="कर्मधारय" sutra="आन्महतः समानाधिकरणजातीययोः (६.३.४६)" />
+          <Samasta word="शीर्षकस्थः" vigraha="शीर्षके तिष्ठति इति" type="उपपद तत्पुरुष" sutra="उपपदमतिङ् (२.२.१९)" />
+        </Samasa>
       </Shloka>
       <Shloka number="96" id="ys-0465">
         <SanskritText>रुच्या वान्यतरः कुर्यादितरो वर्तयेच्छिरः। विनापि शीर्षकात्कुर्यान्नृपद्रोहेऽथ पातके॥</SanskritText>
@@ -21833,11 +21860,41 @@
         </Padaccheda>
         <Anvaya>रुच्या वा अन्यतरः कुर्यात्, इतरः शिरः वर्तयेत्; नृपद्रोहे अथ पातके शीर्षकात् विना अपि कुर्यात्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽ।।ऽऽऽ | ।।ऽऽ।ऽ।ऽ | ।ऽ।ऽ।ऽऽऽ | ।ऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">रुच्या वा = या (दोनों की) इच्छा से; अन्यतरः कुर्यात् = (दोनों में से) कोई एक (दिव्य) करे; इतरः शिरः वर्तयेत् = दूसरा ‘शिर’ (दण्ड का दायित्व) स्वीकार करे; नृपद्रोहे अथ पातके = राजद्रोह या महापातक में; शीर्षकात् विना अपि कुर्यात् = शीर्षक (दण्ड-स्वीकृति) के बिना भी (दिव्य) कराए</Padartha>
+        <Meaning lang="hi" source="ai-draft">या (दोनों की) इच्छा से दोनों में से कोई एक दिव्य करे और दूसरा (हारने पर) दण्ड का दायित्व स्वीकार करे; पर राजद्रोह या महापातक में बिना शीर्षक के भी दिव्य कराया जाए।</Meaning>
+        <Meaning lang="en" source="ai-draft">Or, by consent, either party may undergo the ordeal and the other accept liability for the penalty; but in treason against the king or a grave sin, it may be held even without such acceptance.</Meaning>
+        <Meaning lang="te" source="ai-draft">లేదా (ఇద్దరి) ఇష్టంతో ఇద్దరిలో ఎవరో ఒకరు దివ్యం చేయాలి, రెండవవాడు (ఓడితే) శిక్ష బాధ్యతను స్వీకరించాలి; రాజద్రోహం లేదా మహాపాతకంలో శీర్షకం లేకపోయినా దివ్యం జరిపించవచ్చు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">दिव्य कौन करे, और राजद्रोह में अपवाद। दिव्य प्रकरण (२.९५–२.११३): तुला, अग्नि, जल, विष और कोश — पाँच दिव्य (ordeals), जिन्हें प्रमाण के अभाव में ‘दैवी परीक्षा’ माना जाता था। ये ऐतिहासिक प्रथाएँ हैं; इनका कोई साक्ष्य-मूल्य नहीं, ये शारीरिक रूप से घातक हैं और आधुनिक विधि में पूर्णतः वर्जित हैं।</Explanation>
+        <Explanation lang="en" source="ai-draft">Who undergoes the ordeal, and the exception for treason. The section on ordeals (2.95–2.113): balance, fire, water, poison and sacred libation — five ordeals once treated as a "divine test" when evidence was lacking. They are historical practices; they have no evidential value, are physically dangerous, and are wholly prohibited in modern law.</Explanation>
+        <Explanation lang="te" source="ai-draft">దివ్యం ఎవరు చేయాలి, రాజద్రోహంలో మినహాయింపు. దివ్య ప్రకరణం (2.95–2.113): తుల, అగ్ని, జలం, విషం, కోశం — ఐదు దివ్యాలు (ordeals), సాక్ష్యం లేనప్పుడు ‘దైవ పరీక్ష’గా భావించబడేవి. ఇవి చారిత్రక ఆచారాలు; వీటికి సాక్ష్య విలువ లేదు, శారీరకంగా ప్రమాదకరం, ఆధునిక చట్టంలో పూర్తిగా నిషిద్ధం.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="रुच्या" type="सुबन्त" base="रुचि" linga="स्त्री" vibhakti="तृतीया" vachana="एक" karaka="प्रकार" />
+          <Pada form="वा" type="अव्यय" base="वा" karaka="विकल्प" />
+          <Pada form="अन्यतरः" type="सुबन्त (सर्वनाम)" base="अन्यतर" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="कुर्यात्" type="तिङन्त" base="कृ" dhatu="डुकृञ् करणे" gana="तनादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="इतरः" type="सुबन्त (सर्वनाम)" base="इतर" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="वर्तयेत्" type="तिङन्त" base="वृत् + णिच्" dhatu="वृतु वर्तने" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="शिरः" type="सुबन्त" base="शिरस्" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="विना" type="अव्यय" base="विना" karaka="वर्जन" />
+          <Pada form="अपि" type="अव्यय" base="अपि" karaka="अतिशय" />
+          <Pada form="शीर्षकात्" type="सुबन्त" base="शीर्षक" linga="नपुं" vibhakti="पञ्चमी" vachana="एक" karaka="वर्जन" />
+          <Pada form="कुर्यात्" type="तिङन्त" base="कृ" dhatu="डुकृञ् करणे" gana="तनादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="नृपद्रोहे" type="सुबन्त" base="नृपद्रोह" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="विषय" />
+          <Pada form="अथ" type="अव्यय" base="अथ" karaka="विकल्प" />
+          <Pada form="पातके" type="सुबन्त" base="पातक" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="विषय" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="वान्यतरः" split="वा + अन्यतरः" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="कुर्यादितरो" split="कुर्यात् + इतरः" type="जश्त्व; उत्व" sutra="झलां जशोऽन्ते (८.२.३९); ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="वर्तयेच्छिरः" split="वर्तयेत् + शिरः" type="श्चुत्व; छत्व" sutra="स्तोः श्चुना श्चुः (८.४.४०); शश्छोऽटि (८.४.६३)" />
+          <Sandhiccheda result="विनापि" split="विना + अपि" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="कुर्यान्नृप" split="कुर्यात् + नृप" type="अनुनासिक" sutra="यरोऽनुनासिकेऽनुनासिको वा (८.४.४५)" />
+          <Sandhiccheda result="नृपद्रोहेऽथ" split="नृपद्रोहे + अथ" type="पूर्वरूप" sutra="एङः पदान्तादति (६.१.१०९)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="नृपद्रोहः" vigraha="नृपस्य द्रोहः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="97" id="ys-0466">
         <SanskritText>सचैलं स्नातमाहूय सूर्योदय उपोषितम्। कारयेत्सर्वदिव्यानि नृपब्राह्मणसंनिधौ॥</SanskritText>
@@ -21853,11 +21910,33 @@
         </Padaccheda>
         <Anvaya>उपोषितं सचैलं स्नातं सूर्योदये आहूय नृपब्राह्मणसंनिधौ सर्वदिव्यानि कारयेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽऽऽ।ऽऽ। | ऽऽ।।।ऽ।। | ऽ।ऽऽ।ऽऽ। | ।ऽऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">उपोषितम् = उपवास किए हुए; सचैलम् स्नातम् = वस्त्र सहित स्नान किए हुए (अभियुक्त) को; सूर्योदये आहूय = सूर्योदय के समय बुलाकर; नृपब्राह्मणसंनिधौ = राजा और ब्राह्मणों की उपस्थिति में; सर्वदिव्यानि कारयेत् = सब दिव्य कराए</Padartha>
+        <Meaning lang="hi" source="ai-draft">उपवास किए और वस्त्र सहित स्नान किए हुए (अभियुक्त) को सूर्योदय के समय बुलाकर, राजा और ब्राह्मणों की उपस्थिति में सब दिव्य कराए जाएँ।</Meaning>
+        <Meaning lang="en" source="ai-draft">Having summoned (the accused) at sunrise, fasting and bathed in his clothes, he should have all ordeals performed in the presence of the king and Brāhmaṇas.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఉపవాసం ఉండి, వస్త్రాలతో స్నానం చేసిన (నిందితుని) సూర్యోదయ సమయంలో పిలిచి, రాజు, బ్రాహ్మణుల సమక్షంలో అన్ని దివ్యాలూ జరిపించాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">दिव्य की सामान्य विधि — समय, शुद्धि और सार्वजनिक उपस्थिति। दिव्य प्रकरण (२.९५–२.११३): तुला, अग्नि, जल, विष और कोश — पाँच दिव्य (ordeals), जिन्हें प्रमाण के अभाव में ‘दैवी परीक्षा’ माना जाता था। ये ऐतिहासिक प्रथाएँ हैं; इनका कोई साक्ष्य-मूल्य नहीं, ये शारीरिक रूप से घातक हैं और आधुनिक विधि में पूर्णतः वर्जित हैं।</Explanation>
+        <Explanation lang="en" source="ai-draft">The general procedure — time, purification and public presence. The section on ordeals (2.95–2.113): balance, fire, water, poison and sacred libation — five ordeals once treated as a "divine test" when evidence was lacking. They are historical practices; they have no evidential value, are physically dangerous, and are wholly prohibited in modern law.</Explanation>
+        <Explanation lang="te" source="ai-draft">దివ్యాల సాధారణ విధి — సమయం, శుద్ధి, బహిరంగ సమక్షం. దివ్య ప్రకరణం (2.95–2.113): తుల, అగ్ని, జలం, విషం, కోశం — ఐదు దివ్యాలు (ordeals), సాక్ష్యం లేనప్పుడు ‘దైవ పరీక్ష’గా భావించబడేవి. ఇవి చారిత్రక ఆచారాలు; వీటికి సాక్ష్య విలువ లేదు, శారీరకంగా ప్రమాదకరం, ఆధునిక చట్టంలో పూర్తిగా నిషిద్ధం.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="सचैलम्" type="सुबन्त" base="सचैल" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण" />
+          <Pada form="स्नातम्" type="कृदन्त" base="स्ना" dhatu="ष्णा शौचे" gana="अदादि" pratyaya="क्त" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="आहूय" type="कृदन्त" base="आ + ह्वे" dhatu="ह्वेञ् स्पर्धायां शब्दे च" gana="भ्वादि" pratyaya="ल्यप्" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१); समासेऽनञ्पूर्वे क्त्वो ल्यप् (७.१.३७); वचिस्वपि… सम्प्रसारण (६.१.१५)" />
+          <Pada form="सूर्योदये" type="सुबन्त" base="सूर्योदय" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण (काल)" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="उपोषितम्" type="कृदन्त" base="उप + वस्" dhatu="वस निवासे" gana="भ्वादि" pratyaya="क्त" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="निष्ठा (३.२.१०२); वसतिक्षुधोरिट् (७.२.५२)" />
+          <Pada form="कारयेत्" type="तिङन्त" base="कृ + णिच्" dhatu="डुकृञ् करणे" gana="तनादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="सर्वदिव्यानि" type="सुबन्त" base="सर्वदिव्य" linga="नपुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="नृपब्राह्मणसंनिधौ" type="सुबन्त" base="नृपब्राह्मणसंनिधि" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="सूर्योदय उपोषितम्" split="सूर्योदये + उपोषितम्" type="अयादि; य-लोप" sutra="एचोऽयवायावः (६.१.७८); लोपः शाकल्यस्य (८.३.१९)" />
+          <Sandhiccheda result="सूर्योदये" split="सूर्य + उदये" type="गुण" sutra="आद्गुणः (६.१.८७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="सचैलम्" vigraha="चैलेन सह" type="बहुव्रीहि" sutra="तेन सहेति तुल्ययोगे (२.२.२८)" />
+          <Samasta word="सूर्योदयः" vigraha="सूर्यस्य उदयः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="नृपब्राह्मणसंनिधिः" vigraha="नृपब्राह्मणानां संनिधिः" type="षष्ठी तत्पुरुष (द्वन्द्वगर्भ)" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="98" id="ys-0467">
         <SanskritText>तुला स्त्रीबालवृद्धान्धपङ्गुब्राह्मणरोगिणाम्। अग्निर्जलं वा शूद्रस्य यवाः सप्त विषस्य वा॥</SanskritText>
@@ -21875,11 +21954,33 @@
         </Padaccheda>
         <Anvaya>स्त्रीबालवृद्धान्धपङ्गुब्राह्मणरोगिणां तुला; शूद्रस्य अग्निः जलं वा, विषस्य सप्त यवाः वा।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या, म-विपुला" source="computed" pattern="।ऽऽऽ।ऽऽ। | ऽऽऽ।।ऽ।ऽ | ऽऽ।ऽऽऽऽ। | ।ऽऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">स्त्री-बाल-वृद्ध-अन्ध-पङ्गु-ब्राह्मण-रोगिणाम् = स्त्री, बालक, वृद्ध, अन्धे, लँगड़े, ब्राह्मण और रोगी के लिए; तुला = तुला (दिव्य); शूद्रस्य अग्निः जलम् वा = शूद्र के लिए अग्नि या जल; विषस्य सप्त यवाः वा = या विष के सात यव (मात्रा)</Padartha>
+        <Meaning lang="hi" source="ai-draft">स्त्री, बालक, वृद्ध, अन्धे, लँगड़े, ब्राह्मण और रोगी के लिए तुला-दिव्य है; शूद्र के लिए अग्नि या जल, या विष की सात यव (मात्रा)।</Meaning>
+        <Meaning lang="en" source="ai-draft">The balance is for women, children, the old, the blind, the lame, Brāhmaṇas and the sick; for a Śūdra, fire or water, or seven barleycorns of poison.</Meaning>
+        <Meaning lang="te" source="ai-draft">స్త్రీలు, బాలలు, వృద్ధులు, అంధులు, కుంటివారు, బ్రాహ్మణులు, రోగులకు తులా దివ్యం; శూద్రునికి అగ్ని లేదా జలం, లేదా ఏడు యవల (పరిమాణం) విషం.</Meaning>
+        <Explanation lang="hi" source="ai-draft">व्यक्ति के अनुसार दिव्य का चयन — कमज़ोर व्यक्तियों के लिए अपेक्षाकृत हानिरहित तुला। वर्ण के आधार पर अधिक घातक दिव्य निर्धारित करना ग्रन्थ-काल की असमान व्यवस्था है। दिव्य प्रकरण (२.९५–२.११३): तुला, अग्नि, जल, विष और कोश — पाँच दिव्य (ordeals), जिन्हें प्रमाण के अभाव में ‘दैवी परीक्षा’ माना जाता था। ये ऐतिहासिक प्रथाएँ हैं; इनका कोई साक्ष्य-मूल्य नहीं, ये शारीरिक रूप से घातक हैं और आधुनिक विधि में पूर्णतः वर्जित हैं।</Explanation>
+        <Explanation lang="en" source="ai-draft">The choice of ordeal by person — the harmless balance for the vulnerable. Assigning more dangerous ordeals by varṇa reflects the unequal order of the text's time. The section on ordeals (2.95–2.113): balance, fire, water, poison and sacred libation — five ordeals once treated as a "divine test" when evidence was lacking. They are historical practices; they have no evidential value, are physically dangerous, and are wholly prohibited in modern law.</Explanation>
+        <Explanation lang="te" source="ai-draft">వ్యక్తిని బట్టి దివ్య ఎంపిక — బలహీనులకు సాపేక్షంగా హానిరహితమైన తుల. వర్ణం ఆధారంగా మరింత ప్రమాదకరమైన దివ్యాలు నిర్ణయించడం గ్రంథకాలపు అసమాన వ్యవస్థ. దివ్య ప్రకరణం (2.95–2.113): తుల, అగ్ని, జలం, విషం, కోశం — ఐదు దివ్యాలు (ordeals), సాక్ష్యం లేనప్పుడు ‘దైవ పరీక్ష’గా భావించబడేవి. ఇవి చారిత్రక ఆచారాలు; వీటికి సాక్ష్య విలువ లేదు, శారీరకంగా ప్రమాదకరం, ఆధునిక చట్టంలో పూర్తిగా నిషిద్ధం.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="तुला" type="सुबन्त" base="तुला" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="स्त्रीबालवृद्धान्धपङ्गुब्राह्मणरोगिणाम्" type="सुबन्त" base="स्त्रीबालवृद्धान्धपङ्गुब्राह्मणरोगिन्" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="अग्निः" type="सुबन्त" base="अग्नि" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="जलम्" type="सुबन्त" base="जल" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="वा" type="अव्यय" base="वा" karaka="विकल्प" />
+          <Pada form="शूद्रस्य" type="सुबन्त" base="शूद्र" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="यवाः" type="सुबन्त" base="यव" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="सप्त" type="सुबन्त (संख्या)" base="सप्तन्" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विशेषण" />
+          <Pada form="विषस्य" type="सुबन्त" base="विष" linga="नपुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="वा" type="अव्यय" base="वा" karaka="विकल्प" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="वृद्धान्ध" split="वृद्ध + अन्ध" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="अग्निर्जलम्" split="अग्निः + जलम्" type="रुत्व" sutra="ससजुषो रुः (८.२.६६)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="स्त्री…रोगिणः" vigraha="स्त्रियः च बालाः च … रोगिणः च" type="इतरेतर द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+        </Samasa>
       </Shloka>
       <Shloka number="99" id="ys-0468">
         <SanskritText>नासहस्राद्धरेत्फालं न विषं न तुलां तथा। नृपार्थेष्वभिशापे च वहेयुः शुचयः सदा॥</SanskritText>
@@ -21902,11 +22003,39 @@
         </Padaccheda>
         <Anvaya>असहस्रात् फालं न हरेत्, न विषं, तथा न तुलाम्; नृपार्थेषु अभिशापे च शुचयः सदा वहेयुः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽ।ऽऽ।ऽऽऽ | ।।ऽ।।ऽ।ऽ | ।ऽऽ।।ऽऽ। | ।ऽऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">असहस्रात् = हज़ार (पण) से कम (के विवाद) में; फालम् न हरेत् = (तपा) फाल (लोहा) न उठवाए; न विषम् = न विष; तथा न तुलाम् = और न तुला; नृपार्थेषु अभिशापे च = राजा के मामलों और (महापातक के) आरोप में; शुचयः सदा वहेयुः = शुद्ध (निर्दोष) लोग सदा (दिव्य) वहन करें</Padartha>
+        <Meaning lang="hi" source="ai-draft">हज़ार (पण) से कम के विवाद में तपा लोहा, विष या तुला-दिव्य न कराया जाए; पर राजा से सम्बन्धित मामलों और (महापातक के) आरोप में (निर्दोषता सिद्ध करने वाले) सदा दिव्य करें।</Meaning>
+        <Meaning lang="en" source="ai-draft">For (claims) below a thousand (paṇas) one should not impose the hot iron, poison or the balance; but in matters concerning the king and in accusations (of grave sin), the innocent should always undergo them.</Meaning>
+        <Meaning lang="te" source="ai-draft">వెయ్యి (పణాల) కంటే తక్కువ వివాదంలో కాల్చిన ఇనుము, విషం, తుల దివ్యాలు జరిపించకూడదు; కానీ రాజుకు సంబంధించిన విషయాలలో, (మహాపాతక) ఆరోపణలలో (నిర్దోషిత్వం నిరూపించుకునేవారు) ఎల్లప్పుడూ దివ్యం చేయాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">दिव्य के लिए न्यूनतम विवाद-राशि। दिव्य प्रकरण (२.९५–२.११३): तुला, अग्नि, जल, विष और कोश — पाँच दिव्य (ordeals), जिन्हें प्रमाण के अभाव में ‘दैवी परीक्षा’ माना जाता था। ये ऐतिहासिक प्रथाएँ हैं; इनका कोई साक्ष्य-मूल्य नहीं, ये शारीरिक रूप से घातक हैं और आधुनिक विधि में पूर्णतः वर्जित हैं।</Explanation>
+        <Explanation lang="en" source="ai-draft">A minimum value of claim for an ordeal. The section on ordeals (2.95–2.113): balance, fire, water, poison and sacred libation — five ordeals once treated as a "divine test" when evidence was lacking. They are historical practices; they have no evidential value, are physically dangerous, and are wholly prohibited in modern law.</Explanation>
+        <Explanation lang="te" source="ai-draft">దివ్యానికి కనీస వివాద మొత్తం. దివ్య ప్రకరణం (2.95–2.113): తుల, అగ్ని, జలం, విషం, కోశం — ఐదు దివ్యాలు (ordeals), సాక్ష్యం లేనప్పుడు ‘దైవ పరీక్ష’గా భావించబడేవి. ఇవి చారిత్రక ఆచారాలు; వీటికి సాక్ష్య విలువ లేదు, శారీరకంగా ప్రమాదకరం, ఆధునిక చట్టంలో పూర్తిగా నిషిద్ధం.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="असहस्रात्" type="सुबन्त" base="असहस्र" linga="नपुं" vibhakti="पञ्चमी" vachana="एक" karaka="हेतु/सीमा" />
+          <Pada form="हरेत्" type="तिङन्त" base="हृ" dhatu="हृञ् हरणे" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="फालम्" type="सुबन्त" base="फाल" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="विषम्" type="सुबन्त" base="विष" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="तुलाम्" type="सुबन्त" base="तुला" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="तथा" type="अव्यय" base="तथा" karaka="समुच्चय" />
+          <Pada form="नृपार्थेषु" type="सुबन्त" base="नृपार्थ" linga="पुं" vibhakti="सप्तमी" vachana="बहु" karaka="विषय" />
+          <Pada form="अभिशापे" type="सुबन्त" base="अभिशाप" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="विषय" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="वहेयुः" type="तिङन्त" base="वह्" dhatu="वह प्रापणे" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="बहु" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="शुचयः" type="सुबन्त" base="शुचि" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="सदा" type="अव्यय" base="सदा" karaka="काल" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="नासहस्राद्धरेत्" split="न + असहस्रात् + हरेत्" type="दीर्घ; जश्त्व; पूर्वसवर्ण" sutra="अकः सवर्णे दीर्घः (६.१.१०१); झलां जशोऽन्ते (८.२.३९); झयो होऽन्यतरस्याम् (८.४.६२)" />
+          <Sandhiccheda result="नृपार्थेष्वभिशापे" split="नृप + अर्थेषु + अभिशापे" type="दीर्घ; यण्" sutra="अकः सवर्णे दीर्घः (६.१.१०१); इको यणचि (६.१.७७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="असहस्रम्" vigraha="न सहस्रम्" type="नञ् तत्पुरुष" sutra="नञ् (२.२.६)" />
+          <Samasta word="नृपार्थः" vigraha="नृपस्य अर्थः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="100" id="ys-0469">
         <SanskritText>तुलाधारणविद्वद्भिरभियुक्तस्तुलाश्रितः। प्रतिमानसमीभूतो रेखां कृत्वावतारितः॥</SanskritText>
@@ -21921,11 +22050,33 @@
         </Padaccheda>
         <Anvaya>तुलाधारणविद्वद्भिः तुलाश्रितः प्रतिमानसमीभूतः अभियुक्तः रेखां कृत्वा अवतारितः (सन्) —</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽऽ।।ऽऽ। | ।।ऽऽ।ऽ।ऽ | ।।ऽ।।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">तुलाधारणविद्वद्भिः = तुला चलाने में निपुण लोगों द्वारा; तुलाश्रितः = तुला पर बैठाया गया; प्रतिमानसमीभूतः = प्रतिमान (तौल) से बराबर किया गया; अभियुक्तः = अभियुक्त; रेखाम् कृत्वा = (पलड़े की स्थिति पर) रेखा खींचकर; अवतारितः = उतारा गया (हो) — (वाक्य आगे)</Padartha>
+        <Meaning lang="hi" source="ai-draft">तुला चलाने में निपुण लोग अभियुक्त को तराज़ू पर बैठाकर बाट से बराबर तौलें, (पलड़े की स्थिति पर) रेखा खींचें, और उसे नीचे उतारें — (फिर वह तुला से प्रार्थना करे, आगे)।</Meaning>
+        <Meaning lang="en" source="ai-draft">The accused, placed on the balance by those skilled in weighing and made equal to the counterweight, is taken down after a line has been marked — (he then addresses the balance; continued).</Meaning>
+        <Meaning lang="te" source="ai-draft">తులను నడపడంలో నిపుణులు నిందితుని త్రాసుపై కూర్చోబెట్టి తూకపు రాళ్ళతో సమంగా తూచి, (త్రాసు స్థానంపై) గీత గీసి, అతనిని కిందికి దించాలి — (తరువాత అతడు తులను ప్రార్థిస్తాడు, కొనసాగుతుంది).</Meaning>
+        <Explanation lang="hi" source="ai-draft">तुला-दिव्य की विधि (२.१००–२.१०२): पहले तौलकर, फिर प्रार्थना के बाद पुनः तौलना। दिव्य प्रकरण (२.९५–२.११३): तुला, अग्नि, जल, विष और कोश — पाँच दिव्य (ordeals), जिन्हें प्रमाण के अभाव में ‘दैवी परीक्षा’ माना जाता था। ये ऐतिहासिक प्रथाएँ हैं; इनका कोई साक्ष्य-मूल्य नहीं, ये शारीरिक रूप से घातक हैं और आधुनिक विधि में पूर्णतः वर्जित हैं।</Explanation>
+        <Explanation lang="en" source="ai-draft">The balance ordeal (2.100–2.102): weigh, address the balance, weigh again. The section on ordeals (2.95–2.113): balance, fire, water, poison and sacred libation — five ordeals once treated as a "divine test" when evidence was lacking. They are historical practices; they have no evidential value, are physically dangerous, and are wholly prohibited in modern law.</Explanation>
+        <Explanation lang="te" source="ai-draft">తులా దివ్య విధి (2.100–2.102): ముందు తూచి, ప్రార్థన తరువాత మళ్ళీ తూచడం. దివ్య ప్రకరణం (2.95–2.113): తుల, అగ్ని, జలం, విషం, కోశం — ఐదు దివ్యాలు (ordeals), సాక్ష్యం లేనప్పుడు ‘దైవ పరీక్ష’గా భావించబడేవి. ఇవి చారిత్రక ఆచారాలు; వీటికి సాక్ష్య విలువ లేదు, శారీరకంగా ప్రమాదకరం, ఆధునిక చట్టంలో పూర్తిగా నిషిద్ధం.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="तुलाधारणविद्वद्भिः" type="सुबन्त" base="तुलाधारणविद्वस्" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="कर्ता (अनुक्त)" />
+          <Pada form="अभियुक्तः" type="सुबन्त" base="अभियुक्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्म (उक्त)" />
+          <Pada form="तुलाश्रितः" type="सुबन्त" base="तुलाश्रित" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="प्रतिमानसमीभूतः" type="सुबन्त" base="प्रतिमानसमीभूत" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" sutra="अभूततद्भावे च्विः (५.४.५०)" />
+          <Pada form="रेखाम्" type="सुबन्त" base="रेखा" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="कृत्वा" type="कृदन्त" base="कृ" dhatu="डुकृञ् करणे" gana="तनादि" pratyaya="क्त्वा" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१)" />
+          <Pada form="अवतारितः" type="कृदन्त" base="अव + तॄ + णिच्" dhatu="तॄ प्लवनतरणयोः" gana="भ्वादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="निष्ठा (३.२.१०२)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="विद्वद्भिरभियुक्तस्तुलाश्रितः" split="विद्वद्भिः + अभियुक्तः + तुला + आश्रितः" type="रुत्व; स्; दीर्घ" sutra="ससजुषो रुः (८.२.६६); विसर्जनीयस्य सः (८.३.३४); अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="समीभूतो रेखाम्" split="समीभूतः + रेखाम्" type="उत्व" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="कृत्वावतारितः" split="कृत्वा + अवतारितः" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="तुलाधारणविद्वांसः" vigraha="तुलाधारणे विद्वांसः" type="सप्तमी तत्पुरुष" sutra="सप्तमी शौण्डैः (२.१.४०)" />
+          <Samasta word="तुलाश्रितः" vigraha="तुलाम् आश्रितः" type="द्वितीया तत्पुरुष" sutra="द्वितीया श्रितातीत… (२.१.२४)" />
+          <Samasta word="प्रतिमानसमीभूतः" vigraha="प्रतिमानेन समीभूतः" type="तृतीया तत्पुरुष" sutra="कर्तृकरणे कृता बहुलम् (२.१.३२)" />
+        </Samasa>
       </Shloka>
       <Shloka number="101" id="ys-0470">
         <SanskritText>त्वं तुले सत्यधामासि पुरा देवैर्विनिर्मिता। तत्सत्यं वद कल्याणि संशयान्मां विमोचय॥</SanskritText>
@@ -21947,11 +22098,38 @@
         </Padaccheda>
         <Anvaya>‘तुले, त्वं सत्यधाम असि, पुरा देवैः विनिर्मिता; कल्याणि, तत् सत्यं वद, मां संशयात् विमोचय।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽ।ऽऽ।ऽऽ। | ।ऽऽऽ।ऽ।ऽ | ऽऽऽ।।ऽऽ। | ऽ।ऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">तुले = हे तुला; त्वम् सत्यधाम असि = तुम सत्य का धाम हो; पुरा देवैः विनिर्मिता = प्राचीन काल में देवताओं द्वारा बनाई गई; कल्याणि = हे कल्याणी; तत् सत्यम् वद = अतः सत्य बोलो; माम् संशयात् विमोचय = मुझे संदेह से मुक्त करो</Padartha>
+        <Meaning lang="hi" source="ai-draft">‘हे तुला! तुम सत्य का धाम हो, प्राचीन काल में देवताओं ने तुम्हें बनाया; हे कल्याणी! अतः सत्य बताओ और मुझे संदेह से मुक्त करो।’</Meaning>
+        <Meaning lang="en" source="ai-draft">‘O Balance, you are the abode of truth, fashioned of old by the gods; therefore, auspicious one, declare the truth and free me from suspicion.’</Meaning>
+        <Meaning lang="te" source="ai-draft">‘ఓ తులా! నీవు సత్యానికి నిలయం, పూర్వం దేవతలు నిన్ను నిర్మించారు; ఓ కల్యాణీ! కాబట్టి సత్యం చెప్పు, నన్ను సందేహం నుండి విముక్తుని చేయి.’</Meaning>
+        <Explanation lang="hi" source="ai-draft">तुला से प्रार्थना (२.१०१–२.१०२)। दिव्य प्रकरण (२.९५–२.११३): तुला, अग्नि, जल, विष और कोश — पाँच दिव्य (ordeals), जिन्हें प्रमाण के अभाव में ‘दैवी परीक्षा’ माना जाता था। ये ऐतिहासिक प्रथाएँ हैं; इनका कोई साक्ष्य-मूल्य नहीं, ये शारीरिक रूप से घातक हैं और आधुनिक विधि में पूर्णतः वर्जित हैं।</Explanation>
+        <Explanation lang="en" source="ai-draft">The prayer to the balance (2.101–2.102). The section on ordeals (2.95–2.113): balance, fire, water, poison and sacred libation — five ordeals once treated as a "divine test" when evidence was lacking. They are historical practices; they have no evidential value, are physically dangerous, and are wholly prohibited in modern law.</Explanation>
+        <Explanation lang="te" source="ai-draft">తులకు ప్రార్థన (2.101–2.102). దివ్య ప్రకరణం (2.95–2.113): తుల, అగ్ని, జలం, విషం, కోశం — ఐదు దివ్యాలు (ordeals), సాక్ష్యం లేనప్పుడు ‘దైవ పరీక్ష’గా భావించబడేవి. ఇవి చారిత్రక ఆచారాలు; వీటికి సాక్ష్య విలువ లేదు, శారీరకంగా ప్రమాదకరం, ఆధునిక చట్టంలో పూర్తిగా నిషిద్ధం.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="त्वम्" type="सुबन्त (सर्वनाम)" base="युष्मद्" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तुले" type="सुबन्त" base="तुला" linga="स्त्री" vachana="एक" karaka="सम्बोधन" />
+          <Pada form="सत्यधाम" type="सुबन्त" base="सत्यधामन्" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="असि" type="तिङन्त" base="अस्" dhatu="अस भुवि" gana="अदादि" pada="परस्मैपद" lakara="लट्" purusha="मध्यम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३)" />
+          <Pada form="पुरा" type="अव्यय" base="पुरा" karaka="काल" />
+          <Pada form="देवैः" type="सुबन्त" base="देव" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="कर्ता (अनुक्त)" />
+          <Pada form="विनिर्मिता" type="कृदन्त" base="वि + निर् + मा" dhatu="माङ् माने" gana="जुहोत्यादि" pratyaya="क्त" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" sutra="निष्ठा (३.२.१०२); द्यतिस्यतिमास्थामित्ति किति (७.४.४०)" />
+          <Pada form="तत्" type="अव्यय" base="तत्" karaka="हेतु" />
+          <Pada form="सत्यम्" type="सुबन्त" base="सत्य" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="वद" type="तिङन्त" base="वद्" dhatu="वद व्यक्तायां वाचि" gana="भ्वादि" pada="परस्मैपद" lakara="लोट्" purusha="मध्यम" vachana="एक" karaka="क्रिया" sutra="लोट् च (३.३.१६२)" />
+          <Pada form="कल्याणि" type="सुबन्त" base="कल्याणी" linga="स्त्री" vachana="एक" karaka="सम्बोधन" />
+          <Pada form="संशयात्" type="सुबन्त" base="संशय" linga="पुं" vibhakti="पञ्चमी" vachana="एक" karaka="अपादान" sutra="अपादाने पञ्चमी (२.३.२८)" />
+          <Pada form="माम्" type="सुबन्त (सर्वनाम)" base="अस्मद्" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="विमोचय" type="तिङन्त" base="वि + मुच् + णिच्" dhatu="मुच्लृ मोक्षणे" gana="तुदादि" pada="परस्मैपद" lakara="लोट्" purusha="मध्यम" vachana="एक" karaka="क्रिया" sutra="लोट् च (३.३.१६२)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="सत्यधामासि" split="सत्यधाम + असि" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="देवैर्विनिर्मिता" split="देवैः + विनिर्मिता" type="रुत्व" sutra="ससजुषो रुः (८.२.६६)" />
+          <Sandhiccheda result="संशयान्माम्" split="संशयात् + माम्" type="अनुनासिक" sutra="यरोऽनुनासिकेऽनुनासिको वा (८.४.४५)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="सत्यधाम" vigraha="सत्यस्य धाम" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="102" id="ys-0471">
         <SanskritText>यद्यस्मि पापकृन्मातस्ततो मां त्वमधो नय। शुद्धश्चेद्गमयोर्ध्वं मां तुलामित्यभिमन्त्रयेत्॥</SanskritText>
@@ -21976,11 +22154,43 @@
         </Padaccheda>
         <Anvaya>मातः, यदि पापकृत् अस्मि ततः त्वं माम् अधः नय; शुद्धः चेत् माम् ऊर्ध्वं गमय’ इति तुलाम् अभिमन्त्रयेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽ।ऽ।ऽऽऽ | ।ऽऽ।।ऽ।। | ऽऽऽ।।ऽऽऽ | ।ऽऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">मातः = हे माता; यदि पापकृत् अस्मि = यदि मैं पापी हूँ; ततः त्वम् माम् अधः नय = तो तुम मुझे नीचे ले जाओ; शुद्धः चेत् = यदि शुद्ध (निर्दोष) हूँ; माम् ऊर्ध्वम् गमय = मुझे ऊपर उठाओ; इति तुलाम् अभिमन्त्रयेत् = ऐसा (कहकर) तुला को अभिमन्त्रित करे</Padartha>
+        <Meaning lang="hi" source="ai-draft">‘हे माता! यदि मैं दोषी हूँ तो मुझे नीचे ले जाओ; यदि निर्दोष हूँ तो मुझे ऊपर उठाओ’ — ऐसा कहकर (अभियुक्त) तुला को अभिमन्त्रित करे।</Meaning>
+        <Meaning lang="en" source="ai-draft">‘O Mother, if I am guilty, take me down; if I am pure, raise me up’ — with these words (the accused) should address the balance.</Meaning>
+        <Meaning lang="te" source="ai-draft">‘ఓ తల్లీ! నేను దోషినైతే నన్ను కిందికి తీసుకుపో; నిర్దోషినైతే నన్ను పైకి లేపు’ — అని (నిందితుడు) తులను అభిమంత్రించాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">दूसरी तौल में भारी (नीचे) होना दोष, हल्का (ऊपर) होना निर्दोषता माना जाता था। दिव्य प्रकरण (२.९५–२.११३): तुला, अग्नि, जल, विष और कोश — पाँच दिव्य (ordeals), जिन्हें प्रमाण के अभाव में ‘दैवी परीक्षा’ माना जाता था। ये ऐतिहासिक प्रथाएँ हैं; इनका कोई साक्ष्य-मूल्य नहीं, ये शारीरिक रूप से घातक हैं और आधुनिक विधि में पूर्णतः वर्जित हैं।</Explanation>
+        <Explanation lang="en" source="ai-draft">On the second weighing, sinking was taken as guilt and rising as innocence. The section on ordeals (2.95–2.113): balance, fire, water, poison and sacred libation — five ordeals once treated as a "divine test" when evidence was lacking. They are historical practices; they have no evidential value, are physically dangerous, and are wholly prohibited in modern law.</Explanation>
+        <Explanation lang="te" source="ai-draft">రెండవ తూకంలో బరువుగా (కిందికి) ఉండటం దోషంగా, తేలికగా (పైకి) ఉండటం నిర్దోషిత్వంగా భావించబడింది. దివ్య ప్రకరణం (2.95–2.113): తుల, అగ్ని, జలం, విషం, కోశం — ఐదు దివ్యాలు (ordeals), సాక్ష్యం లేనప్పుడు ‘దైవ పరీక్ష’గా భావించబడేవి. ఇవి చారిత్రక ఆచారాలు; వీటికి సాక్ష్య విలువ లేదు, శారీరకంగా ప్రమాదకరం, ఆధునిక చట్టంలో పూర్తిగా నిషిద్ధం.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="यदि" type="अव्यय" base="यदि" karaka="शर्त" />
+          <Pada form="अस्मि" type="तिङन्त" base="अस्" dhatu="अस भुवि" gana="अदादि" pada="परस्मैपद" lakara="लट्" purusha="उत्तम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३)" />
+          <Pada form="पापकृत्" type="सुबन्त" base="पापकृत्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="मातः" type="सुबन्त" base="मातृ" linga="स्त्री" vachana="एक" karaka="सम्बोधन" />
+          <Pada form="ततः" type="अव्यय" base="ततः" karaka="अनन्तर" />
+          <Pada form="माम्" type="सुबन्त (सर्वनाम)" base="अस्मद्" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="त्वम्" type="सुबन्त (सर्वनाम)" base="युष्मद्" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="अधः" type="अव्यय" base="अधः" karaka="दिशा" />
+          <Pada form="नय" type="तिङन्त" base="नी" dhatu="णीञ् प्रापणे" gana="भ्वादि" pada="परस्मैपद" lakara="लोट्" purusha="मध्यम" vachana="एक" karaka="क्रिया" sutra="लोट् च (३.३.१६२)" />
+          <Pada form="शुद्धः" type="सुबन्त" base="शुद्ध" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="चेत्" type="अव्यय" base="चेत्" karaka="शर्त" />
+          <Pada form="गमय" type="तिङन्त" base="गम् + णिच्" dhatu="गम्लृ गतौ" gana="भ्वादि" pada="परस्मैपद" lakara="लोट्" purusha="मध्यम" vachana="एक" karaka="क्रिया" sutra="लोट् च (३.३.१६२)" />
+          <Pada form="ऊर्ध्वम्" type="अव्यय" base="ऊर्ध्वम्" karaka="दिशा" />
+          <Pada form="माम्" type="सुबन्त (सर्वनाम)" base="अस्मद्" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="तुलाम्" type="सुबन्त" base="तुला" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="इति" type="अव्यय" base="इति" karaka="उद्धरण" />
+          <Pada form="अभिमन्त्रयेत्" type="तिङन्त" base="अभि + मन्त्र्" dhatu="मत्रि गुप्तपरिभाषणे" gana="चुरादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="यद्यस्मि" split="यदि + अस्मि" type="यण्" sutra="इको यणचि (६.१.७७)" />
+          <Sandhiccheda result="पापकृन्मातस्ततो" split="पापकृत् + मातः + ततः" type="अनुनासिक; स्; उत्व" sutra="यरोऽनुनासिकेऽनुनासिको वा (८.४.४५); विसर्जनीयस्य सः (८.३.३४); ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="त्वमधो नय" split="त्वम् + अधः + नय" type="उत्व" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="शुद्धश्चेद्गमयोर्ध्वम्" split="शुद्धः + चेत् + गमय + ऊर्ध्वम्" type="श्; जश्त्व; गुण" sutra="विसर्जनीयस्य सः (८.३.३४); स्तोः श्चुना श्चुः (८.४.४०); झलां जशोऽन्ते (८.२.३९); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="तुलामित्यभिमन्त्रयेत्" split="तुलाम् + इति + अभिमन्त्रयेत्" type="यण्" sutra="इको यणचि (६.१.७७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="पापकृत्" vigraha="पापं करोति इति" type="उपपद तत्पुरुष" sutra="उपपदमतिङ् (२.२.१९)" />
+        </Samasa>
       </Shloka>
       <Shloka number="103" id="ys-0472">
         <SanskritText>करौ विमृदितव्रीहेर्लक्षयित्वा ततो न्यसेत्। सप्ताश्वत्थस्य पत्राणि तावत्सूत्रेण वेष्टयेत्॥</SanskritText>
@@ -21999,11 +22209,35 @@
         </Padaccheda>
         <Anvaya>विमृदितव्रीहेः करौ लक्षयित्वा ततः अश्वत्थस्य सप्त पत्राणि न्यसेत्, तावत् सूत्रेण वेष्टयेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽ।।।ऽऽऽ | ऽ।ऽऽ।ऽ।ऽ | ऽऽऽऽ।ऽऽ। | ऽऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">विमृदितव्रीहेः करौ = (हथेलियों में) धान मले हुए (अभियुक्त) के दोनों हाथों को; लक्षयित्वा = (पहले के घाव आदि) चिह्नित करके; ततः = फिर; अश्वत्थस्य सप्त पत्राणि न्यसेत् = पीपल के सात पत्ते (हाथों पर) रखे; तावत् सूत्रेण वेष्टयेत् = उतने ही (बार) धागे से लपेटे</Padartha>
+        <Meaning lang="hi" source="ai-draft">(अभियुक्त) हथेलियों में धान मले; उसके हाथों पर (पहले से मौजूद घाव आदि) चिह्नित करके, फिर (हाथों पर) पीपल के सात पत्ते रखे और उन्हें उतने ही (सात बार) धागे से लपेटे।</Meaning>
+        <Meaning lang="en" source="ai-draft">After the accused has rubbed rice between his palms, (the judge) should mark (any existing scars) on his hands, then place seven aśvattha leaves on them and bind them with thread as many times.</Meaning>
+        <Meaning lang="te" source="ai-draft">(నిందితుడు) అరచేతుల్లో వడ్లు నలిపిన తరువాత, అతని చేతులపై (ముందున్న గాయాలు మొ.) గుర్తించి, తరువాత (చేతులపై) ఏడు రావి ఆకులు ఉంచి, వాటిని అన్నిసార్లు (ఏడుసార్లు) దారంతో చుట్టాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">अग्नि-दिव्य की तैयारी (२.१०३–२.१०७) — पहले के घाव चिह्नित करना ताकि नए जलने के निशान पहचाने जा सकें। दिव्य प्रकरण (२.९५–२.११३): तुला, अग्नि, जल, विष और कोश — पाँच दिव्य (ordeals), जिन्हें प्रमाण के अभाव में ‘दैवी परीक्षा’ माना जाता था। ये ऐतिहासिक प्रथाएँ हैं; इनका कोई साक्ष्य-मूल्य नहीं, ये शारीरिक रूप से घातक हैं और आधुनिक विधि में पूर्णतः वर्जित हैं।</Explanation>
+        <Explanation lang="en" source="ai-draft">Preparing the fire ordeal (2.103–2.107) — existing marks are noted so new burns can be identified. The section on ordeals (2.95–2.113): balance, fire, water, poison and sacred libation — five ordeals once treated as a "divine test" when evidence was lacking. They are historical practices; they have no evidential value, are physically dangerous, and are wholly prohibited in modern law.</Explanation>
+        <Explanation lang="te" source="ai-draft">అగ్ని దివ్యానికి సన్నాహం (2.103–2.107) — కొత్త కాలిన గుర్తులను గుర్తించడానికి ముందున్న గుర్తులను నమోదు చేయడం. దివ్య ప్రకరణం (2.95–2.113): తుల, అగ్ని, జలం, విషం, కోశం — ఐదు దివ్యాలు (ordeals), సాక్ష్యం లేనప్పుడు ‘దైవ పరీక్ష’గా భావించబడేవి. ఇవి చారిత్రక ఆచారాలు; వీటికి సాక్ష్య విలువ లేదు, శారీరకంగా ప్రమాదకరం, ఆధునిక చట్టంలో పూర్తిగా నిషిద్ధం.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="करौ" type="सुबन्त" base="कर" linga="पुं" vibhakti="द्वितीया" vachana="द्वि" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="विमृदितव्रीहेः" type="सुबन्त" base="विमृदितव्रीहि" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="लक्षयित्वा" type="कृदन्त" base="लक्ष्" dhatu="लक्ष दर्शनाङ्कनयोः" gana="चुरादि" pratyaya="क्त्वा" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१)" />
+          <Pada form="ततः" type="अव्यय" base="ततः" karaka="अनन्तर" />
+          <Pada form="न्यसेत्" type="तिङन्त" base="नि + अस्" dhatu="असु क्षेपणे" gana="दिवादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="सप्त" type="सुबन्त (संख्या)" base="सप्तन्" linga="नपुं" vibhakti="द्वितीया" vachana="बहु" karaka="विशेषण" />
+          <Pada form="अश्वत्थस्य" type="सुबन्त" base="अश्वत्थ" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="पत्राणि" type="सुबन्त" base="पत्र" linga="नपुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="तावत्" type="अव्यय" base="तावत्" karaka="परिमाण" />
+          <Pada form="सूत्रेण" type="सुबन्त" base="सूत्र" linga="नपुं" vibhakti="तृतीया" vachana="एक" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+          <Pada form="वेष्टयेत्" type="तिङन्त" base="वेष्ट्" dhatu="वेष्ट वेष्टने" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="विमृदितव्रीहेर्लक्षयित्वा" split="विमृदितव्रीहेः + लक्षयित्वा" type="रुत्व" sutra="ससजुषो रुः (८.२.६६)" />
+          <Sandhiccheda result="ततो न्यसेत्" split="ततः + न्यसेत्" type="उत्व" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="सप्ताश्वत्थस्य" split="सप्त + अश्वत्थस्य" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="विमृदितव्रीहिः" vigraha="विमृदिताः व्रीहयः येन सः" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+        </Samasa>
       </Shloka>
       <Shloka number="104" id="ys-0473">
         <SanskritText>त्वमग्ने सर्वभूतानामन्तश्चरसि पावक। साक्षिवत्पुण्यपापेभ्यो ब्रूहि सत्यं कवे मम॥</SanskritText>
@@ -22023,11 +22257,36 @@
         </Padaccheda>
         <Anvaya>‘अग्ने पावक, त्वं सर्वभूतानाम् अन्तः चरसि; कवे, पुण्यपापेभ्यः साक्षिवत् मम सत्यं ब्रूहि’ —</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽऽऽ।ऽऽऽ | ऽऽ।।।ऽ।। | ऽ।ऽऽ।ऽऽऽ | ऽ।ऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">अग्ने पावक = हे पवित्र करने वाले अग्नि; त्वम् सर्वभूतानाम् अन्तः चरसि = तुम सब प्राणियों के भीतर विचरते हो; कवे = हे ज्ञानी; पुण्यपापेभ्यः साक्षिवत् = पुण्य-पाप के साक्षी के समान; मम सत्यम् ब्रूहि = मेरे विषय में सत्य बताओ</Padartha>
+        <Meaning lang="hi" source="ai-draft">‘हे पावक अग्नि! तुम सब प्राणियों के भीतर विचरते हो; हे ज्ञानी! पुण्य और पाप के साक्षी की भाँति मेरे विषय में सत्य बताओ।’</Meaning>
+        <Meaning lang="en" source="ai-draft">‘O Fire, purifier, you move within all beings; O wise one, as a witness of merit and sin, declare the truth about me.’</Meaning>
+        <Meaning lang="te" source="ai-draft">‘ఓ పావక అగ్నీ! నీవు సర్వ ప్రాణుల లోపల సంచరిస్తావు; ఓ జ్ఞానీ! పుణ్యపాపాలకు సాక్షివలె నా విషయంలో సత్యం చెప్పు.’</Meaning>
+        <Explanation lang="hi" source="ai-draft">अग्नि से प्रार्थना। दिव्य प्रकरण (२.९५–२.११३): तुला, अग्नि, जल, विष और कोश — पाँच दिव्य (ordeals), जिन्हें प्रमाण के अभाव में ‘दैवी परीक्षा’ माना जाता था। ये ऐतिहासिक प्रथाएँ हैं; इनका कोई साक्ष्य-मूल्य नहीं, ये शारीरिक रूप से घातक हैं और आधुनिक विधि में पूर्णतः वर्जित हैं।</Explanation>
+        <Explanation lang="en" source="ai-draft">The prayer to Fire. The section on ordeals (2.95–2.113): balance, fire, water, poison and sacred libation — five ordeals once treated as a "divine test" when evidence was lacking. They are historical practices; they have no evidential value, are physically dangerous, and are wholly prohibited in modern law.</Explanation>
+        <Explanation lang="te" source="ai-draft">అగ్నికి ప్రార్థన. దివ్య ప్రకరణం (2.95–2.113): తుల, అగ్ని, జలం, విషం, కోశం — ఐదు దివ్యాలు (ordeals), సాక్ష్యం లేనప్పుడు ‘దైవ పరీక్ష’గా భావించబడేవి. ఇవి చారిత్రక ఆచారాలు; వీటికి సాక్ష్య విలువ లేదు, శారీరకంగా ప్రమాదకరం, ఆధునిక చట్టంలో పూర్తిగా నిషిద్ధం.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="त्वम्" type="सुबन्त (सर्वनाम)" base="युष्मद्" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="अग्ने" type="सुबन्त" base="अग्नि" linga="पुं" vachana="एक" karaka="सम्बोधन" />
+          <Pada form="सर्वभूतानाम्" type="सुबन्त" base="सर्वभूत" linga="नपुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="अन्तः" type="अव्यय" base="अन्तः" karaka="स्थान" />
+          <Pada form="चरसि" type="तिङन्त" base="चर्" dhatu="चर गतौ" gana="भ्वादि" pada="परस्मैपद" lakara="लट्" purusha="मध्यम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३)" />
+          <Pada form="पावक" type="सुबन्त" base="पावक" linga="पुं" vachana="एक" karaka="सम्बोधन" />
+          <Pada form="साक्षिवत्" type="अव्यय" base="साक्षिवत्" karaka="उपमा" sutra="तेन तुल्यं क्रिया चेद्वतिः (५.१.११५)" />
+          <Pada form="पुण्यपापेभ्यः" type="सुबन्त" base="पुण्यपाप" linga="नपुं" vibhakti="पञ्चमी" vachana="बहु" karaka="हेतु" />
+          <Pada form="ब्रूहि" type="तिङन्त" base="ब्रू" dhatu="ब्रूञ् व्यक्तायां वाचि" gana="अदादि" pada="परस्मैपद" lakara="लोट्" purusha="मध्यम" vachana="एक" karaka="क्रिया" sutra="लोट् च (३.३.१६२)" />
+          <Pada form="सत्यम्" type="सुबन्त" base="सत्य" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="कवे" type="सुबन्त" base="कवि" linga="पुं" vachana="एक" karaka="सम्बोधन" />
+          <Pada form="मम" type="सुबन्त (सर्वनाम)" base="अस्मद्" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="सर्वभूतानामन्तश्चरसि" split="सर्वभूतानाम् + अन्तः + चरसि" type="विसर्ग → श्" sutra="विसर्जनीयस्य सः (८.३.३४); स्तोः श्चुना श्चुः (८.४.४०)" />
+          <Sandhiccheda result="पुण्यपापेभ्यो ब्रूहि" split="पुण्यपापेभ्यः + ब्रूहि" type="उत्व" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="सर्वभूतानि" vigraha="सर्वाणि भूतानि" type="कर्मधारय" sutra="विशेषणं विशेष्येण बहुलम् (२.१.५७)" />
+          <Samasta word="पुण्यपापे" vigraha="पुण्यं च पापं च" type="इतरेतर द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+        </Samasa>
       </Shloka>
       <Shloka number="105" id="ys-0474">
         <SanskritText>तस्येत्युक्तवतो लौहं पञ्चाशत्पलिकं समम्। अग्निवर्णं न्यसेत्पिण्डं हस्तयोरुभयोरपि॥</SanskritText>
@@ -22047,11 +22306,37 @@
         </Padaccheda>
         <Anvaya>इति उक्तवतः तस्य उभयोः अपि हस्तयोः पञ्चाशत्पलिकं समम् अग्निवर्णं लौहं पिण्डं न्यसेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽ।।ऽऽऽ | ऽऽऽ।।ऽ।। | ऽ।ऽऽ।ऽऽऽ | ऽ।ऽ।।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">इति उक्तवतः तस्य = ऐसा कह चुके उस (अभियुक्त) के; उभयोः अपि हस्तयोः = दोनों हाथों पर; पञ्चाशत्पलिकम् = पचास पल भार का; समम् = समतल (चिकना); अग्निवर्णम् = आग के रंग का (लाल तपा); लौहम् पिण्डम् न्यसेत् = लोहे का गोला रखे</Padartha>
+        <Meaning lang="hi" source="ai-draft">ऐसा कह चुकने पर उसके दोनों हाथों पर पचास पल भार का, चिकना, आग के समान लाल तपा हुआ लोहे का गोला रखा जाए।</Meaning>
+        <Meaning lang="en" source="ai-draft">When he has spoken thus, a smooth iron ball weighing fifty palas, heated red as fire, is placed on both his hands.</Meaning>
+        <Meaning lang="te" source="ai-draft">అలా పలికిన తరువాత అతని రెండు చేతులపై యాభై పలాల బరువున్న, నునుపైన, అగ్నివర్ణంలో ఎర్రగా కాల్చిన ఇనుప గుండు ఉంచాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">अग्नि-दिव्य: तपा लोहा। दिव्य प्रकरण (२.९५–२.११३): ये ऐतिहासिक प्रथाएँ हैं; इनका कोई साक्ष्य-मूल्य नहीं, ये शारीरिक रूप से घातक हैं और आधुनिक विधि में पूर्णतः वर्जित हैं। यहाँ केवल ग्रन्थ के अध्ययन हेतु अर्थ दिया गया है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The fire ordeal: the heated iron. The section on ordeals (2.95–2.113): these are historical practices with no evidential value; they are physically dangerous and wholly prohibited in modern law. The meaning is given only for the study of the text.</Explanation>
+        <Explanation lang="te" source="ai-draft">అగ్ని దివ్యం: కాల్చిన ఇనుము. దివ్య ప్రకరణం (2.95–2.113): ఇవి చారిత్రక ఆచారాలు; వీటికి సాక్ష్య విలువ లేదు, శారీరకంగా ప్రమాదకరం, ఆధునిక చట్టంలో పూర్తిగా నిషిద్ధం. గ్రంథ అధ్యయనం కోసం మాత్రమే అర్థం ఇవ్వబడింది.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="तस्य" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="इति" type="अव्यय" base="इति" karaka="उद्धरण" />
+          <Pada form="उक्तवतः" type="कृदन्त" base="वच्" dhatu="वच परिभाषणे" gana="अदादि" pratyaya="क्तवतु" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="विशेषण (तस्य)" sutra="वचिस्वपियजादीनां किति (६.१.१५)" />
+          <Pada form="लौहम्" type="सुबन्त" base="लौह" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (पिण्डम्)" />
+          <Pada form="पञ्चाशत्पलिकम्" type="सुबन्त" base="पञ्चाशत्पलिक" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण" />
+          <Pada form="समम्" type="सुबन्त" base="सम" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण" />
+          <Pada form="अग्निवर्णम्" type="सुबन्त" base="अग्निवर्ण" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण" />
+          <Pada form="न्यसेत्" type="तिङन्त" base="नि + अस्" dhatu="असु क्षेपणे" gana="दिवादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="पिण्डम्" type="सुबन्त" base="पिण्ड" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="हस्तयोः" type="सुबन्त" base="हस्त" linga="पुं" vibhakti="सप्तमी" vachana="द्वि" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="उभयोः" type="सुबन्त (सर्वनाम)" base="उभ" linga="पुं" vibhakti="सप्तमी" vachana="द्वि" karaka="विशेषण" />
+          <Pada form="अपि" type="अव्यय" base="अपि" karaka="समुच्चय" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="तस्येत्युक्तवतो लौहम्" split="तस्य + इति + उक्तवतः + लौहम्" type="गुण; यण्; उत्व" sutra="आद्गुणः (६.१.८७); इको यणचि (६.१.७७); ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="पञ्चाशत्पलिकं समम्" split="पञ्चाशत्पलिकम् + समम्" type="अनुस्वार" sutra="मोऽनुस्वारः (८.३.२३)" />
+          <Sandhiccheda result="हस्तयोरुभयोरपि" split="हस्तयोः + उभयोः + अपि" type="रुत्व" sutra="ससजुषो रुः (८.२.६६) — र् शेष" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="पञ्चाशत्पलिकम्" vigraha="पञ्चाशत् पलानि परिमाणम् अस्य" type="तद्धित (ठक्) — द्विगु" sutra="तद्धितार्थोत्तरपदसमाहारे च (२.१.५१)" />
+          <Samasta word="अग्निवर्णः" vigraha="अग्नेः वर्णः इव वर्णः यस्य सः" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+        </Samasa>
       </Shloka>
       <Shloka number="106" id="ys-0475">
         <SanskritText>स तमादाय सप्तैव मण्डलानि शनैर्व्रजेत्। षोडशाङ्गुलकं ज्ञेयं मण्डलं तावदन्तरम्॥</SanskritText>
@@ -22072,11 +22357,39 @@
         </Padaccheda>
         <Anvaya>सः तम् आदाय सप्त एव मण्डलानि शनैः व्रजेत्; मण्डलं षोडशाङ्गुलकं, अन्तरं तावत् ज्ञेयम्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।।ऽऽ।ऽऽ। | ऽ।ऽ।।ऽ।ऽ | ऽ।ऽ।।ऽऽऽ | ऽ।ऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">सः तम् आदाय = वह उसे (गोले को) लेकर; सप्त एव मण्डलानि शनैः व्रजेत् = सात ही मण्डलों (घेरों) में धीरे-धीरे चले; मण्डलम् षोडशाङ्गुलकम् = (प्रत्येक) मण्डल सोलह अंगुल का; अन्तरम् तावत् ज्ञेयम् = (मण्डलों का) बीच का अन्तर भी उतना ही जानना चाहिए</Padartha>
+        <Meaning lang="hi" source="ai-draft">वह उस (गोले) को लेकर सात मण्डलों (घेरों) में धीरे-धीरे चले; प्रत्येक मण्डल सोलह अंगुल का और (मण्डलों के) बीच का अन्तर भी उतना ही हो।</Meaning>
+        <Meaning lang="en" source="ai-draft">Holding it, he should walk slowly through seven circles; each circle is sixteen finger-breadths, and the space between them the same.</Meaning>
+        <Meaning lang="te" source="ai-draft">అతడు ఆ (గుండు)ను పట్టుకొని ఏడు మండలాలలో (వృత్తాలలో) నెమ్మదిగా నడవాలి; ప్రతి మండలం పదహారు అంగుళాలు, వాటి మధ్య దూరం కూడా అంతే.</Meaning>
+        <Explanation lang="hi" source="ai-draft">अग्नि-दिव्य: चलने की दूरी। दिव्य प्रकरण (२.९५–२.११३): ये ऐतिहासिक प्रथाएँ हैं; इनका कोई साक्ष्य-मूल्य नहीं, ये शारीरिक रूप से घातक हैं और आधुनिक विधि में पूर्णतः वर्जित हैं। यहाँ केवल ग्रन्थ के अध्ययन हेतु अर्थ दिया गया है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The fire ordeal: the distance walked. The section on ordeals (2.95–2.113): these are historical practices with no evidential value; they are physically dangerous and wholly prohibited in modern law. The meaning is given only for the study of the text.</Explanation>
+        <Explanation lang="te" source="ai-draft">అగ్ని దివ్యం: నడవవలసిన దూరం. దివ్య ప్రకరణం (2.95–2.113): ఇవి చారిత్రక ఆచారాలు; వీటికి సాక్ష్య విలువ లేదు, శారీరకంగా ప్రమాదకరం, ఆధునిక చట్టంలో పూర్తిగా నిషిద్ధం. గ్రంథ అధ్యయనం కోసం మాత్రమే అర్థం ఇవ్వబడింది.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="सः" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तम्" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="आदाय" type="कृदन्त" base="आ + दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pratyaya="ल्यप्" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१); समासेऽनञ्पूर्वे क्त्वो ल्यप् (७.१.३७)" />
+          <Pada form="सप्त" type="सुबन्त (संख्या)" base="सप्तन्" linga="नपुं" vibhakti="द्वितीया" vachana="बहु" karaka="विशेषण" />
+          <Pada form="एव" type="अव्यय" base="एव" karaka="अवधारण" />
+          <Pada form="मण्डलानि" type="सुबन्त" base="मण्डल" linga="नपुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म (गति)" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="शनैः" type="अव्यय" base="शनैः" karaka="प्रकार" />
+          <Pada form="व्रजेत्" type="तिङन्त" base="व्रज्" dhatu="व्रज गतौ" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="षोडशाङ्गुलकम्" type="सुबन्त" base="षोडशाङ्गुलक" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="ज्ञेयम्" type="कृदन्त" base="ज्ञा" dhatu="ज्ञा अवबोधने" gana="क्र्यादि" pratyaya="यत्" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="अचो यत् (३.१.९७); ईद्यति (६.४.६५)" />
+          <Pada form="मण्डलम्" type="सुबन्त" base="मण्डल" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तावत्" type="अव्यय" base="तावत्" karaka="परिमाण" />
+          <Pada form="अन्तरम्" type="सुबन्त" base="अन्तर" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="स तमादाय" split="सः + तम् + आदाय" type="सु-लोप" sutra="एतत्तदोः सुलोपोऽकोरनञ्समासे हलि (६.१.१३२)" />
+          <Sandhiccheda result="सप्तैव" split="सप्त + एव" type="वृद्धि" sutra="वृद्धिरेचि (६.१.८८)" />
+          <Sandhiccheda result="शनैर्व्रजेत्" split="शनैः + व्रजेत्" type="रुत्व" sutra="ससजुषो रुः (८.२.६६) — र् शेष" />
+          <Sandhiccheda result="षोडशाङ्गुलकम्" split="षोडश + अङ्गुलकम्" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="तावदन्तरम्" split="तावत् + अन्तरम्" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="षोडशाङ्गुलकम्" vigraha="षोडश अङ्गुलयः परिमाणम् अस्य" type="द्विगु (तद्धितार्थ)" sutra="तद्धितार्थोत्तरपदसमाहारे च (२.१.५१)" />
+        </Samasa>
       </Shloka>
       <Shloka number="107" id="ys-0476">
         <SanskritText>मुक्त्वाग्निं मृदितव्रीहिरदग्धः शुद्धिमाप्नुयात्। अन्तरा पतिते पिण्डे संदेहे वा पुनर्हरेत्॥</SanskritText>
@@ -22097,11 +22410,38 @@
         </Padaccheda>
         <Anvaya>अग्निं मुक्त्वा मृदितव्रीहिः अदग्धः (चेत्) शुद्धिम् आप्नुयात्; अन्तरा पिण्डे पतिते संदेहे वा पुनः हरेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽ।।ऽऽ। | ।ऽऽऽ।ऽ।ऽ | ऽ।ऽ।।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">अग्निम् मुक्त्वा = आग (के गोले) को छोड़कर; मृदितव्रीहिः = (फिर) धान मलने पर; अदग्धः = यदि (हाथ) न जले हों; शुद्धिम् आप्नुयात् = तो शुद्धि (निर्दोषता) पाए; अन्तरा पिण्डे पतिते = बीच में गोला गिर जाए; संदेहे वा = या संदेह हो; पुनः हरेत् = तो फिर से उठवाए</Padartha>
+        <Meaning lang="hi" source="ai-draft">(गोला) छोड़ने के बाद (फिर से) धान मले; यदि हाथ न जले हों तो वह निर्दोष माना जाए; बीच में गोला गिर जाए या संदेह हो, तो फिर से उठवाया जाए।</Meaning>
+        <Meaning lang="en" source="ai-draft">Having dropped the fire and rubbed rice (again), if he is unburnt he is cleared; if the ball falls in between or there is doubt, he must carry it again.</Meaning>
+        <Meaning lang="te" source="ai-draft">(గుండు) వదిలిన తరువాత (మళ్ళీ) వడ్లు నలపాలి; చేతులు కాలకపోతే నిర్దోషిగా పరిగణించాలి; మధ్యలో గుండు పడిపోయినా సందేహం ఉన్నా మళ్ళీ పట్టించాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">अग्नि-दिव्य का परिणाम। दिव्य प्रकरण (२.९५–२.११३): ये ऐतिहासिक प्रथाएँ हैं; इनका कोई साक्ष्य-मूल्य नहीं, ये शारीरिक रूप से घातक हैं और आधुनिक विधि में पूर्णतः वर्जित हैं। यहाँ केवल ग्रन्थ के अध्ययन हेतु अर्थ दिया गया है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The outcome of the fire ordeal. The section on ordeals (2.95–2.113): these are historical practices with no evidential value; they are physically dangerous and wholly prohibited in modern law. The meaning is given only for the study of the text.</Explanation>
+        <Explanation lang="te" source="ai-draft">అగ్ని దివ్య ఫలితం. దివ్య ప్రకరణం (2.95–2.113): ఇవి చారిత్రక ఆచారాలు; వీటికి సాక్ష్య విలువ లేదు, శారీరకంగా ప్రమాదకరం, ఆధునిక చట్టంలో పూర్తిగా నిషిద్ధం. గ్రంథ అధ్యయనం కోసం మాత్రమే అర్థం ఇవ్వబడింది.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="मुक्त्वा" type="कृदन्त" base="मुच्" dhatu="मुच्लृ मोक्षणे" gana="तुदादि" pratyaya="क्त्वा" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१)" />
+          <Pada form="अग्निम्" type="सुबन्त" base="अग्नि" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="मृदितव्रीहिः" type="सुबन्त" base="मृदितव्रीहि" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="अदग्धः" type="सुबन्त" base="अदग्ध" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="शुद्धिम्" type="सुबन्त" base="शुद्धि" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="आप्नुयात्" type="तिङन्त" base="आप्" dhatu="आप्लृ व्याप्तौ" gana="स्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="अन्तरा" type="अव्यय" base="अन्तरा" karaka="मध्य" />
+          <Pada form="पतिते" type="कृदन्त" base="पत्" dhatu="पत्लृ गतौ" gana="भ्वादि" pratyaya="क्त" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="पिण्डे" type="सुबन्त" base="पिण्ड" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="संदेहे" type="सुबन्त" base="संदेह" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="वा" type="अव्यय" base="वा" karaka="विकल्प" />
+          <Pada form="पुनः" type="अव्यय" base="पुनः" karaka="पुनरावृत्ति" />
+          <Pada form="हरेत्" type="तिङन्त" base="हृ" dhatu="हृञ् हरणे" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="मुक्त्वाग्निम्" split="मुक्त्वा + अग्निम्" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="मृदितव्रीहिरदग्धः" split="मृदितव्रीहिः + अदग्धः" type="रुत्व" sutra="ससजुषो रुः (८.२.६६) — र् शेष" />
+          <Sandhiccheda result="पुनर्हरेत्" split="पुनः + हरेत्" type="रुत्व" sutra="ससजुषो रुः (८.२.६६) — र् शेष" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="मृदितव्रीहिः" vigraha="मृदिताः व्रीहयः येन सः" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+          <Samasta word="अदग्धः" vigraha="न दग्धः" type="नञ् तत्पुरुष" sutra="नञ् (२.२.६)" />
+        </Samasa>
       </Shloka>
       <Shloka number="108" id="ys-0477">
         <SanskritText>सत्येन माभिरक्ष त्वं वरुणेत्यभिशाप्य कम्। नाभिदघ्नोदकस्थस्य गृहीत्वोरू जलं वशेत्॥</SanskritText>
@@ -22122,11 +22462,39 @@
         </Padaccheda>
         <Anvaya>‘वरुण, त्वं सत्येन मा अभिरक्ष’ इति कम् अभिशाप्य, नाभिदघ्नोदकस्थस्य ऊरू गृहीत्वा जलं विशेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽ।ऽ।ऽऽऽ | ।।ऽ।।ऽ।। | ऽ।ऽऽ।ऽऽ। | ।ऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">वरुण = हे वरुण; त्वम् सत्येन मा अभिरक्ष = तुम सत्य के द्वारा मेरी रक्षा करो; इति कम् अभिशाप्य = ऐसा (कहकर) जल को अभिमन्त्रित करके; नाभिदघ्नोदकस्थस्य = नाभि तक जल में खड़े (व्यक्ति) की; ऊरू गृहीत्वा = जाँघें पकड़कर; जलम् विशेत् = जल में (डुबकी लगाकर) प्रवेश करे</Padartha>
+        <Meaning lang="hi" source="ai-draft">‘हे वरुण! सत्य के द्वारा मेरी रक्षा करो’ — ऐसा कहकर जल को अभिमन्त्रित करे, और नाभि तक जल में खड़े (किसी व्यक्ति) की जाँघें पकड़कर जल में डुबकी लगाए।</Meaning>
+        <Meaning lang="en" source="ai-draft">Having invoked the water with ‘O Varuṇa, protect me by truth’, he should grasp the thighs of a man standing navel-deep in water and plunge under.</Meaning>
+        <Meaning lang="te" source="ai-draft">‘ఓ వరుణా! సత్యంతో నన్ను రక్షించు’ అని జలాన్ని అభిమంత్రించి, నాభి లోతు నీటిలో నిలబడిన (ఒక వ్యక్తి) తొడలను పట్టుకొని నీటిలో మునగాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">जल-दिव्य (२.१०८–२.१०९)। मूल पाठ ‘वशेत्’ पदच्छेद में ‘विशेत्’ (प्रवेश करे) माना गया है। ‘कम्’ = जल। दिव्य प्रकरण (२.९५–२.११३): ये ऐतिहासिक प्रथाएँ हैं; इनका कोई साक्ष्य-मूल्य नहीं, ये शारीरिक रूप से घातक हैं और आधुनिक विधि में पूर्णतः वर्जित हैं। यहाँ केवल ग्रन्थ के अध्ययन हेतु अर्थ दिया गया है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The water ordeal (2.108–2.109). The text reads ‘vaśet’; the word division takes it as ‘viśet’ (should enter). ‘Kam’ = water. The section on ordeals (2.95–2.113): these are historical practices with no evidential value; they are physically dangerous and wholly prohibited in modern law. The meaning is given only for the study of the text.</Explanation>
+        <Explanation lang="te" source="ai-draft">జల దివ్యం (2.108–2.109). మూలపాఠం ‘వశేత్’ను పదవిభాగంలో ‘విశేత్’ (ప్రవేశించాలి)గా తీసుకున్నారు. ‘కమ్’ = జలం. దివ్య ప్రకరణం (2.95–2.113): ఇవి చారిత్రక ఆచారాలు; వీటికి సాక్ష్య విలువ లేదు, శారీరకంగా ప్రమాదకరం, ఆధునిక చట్టంలో పూర్తిగా నిషిద్ధం. గ్రంథ అధ్యయనం కోసం మాత్రమే అర్థం ఇవ్వబడింది.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="सत्येन" type="सुबन्त" base="सत्य" linga="नपुं" vibhakti="तृतीया" vachana="एक" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+          <Pada form="मा" type="सुबन्त (सर्वनाम)" base="अस्मद्" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" note="‘माम्’ का वैकल्पिक रूप — त्वामौ द्वितीयायाः (८.१.२३)।" />
+          <Pada form="अभिरक्ष" type="तिङन्त" base="अभि + रक्ष्" dhatu="रक्ष पालने" gana="भ्वादि" pada="परस्मैपद" lakara="लोट्" purusha="मध्यम" vachana="एक" karaka="क्रिया" sutra="लोट् च (३.३.१६२)" />
+          <Pada form="त्वम्" type="सुबन्त (सर्वनाम)" base="युष्मद्" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="वरुण" type="सुबन्त" base="वरुण" linga="पुं" vachana="एक" karaka="सम्बोधन" />
+          <Pada form="इति" type="अव्यय" base="इति" karaka="उद्धरण" />
+          <Pada form="अभिशाप्य" type="कृदन्त" base="अभि + शप् + णिच्" dhatu="शप आक्रोशे" gana="भ्वादि" pratyaya="ल्यप्" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१); समासेऽनञ्पूर्वे क्त्वो ल्यप् (७.१.३७)" />
+          <Pada form="कम्" type="सुबन्त" base="क" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="नाभिदघ्नोदकस्थस्य" type="सुबन्त" base="नाभिदघ्नोदकस्थ" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="गृहीत्वा" type="कृदन्त" base="ग्रह्" dhatu="ग्रह उपादाने" gana="क्र्यादि" pratyaya="क्त्वा" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१); ग्रहिज्या… सम्प्रसारण (६.१.१६)" />
+          <Pada form="ऊरू" type="सुबन्त" base="ऊरु" linga="पुं" vibhakti="द्वितीया" vachana="द्वि" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="जलम्" type="सुबन्त" base="जल" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="विशेत्" type="तिङन्त" base="विश्" dhatu="विश प्रवेशने" gana="तुदादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="माभिरक्ष" split="मा + अभिरक्ष" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="वरुणेत्यभिशाप्य" split="वरुण + इति + अभिशाप्य" type="गुण; यण्" sutra="आद्गुणः (६.१.८७); इको यणचि (६.१.७७)" />
+          <Sandhiccheda result="नाभिदघ्नोदक" split="नाभिदघ्न + उदक" type="गुण" sutra="आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="गृहीत्वोरू" split="गृहीत्वा + ऊरू" type="गुण" sutra="आद्गुणः (६.१.८७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="नाभिदघ्नम्" vigraha="नाभिः प्रमाणम् अस्य" type="तद्धित (दघ्नच्)" sutra="प्रमाणे द्वयसज्दघ्नञ्मात्रचः (५.२.३७)" />
+          <Samasta word="नाभिदघ्नोदकस्थः" vigraha="नाभिदघ्ने उदके तिष्ठति इति" type="उपपद तत्पुरुष" sutra="उपपदमतिङ् (२.२.१९)" />
+        </Samasa>
       </Shloka>
       <Shloka number="109" id="ys-0478">
         <SanskritText>समकालमिषुं मुक्तमानीयान्यो जवी नरः। गते तस्मिन्निमग्नाङ्गं पश्येच्चेच्छुद्धिमाप्नुयात्॥</SanskritText>
@@ -22148,11 +22516,39 @@
         </Padaccheda>
         <Anvaya>समकालं मुक्तम् इषुम् अन्यः जवी नरः आनीय, तस्मिन् गते (सति) निमग्नाङ्गं चेत् पश्येत्, शुद्धिम् आप्नुयात्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।।ऽ।।ऽऽ। | ऽऽऽऽ।ऽ।ऽ | ।ऽऽऽ।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">समकालम् मुक्तम् इषुम् = (डुबकी के) साथ ही छोड़े गए बाण को; अन्यः जवी नरः आनीय = दूसरा वेगवान् व्यक्ति लाकर; तस्मिन् गते = उसके (लौट) आने पर; निमग्नाङ्गम् चेत् पश्येत् = यदि (अभियुक्त को) डूबे अंगों वाला देखे; शुद्धिम् आप्नुयात् = तो (वह) शुद्धि पाए</Padartha>
+        <Meaning lang="hi" source="ai-draft">(डुबकी के) साथ ही एक बाण छोड़ा जाए; दूसरा वेगवान् व्यक्ति उसे लेकर लौटे; उसके लौटने पर यदि (अभियुक्त) अभी भी पूरा डूबा दिखे, तो वह निर्दोष माना जाए।</Meaning>
+        <Meaning lang="en" source="ai-draft">An arrow is shot at the same moment; another swift man fetches it; if on his return he sees (the accused) still fully submerged, he is cleared.</Meaning>
+        <Meaning lang="te" source="ai-draft">(మునగడం)తో పాటే ఒక బాణం వదలాలి; మరొక వేగవంతుడు దానిని తెచ్చుకోవాలి; అతడు తిరిగి వచ్చేసరికి (నిందితుడు) ఇంకా పూర్తిగా మునిగి కనిపిస్తే, నిర్దోషిగా పరిగణించాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">जल-दिव्य का परिणाम — साँस रोकने की अवधि को बाण लाने के समय से मापना; यह जीवन के लिए अत्यन्त जोखिमपूर्ण था। दिव्य प्रकरण (२.९५–२.११३): ये ऐतिहासिक प्रथाएँ हैं; इनका कोई साक्ष्य-मूल्य नहीं, ये शारीरिक रूप से घातक हैं और आधुनिक विधि में पूर्णतः वर्जित हैं। यहाँ केवल ग्रन्थ के अध्ययन हेतु अर्थ दिया गया है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The outcome of the water ordeal — breath-holding timed by fetching an arrow; this was extremely dangerous to life. The section on ordeals (2.95–2.113): these are historical practices with no evidential value; they are physically dangerous and wholly prohibited in modern law. The meaning is given only for the study of the text.</Explanation>
+        <Explanation lang="te" source="ai-draft">జల దివ్య ఫలితం — బాణం తెచ్చే సమయంతో శ్వాస బిగపట్టే వ్యవధిని కొలవడం; ఇది ప్రాణానికి అత్యంత ప్రమాదకరం. దివ్య ప్రకరణం (2.95–2.113): ఇవి చారిత్రక ఆచారాలు; వీటికి సాక్ష్య విలువ లేదు, శారీరకంగా ప్రమాదకరం, ఆధునిక చట్టంలో పూర్తిగా నిషిద్ధం. గ్రంథ అధ్యయనం కోసం మాత్రమే అర్థం ఇవ్వబడింది.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="समकालम्" type="अव्यय" base="समकालम्" karaka="काल (क्रियाविशेषण)" />
+          <Pada form="इषुम्" type="सुबन्त" base="इषु" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="मुक्तम्" type="कृदन्त" base="मुच्" dhatu="मुच्लृ मोक्षणे" gana="तुदादि" pratyaya="क्त" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="आनीय" type="कृदन्त" base="आ + नी" dhatu="णीञ् प्रापणे" gana="भ्वादि" pratyaya="ल्यप्" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१); समासेऽनञ्पूर्वे क्त्वो ल्यप् (७.१.३७)" />
+          <Pada form="अन्यः" type="सुबन्त (सर्वनाम)" base="अन्य" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="जवी" type="सुबन्त" base="जविन्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="नरः" type="सुबन्त" base="नर" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="गते" type="कृदन्त" base="गम्" dhatu="गम्लृ गतौ" gana="भ्वादि" pratyaya="क्त" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="निष्ठा (३.२.१०२); अनुदात्तोपदेश… (६.४.३७)" />
+          <Pada form="तस्मिन्" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="निमग्नाङ्गम्" type="सुबन्त" base="निमग्नाङ्ग" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="पश्येत्" type="तिङन्त" base="दृश्" dhatu="दृशिर् प्रेक्षणे" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१); पाघ्राध्मा… पश्य (७.३.७८)" />
+          <Pada form="चेत्" type="अव्यय" base="चेत्" karaka="शर्त" />
+          <Pada form="शुद्धिम्" type="सुबन्त" base="शुद्धि" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="आप्नुयात्" type="तिङन्त" base="आप्" dhatu="आप्लृ व्याप्तौ" gana="स्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="मुक्तमानीयान्यो जवी" split="मुक्तम् + आनीय + अन्यः + जवी" type="दीर्घ; उत्व" sutra="अकः सवर्णे दीर्घः (६.१.१०१); ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="तस्मिन्निमग्नाङ्गम्" split="तस्मिन् + निमग्न + अङ्गम्" type="ङमुट्; दीर्घ" sutra="ङमो ह्रस्वादचि ङमुण्नित्यम् (८.३.३२); अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="पश्येच्चेच्छुद्धिम्" split="पश्येत् + चेत् + शुद्धिम्" type="श्चुत्व; छत्व" sutra="स्तोः श्चुना श्चुः (८.४.४०); शश्छोऽटि (८.४.६३)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="समकालम्" vigraha="समः कालः" type="कर्मधारय" sutra="विशेषणं विशेष्येण बहुलम् (२.१.५७)" />
+          <Samasta word="निमग्नाङ्गः" vigraha="निमग्नानि अङ्गानि यस्य सः" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+        </Samasa>
       </Shloka>
       <Shloka number="110" id="ys-0479">
         <SanskritText>त्वं विष ब्रह्मणः पुत्रः सत्यधर्मे व्यवस्थितः। त्रायस्वास्मादभीशापात्सत्येन भव मेऽमृतम्॥</SanskritText>
@@ -22173,11 +22569,37 @@
         </Padaccheda>
         <Anvaya>‘विष, त्वं ब्रह्मणः पुत्रः सत्यधर्मे व्यवस्थितः; अस्मात् अभीशापात् त्रायस्व; सत्येन मे अमृतं भव’।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽ।ऽऽ।ऽऽऽ | ऽ।ऽऽ।ऽ।ऽ | ऽऽऽऽ।ऽऽऽ | ऽऽ।।।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">विष = हे विष; त्वम् ब्रह्मणः पुत्रः = तुम ब्रह्मा के पुत्र हो; सत्यधर्मे व्यवस्थितः = सत्य और धर्म में स्थित; अस्मात् अभीशापात् त्रायस्व = इस आरोप से (मेरी) रक्षा करो; सत्येन मे अमृतम् भव = सत्य के द्वारा मेरे लिए अमृत बन जाओ</Padartha>
+        <Meaning lang="hi" source="ai-draft">‘हे विष! तुम ब्रह्मा के पुत्र हो, सत्य और धर्म में स्थित हो; इस आरोप से मेरी रक्षा करो, सत्य के बल से मेरे लिए अमृत बन जाओ।’</Meaning>
+        <Meaning lang="en" source="ai-draft">‘O Poison, you are the son of Brahmā, established in truth and dharma; protect me from this accusation; by truth become nectar for me.’</Meaning>
+        <Meaning lang="te" source="ai-draft">‘ఓ విషమా! నీవు బ్రహ్మ పుత్రుడవు, సత్యధర్మాలలో స్థిరుడవు; ఈ ఆరోపణ నుండి నన్ను రక్షించు; సత్యబలంతో నాకు అమృతం కా.’</Meaning>
+        <Explanation lang="hi" source="ai-draft">विष-दिव्य: प्रार्थना (२.११०–२.१११)। दिव्य प्रकरण (२.९५–२.११३): ये ऐतिहासिक प्रथाएँ हैं; इनका कोई साक्ष्य-मूल्य नहीं, ये शारीरिक रूप से घातक हैं और आधुनिक विधि में पूर्णतः वर्जित हैं। यहाँ केवल ग्रन्थ के अध्ययन हेतु अर्थ दिया गया है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The poison ordeal: the prayer (2.110–2.111). The section on ordeals (2.95–2.113): these are historical practices with no evidential value; they are physically dangerous and wholly prohibited in modern law. The meaning is given only for the study of the text.</Explanation>
+        <Explanation lang="te" source="ai-draft">విష దివ్యం: ప్రార్థన (2.110–2.111). దివ్య ప్రకరణం (2.95–2.113): ఇవి చారిత్రక ఆచారాలు; వీటికి సాక్ష్య విలువ లేదు, శారీరకంగా ప్రమాదకరం, ఆధునిక చట్టంలో పూర్తిగా నిషిద్ధం. గ్రంథ అధ్యయనం కోసం మాత్రమే అర్థం ఇవ్వబడింది.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="त्वम्" type="सुबन्त (सर्वनाम)" base="युष्मद्" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="विष" type="सुबन्त" base="विष" linga="नपुं" vachana="एक" karaka="सम्बोधन" />
+          <Pada form="ब्रह्मणः" type="सुबन्त" base="ब्रह्मन्" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="पुत्रः" type="सुबन्त" base="पुत्र" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="सत्यधर्मे" type="सुबन्त" base="सत्यधर्म" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="व्यवस्थितः" type="कृदन्त" base="वि + अव + स्था" dhatu="ष्ठा गतिनिवृत्तौ" gana="भ्वादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="निष्ठा (३.२.१०२); द्यतिस्यतिमास्थामित्ति किति (७.४.४०)" />
+          <Pada form="त्रायस्व" type="तिङन्त" base="त्रै" dhatu="त्रैङ् पालने" gana="भ्वादि" pada="आत्मनेपद" lakara="लोट्" purusha="मध्यम" vachana="एक" karaka="क्रिया" sutra="लोट् च (३.३.१६२)" />
+          <Pada form="अस्मात्" type="सुबन्त (सर्वनाम)" base="इदम्" linga="पुं" vibhakti="पञ्चमी" vachana="एक" karaka="विशेषण" />
+          <Pada form="अभीशापात्" type="सुबन्त" base="अभीशाप" linga="पुं" vibhakti="पञ्चमी" vachana="एक" karaka="अपादान" sutra="भीत्रार्थानां भयहेतुः (१.४.२५)" />
+          <Pada form="सत्येन" type="सुबन्त" base="सत्य" linga="नपुं" vibhakti="तृतीया" vachana="एक" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+          <Pada form="भव" type="तिङन्त" base="भू" dhatu="भू सत्तायाम्" gana="भ्वादि" pada="परस्मैपद" lakara="लोट्" purusha="मध्यम" vachana="एक" karaka="क्रिया" sutra="लोट् च (३.३.१६२)" />
+          <Pada form="मे" type="सुबन्त (सर्वनाम)" base="अस्मद्" vibhakti="चतुर्थी" vachana="एक" karaka="सम्प्रदान" sutra="चतुर्थी सम्प्रदाने (२.३.१३)" />
+          <Pada form="अमृतम्" type="सुबन्त" base="अमृत" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="त्वं विष" split="त्वम् + विष" type="अनुस्वार" sutra="मोऽनुस्वारः (८.३.२३)" />
+          <Sandhiccheda result="त्रायस्वास्मादभीशापात्" split="त्रायस्व + अस्मात् + अभीशापात्" type="दीर्घ; जश्त्व" sutra="अकः सवर्णे दीर्घः (६.१.१०१); झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="मेऽमृतम्" split="मे + अमृतम्" type="पूर्वरूप" sutra="एङः पदान्तादति (६.१.१०९)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="सत्यधर्मः" vigraha="सत्यं च धर्मः च" type="समाहार द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+        </Samasa>
       </Shloka>
       <Shloka number="111" id="ys-0480">
         <SanskritText>एवमुक्त्वा विषं शार्ङ्गं भक्षयेद्धिमशैलजम्। यस्य वेगैर्विना जीर्येच्छुद्धिं तस्य विनिर्दिशेत्॥</SanskritText>
@@ -22198,11 +22620,38 @@
         </Padaccheda>
         <Anvaya>एवम् उक्त्वा हिमशैलजं शार्ङ्गं विषं भक्षयेत्; यस्य वेगैः विना जीर्येत्, तस्य शुद्धिं विनिर्दिशेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽ।ऽऽ।ऽऽऽ | ऽ।ऽ।।ऽ।। | ऽ।ऽऽ।ऽऽऽ | ऽऽऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">एवम् उक्त्वा = ऐसा कहकर; हिमशैलजम् शार्ङ्गम् विषम् भक्षयेत् = हिमालय में उत्पन्न ‘शार्ङ्ग’ विष खाए; यस्य वेगैः विना जीर्येत् = जिसके (शरीर में विष) बिना वेगों (प्रभाव) के पच जाए; तस्य शुद्धिम् विनिर्दिशेत् = उसकी शुद्धि (निर्दोषता) घोषित करे</Padartha>
+        <Meaning lang="hi" source="ai-draft">ऐसा कहकर (अभियुक्त) हिमालय में उत्पन्न ‘शार्ङ्ग’ विष खाए; जिसके शरीर में विष बिना (विषैले) प्रभावों के पच जाए, उसे निर्दोष घोषित करे।</Meaning>
+        <Meaning lang="en" source="ai-draft">Having said this, he should swallow the śārṅga poison from the Himalaya; he in whom it is digested without convulsions should be declared pure.</Meaning>
+        <Meaning lang="te" source="ai-draft">అలా పలికి (నిందితుడు) హిమాలయంలో పుట్టిన ‘శార్ఙ్గ’ విషం తినాలి; ఎవరి శరీరంలో విషం (విష) ప్రభావాలు లేకుండా జీర్ణమవుతుందో, అతనిని నిర్దోషిగా ప్రకటించాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">विष-दिव्य — जीवन के लिए सीधा खतरा; इसका कोई वैज्ञानिक आधार नहीं। दिव्य प्रकरण (२.९५–२.११३): ये ऐतिहासिक प्रथाएँ हैं; इनका कोई साक्ष्य-मूल्य नहीं, ये शारीरिक रूप से घातक हैं और आधुनिक विधि में पूर्णतः वर्जित हैं। यहाँ केवल ग्रन्थ के अध्ययन हेतु अर्थ दिया गया है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The poison ordeal — a direct threat to life, with no scientific basis. The section on ordeals (2.95–2.113): these are historical practices with no evidential value; they are physically dangerous and wholly prohibited in modern law. The meaning is given only for the study of the text.</Explanation>
+        <Explanation lang="te" source="ai-draft">విష దివ్యం — ప్రాణానికి నేరుగా ప్రమాదం; దీనికి శాస్త్రీయ ఆధారం లేదు. దివ్య ప్రకరణం (2.95–2.113): ఇవి చారిత్రక ఆచారాలు; వీటికి సాక్ష్య విలువ లేదు, శారీరకంగా ప్రమాదకరం, ఆధునిక చట్టంలో పూర్తిగా నిషిద్ధం. గ్రంథ అధ్యయనం కోసం మాత్రమే అర్థం ఇవ్వబడింది.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="एवम्" type="अव्यय" base="एवम्" karaka="प्रकार" />
+          <Pada form="उक्त्वा" type="कृदन्त" base="वच्" dhatu="वच परिभाषणे" gana="अदादि" pratyaya="क्त्वा" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१); वचिस्वपियजादीनां किति (६.१.१५)" />
+          <Pada form="विषम्" type="सुबन्त" base="विष" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="शार्ङ्गम्" type="सुबन्त" base="शार्ङ्ग" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण" />
+          <Pada form="भक्षयेत्" type="तिङन्त" base="भक्ष्" dhatu="भक्ष अदने" gana="चुरादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="हिमशैलजम्" type="सुबन्त" base="हिमशैलज" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण" />
+          <Pada form="यस्य" type="सुबन्त (सर्वनाम)" base="यद्" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="वेगैः" type="सुबन्त" base="वेग" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="वर्जन" />
+          <Pada form="विना" type="अव्यय" base="विना" karaka="वर्जन" />
+          <Pada form="जीर्येत्" type="तिङन्त" base="जॄ" dhatu="जॄष् वयोहानौ" gana="दिवादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१); ॠत इद्धातोः (७.१.१००)" />
+          <Pada form="शुद्धिम्" type="सुबन्त" base="शुद्धि" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="तस्य" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="विनिर्दिशेत्" type="तिङन्त" base="वि + निर् + दिश्" dhatu="दिश अतिसर्जने" gana="तुदादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="भक्षयेद्धिमशैलजम्" split="भक्षयेत् + हिमशैलजम्" type="जश्त्व; पूर्वसवर्ण" sutra="झलां जशोऽन्ते (८.२.३९); झयो होऽन्यतरस्याम् (८.४.६२)" />
+          <Sandhiccheda result="वेगैर्विना" split="वेगैः + विना" type="रुत्व" sutra="ससजुषो रुः (८.२.६६) — र् शेष" />
+          <Sandhiccheda result="जीर्येच्छुद्धिम्" split="जीर्येत् + शुद्धिम्" type="श्चुत्व; छत्व" sutra="स्तोः श्चुना श्चुः (८.४.४०); शश्छोऽटि (८.४.६३)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="हिमशैलजम्" vigraha="हिमशैले जायते इति" type="उपपद तत्पुरुष" sutra="सप्तम्यां जनेर्डः (३.२.९७)" />
+          <Samasta word="हिमशैलः" vigraha="हिमस्य शैलः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="112" id="ys-0481">
         <SanskritText>देवानुग्रान्समभ्यर्च्य तत्स्नानोदकमाहरेत्। संस्राव्य पाययेत्तस्माज्जलं तु प्रसृतित्रयम्॥</SanskritText>
@@ -22221,11 +22670,35 @@
         </Padaccheda>
         <Anvaya>उग्रान् देवान् समभ्यर्च्य तत्स्नानोदकम् आहरेत्; तस्मात् संस्राव्य प्रसृतित्रयं जलं तु पाययेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽऽ।ऽऽ। | ऽऽऽ।।ऽ।ऽ | ऽऽ।ऽ।ऽऽऽ | ।ऽऽ।।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">उग्रान् देवान् समभ्यर्च्य = उग्र देवताओं की पूजा करके; तत्स्नानोदकम् आहरेत् = उनके स्नान का जल लाए; तस्मात् संस्राव्य = उसमें से निकालकर; प्रसृतित्रयम् जलम् तु पाययेत् = तीन प्रसृति (अंजलि) जल (अभियुक्त को) पिलाए</Padartha>
+        <Meaning lang="hi" source="ai-draft">उग्र देवताओं की पूजा करके उनके (प्रतिमाओं के) स्नान का जल लाए, और उसमें से तीन प्रसृति (अंजलि-भर) जल (अभियुक्त को) पिलाए।</Meaning>
+        <Meaning lang="en" source="ai-draft">Having worshipped the fierce deities, he should bring the water in which they were bathed, and from it make (the accused) drink three handfuls.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఉగ్ర దేవతలను పూజించి, వారి (విగ్రహాల) స్నానజలాన్ని తెచ్చి, దానిలో నుండి మూడు ప్రసృతుల (దోసిళ్ళ) జలం (నిందితునికి) తాగించాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">कोश-दिव्य (२.११२–२.११३)। दिव्य प्रकरण (२.९५–२.११३): ये ऐतिहासिक प्रथाएँ हैं; इनका कोई साक्ष्य-मूल्य नहीं, ये शारीरिक रूप से घातक हैं और आधुनिक विधि में पूर्णतः वर्जित हैं। यहाँ केवल ग्रन्थ के अध्ययन हेतु अर्थ दिया गया है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The sacred-libation ordeal (kośa, 2.112–2.113). The section on ordeals (2.95–2.113): these are historical practices with no evidential value; they are physically dangerous and wholly prohibited in modern law. The meaning is given only for the study of the text.</Explanation>
+        <Explanation lang="te" source="ai-draft">కోశ దివ్యం (2.112–2.113). దివ్య ప్రకరణం (2.95–2.113): ఇవి చారిత్రక ఆచారాలు; వీటికి సాక్ష్య విలువ లేదు, శారీరకంగా ప్రమాదకరం, ఆధునిక చట్టంలో పూర్తిగా నిషిద్ధం. గ్రంథ అధ్యయనం కోసం మాత్రమే అర్థం ఇవ్వబడింది.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="देवान्" type="सुबन्त" base="देव" linga="पुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="उग्रान्" type="सुबन्त" base="उग्र" linga="पुं" vibhakti="द्वितीया" vachana="बहु" karaka="विशेषण" />
+          <Pada form="समभ्यर्च्य" type="कृदन्त" base="सम् + अभि + अर्च्" dhatu="अर्च पूजायाम्" gana="भ्वादि" pratyaya="ल्यप्" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१); समासेऽनञ्पूर्वे क्त्वो ल्यप् (७.१.३७)" />
+          <Pada form="तत्स्नानोदकम्" type="सुबन्त" base="तत्स्नानोदक" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="आहरेत्" type="तिङन्त" base="आ + हृ" dhatu="हृञ् हरणे" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="संस्राव्य" type="कृदन्त" base="सम् + स्रु + णिच्" dhatu="स्रु गतौ" gana="भ्वादि" pratyaya="ल्यप्" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१); समासेऽनञ्पूर्वे क्त्वो ल्यप् (७.१.३७)" />
+          <Pada form="पाययेत्" type="तिङन्त" base="पा + णिच्" dhatu="पा पाने" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१); शाच्छासाह्वाव्यावेपां युक् (७.३.३७)" />
+          <Pada form="तस्मात्" type="सुबन्त" base="तद्" linga="नपुं" vibhakti="पञ्चमी" vachana="एक" karaka="अपादान" sutra="अपादाने पञ्चमी (२.३.२८)" />
+          <Pada form="जलम्" type="सुबन्त" base="जल" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="पादपूरण" />
+          <Pada form="प्रसृतित्रयम्" type="सुबन्त" base="प्रसृतित्रय" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (परिमाण)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="तत्स्नानोदकमाहरेत्" split="तत्स्नान + उदकम् + आहरेत्" type="गुण" sutra="आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="पाययेत्तस्माज्जलम्" split="पाययेत् + तस्मात् + जलम्" type="श्चुत्व (जश्त्व)" sutra="झलां जशोऽन्ते (८.२.३९); स्तोः श्चुना श्चुः (८.४.४०)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="तत्स्नानोदकम्" vigraha="तेषां स्नानस्य उदकम्" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="प्रसृतित्रयम्" vigraha="प्रसृतीनां त्रयम्" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="113" id="ys-0482">
         <SanskritText>अर्वाक्चतुर्दशादह्नो यस्य नो राजदैविकम्। व्यसनं जायते घोरं स शुद्धः स्यान्न संशयः॥</SanskritText>
@@ -22247,11 +22720,38 @@
         </Padaccheda>
         <Anvaya>चतुर्दशात् अह्नः अर्वाक् यस्य घोरं राजदैविकं व्यसनं नो जायते, सः शुद्धः स्यात्; संशयः न।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽ।ऽ।ऽऽऽ | ऽ।ऽऽ।ऽ।। | ।।ऽऽ।ऽऽऽ | ।ऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">चतुर्दशात् अह्नः अर्वाक् = चौदहवें दिन से पहले; यस्य घोरम् राजदैविकम् व्यसनम् नो जायते = जिस पर राजा या दैव (की ओर से) कोई भयंकर विपत्ति नहीं आती; सः शुद्धः स्यात् = वह शुद्ध (निर्दोष) है; न संशयः = इसमें संदेह नहीं</Padartha>
+        <Meaning lang="hi" source="ai-draft">(कोश-जल पीने के बाद) चौदह दिनों के भीतर जिस पर राजा या दैव (की ओर से) कोई भयंकर विपत्ति न आए, वह निःसंदेह निर्दोष है।</Meaning>
+        <Meaning lang="en" source="ai-draft">He on whom no dreadful calamity from the king or from fate befalls within fourteen days is pure, without doubt.</Meaning>
+        <Meaning lang="te" source="ai-draft">(కోశ జలం తాగిన తరువాత) పద్నాలుగు రోజులలోపు ఎవరికి రాజు వల్ల గానీ దైవం వల్ల గానీ భయంకరమైన విపత్తు కలగదో, అతడు నిస్సందేహంగా నిర్దోషి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">कोश-दिव्य का परिणाम। दिव्य प्रकरण यहाँ पूरा होता है। दिव्य प्रकरण (२.९५–२.११३): ये ऐतिहासिक प्रथाएँ हैं; इनका कोई साक्ष्य-मूल्य नहीं, ये शारीरिक रूप से घातक हैं और आधुनिक विधि में पूर्णतः वर्जित हैं। यहाँ केवल ग्रन्थ के अध्ययन हेतु अर्थ दिया गया है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The outcome of the kośa ordeal. This ends the section on ordeals. The section on ordeals (2.95–2.113): these are historical practices with no evidential value; they are physically dangerous and wholly prohibited in modern law. The meaning is given only for the study of the text.</Explanation>
+        <Explanation lang="te" source="ai-draft">కోశ దివ్య ఫలితం. దివ్య ప్రకరణం ఇక్కడ పూర్తవుతుంది. దివ్య ప్రకరణం (2.95–2.113): ఇవి చారిత్రక ఆచారాలు; వీటికి సాక్ష్య విలువ లేదు, శారీరకంగా ప్రమాదకరం, ఆధునిక చట్టంలో పూర్తిగా నిషిద్ధం. గ్రంథ అధ్యయనం కోసం మాత్రమే అర్థం ఇవ్వబడింది.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="अर्वाक्" type="अव्यय" base="अर्वाक्" karaka="सीमा" sutra="अन्यारादितरर्ते… (२.३.२९)" />
+          <Pada form="चतुर्दशात्" type="सुबन्त (पूरणी संख्या)" base="चतुर्दश" linga="नपुं" vibhakti="पञ्चमी" vachana="एक" karaka="सीमा" />
+          <Pada form="अह्नः" type="सुबन्त" base="अहन्" linga="नपुं" vibhakti="पञ्चमी" vachana="एक" karaka="सीमा" />
+          <Pada form="यस्य" type="सुबन्त (सर्वनाम)" base="यद्" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="नो" type="अव्यय" base="नो" karaka="निषेध" />
+          <Pada form="राजदैविकम्" type="सुबन्त" base="राजदैविक" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="व्यसनम्" type="सुबन्त" base="व्यसन" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="जायते" type="तिङन्त" base="जन्" dhatu="जनी प्रादुर्भावे" gana="दिवादि" pada="आत्मनेपद" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३); ज्ञाजनोर्जा (७.३.७९)" />
+          <Pada form="घोरम्" type="सुबन्त" base="घोर" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="सः" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="शुद्धः" type="सुबन्त" base="शुद्ध" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="स्यात्" type="तिङन्त" base="अस्" dhatu="अस भुवि" gana="अदादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="संशयः" type="सुबन्त" base="संशय" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="अर्वाक्चतुर्दशादह्नो" split="अर्वाक् + चतुर्दशात् + अह्नः" type="जश्त्व; उत्व" sutra="झलां जशोऽन्ते (८.२.३९); ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="स शुद्धः" split="सः + शुद्धः" type="सु-लोप" sutra="एतत्तदोः सुलोपोऽकोरनञ्समासे हलि (६.१.१३२)" />
+          <Sandhiccheda result="स्यान्न" split="स्यात् + न" type="अनुनासिक" sutra="यरोऽनुनासिकेऽनुनासिको वा (८.४.४५)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="राजदैविकम्" vigraha="राजकृतं च दैविकं च" type="द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+        </Samasa>
       </Shloka>
     </Section>
     <Section number="8" name="दायविभागप्रकरणम्" subject="Partition of inheritance">
