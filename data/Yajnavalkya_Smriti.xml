@@ -22775,11 +22775,38 @@
         </Padaccheda>
         <Anvaya>पिता चेत् विभागं कुर्यात्, इच्छया सुतान् विभजेत्; ज्येष्ठं वा श्रेष्ठभागेन, सर्वे वा समांशिनः स्युः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽऽऽ।ऽऽऽ | ऽ।ऽ।।ऽ।ऽ | ऽऽऽऽ।ऽऽ। | ऽऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">पिता चेत् विभागम् कुर्यात् = यदि पिता (अपने जीवनकाल में) बँटवारा करे; इच्छया सुतान् विभजेत् = तो इच्छानुसार पुत्रों में बाँटे; ज्येष्ठम् वा श्रेष्ठभागेन = या तो ज्येष्ठ (पुत्र) को श्रेष्ठ भाग देकर; सर्वे वा समांशिनः स्युः = या सब (पुत्र) समान भागी हों</Padartha>
+        <Meaning lang="hi" source="ai-draft">यदि पिता (अपने जीवनकाल में) बँटवारा करे तो इच्छानुसार पुत्रों में बाँटे — या तो ज्येष्ठ पुत्र को श्रेष्ठ भाग देकर, या सबको समान भाग देकर।</Meaning>
+        <Meaning lang="en" source="ai-draft">If the father makes a partition (in his lifetime), he may divide among his sons as he wishes — either giving the eldest the best share, or all may take equal shares.</Meaning>
+        <Meaning lang="te" source="ai-draft">తండ్రి (తన జీవితకాలంలో) విభజన చేస్తే, ఇష్టానుసారం కుమారులకు పంచవచ్చు — పెద్ద కుమారునికి శ్రేష్ఠ భాగం ఇచ్చి గానీ, అందరికీ సమాన భాగాలు ఇచ్చి గానీ.</Meaning>
+        <Explanation lang="hi" source="ai-draft">पिता द्वारा जीवनकाल में बँटवारा। दायविभाग प्रकरण (२.११४–२.१४९): पैतृक सम्पत्ति का बँटवारा, उत्तराधिकार का क्रम और स्त्रीधन। मिताक्षरा टीका के माध्यम से यह भाग भारतीय हिन्दू उत्तराधिकार-विधि का ऐतिहासिक आधार रहा है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Partition made by the father in his lifetime. The section on partition and inheritance (2.114–2.149): division of family property, order of succession and women's property (strīdhana). Through the Mitākṣarā commentary this section became the historical basis of Hindu inheritance law in India.</Explanation>
+        <Explanation lang="te" source="ai-draft">తండ్రి జీవితకాలంలో చేసే విభజన. దాయవిభాగ ప్రకరణం (2.114–2.149): కుటుంబ ఆస్తి విభజన, వారసత్వ క్రమం, స్త్రీధనం. మితాక్షరా వ్యాఖ్య ద్వారా ఈ భాగం భారతీయ హిందూ వారసత్వ చట్టానికి చారిత్రక ఆధారమైంది.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="विभागम्" type="सुबन्त" base="विभाग" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="चेत्" type="अव्यय" base="चेत्" karaka="शर्त" />
+          <Pada form="पिता" type="सुबन्त" base="पितृ" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="कुर्यात्" type="तिङन्त" base="कृ" dhatu="डुकृञ् करणे" gana="तनादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="इच्छया" type="सुबन्त" base="इच्छा" linga="स्त्री" vibhakti="तृतीया" vachana="एक" karaka="प्रकार" />
+          <Pada form="विभजेत्" type="तिङन्त" base="वि + भज्" dhatu="भज सेवायाम्" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="सुतान्" type="सुबन्त" base="सुत" linga="पुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="ज्येष्ठम्" type="सुबन्त" base="ज्येष्ठ" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="वा" type="अव्यय" base="वा" karaka="विकल्प" />
+          <Pada form="श्रेष्ठभागेन" type="सुबन्त" base="श्रेष्ठभाग" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+          <Pada form="सर्वे" type="सुबन्त (सर्वनाम)" base="सर्व" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="वा" type="अव्यय" base="वा" karaka="विकल्प" />
+          <Pada form="स्युः" type="तिङन्त" base="अस्" dhatu="अस भुवि" gana="अदादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="बहु" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="समांशिनः" type="सुबन्त" base="समांशिन्" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="कुर्यादिच्छया" split="कुर्यात् + इच्छया" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="समांशिनः" split="सम + अंशिनः" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="श्रेष्ठभागः" vigraha="श्रेष्ठः भागः" type="कर्मधारय" sutra="विशेषणं विशेष्येण बहुलम् (२.१.५७)" />
+          <Samasta word="समांशी" vigraha="समः अंशः अस्य अस्ति" type="तद्धित (इनि)" sutra="अत इनिठनौ (५.२.११५)" />
+        </Samasa>
       </Shloka>
       <Shloka number="115" id="ys-0484">
         <SanskritText>यदि कुर्यात्समानंशान्पत्न्यः कार्याः समांशिकाः। न दत्तं स्त्रीधनं यासां भर्त्रा वा श्वशुरेण वा॥</SanskritText>
@@ -22802,11 +22829,37 @@
         </Padaccheda>
         <Anvaya>यदि समान् अंशान् कुर्यात्, यासां भर्त्रा श्वशुरेण वा स्त्रीधनं न दत्तं, (ताः) पत्न्यः समांशिकाः कार्याः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।।ऽऽ।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ | ।ऽऽऽ।ऽऽऽ | ऽऽऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">यदि समान् अंशान् कुर्यात् = यदि (पिता) समान भाग करे; यासाम् भर्त्रा श्वशुरेण वा स्त्रीधनम् न दत्तम् = जिन (पत्नियों) को पति या ससुर द्वारा स्त्रीधन न दिया गया हो; पत्न्यः समांशिकाः कार्याः = (उन) पत्नियों को भी (पुत्रों के) समान भाग वाली बनाना चाहिए</Padartha>
+        <Meaning lang="hi" source="ai-draft">यदि (पिता) समान भाग करे, तो जिन पत्नियों को पति या ससुर से स्त्रीधन न मिला हो, उन्हें भी (पुत्रों के) समान भाग दिया जाए।</Meaning>
+        <Meaning lang="en" source="ai-draft">If he makes equal shares, his wives to whom no strīdhana has been given by husband or father-in-law are to receive equal shares (with the sons).</Meaning>
+        <Meaning lang="te" source="ai-draft">(తండ్రి) సమాన భాగాలు చేస్తే, భర్త గానీ మామ గానీ స్త్రీధనం ఇవ్వని భార్యలకు కూడా (కుమారులతో) సమాన భాగం ఇవ్వాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">पत्नी का भाग — स्त्रीधन न मिलने पर पुत्र के बराबर। दायविभाग प्रकरण (२.११४–२.१४९): पैतृक सम्पत्ति का बँटवारा, उत्तराधिकार का क्रम और स्त्रीधन। मिताक्षरा टीका के माध्यम से यह भाग भारतीय हिन्दू उत्तराधिकार-विधि का ऐतिहासिक आधार रहा है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The wife's share — equal to a son's if she has received no strīdhana. The section on partition and inheritance (2.114–2.149): division of family property, order of succession and women's property (strīdhana). Through the Mitākṣarā commentary this section became the historical basis of Hindu inheritance law in India.</Explanation>
+        <Explanation lang="te" source="ai-draft">భార్య భాగం — స్త్రీధనం అందకపోతే కుమారునితో సమానం. దాయవిభాగ ప్రకరణం (2.114–2.149): కుటుంబ ఆస్తి విభజన, వారసత్వ క్రమం, స్త్రీధనం. మితాక్షరా వ్యాఖ్య ద్వారా ఈ భాగం భారతీయ హిందూ వారసత్వ చట్టానికి చారిత్రక ఆధారమైంది.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="यदि" type="अव्यय" base="यदि" karaka="शर्त" />
+          <Pada form="कुर्यात्" type="तिङन्त" base="कृ" dhatu="डुकृञ् करणे" gana="तनादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="समान्" type="सुबन्त" base="सम" linga="पुं" vibhakti="द्वितीया" vachana="बहु" karaka="विशेषण" />
+          <Pada form="अंशान्" type="सुबन्त" base="अंश" linga="पुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="पत्न्यः" type="सुबन्त" base="पत्नी" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="कर्म (उक्त)" />
+          <Pada form="कार्याः" type="कृदन्त" base="कृ" dhatu="डुकृञ् करणे" gana="तनादि" pratyaya="ण्यत्" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="ऋहलोर्ण्यत् (३.१.१२४); ऋहलोर्ण्यत् (३.१.१२४)" />
+          <Pada form="समांशिकाः" type="सुबन्त" base="समांशिका" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="दत्तम्" type="कृदन्त" base="दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pratyaya="क्त" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="निष्ठा (३.२.१०२); दो दद् घोः (७.४.४६)" />
+          <Pada form="स्त्रीधनम्" type="सुबन्त" base="स्त्रीधन" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="यासाम्" type="सुबन्त (सर्वनाम)" base="यद्" linga="स्त्री" vibhakti="षष्ठी" vachana="बहु" karaka="सम्प्रदान (सम्बन्ध)" />
+          <Pada form="भर्त्रा" type="सुबन्त" base="भर्तृ" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="कर्ता (अनुक्त)" />
+          <Pada form="वा" type="अव्यय" base="वा" karaka="विकल्प" />
+          <Pada form="श्वशुरेण" type="सुबन्त" base="श्वशुर" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="कर्ता (अनुक्त)" />
+          <Pada form="वा" type="अव्यय" base="वा" karaka="विकल्प" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="समांशिकाः" split="सम + अंशिकाः" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="स्त्रीधनम्" vigraha="स्त्रियाः धनम्" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="116" id="ys-0485">
         <SanskritText>शक्तस्यानीहमानस्य किंचिद्दत्त्वा पृथक्क्रिया। न्यूनाधिकविभक्तानां धर्म्यः पितृकृतः स्मृतः॥</SanskritText>
@@ -22823,11 +22876,34 @@
         </Padaccheda>
         <Anvaya>अनीहमानस्य शक्तस्य किंचित् दत्त्वा पृथक्क्रिया; न्यूनाधिकविभक्तानां पितृकृतः (विभागः) धर्म्यः स्मृतः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽऽ।ऽऽ। | ऽऽऽऽ।ऽ।ऽ | ऽऽ।।।ऽऽऽ | ऽऽ।।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">शक्तस्य अनीहमानस्य = (स्वयं कमाने में) समर्थ और (भाग) न चाहने वाले (पुत्र) को; किंचित् दत्त्वा पृथक्क्रिया = कुछ देकर अलग करना (उचित है); न्यूनाधिकविभक्तानाम् = कम-अधिक बाँटे गए (पुत्रों) में; पितृकृतः धर्म्यः स्मृतः = पिता द्वारा किया गया (बँटवारा) धर्मसम्मत माना गया है</Padartha>
+        <Meaning lang="hi" source="ai-draft">जो पुत्र स्वयं कमाने में समर्थ हो और भाग न चाहे, उसे कुछ देकर अलग किया जाए; पिता द्वारा कम-अधिक किया गया बँटवारा भी (यदि धर्मानुसार हो तो) वैध माना गया है।</Meaning>
+        <Meaning lang="en" source="ai-draft">A capable son who does not want a share may be separated by giving him something; a partition made by the father in unequal shares is held lawful (if made according to dharma).</Meaning>
+        <Meaning lang="te" source="ai-draft">స్వయంగా సంపాదించగల, భాగం కోరని కుమారునికి ఏదో కొంత ఇచ్చి వేరు చేయవచ్చు; తండ్రి చేసిన హెచ్చుతగ్గుల విభజన (ధర్మానుసారమైతే) చెల్లుబాటు అవుతుంది.</Meaning>
+        <Explanation lang="hi" source="ai-draft">भाग-त्याग और असमान बँटवारे की वैधता। दायविभाग प्रकरण (२.११४–२.१४९): पैतृक सम्पत्ति का बँटवारा, उत्तराधिकार का क्रम और स्त्रीधन। मिताक्षरा टीका के माध्यम से यह भाग भारतीय हिन्दू उत्तराधिकार-विधि का ऐतिहासिक आधार रहा है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Renouncing a share, and the validity of unequal partition. The section on partition and inheritance (2.114–2.149): division of family property, order of succession and women's property (strīdhana). Through the Mitākṣarā commentary this section became the historical basis of Hindu inheritance law in India.</Explanation>
+        <Explanation lang="te" source="ai-draft">భాగ త్యాగం, అసమాన విభజన చెల్లుబాటు. దాయవిభాగ ప్రకరణం (2.114–2.149): కుటుంబ ఆస్తి విభజన, వారసత్వ క్రమం, స్త్రీధనం. మితాక్షరా వ్యాఖ్య ద్వారా ఈ భాగం భారతీయ హిందూ వారసత్వ చట్టానికి చారిత్రక ఆధారమైంది.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="शक्तस्य" type="सुबन्त" base="शक्त" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="अनीहमानस्य" type="कृदन्त" base="नञ् + ईह्" dhatu="ईह चेष्टायाम्" gana="भ्वादि" pratyaya="शानच्" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="विशेषण" />
+          <Pada form="किंचित्" type="सुबन्त (सर्वनाम)" base="किम् + चित्" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="दत्त्वा" type="कृदन्त" base="दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pratyaya="क्त्वा" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१)" />
+          <Pada form="पृथक्क्रिया" type="सुबन्त" base="पृथक्क्रिया" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="न्यूनाधिकविभक्तानाम्" type="सुबन्त" base="न्यूनाधिकविभक्त" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="धर्म्यः" type="सुबन्त" base="धर्म्य" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="धर्मपथ्यर्थन्यायादनपेते (४.४.९२)" />
+          <Pada form="पितृकृतः" type="सुबन्त" base="पितृकृत" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="स्मृतः" type="कृदन्त" base="स्मृ" dhatu="स्मृ आध्याने" gana="भ्वादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="निष्ठा (३.२.१०२)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="शक्तस्यानीहमानस्य" split="शक्तस्य + अनीहमानस्य" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="किंचिद्दत्त्वा" split="किंचित् + दत्त्वा" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="न्यूनाधिक" split="न्यून + अधिक" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="न्यूनाधिकविभक्ताः" vigraha="न्यूनाधिकं विभक्ताः" type="सुप्सुपा" sutra="सह सुपा (२.१.४)" />
+          <Samasta word="पितृकृतः" vigraha="पित्रा कृतः" type="तृतीया तत्पुरुष" sutra="कर्तृकरणे कृता बहुलम् (२.१.३२)" />
+        </Samasa>
       </Shloka>
       <Shloka number="117" id="ys-0486">
         <SanskritText>विभजेरन्सुताः पित्रोरूर्ध्वं रिक्थमृणं समम्। मातुर्दुहितरः शेषमृणात्ताभ्य ऋतेऽन्वयः॥</SanskritText>
@@ -22849,11 +22925,35 @@
         </Padaccheda>
         <Anvaya>पित्रोः ऊर्ध्वं सुताः रिक्थम् ऋणं (च) समं विभजेरन्; मातुः ऋणात् शेषं दुहितरः, ताभ्यः ऋते अन्वयः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।।ऽऽ।ऽऽऽ | ऽऽऽ।।ऽ।। | ऽऽ।।।ऽऽ। | ।ऽऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">पित्रोः ऊर्ध्वम् = माता-पिता (के देहान्त) के बाद; सुताः रिक्थम् ऋणम् समम् विभजेरन् = पुत्र सम्पत्ति और ऋण बराबर बाँटें; मातुः ऋणात् शेषम् दुहितरः = माता का (धन) ऋण चुकाने के बाद शेष पुत्रियाँ (लें); ताभ्यः ऋते अन्वयः = उनके अभाव में सन्तान (पुत्र आदि)</Padartha>
+        <Meaning lang="hi" source="ai-draft">माता-पिता के देहान्त के बाद पुत्र सम्पत्ति और ऋण बराबर बाँटें; माता का धन (उसके) ऋण चुकाने के बाद पुत्रियाँ लें, और उनके न होने पर (अन्य) सन्तान।</Meaning>
+        <Meaning lang="en" source="ai-draft">After the parents' death the sons should divide the property and the debts equally; the mother's (property), after her debts are paid, goes to the daughters, and in their absence to (other) issue.</Meaning>
+        <Meaning lang="te" source="ai-draft">తల్లిదండ్రుల మరణం తరువాత కుమారులు ఆస్తినీ రుణాన్నీ సమానంగా పంచుకోవాలి; తల్లి ధనాన్ని (ఆమె) రుణం తీర్చిన తరువాత మిగిలినది కుమార్తెలు తీసుకోవాలి, వారు లేకపోతే (ఇతర) సంతానం.</Meaning>
+        <Explanation lang="hi" source="ai-draft">पिता के बाद पुत्रों में समान बँटवारा; माता का धन पुत्रियों को। आधुनिक भारत में हिन्दू उत्तराधिकार अधिनियम, १९५६ (२००५ संशोधन) पुत्रियों को पुत्रों के समान सहदायिक अधिकार देता है।</Explanation>
+        <Explanation lang="en" source="ai-draft">After the father, equal division among sons; the mother's property to daughters. In modern India the Hindu Succession Act, 1956 (as amended in 2005) gives daughters coparcenary rights equal to sons.</Explanation>
+        <Explanation lang="te" source="ai-draft">తండ్రి తరువాత కుమారుల మధ్య సమాన విభజన; తల్లి ధనం కుమార్తెలకు. ఆధునిక భారతదేశంలో హిందూ వారసత్వ చట్టం, 1956 (2005 సవరణ) కుమార్తెలకు కుమారులతో సమానమైన సహదాయాది హక్కులు ఇస్తుంది.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="विभजेरन्" type="तिङन्त" base="वि + भज्" dhatu="भज सेवायाम्" gana="भ्वादि" pada="आत्मनेपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="बहु" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="सुताः" type="सुबन्त" base="सुत" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="पित्रोः" type="सुबन्त" base="पितृ" linga="पुं" vibhakti="षष्ठी" vachana="द्वि" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" note="पिता माता च = पितरौ — पिता मात्रा (१.२.७०)।" />
+          <Pada form="ऊर्ध्वम्" type="अव्यय" base="ऊर्ध्वम्" karaka="काल" />
+          <Pada form="रिक्थम्" type="सुबन्त" base="रिक्थ" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="ऋणम्" type="सुबन्त" base="ऋण" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="समम्" type="अव्यय" base="समम्" karaka="प्रकार (क्रियाविशेषण)" />
+          <Pada form="मातुः" type="सुबन्त" base="मातृ" linga="स्त्री" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="दुहितरः" type="सुबन्त" base="दुहितृ" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="शेषम्" type="सुबन्त" base="शेष" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="ऋणात्" type="सुबन्त" base="ऋण" linga="नपुं" vibhakti="पञ्चमी" vachana="एक" karaka="अपादान" sutra="अपादाने पञ्चमी (२.३.२८)" />
+          <Pada form="ताभ्यः" type="सुबन्त (सर्वनाम)" base="तद्" linga="स्त्री" vibhakti="पञ्चमी" vachana="बहु" karaka="वर्जन" />
+          <Pada form="ऋते" type="अव्यय" base="ऋते" karaka="वर्जन" />
+          <Pada form="अन्वयः" type="सुबन्त" base="अन्वय" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="पित्रोरूर्ध्वम्" split="पित्रोः + ऊर्ध्वम्" type="रुत्व" sutra="ससजुषो रुः (८.२.६६) — र् शेष" />
+          <Sandhiccheda result="मातुर्दुहितरः" split="मातुः + दुहितरः" type="रुत्व" sutra="ससजुषो रुः (८.२.६६) — र् शेष" />
+          <Sandhiccheda result="शेषमृणात्ताभ्य ऋतेऽन्वयः" split="शेषम् + ऋणात् + ताभ्यः + ऋते + अन्वयः" type="विसर्ग-लोप; पूर्वरूप" sutra="भोभगोअघोअपूर्वस्य योऽशि (८.३.१७); हलि सर्वेषाम् (८.३.२२); एङः पदान्तादति (६.१.१०९)" />
+        </Sandhi>
       </Shloka>
       <Shloka number="118" id="ys-0487">
         <SanskritText>पितृद्रव्याविरोधेन यदन्यत्स्वयमर्जितम्। मैत्रमौद्वाहिकं चैव दायादानां न तद्भवेत्॥</SanskritText>
@@ -22874,11 +22974,39 @@
         </Padaccheda>
         <Anvaya>पितृद्रव्याविरोधेन स्वयम् अर्जितं यत् अन्यत्, मैत्रम् औद्वाहिकं च एव, तत् दायादानां न भवेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽऽऽ।ऽऽ। | ।ऽऽ।।ऽ।। | ऽ।ऽऽ।ऽऽ। | ऽऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">पितृद्रव्याविरोधेन = पैतृक धन का उपयोग किए बिना; स्वयम् अर्जितम् यत् अन्यत् = जो कुछ और स्वयं कमाया हो; मैत्रम् = मित्र से मिला; औद्वाहिकम् च एव = और विवाह में मिला; तत् दायादानाम् न भवेत् = वह (अन्य) दायादों का नहीं होता</Padartha>
+        <Meaning lang="hi" source="ai-draft">पैतृक धन का उपयोग किए बिना जो स्वयं कमाया गया हो, जो मित्र से मिला हो, या विवाह में मिला हो — वह (अन्य) उत्तराधिकारियों के बँटवारे में नहीं आता।</Meaning>
+        <Meaning lang="en" source="ai-draft">What a man acquires himself without using his father's property, a gift from a friend, and what he receives at marriage — that does not belong to the (other) heirs.</Meaning>
+        <Meaning lang="te" source="ai-draft">పితృధనాన్ని ఉపయోగించకుండా స్వయంగా సంపాదించినది, మిత్రుని నుండి పొందినది, వివాహంలో పొందినది — అది (ఇతర) వారసుల విభజనలోకి రాదు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">स्वार्जित सम्पत्ति (self-acquired property) बँटवारे से बाहर — आधुनिक विधि में भी यह भेद मान्य है। दायविभाग प्रकरण (२.११४–२.१४९): पैतृक सम्पत्ति का बँटवारा, उत्तराधिकार का क्रम और स्त्रीधन। मिताक्षरा टीका के माध्यम से यह भाग भारतीय हिन्दू उत्तराधिकार-विधि का ऐतिहासिक आधार रहा है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Self-acquired property is excluded from partition — a distinction modern law also keeps. The section on partition and inheritance (2.114–2.149): division of family property, order of succession and women's property (strīdhana). Through the Mitākṣarā commentary this section became the historical basis of Hindu inheritance law in India.</Explanation>
+        <Explanation lang="te" source="ai-draft">స్వార్జిత ఆస్తి (self-acquired property) విభజన నుండి మినహాయింపు — ఆధునిక చట్టం కూడా ఈ భేదాన్ని పాటిస్తుంది. దాయవిభాగ ప్రకరణం (2.114–2.149): కుటుంబ ఆస్తి విభజన, వారసత్వ క్రమం, స్త్రీధనం. మితాక్షరా వ్యాఖ్య ద్వారా ఈ భాగం భారతీయ హిందూ వారసత్వ చట్టానికి చారిత్రక ఆధారమైంది.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="पितृद्रव्याविरोधेन" type="सुबन्त" base="पितृद्रव्याविरोध" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="प्रकार" />
+          <Pada form="यत्" type="सुबन्त (सर्वनाम)" base="यद्" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="अन्यत्" type="सुबन्त (सर्वनाम)" base="अन्य" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="स्वयम्" type="अव्यय" base="स्वयम्" karaka="कर्तृ" />
+          <Pada form="अर्जितम्" type="कृदन्त" base="अर्ज्" dhatu="अर्ज अर्जने" gana="भ्वादि" pratyaya="क्त" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="मैत्रम्" type="सुबन्त" base="मैत्र" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" sutra="तत आगतः (४.३.७४)" />
+          <Pada form="औद्वाहिकम्" type="सुबन्त" base="औद्वाहिक" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="एव" type="अव्यय" base="एव" karaka="अवधारण" />
+          <Pada form="दायादानाम्" type="सुबन्त" base="दायाद" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="तत्" type="सुबन्त (सर्वनाम)" base="तद्" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="भवेत्" type="तिङन्त" base="भू" dhatu="भू सत्तायाम्" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="पितृद्रव्याविरोधेन" split="पितृद्रव्य + अविरोधेन" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="यदन्यत्स्वयमर्जितम्" split="यत् + अन्यत् + स्वयम् + अर्जितम्" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="मैत्रमौद्वाहिकं चैव" split="मैत्रम् + औद्वाहिकम् + च + एव" type="अनुस्वार; वृद्धि" sutra="मोऽनुस्वारः (८.३.२३); वृद्धिरेचि (६.१.८८)" />
+          <Sandhiccheda result="तद्भवेत्" split="तत् + भवेत्" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="पितृद्रव्यम्" vigraha="पितुः द्रव्यम्" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="अविरोधः" vigraha="न विरोधः" type="नञ् तत्पुरुष" sutra="नञ् (२.२.६)" />
+        </Samasa>
       </Shloka>
       <Shloka number="119" id="ys-0488">
         <SanskritText>क्रमादभ्यागतं द्रव्यं हृतमप्युद्धरेत्तु यः। दायादेभ्यो न तद्दद्याद्विद्यया लब्धमेव च॥</SanskritText>
@@ -22902,11 +23030,39 @@
         </Padaccheda>
         <Anvaya>क्रमात् अभ्यागतं हृतं द्रव्यं यः तु उद्धरेत्, (सः) तत् विद्यया लब्धम् एव च दायादेभ्यः न दद्यात्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽऽऽ।ऽऽऽ | ।।ऽऽ।ऽ।ऽ | ऽऽऽऽ।ऽऽऽ | ऽ।ऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">क्रमात् अभ्यागतम् = वंश-क्रम से आया हुआ; हृतम् द्रव्यम् = (दूसरों द्वारा) छीना गया धन; यः तु उद्धरेत् = जो (कोई एक) वापस प्राप्त करे; तत् = वह; विद्यया लब्धम् एव च = और विद्या से प्राप्त (धन) भी; दायादेभ्यः न दद्यात् = (अन्य) दायादों को न दे</Padartha>
+        <Meaning lang="hi" source="ai-draft">वंश-परम्परा से आया जो धन दूसरों ने छीन लिया हो, उसे जो (भाई) वापस प्राप्त करे, वह उसे और विद्या से कमाया धन (अन्य) उत्तराधिकारियों को न दे।</Meaning>
+        <Meaning lang="en" source="ai-draft">Ancestral property that had been taken away and is recovered by one (heir) — that, and what is gained by learning, he need not give to the (other) heirs.</Meaning>
+        <Meaning lang="te" source="ai-draft">వంశపారంపర్యంగా వచ్చి ఇతరులు లాక్కున్న ధనాన్ని ఎవరు తిరిగి సంపాదిస్తారో, అతడు దానినీ విద్యతో సంపాదించిన ధనాన్నీ (ఇతర) వారసులకు ఇవ్వనక్కర్లేదు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">पुनः प्राप्त पैतृक धन और विद्या-धन — अर्जक का अपना। दायविभाग प्रकरण (२.११४–२.१४९): पैतृक सम्पत्ति का बँटवारा, उत्तराधिकार का क्रम और स्त्रीधन। मिताक्षरा टीका के माध्यम से यह भाग भारतीय हिन्दू उत्तराधिकार-विधि का ऐतिहासिक आधार रहा है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Recovered ancestral property and gains of learning belong to the one who obtained them. The section on partition and inheritance (2.114–2.149): division of family property, order of succession and women's property (strīdhana). Through the Mitākṣarā commentary this section became the historical basis of Hindu inheritance law in India.</Explanation>
+        <Explanation lang="te" source="ai-draft">తిరిగి పొందిన పిత్రార్జిత ధనం, విద్యాధనం — సంపాదించినవానిదే. దాయవిభాగ ప్రకరణం (2.114–2.149): కుటుంబ ఆస్తి విభజన, వారసత్వ క్రమం, స్త్రీధనం. మితాక్షరా వ్యాఖ్య ద్వారా ఈ భాగం భారతీయ హిందూ వారసత్వ చట్టానికి చారిత్రక ఆధారమైంది.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="क्रमात्" type="सुबन्त" base="क्रम" linga="पुं" vibhakti="पञ्चमी" vachana="एक" karaka="हेतु" />
+          <Pada form="अभ्यागतम्" type="कृदन्त" base="अभि + आ + गम्" dhatu="गम्लृ गतौ" gana="भ्वादि" pratyaya="क्त" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="द्रव्यम्" type="सुबन्त" base="द्रव्य" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="हृतम्" type="कृदन्त" base="हृ" dhatu="हृञ् हरणे" gana="भ्वादि" pratyaya="क्त" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="अपि" type="अव्यय" base="अपि" karaka="समुच्चय" />
+          <Pada form="उद्धरेत्" type="तिङन्त" base="उत् + हृ" dhatu="हृञ् हरणे" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="विशेष" />
+          <Pada form="यः" type="सुबन्त (सर्वनाम)" base="यद्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="दायादेभ्यः" type="सुबन्त" base="दायाद" linga="पुं" vibhakti="चतुर्थी" vachana="बहु" karaka="सम्प्रदान" sutra="चतुर्थी सम्प्रदाने (२.३.१३)" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="तत्" type="सुबन्त (सर्वनाम)" base="तद्" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="दद्यात्" type="तिङन्त" base="दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="विद्यया" type="सुबन्त" base="विद्या" linga="स्त्री" vibhakti="तृतीया" vachana="एक" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+          <Pada form="लब्धम्" type="कृदन्त" base="लभ्" dhatu="डुलभष् प्राप्तौ" gana="भ्वादि" pratyaya="क्त" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण" sutra="निष्ठा (३.२.१०२); झषस्तथोर्धोऽधः (८.२.४०)" />
+          <Pada form="एव" type="अव्यय" base="एव" karaka="अवधारण" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="क्रमादभ्यागतम्" split="क्रमात् + अभ्यागतम्" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="हृतमप्युद्धरेत्तु" split="हृतम् + अपि + उद्धरेत् + तु" type="यण्" sutra="इको यणचि (६.१.७७)" />
+          <Sandhiccheda result="उद्धरेत्" split="उत् + हरेत्" type="पूर्वसवर्ण" sutra="झयो होऽन्यतरस्याम् (८.४.६२)" />
+          <Sandhiccheda result="दायादेभ्यो न" split="दायादेभ्यः + न" type="उत्व" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="तद्दद्याद्विद्यया" split="तत् + दद्यात् + विद्यया" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+        </Sandhi>
       </Shloka>
       <Shloka number="120" id="ys-0489">
         <SanskritText>सामान्यार्थसमुत्थाने विभागस्तु समः स्मृतः। अनेकपितृकाणां तु पितृतो भागकल्पना॥</SanskritText>
@@ -22923,11 +23079,34 @@
         </Padaccheda>
         <Anvaya>सामान्यार्थसमुत्थाने विभागः तु समः स्मृतः; अनेकपितृकाणां तु पितृतः भागकल्पना।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽ।।ऽऽऽ | ।ऽऽ।।ऽ।ऽ | ।ऽ।।।ऽऽ। | ।।ऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">सामान्यार्थसमुत्थाने = (भाइयों द्वारा) साझे धन से संयुक्त उद्यम करने पर; विभागः तु समः स्मृतः = बँटवारा समान माना गया है; अनेकपितृकाणाम् तु = पर भिन्न-भिन्न पिताओं (की सन्तानों) में; पितृतः भागकल्पना = पिता के अनुसार भाग-निर्धारण होता है</Padartha>
+        <Meaning lang="hi" source="ai-draft">साझे धन से संयुक्त रूप से कमाई करने पर बँटवारा समान होता है; पर भिन्न-भिन्न पिताओं की सन्तानों (जैसे चचेरे भाइयों) में भाग-निर्धारण पिता के अनुसार (per stirpes) होता है।</Meaning>
+        <Meaning lang="en" source="ai-draft">When (coparceners) have jointly increased common property, the division is equal; but among descendants of different fathers, shares are fixed according to the fathers (per stirpes).</Meaning>
+        <Meaning lang="te" source="ai-draft">సామాన్య ధనంతో ఉమ్మడిగా సంపాదించినప్పుడు విభజన సమానం; కానీ వేర్వేరు తండ్రుల సంతానం (పినతండ్రి పిల్లలు మొ.) మధ్య భాగ నిర్ణయం తండ్రిని బట్టి (per stirpes) జరుగుతుంది.</Meaning>
+        <Explanation lang="hi" source="ai-draft">संयुक्त अर्जन में समान भाग; पौत्रों आदि में पितृ-शाखा के अनुसार (per stirpes) बँटवारा। दायविभाग प्रकरण (२.११४–२.१४९): पैतृक सम्पत्ति का बँटवारा, उत्तराधिकार का क्रम और स्त्रीधन। मिताक्षरा टीका के माध्यम से यह भाग भारतीय हिन्दू उत्तराधिकार-विधि का ऐतिहासिक आधार रहा है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Equal shares in joint acquisitions; among grandsons and the like, division by branch (per stirpes). The section on partition and inheritance (2.114–2.149): division of family property, order of succession and women's property (strīdhana). Through the Mitākṣarā commentary this section became the historical basis of Hindu inheritance law in India.</Explanation>
+        <Explanation lang="te" source="ai-draft">ఉమ్మడి సంపాదనలో సమాన భాగాలు; మనుమలు మొదలైనవారిలో శాఖను బట్టి (per stirpes) విభజన. దాయవిభాగ ప్రకరణం (2.114–2.149): కుటుంబ ఆస్తి విభజన, వారసత్వ క్రమం, స్త్రీధనం. మితాక్షరా వ్యాఖ్య ద్వారా ఈ భాగం భారతీయ హిందూ వారసత్వ చట్టానికి చారిత్రక ఆధారమైంది.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="सामान्यार्थसमुत्थाने" type="सुबन्त" base="सामान्यार्थसमुत्थान" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="विभागः" type="सुबन्त" base="विभाग" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="पादपूरण" />
+          <Pada form="समः" type="सुबन्त" base="सम" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="स्मृतः" type="कृदन्त" base="स्मृ" dhatu="स्मृ आध्याने" gana="भ्वादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="अनेकपितृकाणाम्" type="सुबन्त" base="अनेकपितृक" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="नद्यृतश्च (५.४.१५३) — कप्" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="विशेष" />
+          <Pada form="पितृतः" type="अव्यय" base="पितृतः" karaka="अपादान (तसि)" sutra="अपादाने चाहीयरुहोः (५.४.४५)" />
+          <Pada form="भागकल्पना" type="सुबन्त" base="भागकल्पना" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="सामान्यार्थ" split="सामान्य + अर्थ" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="विभागस्तु" split="विभागः + तु" type="स्" sutra="विसर्जनीयस्य सः (८.३.३४)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="सामान्यार्थसमुत्थानम्" vigraha="सामान्येन अर्थेन समुत्थानम्" type="तृतीया तत्पुरुष" sutra="कर्तृकरणे कृता बहुलम् (२.१.३२)" />
+          <Samasta word="अनेकपितृकाः" vigraha="अनेके पितरः येषां ते" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+          <Samasta word="भागकल्पना" vigraha="भागस्य कल्पना" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="121" id="ys-0490">
         <SanskritText>भूर्या पितामहोपात्ता निबन्धो द्रव्यमेव वा। तत्र स्यात्सदृशं स्वाम्यं पितुः पुत्रस्य चैव हि॥</SanskritText>
@@ -22951,11 +23130,41 @@
         </Padaccheda>
         <Anvaya>या भूः पितामहोपात्ता, निबन्धः द्रव्यम् एव वा, तत्र पितुः पुत्रस्य च एव हि सदृशं स्वाम्यं स्यात्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽ।ऽ।ऽऽऽ | ।ऽऽऽ।ऽ।ऽ | ऽऽऽ।।ऽऽऽ | ।ऽऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">या भूः पितामहोपात्ता = जो भूमि दादा द्वारा अर्जित हो; निबन्धः = (नियमित आय का) निबन्ध; द्रव्यम् एव वा = या धन; तत्र = उसमें; पितुः पुत्रस्य च एव हि = पिता और पुत्र का; सदृशम् स्वाम्यम् स्यात् = समान स्वामित्व होता है</Padartha>
+        <Meaning lang="hi" source="ai-draft">दादा द्वारा अर्जित भूमि, निबन्ध (नियत आय) या धन में पिता और पुत्र का समान स्वामित्व होता है।</Meaning>
+        <Meaning lang="en" source="ai-draft">In land, a fixed income (nibandha) or wealth acquired by the grandfather, father and son have equal ownership.</Meaning>
+        <Meaning lang="te" source="ai-draft">తాత సంపాదించిన భూమి, నిబంధం (నియత ఆదాయం) లేదా ధనంపై తండ్రికీ కుమారునికీ సమాన యాజమాన్యం ఉంటుంది.</Meaning>
+        <Explanation lang="hi" source="ai-draft">जन्म से स्वत्व (मिताक्षरा का सहदायिकता-सिद्धान्त) का मूल श्लोक — पैतृक सम्पत्ति में पुत्र का अधिकार जन्म से। दायविभाग प्रकरण (२.११४–२.१४९): पैतृक सम्पत्ति का बँटवारा, उत्तराधिकार का क्रम और स्त्रीधन। मिताक्षरा टीका के माध्यम से यह भाग भारतीय हिन्दू उत्तराधिकार-विधि का ऐतिहासिक आधार रहा है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The key verse for ownership by birth (the Mitākṣarā doctrine of coparcenary): a son has a right in ancestral property from birth. The section on partition and inheritance (2.114–2.149): division of family property, order of succession and women's property (strīdhana). Through the Mitākṣarā commentary this section became the historical basis of Hindu inheritance law in India.</Explanation>
+        <Explanation lang="te" source="ai-draft">జన్మతః హక్కు (మితాక్షరా సహదాయాది సిద్ధాంతం)కు మూల శ్లోకం — పిత్రార్జిత ఆస్తిలో కుమారునికి జన్మతః హక్కు. దాయవిభాగ ప్రకరణం (2.114–2.149): కుటుంబ ఆస్తి విభజన, వారసత్వ క్రమం, స్త్రీధనం. మితాక్షరా వ్యాఖ్య ద్వారా ఈ భాగం భారతీయ హిందూ వారసత్వ చట్టానికి చారిత్రక ఆధారమైంది.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="भूः" type="सुबन्त" base="भू" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="या" type="सुबन्त (सर्वनाम)" base="यद्" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="पितामहोपात्ता" type="सुबन्त" base="पितामहोपात्त" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="निबन्धः" type="सुबन्त" base="निबन्ध" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="द्रव्यम्" type="सुबन्त" base="द्रव्य" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="एव" type="अव्यय" base="एव" karaka="अवधारण" />
+          <Pada form="वा" type="अव्यय" base="वा" karaka="विकल्प" />
+          <Pada form="तत्र" type="अव्यय" base="तत्र" karaka="स्थान" />
+          <Pada form="स्यात्" type="तिङन्त" base="अस्" dhatu="अस भुवि" gana="अदादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="सदृशम्" type="सुबन्त" base="सदृश" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="स्वाम्यम्" type="सुबन्त" base="स्वाम्य" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="पितुः" type="सुबन्त" base="पितृ" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="पुत्रस्य" type="सुबन्त" base="पुत्र" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="एव" type="अव्यय" base="एव" karaka="अवधारण" />
+          <Pada form="हि" type="अव्यय" base="हि" karaka="अवधारण" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="भूर्या" split="भूः + या" type="रुत्व" sutra="ससजुषो रुः (८.२.६६) — र् शेष" />
+          <Sandhiccheda result="पितामहोपात्ता" split="पितामह + उपात्ता" type="गुण" sutra="आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="निबन्धो द्रव्यमेव" split="निबन्धः + द्रव्यम् + एव" type="उत्व" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="चैव" split="च + एव" type="वृद्धि" sutra="वृद्धिरेचि (६.१.८८)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="पितामहोपात्ता" vigraha="पितामहेन उपात्ता" type="तृतीया तत्पुरुष" sutra="कर्तृकरणे कृता बहुलम् (२.१.३२)" />
+        </Samasa>
       </Shloka>
       <Shloka number="122" id="ys-0491">
         <SanskritText>विभक्तेषु सुतो जातः सवर्णायां विभागभाक्। दृश्याद्वा तद्विभागः स्यादायव्ययविशोधितात्॥</SanskritText>
@@ -22973,11 +23182,36 @@
         </Padaccheda>
         <Anvaya>विभक्तेषु सवर्णायां जातः सुतः विभागभाक्; आयव्ययविशोधितात् दृश्यात् वा तद्विभागः स्यात्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽऽ।।ऽऽऽ | ।ऽऽऽ।ऽ।ऽ | ऽऽऽऽ।ऽऽऽ | ऽऽ।।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">विभक्तेषु = (भाइयों के) बँटवारे के बाद; सवर्णायाम् जातः सुतः = सवर्णा (पत्नी) से जन्मा पुत्र; विभागभाक् = (पिता के) भाग का अधिकारी है; वा = अथवा; आयव्ययविशोधितात् दृश्यात् = आय-व्यय का हिसाब करके दिखने वाले (धन) से; तद्विभागः स्यात् = उसका भाग हो</Padartha>
+        <Meaning lang="hi" source="ai-draft">बँटवारे के बाद सवर्णा (पत्नी) से जन्मा पुत्र (पिता के) भाग का अधिकारी है; अथवा आय-व्यय का हिसाब करके (भाइयों के पास) दिखने वाले धन में से उसका भाग निकाला जाए।</Meaning>
+        <Meaning lang="en" source="ai-draft">A son born of a wife of equal varṇa after partition takes (his father's) share; or his share is carved out of the visible property after accounting for income and expenditure.</Meaning>
+        <Meaning lang="te" source="ai-draft">విభజన తరువాత సవర్ణ (భార్య)కు పుట్టిన కుమారుడు (తండ్రి) భాగానికి హక్కుదారు; లేదా ఆదాయ-వ్యయాల లెక్క చూసి (సోదరుల వద్ద) కనిపించే ధనం నుండి అతని భాగం తీయాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">बँटवारे के बाद जन्मे पुत्र का अधिकार। दायविभाग प्रकरण (२.११४–२.१४९): पैतृक सम्पत्ति का बँटवारा, उत्तराधिकार का क्रम और स्त्रीधन। मिताक्षरा टीका के माध्यम से यह भाग भारतीय हिन्दू उत्तराधिकार-विधि का ऐतिहासिक आधार रहा है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The right of a son born after partition. The section on partition and inheritance (2.114–2.149): division of family property, order of succession and women's property (strīdhana). Through the Mitākṣarā commentary this section became the historical basis of Hindu inheritance law in India.</Explanation>
+        <Explanation lang="te" source="ai-draft">విభజన తరువాత పుట్టిన కుమారుని హక్కు. దాయవిభాగ ప్రకరణం (2.114–2.149): కుటుంబ ఆస్తి విభజన, వారసత్వ క్రమం, స్త్రీధనం. మితాక్షరా వ్యాఖ్య ద్వారా ఈ భాగం భారతీయ హిందూ వారసత్వ చట్టానికి చారిత్రక ఆధారమైంది.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="विभक्तेषु" type="सुबन्त" base="विभक्त" linga="पुं" vibhakti="सप्तमी" vachana="बहु" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="सुतः" type="सुबन्त" base="सुत" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="जातः" type="कृदन्त" base="जन्" dhatu="जनी प्रादुर्भावे" gana="दिवादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" sutra="निष्ठा (३.२.१०२); जनसनखनां सञ्झलोः (६.४.४२)" />
+          <Pada form="सवर्णायाम्" type="सुबन्त" base="सवर्णा" linga="स्त्री" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="विभागभाक्" type="सुबन्त" base="विभागभाज्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="भजो ण्विः (३.२.६२)" />
+          <Pada form="दृश्यात्" type="सुबन्त" base="दृश्य" linga="नपुं" vibhakti="पञ्चमी" vachana="एक" karaka="अपादान" sutra="अपादाने पञ्चमी (२.३.२८)" />
+          <Pada form="वा" type="अव्यय" base="वा" karaka="विकल्प" />
+          <Pada form="तद्विभागः" type="सुबन्त" base="तद्विभाग" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="स्यात्" type="तिङन्त" base="अस्" dhatu="अस भुवि" gana="अदादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="आयव्ययविशोधितात्" type="सुबन्त" base="आयव्ययविशोधित" linga="नपुं" vibhakti="पञ्चमी" vachana="एक" karaka="विशेषण (दृश्यात्)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="सुतो जातः" split="सुतः + जातः" type="उत्व" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="दृश्याद्वा" split="दृश्यात् + वा" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="तद्विभागः" split="तत् + विभागः" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="स्यादायव्यय" split="स्यात् + आयव्यय" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="विभागभाक्" vigraha="विभागं भजति इति" type="उपपद तत्पुरुष" sutra="उपपदमतिङ् (२.२.१९)" />
+          <Samasta word="आयव्ययविशोधितम्" vigraha="आयव्ययाभ्यां विशोधितम्" type="तृतीया तत्पुरुष (द्वन्द्वगर्भ)" sutra="कर्तृकरणे कृता बहुलम् (२.१.३२)" />
+        </Samasa>
       </Shloka>
       <Shloka number="123" id="ys-0492">
         <SanskritText>पितृभ्यां यस्य तद्दत्तं तत्तस्यैव धनं भवेत्। पितुरूर्ध्वं विभजतां माताप्यंशं समं हरेत्॥</SanskritText>
@@ -23002,11 +23236,39 @@
         </Padaccheda>
         <Anvaya>यस्य पितृभ्यां यत् दत्तं, तत् तस्य एव धनं भवेत्; पितुः ऊर्ध्वं विभजतां माता अपि समम् अंशं हरेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या, न-विपुला" source="computed" pattern="।ऽऽऽ।ऽऽऽ | ऽऽऽ।।ऽ।ऽ | ।।ऽऽ।।।ऽ | ऽऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">पितृभ्याम् यस्य यत् दत्तम् = माता-पिता द्वारा जिसे जो दिया गया; तत् तस्य एव धनम् भवेत् = वह उसी का धन होता है; पितुः ऊर्ध्वम् विभजताम् = पिता के (देहान्त के) बाद बँटवारा करने वालों में; माता अपि समम् अंशम् हरेत् = माता भी (पुत्र के) समान भाग ले</Padartha>
+        <Meaning lang="hi" source="ai-draft">माता-पिता ने जिसे जो दिया, वह उसी का धन है; पिता के देहान्त के बाद बँटवारे में माता भी (पुत्रों के) समान भाग ले।</Meaning>
+        <Meaning lang="en" source="ai-draft">What the parents have given to anyone is his own property; when (the sons) divide after the father's death, the mother also takes an equal share.</Meaning>
+        <Meaning lang="te" source="ai-draft">తల్లిదండ్రులు ఎవరికి ఏది ఇచ్చారో అది అతని సొంత ధనమే; తండ్రి మరణం తరువాత విభజనలో తల్లి కూడా (కుమారులతో) సమాన భాగం తీసుకోవాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">माता-पिता का दान बँटवारे से बाहर; विधवा माता को समान भाग। दायविभाग प्रकरण (२.११४–२.१४९): पैतृक सम्पत्ति का बँटवारा, उत्तराधिकार का क्रम और स्त्रीधन। मिताक्षरा टीका के माध्यम से यह भाग भारतीय हिन्दू उत्तराधिकार-विधि का ऐतिहासिक आधार रहा है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Parental gifts are excluded from partition; the widowed mother takes an equal share. The section on partition and inheritance (2.114–2.149): division of family property, order of succession and women's property (strīdhana). Through the Mitākṣarā commentary this section became the historical basis of Hindu inheritance law in India.</Explanation>
+        <Explanation lang="te" source="ai-draft">తల్లిదండ్రుల దానం విభజన నుండి మినహాయింపు; వితంతువైన తల్లికి సమాన భాగం. దాయవిభాగ ప్రకరణం (2.114–2.149): కుటుంబ ఆస్తి విభజన, వారసత్వ క్రమం, స్త్రీధనం. మితాక్షరా వ్యాఖ్య ద్వారా ఈ భాగం భారతీయ హిందూ వారసత్వ చట్టానికి చారిత్రక ఆధారమైంది.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="पितृभ्याम्" type="सुबन्त" base="पितृ" linga="पुं" vibhakti="तृतीया" vachana="द्वि" karaka="कर्ता (अनुक्त)" />
+          <Pada form="यस्य" type="सुबन्त (सर्वनाम)" base="यद्" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="तत्" type="सुबन्त (सर्वनाम)" base="तद्" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" note="अन्वय में ‘यत्’ के अर्थ में।" />
+          <Pada form="दत्तम्" type="कृदन्त" base="दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pratyaya="क्त" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="निष्ठा (३.२.१०२); दो दद् घोः (७.४.४६)" />
+          <Pada form="तत्" type="सुबन्त (सर्वनाम)" base="तद्" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तस्य" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="एव" type="अव्यय" base="एव" karaka="अवधारण" />
+          <Pada form="धनम्" type="सुबन्त" base="धन" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="भवेत्" type="तिङन्त" base="भू" dhatu="भू सत्तायाम्" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="पितुः" type="सुबन्त" base="पितृ" linga="पुं" vibhakti="पञ्चमी" vachana="एक" karaka="अपादान" sutra="अपादाने पञ्चमी (२.३.२८)" />
+          <Pada form="ऊर्ध्वम्" type="अव्यय" base="ऊर्ध्वम्" karaka="काल" />
+          <Pada form="विभजताम्" type="कृदन्त" base="वि + भज्" dhatu="भज सेवायाम्" gana="भ्वादि" pratyaya="शतृ" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="निर्धारण" sutra="लटः शतृशानचावप्रथमासमानाधिकरणे (३.२.१२४)" />
+          <Pada form="माता" type="सुबन्त" base="मातृ" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="अपि" type="अव्यय" base="अपि" karaka="समुच्चय" />
+          <Pada form="अंशम्" type="सुबन्त" base="अंश" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="समम्" type="सुबन्त" base="सम" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण" />
+          <Pada form="हरेत्" type="तिङन्त" base="हृ" dhatu="हृञ् हरणे" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="तद्दत्तम्" split="तत् + दत्तम्" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="तत्तस्यैव" split="तत् + तस्य + एव" type="वृद्धि" sutra="वृद्धिरेचि (६.१.८८)" />
+          <Sandhiccheda result="पितुरूर्ध्वम्" split="पितुः + ऊर्ध्वम्" type="रुत्व" sutra="ससजुषो रुः (८.२.६६) — र् शेष" />
+          <Sandhiccheda result="माताप्यंशम्" split="माता + अपि + अंशम्" type="दीर्घ; यण्" sutra="अकः सवर्णे दीर्घः (६.१.१०१); इको यणचि (६.१.७७)" />
+        </Sandhi>
       </Shloka>
       <Shloka number="124" id="ys-0493">
         <SanskritText>असंस्कृतास्तु संस्कार्या भ्रातृभिः पूर्वसंस्कृतैः। भगिन्यश्च निजादंशाद्दत्त्वांशं तु तुरीयकम्॥</SanskritText>
@@ -23027,11 +23289,38 @@
         </Padaccheda>
         <Anvaya>असंस्कृताः तु पूर्वसंस्कृतैः भ्रातृभिः संस्कार्याः; भगिन्यः च निजात् अंशात् तुरीयकम् अंशं तु दत्त्वा (संस्कार्याः)।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽ।ऽ।ऽऽऽ | ऽ।ऽऽ।ऽ।ऽ | ।ऽऽ।।ऽऽऽ | ऽऽऽ।।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">असंस्कृताः तु = जिनके संस्कार (उपनयन आदि) नहीं हुए, उन (भाइयों) का; पूर्वसंस्कृतैः भ्रातृभिः संस्कार्याः = पहले संस्कार हो चुके भाइयों द्वारा संस्कार कराया जाए; भगिन्यः च = और बहनों का (विवाह-संस्कार); निजात् अंशात् तुरीयकम् अंशम् दत्त्वा = अपने भाग का चौथा भाग देकर</Padartha>
+        <Meaning lang="hi" source="ai-draft">जिन भाइयों के संस्कार नहीं हुए, उनका संस्कार पहले संस्कारित भाई (साझे धन से) कराएँ; और बहनों का (विवाह-) संस्कार अपने भाग का चौथाई देकर कराएँ।</Meaning>
+        <Meaning lang="en" source="ai-draft">Brothers whose sacraments have not been performed are to have them performed by the brothers already initiated; and the sisters (are to be married), each brother giving a quarter of his own share.</Meaning>
+        <Meaning lang="te" source="ai-draft">సంస్కారాలు కాని సోదరులకు, ముందే సంస్కారం పొందిన సోదరులు (ఉమ్మడి ధనంతో) సంస్కారం జరిపించాలి; సోదరీమణులకు తమ భాగంలో నాలుగో వంతు ఇచ్చి (వివాహ) సంస్కారం జరిపించాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">अविवाहित बहन के लिए भाइयों के भाग का चौथाई — पुत्रियों को सीमित भाग देने वाली व्यवस्था। आधुनिक भारत में हिन्दू उत्तराधिकार अधिनियम, १९५६ (२००५ संशोधन) पुत्रियों को पुत्रों के समान सहदायिक अधिकार देता है।</Explanation>
+        <Explanation lang="en" source="ai-draft">A quarter of each brother's share for an unmarried sister — a system giving daughters only a limited share. In modern India the Hindu Succession Act, 1956 (as amended in 2005) gives daughters coparcenary rights equal to sons.</Explanation>
+        <Explanation lang="te" source="ai-draft">అవివాహిత సోదరికి ప్రతి సోదరుని భాగంలో నాలుగో వంతు — కుమార్తెలకు పరిమిత భాగం ఇచ్చే వ్యవస్థ. ఆధునిక భారతదేశంలో హిందూ వారసత్వ చట్టం, 1956 (2005 సవరణ) కుమార్తెలకు కుమారులతో సమానమైన సహదాయాది హక్కులు ఇస్తుంది.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="असंस्कृताः" type="सुबन्त" base="असंस्कृत" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="कर्म (उक्त)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="विशेष" />
+          <Pada form="संस्कार्याः" type="कृदन्त" base="सम् + कृ + णिच्" dhatu="डुकृञ् करणे" gana="तनादि" pratyaya="ण्यत्" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="ऋहलोर्ण्यत् (३.१.१२४); सम्परिभ्यां करोतौ भूषणे (६.१.१३७) — सुट्" />
+          <Pada form="भ्रातृभिः" type="सुबन्त" base="भ्रातृ" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="कर्ता (अनुक्त)" />
+          <Pada form="पूर्वसंस्कृतैः" type="सुबन्त" base="पूर्वसंस्कृत" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="विशेषण" />
+          <Pada form="भगिन्यः" type="सुबन्त" base="भगिनी" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="कर्म (उक्त)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="निजात्" type="सुबन्त" base="निज" linga="पुं" vibhakti="पञ्चमी" vachana="एक" karaka="विशेषण" />
+          <Pada form="अंशात्" type="सुबन्त" base="अंश" linga="पुं" vibhakti="पञ्चमी" vachana="एक" karaka="अपादान" sutra="अपादाने पञ्चमी (२.३.२८)" />
+          <Pada form="दत्त्वा" type="कृदन्त" base="दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pratyaya="क्त्वा" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१)" />
+          <Pada form="अंशम्" type="सुबन्त" base="अंश" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="पादपूरण" />
+          <Pada form="तुरीयकम्" type="सुबन्त" base="तुरीयक" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="असंस्कृतास्तु" split="असंस्कृताः + तु" type="स्" sutra="विसर्जनीयस्य सः (८.३.३४)" />
+          <Sandhiccheda result="भगिन्यश्च" split="भगिन्यः + च" type="विसर्ग → श्" sutra="विसर्जनीयस्य सः (८.३.३४); स्तोः श्चुना श्चुः (८.४.४०)" />
+          <Sandhiccheda result="निजादंशाद्दत्त्वांशम्" split="निजात् + अंशात् + दत्त्वा + अंशम्" type="जश्त्व; दीर्घ" sutra="झलां जशोऽन्ते (८.२.३९); अकः सवर्णे दीर्घः (६.१.१०१)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="असंस्कृताः" vigraha="न संस्कृताः" type="नञ् तत्पुरुष" sutra="नञ् (२.२.६)" />
+          <Samasta word="पूर्वसंस्कृताः" vigraha="पूर्वं संस्कृताः" type="सुप्सुपा" sutra="सह सुपा (२.१.४)" />
+        </Samasa>
       </Shloka>
       <Shloka number="125" id="ys-0494">
         <SanskritText>चतुस्त्रिद्व्येकभागाः स्युर्वर्णशो ब्राह्मणात्मजाः। क्षत्रजास्त्रिद्व्येकभागा विड्जास्तु द्व्येकभागिनः॥</SanskritText>
@@ -23048,11 +23337,36 @@
         </Padaccheda>
         <Anvaya>ब्राह्मणात्मजाः वर्णशः चतुस्त्रिद्व्येकभागाः स्युः; क्षत्रजाः त्रिद्व्येकभागाः; विड्जाः तु द्व्येकभागिनः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या, र-विपुला" source="computed" pattern="।ऽऽऽ।ऽऽऽ | ऽ।ऽऽ।ऽ।ऽ | ऽ।ऽऽऽ।ऽऽ | ऽऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">ब्राह्मणात्मजाः वर्णशः = ब्राह्मण के पुत्र (माता के) वर्ण के क्रम से; चतुस्त्रिद्व्येकभागाः स्युः = चार, तीन, दो और एक भाग वाले हों; क्षत्रजाः त्रिद्व्येकभागाः = क्षत्रिय के पुत्र तीन, दो, एक भाग वाले; विड्जाः तु द्व्येकभागिनः = और वैश्य के पुत्र दो, एक भाग वाले</Padartha>
+        <Meaning lang="hi" source="ai-draft">ब्राह्मण के (विभिन्न वर्णों की पत्नियों से उत्पन्न) पुत्र माता के वर्ण के क्रम से चार, तीन, दो और एक भाग पाएँ; क्षत्रिय के पुत्र तीन, दो और एक; और वैश्य के पुत्र दो और एक।</Meaning>
+        <Meaning lang="en" source="ai-draft">The sons of a Brāhmaṇa (by wives of different varṇas) take four, three, two and one shares according to the mother's varṇa; those of a Kṣatriya three, two and one; those of a Vaiśya two and one.</Meaning>
+        <Meaning lang="te" source="ai-draft">బ్రాహ్మణుని (వేర్వేరు వర్ణాల భార్యలకు పుట్టిన) కుమారులు తల్లి వర్ణ క్రమంలో నాలుగు, మూడు, రెండు, ఒక భాగాలు పొందాలి; క్షత్రియుని కుమారులు మూడు, రెండు, ఒకటి; వైశ్యుని కుమారులు రెండు, ఒకటి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">अन्तर्वर्ण विवाहों की सन्तानों में वर्ण के आधार पर असमान भाग — ग्रन्थ-काल की व्यवस्था; आधुनिक विधि में जाति के आधार पर उत्तराधिकार में कोई भेद नहीं। दायविभाग प्रकरण (२.११४–२.१४९): पैतृक सम्पत्ति का बँटवारा, उत्तराधिकार का क्रम और स्त्रीधन। मिताक्षरा टीका के माध्यम से यह भाग भारतीय हिन्दू उत्तराधिकार-विधि का ऐतिहासिक आधार रहा है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Unequal shares by varṇa among children of inter-varṇa marriages — the order of the text's time; modern law makes no distinction of caste in inheritance. The section on partition and inheritance (2.114–2.149): division of family property, order of succession and women's property (strīdhana). Through the Mitākṣarā commentary this section became the historical basis of Hindu inheritance law in India.</Explanation>
+        <Explanation lang="te" source="ai-draft">అంతర్వర్ణ వివాహాల సంతానం మధ్య వర్ణాన్ని బట్టి అసమాన భాగాలు — గ్రంథకాలపు వ్యవస్థ; ఆధునిక చట్టంలో వారసత్వంలో కులభేదం లేదు. దాయవిభాగ ప్రకరణం (2.114–2.149): కుటుంబ ఆస్తి విభజన, వారసత్వ క్రమం, స్త్రీధనం. మితాక్షరా వ్యాఖ్య ద్వారా ఈ భాగం భారతీయ హిందూ వారసత్వ చట్టానికి చారిత్రక ఆధారమైంది.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="चतुस्त्रिद्व्येकभागाः" type="सुबन्त" base="चतुस्त्रिद्व्येकभाग" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="स्युः" type="तिङन्त" base="अस्" dhatu="अस भुवि" gana="अदादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="बहु" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="वर्णशः" type="अव्यय" base="वर्णशः" karaka="क्रम" sutra="संख्यैकवचनाच्च वीप्सायाम् (५.४.४३) — शस्" />
+          <Pada form="ब्राह्मणात्मजाः" type="सुबन्त" base="ब्राह्मणात्मज" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="क्षत्रजाः" type="सुबन्त" base="क्षत्रज" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="त्रिद्व्येकभागाः" type="सुबन्त" base="त्रिद्व्येकभाग" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="विड्जाः" type="सुबन्त" base="विड्ज" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="विशेष" />
+          <Pada form="द्व्येकभागिनः" type="सुबन्त" base="द्व्येकभागिन्" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="चतुस्त्रिद्व्येक" split="चतुः + त्रि + द्वि + एक" type="स्; यण्" sutra="विसर्जनीयस्य सः (८.३.३४); इको यणचि (६.१.७७)" />
+          <Sandhiccheda result="भागाः स्युर्वर्णशो ब्राह्मणात्मजाः" split="स्युः + वर्णशः + ब्राह्मण + आत्मजाः" type="रुत्व; उत्व; दीर्घ" sutra="ससजुषो रुः (८.२.६६) — र् शेष; ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७); अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="क्षत्रजास्त्रिद्व्येकभागा विड्जास्तु" split="क्षत्रजाः + त्रि… + भागाः + विड्जाः + तु" type="स्; विसर्ग-लोप" sutra="विसर्जनीयस्य सः (८.३.३४); भोभगोअघोअपूर्वस्य योऽशि (८.३.१७); हलि सर्वेषाम् (८.३.२२)" />
+          <Sandhiccheda result="विड्जाः" split="विश् + जाः" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="चतुस्त्रिद्व्येकभागाः" vigraha="चत्वारः त्रयः द्वौ एकः च भागाः येषां ते" type="बहुव्रीहि (द्वन्द्वगर्भ)" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+          <Samasta word="ब्राह्मणात्मजाः" vigraha="ब्राह्मणस्य आत्मजाः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="क्षत्रजाः" vigraha="क्षत्रात् जाताः" type="उपपद तत्पुरुष" sutra="पञ्चम्यामजातौ (३.२.९८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="126" id="ys-0495">
         <SanskritText>अन्योन्यापहृतं द्रव्यं विभक्ते यत्तु दृश्यते। तत्पुनस्ते समैरंशैर्विभजेरन्निति स्थितिः॥</SanskritText>
@@ -23074,11 +23388,38 @@
         </Padaccheda>
         <Anvaya>विभक्ते यत् तु अन्योन्यापहृतं द्रव्यं दृश्यते, तत् ते पुनः समैः अंशैः विभजेरन् इति स्थितिः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽ।।ऽऽऽ | ।ऽऽऽ।ऽ।ऽ | ऽ।ऽऽ।ऽऽऽ | ।।ऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">विभक्ते = बँटवारा हो जाने पर; यत् तु अन्योन्यापहृतम् द्रव्यम् दृश्यते = जो धन एक-दूसरे से छिपाया हुआ (बाद में) दिखे; तत् ते पुनः समैः अंशैः विभजेरन् = उसे वे फिर समान भागों में बाँटें; इति स्थितिः = यह नियम है</Padartha>
+        <Meaning lang="hi" source="ai-draft">बँटवारे के बाद जो धन (किसी भाई द्वारा) दूसरों से छिपाया हुआ पाया जाए, उसे वे फिर से समान भागों में बाँटें — यह नियम है।</Meaning>
+        <Meaning lang="en" source="ai-draft">Property found after partition to have been concealed by one from the others is to be divided again in equal shares — this is the rule.</Meaning>
+        <Meaning lang="te" source="ai-draft">విభజన తరువాత (ఒక సోదరుడు) ఇతరుల నుండి దాచిన ధనం కనిపిస్తే, దానిని వారు మళ్ళీ సమాన భాగాలుగా పంచుకోవాలి — ఇది నియమం.</Meaning>
+        <Explanation lang="hi" source="ai-draft">छिपाई गई सम्पत्ति का पुनः बँटवारा। दायविभाग प्रकरण (२.११४–२.१४९): पैतृक सम्पत्ति का बँटवारा, उत्तराधिकार का क्रम और स्त्रीधन।</Explanation>
+        <Explanation lang="en" source="ai-draft">Re-partition of concealed property. The section on partition and inheritance (2.114–2.149): division of family property, order of succession and women's property.</Explanation>
+        <Explanation lang="te" source="ai-draft">దాచిన ఆస్తి పునర్విభజన. దాయవిభాగ ప్రకరణం (2.114–2.149): కుటుంబ ఆస్తి విభజన, వారసత్వ క్రమం, స్త్రీధనం.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="अन्योन्यापहृतम्" type="सुबन्त" base="अन्योन्यापहृत" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="द्रव्यम्" type="सुबन्त" base="द्रव्य" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="विभक्ते" type="सुबन्त" base="विभक्त" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="यत्" type="सुबन्त (सर्वनाम)" base="यद्" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="पादपूरण" />
+          <Pada form="दृश्यते" type="तिङन्त" base="दृश्" dhatu="दृशिर् प्रेक्षणे" gana="भ्वादि" pada="आत्मनेपद (कर्मवाच्य)" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३)" />
+          <Pada form="तत्" type="सुबन्त (सर्वनाम)" base="तद्" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="पुनः" type="अव्यय" base="पुनः" karaka="पुनरावृत्ति" />
+          <Pada form="ते" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="समैः" type="सुबन्त" base="सम" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="विशेषण" />
+          <Pada form="अंशैः" type="सुबन्त" base="अंश" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+          <Pada form="विभजेरन्" type="तिङन्त" base="वि + भज्" dhatu="भज सेवायाम्" gana="भ्वादि" pada="आत्मनेपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="बहु" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="इति" type="अव्यय" base="इति" karaka="समाप्ति" />
+          <Pada form="स्थितिः" type="सुबन्त" base="स्थिति" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="अन्योन्यापहृतम्" split="अन्योन्य + अपहृतम्" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="तत्पुनस्ते" split="तत् + पुनः + ते" type="स्" sutra="विसर्जनीयस्य सः (८.३.३४)" />
+          <Sandhiccheda result="समैरंशैर्विभजेरन्निति" split="समैः + अंशैः + विभजेरन् + इति" type="रुत्व; ङमुट्" sutra="ससजुषो रुः (८.२.६६) — र् शेष; ङमो ह्रस्वादचि ङमुण्नित्यम् (८.३.३२)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="अन्योन्यापहृतम्" vigraha="अन्योन्यस्मात् अपहृतम्" type="पञ्चमी तत्पुरुष" sutra="पञ्चमी भयेन (२.१.३७) — बाहुलक" />
+        </Samasa>
       </Shloka>
       <Shloka number="127" id="ys-0496">
         <SanskritText>अपुत्रेण परक्षेत्रे नियोगोत्पादितः सुतः। उभयोरप्यसौ रिक्थी पिण्डदाता च धर्मतः॥</SanskritText>
@@ -23097,11 +23438,37 @@
         </Padaccheda>
         <Anvaya>अपुत्रेण परक्षेत्रे नियोगोत्पादितः सुतः, असौ धर्मतः उभयोः अपि रिक्थी पिण्डदाता च।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽऽ।।ऽऽऽ | ।ऽऽऽ।ऽ।ऽ | ।।ऽऽ।ऽऽऽ | ऽ।ऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">अपुत्रेण = पुत्रहीन (पति) द्वारा (नियुक्त); परक्षेत्रे = दूसरे की पत्नी में; नियोगोत्पादितः सुतः = नियोग से उत्पन्न पुत्र; असौ धर्मतः उभयोः अपि = वह धर्म के अनुसार दोनों का ही; रिक्थी पिण्डदाता च = उत्तराधिकारी और पिण्ड देने वाला है</Padartha>
+        <Meaning lang="hi" source="ai-draft">पुत्रहीन (व्यक्ति की ओर से) नियोग द्वारा दूसरे की पत्नी में उत्पन्न पुत्र, धर्म के अनुसार दोनों (पिताओं) का उत्तराधिकारी और पिण्ड देने वाला होता है।</Meaning>
+        <Meaning lang="en" source="ai-draft">A son begotten by appointment (niyoga) on another's wife, on behalf of a sonless man, is by dharma heir to both and offers the funeral cake to both.</Meaning>
+        <Meaning lang="te" source="ai-draft">పుత్రహీనుని తరఫున నియోగం ద్వారా మరొకని భార్యకు పుట్టిన కుమారుడు, ధర్మానుసారం ఇద్దరు (తండ్రుల)కూ వారసుడు, పిండప్రదాత.</Meaning>
+        <Explanation lang="hi" source="ai-draft">नियोग — एक प्राचीन, अब पूर्णतः अप्रचलित प्रथा। बारह प्रकार के पुत्र (२.१२८–२.१३२) — प्राचीन परिवार-व्यवस्था की श्रेणियाँ, जिनमें से अधिकांश (जैसे नियोग, क्रीत पुत्र) अब अप्रचलित हैं; आधुनिक विधि में औरस और विधिवत् दत्तक सन्तान ही मान्य है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Niyoga — an ancient practice, now wholly obsolete. The twelve kinds of sons (2.128–2.132) — categories of the ancient family, most of them (niyoga, a purchased son, etc.) long obsolete; modern law recognises only natural and lawfully adopted children.</Explanation>
+        <Explanation lang="te" source="ai-draft">నియోగం — ప్రాచీన, ఇప్పుడు పూర్తిగా అప్రచలితమైన ఆచారం. పన్నెండు రకాల పుత్రులు (2.128–2.132) — ప్రాచీన కుటుంబ వ్యవస్థ వర్గాలు, వీటిలో చాలా (నియోగం, కొనుగోలు చేసిన పుత్రుడు మొ.) ఇప్పుడు ప్రచలితం కావు; ఆధునిక చట్టం ఔరస సంతానాన్నీ చట్టబద్ధంగా దత్తత తీసుకున్న సంతానాన్నీ మాత్రమే గుర్తిస్తుంది.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="अपुत्रेण" type="सुबन्त" base="अपुत्र" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="कर्ता (अनुक्त)" />
+          <Pada form="परक्षेत्रे" type="सुबन्त" base="परक्षेत्र" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="नियोगोत्पादितः" type="सुबन्त" base="नियोगोत्पादित" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="सुतः" type="सुबन्त" base="सुत" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="उभयोः" type="सुबन्त" base="उभ" linga="पुं" vibhakti="षष्ठी" vachana="द्वि" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="अपि" type="अव्यय" base="अपि" karaka="अवधारण" />
+          <Pada form="असौ" type="सुबन्त (सर्वनाम)" base="अदस्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="रिक्थी" type="सुबन्त" base="रिक्थिन्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="पिण्डदाता" type="सुबन्त" base="पिण्डदातृ" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="धर्मतः" type="अव्यय" base="धर्मतः" karaka="हेतु (तसि)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="नियोगोत्पादितः" split="नियोग + उत्पादितः" type="गुण" sutra="आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="उभयोरप्यसौ" split="उभयोः + अपि + असौ" type="रुत्व; यण्" sutra="ससजुषो रुः (८.२.६६) — र् शेष; इको यणचि (६.१.७७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="अपुत्रः" vigraha="अविद्यमानः पुत्रः यस्य सः" type="नञ् बहुव्रीहि" sutra="नञोऽस्त्यर्थानां… (वार्तिक)" />
+          <Samasta word="परक्षेत्रम्" vigraha="परस्य क्षेत्रम्" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="नियोगोत्पादितः" vigraha="नियोगेन उत्पादितः" type="तृतीया तत्पुरुष" sutra="कर्तृकरणे कृता बहुलम् (२.१.३२)" />
+          <Samasta word="पिण्डदाता" vigraha="पिण्डस्य दाता" type="षष्ठी तत्पुरुष" sutra="कर्तृकर्मणोः कृति (२.३.६५)" />
+        </Samasa>
       </Shloka>
       <Shloka number="128" id="ys-0497">
         <SanskritText>औरसो धर्मपत्नीजस्तत्समः पुत्रिकासुतः। क्षेत्रजः क्षेत्रजातस्तु सगोत्रेणेतरेण वा॥</SanskritText>
@@ -23119,11 +23486,37 @@
         </Padaccheda>
         <Anvaya>धर्मपत्नीजः औरसः; पुत्रिकासुतः तत्समः; सगोत्रेण इतरेण वा क्षेत्रजातः तु क्षेत्रजः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽ।ऽऽ।ऽऽऽ | ऽ।ऽऽ।ऽ।ऽ | ऽ।ऽऽ।ऽऽ। | ।ऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">धर्मपत्नीजः औरसः = धर्मपत्नी से उत्पन्न ‘औरस’ (पुत्र); पुत्रिकासुतः तत्समः = ‘पुत्रिका’ (पुत्र के स्थान पर नियुक्त पुत्री) का पुत्र उसके समान; सगोत्रेण इतरेण वा क्षेत्रजातः तु क्षेत्रजः = सगोत्र या अन्य से (पत्नी रूपी) क्षेत्र में जन्मा ‘क्षेत्रज’</Padartha>
+        <Meaning lang="hi" source="ai-draft">धर्मपत्नी से उत्पन्न ‘औरस’ पुत्र है; ‘पुत्रिका’ (पुत्र-रूप में नियुक्त पुत्री) का पुत्र उसी के समान है; सगोत्र या अन्य व्यक्ति से पत्नी में उत्पन्न ‘क्षेत्रज’ है।</Meaning>
+        <Meaning lang="en" source="ai-draft">The aurasa is born of the lawful wife; the son of an appointed daughter (putrikā) is equal to him; the kṣetraja is born of the wife by a kinsman or another.</Meaning>
+        <Meaning lang="te" source="ai-draft">ధర్మపత్నికి పుట్టినవాడు ‘ఔరసుడు’; ‘పుత్రిక’ (కుమారుని స్థానంలో నియమించిన కుమార్తె) కుమారుడు అతనితో సమానుడు; సగోత్రుని లేదా ఇతరుని వల్ల భార్యకు పుట్టినవాడు ‘క్షేత్రజుడు’.</Meaning>
+        <Explanation lang="hi" source="ai-draft">बारह प्रकार के पुत्र (२.१२८–२.१३२) — प्राचीन परिवार-व्यवस्था की श्रेणियाँ, जिनमें से अधिकांश (जैसे नियोग, क्रीत पुत्र) अब अप्रचलित हैं; आधुनिक विधि में औरस और विधिवत् दत्तक सन्तान ही मान्य है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The twelve kinds of sons (2.128–2.132) — categories of the ancient family, most of them (niyoga, a purchased son, etc.) long obsolete; modern law recognises only natural and lawfully adopted children.</Explanation>
+        <Explanation lang="te" source="ai-draft">పన్నెండు రకాల పుత్రులు (2.128–2.132) — ప్రాచీన కుటుంబ వ్యవస్థ వర్గాలు, వీటిలో చాలా (నియోగం, కొనుగోలు చేసిన పుత్రుడు మొ.) ఇప్పుడు ప్రచలితం కావు; ఆధునిక చట్టం ఔరస సంతానాన్నీ చట్టబద్ధంగా దత్తత తీసుకున్న సంతానాన్నీ మాత్రమే గుర్తిస్తుంది.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="औरसः" type="सुबन्त" base="औरस" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="उरसोऽण् च (४.४.९४)" />
+          <Pada form="धर्मपत्नीजः" type="सुबन्त" base="धर्मपत्नीज" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तत्समः" type="सुबन्त" base="तत्सम" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="पुत्रिकासुतः" type="सुबन्त" base="पुत्रिकासुत" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="क्षेत्रजः" type="सुबन्त" base="क्षेत्रज" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="क्षेत्रजातः" type="सुबन्त" base="क्षेत्रजात" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="विशेष" />
+          <Pada form="सगोत्रेण" type="सुबन्त" base="सगोत्र" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="कर्ता (अनुक्त)" />
+          <Pada form="इतरेण" type="सुबन्त (सर्वनाम)" base="इतर" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="कर्ता (अनुक्त)" />
+          <Pada form="वा" type="अव्यय" base="वा" karaka="विकल्प" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="औरसो धर्मपत्नीजस्तत्समः" split="औरसः + धर्मपत्नीजः + तत्समः" type="उत्व; स्" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७); विसर्जनीयस्य सः (८.३.३४)" />
+          <Sandhiccheda result="क्षेत्रजः क्षेत्रजातस्तु" split="क्षेत्रजातः + तु" type="स्" sutra="विसर्जनीयस्य सः (८.३.३४)" />
+          <Sandhiccheda result="सगोत्रेणेतरेण" split="सगोत्रेण + इतरेण" type="गुण" sutra="आद्गुणः (६.१.८७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="धर्मपत्नीजः" vigraha="धर्मपत्न्यां जातः" type="उपपद तत्पुरुष" sutra="सप्तम्यां जनेर्डः (३.२.९७)" />
+          <Samasta word="तत्समः" vigraha="तेन समः" type="तृतीया तत्पुरुष" sutra="कर्तृकरणे कृता बहुलम् (२.१.३२)" />
+          <Samasta word="पुत्रिकासुतः" vigraha="पुत्रिकायाः सुतः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="क्षेत्रजः" vigraha="क्षेत्रे जातः" type="उपपद तत्पुरुष" sutra="सप्तम्यां जनेर्डः (३.२.९७)" />
+        </Samasa>
       </Shloka>
       <Shloka number="129" id="ys-0498">
         <SanskritText>गृहे प्रच्छन्न उत्पन्नो गूढजस्तु सुतः स्मृतः। कानीनः कन्यकाजातो मातामहसुतो मतः॥</SanskritText>
@@ -23142,11 +23535,36 @@
         </Padaccheda>
         <Anvaya>गृहे प्रच्छन्नः उत्पन्नः सुतः तु गूढजः स्मृतः; कन्यकाजातः कानीनः, (सः) मातामहसुतः मतः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽऽऽ।ऽऽऽ | ऽ।ऽ।।ऽ।ऽ | ऽऽऽऽ।ऽऽऽ | ऽऽ।।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">गृहे प्रच्छन्नः उत्पन्नः सुतः तु = घर में छिपकर (अज्ञात पिता से) उत्पन्न पुत्र; गूढजः स्मृतः = ‘गूढज’ कहा गया है; कन्यकाजातः कानीनः = अविवाहित कन्या से उत्पन्न ‘कानीन’; मातामहसुतः मतः = वह नाना का पुत्र माना गया है</Padartha>
+        <Meaning lang="hi" source="ai-draft">घर में छिपकर (अज्ञात पिता से) उत्पन्न पुत्र ‘गूढज’ कहलाता है; अविवाहित कन्या से उत्पन्न ‘कानीन’ है, जो नाना का पुत्र माना जाता है।</Meaning>
+        <Meaning lang="en" source="ai-draft">A son born secretly in the house (of an unknown father) is the gūḍhaja; one born of an unmarried girl is the kānīna, and he is held to be the son of his maternal grandfather.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఇంట్లో రహస్యంగా (తెలియని తండ్రి వల్ల) పుట్టిన కుమారుడు ‘గూఢజుడు’; అవివాహిత కన్యకు పుట్టినవాడు ‘కానీనుడు’, అతడు మాతామహుని కుమారునిగా పరిగణించబడతాడు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">बारह प्रकार के पुत्र (२.१२८–२.१३२) — प्राचीन परिवार-व्यवस्था की श्रेणियाँ, जिनमें से अधिकांश (जैसे नियोग, क्रीत पुत्र) अब अप्रचलित हैं; आधुनिक विधि में औरस और विधिवत् दत्तक सन्तान ही मान्य है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The twelve kinds of sons (2.128–2.132) — categories of the ancient family, most of them (niyoga, a purchased son, etc.) long obsolete; modern law recognises only natural and lawfully adopted children.</Explanation>
+        <Explanation lang="te" source="ai-draft">పన్నెండు రకాల పుత్రులు (2.128–2.132) — ప్రాచీన కుటుంబ వ్యవస్థ వర్గాలు, వీటిలో చాలా (నియోగం, కొనుగోలు చేసిన పుత్రుడు మొ.) ఇప్పుడు ప్రచలితం కావు; ఆధునిక చట్టం ఔరస సంతానాన్నీ చట్టబద్ధంగా దత్తత తీసుకున్న సంతానాన్నీ మాత్రమే గుర్తిస్తుంది.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="गृहे" type="सुबन्त" base="गृह" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="प्रच्छन्नः" type="सुबन्त" base="प्रच्छन्न" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="उत्पन्नः" type="कृदन्त" base="उत् + पद्" dhatu="पद गतौ" gana="दिवादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" sutra="निष्ठा (३.२.१०२); रदाभ्यां निष्ठातो नः… (८.२.४२)" />
+          <Pada form="गूढजः" type="सुबन्त" base="गूढज" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="विशेष" />
+          <Pada form="सुतः" type="सुबन्त" base="सुत" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="स्मृतः" type="कृदन्त" base="स्मृ" dhatu="स्मृ आध्याने" gana="भ्वादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="कानीनः" type="सुबन्त" base="कानीन" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="कन्यायाः कनीन च (४.१.११६)" />
+          <Pada form="कन्यकाजातः" type="सुबन्त" base="कन्यकाजात" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="मातामहसुतः" type="सुबन्त" base="मातामहसुत" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="मतः" type="कृदन्त" base="मन्" dhatu="मन ज्ञाने" gana="दिवादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="निष्ठा (३.२.१०२)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="प्रच्छन्न उत्पन्नो गूढजस्तु" split="प्रच्छन्नः + उत्पन्नः + गूढजः + तु" type="विसर्ग-लोप; उत्व; स्" sutra="भोभगोअघोअपूर्वस्य योऽशि (८.३.१७); हलि सर्वेषाम् (८.३.२२); ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७); विसर्जनीयस्य सः (८.३.३४)" />
+          <Sandhiccheda result="कानीनः कन्यकाजातो मातामहसुतो मतः" split="कन्यकाजातः + मातामहसुतः + मतः" type="उत्व" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="गूढजः" vigraha="गूढे जातः" type="उपपद तत्पुरुष" sutra="सप्तम्यां जनेर्डः (३.२.९७)" />
+          <Samasta word="कन्यकाजातः" vigraha="कन्यकायाः जातः" type="पञ्चमी तत्पुरुष" sutra="पञ्चमी भयेन (२.१.३७) — बाहुलक" />
+          <Samasta word="मातामहसुतः" vigraha="मातामहस्य सुतः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="130" id="ys-0499">
         <SanskritText>अक्षतायां क्षतायां वा जातः पौनर्भवः सुतः। दद्यान्माता पिता वा यं स पुत्रो दत्तको भवेत्॥</SanskritText>
@@ -23169,11 +23587,39 @@
         </Padaccheda>
         <Anvaya>अक्षतायां क्षतायां वा (पुनर्भ्वां) जातः सुतः पौनर्भवः; यं माता पिता वा दद्यात्, सः पुत्रः दत्तकः भवेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽ।ऽऽ।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ | ऽऽऽऽ।ऽऽऽ | ।ऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">अक्षतायाम् क्षतायाम् वा = अक्षत-योनि या क्षत-योनि (पुनर्विवाहित स्त्री) से; जातः सुतः पौनर्भवः = उत्पन्न पुत्र ‘पौनर्भव’ है; यम् माता पिता वा दद्यात् = जिसे माता या पिता (दत्तक रूप में) दे; सः पुत्रः दत्तकः भवेत् = वह ‘दत्तक’ पुत्र होता है</Padartha>
+        <Meaning lang="hi" source="ai-draft">पुनर्विवाहित स्त्री (चाहे पहले विवाह में संसर्ग हुआ हो या नहीं) से उत्पन्न पुत्र ‘पौनर्भव’ है; जिसे माता या पिता (गोद) दे दे, वह ‘दत्तक’ पुत्र है।</Meaning>
+        <Meaning lang="en" source="ai-draft">A son born of a remarried woman (whether or not the first marriage was consummated) is the paunarbhava; he whom his mother or father gives away is the adopted son (dattaka).</Meaning>
+        <Meaning lang="te" source="ai-draft">పునర్వివాహిత స్త్రీకి (మొదటి వివాహంలో సంసర్గం జరిగినా జరగకపోయినా) పుట్టిన కుమారుడు ‘పౌనర్భవుడు’; తల్లి గానీ తండ్రి గానీ (దత్తత) ఇచ్చినవాడు ‘దత్తక’ పుత్రుడు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">‘दत्तक’ — यह श्रेणी आज भी हिन्दू दत्तक तथा भरण-पोषण अधिनियम, १९५६ के रूप में जीवित है। बारह प्रकार के पुत्र (२.१२८–२.१३२) — प्राचीन परिवार-व्यवस्था की श्रेणियाँ, जिनमें से अधिकांश (जैसे नियोग, क्रीत पुत्र) अब अप्रचलित हैं; आधुनिक विधि में औरस और विधिवत् दत्तक सन्तान ही मान्य है।</Explanation>
+        <Explanation lang="en" source="ai-draft">‘Dattaka’ — this category survives today in the Hindu Adoptions and Maintenance Act, 1956. The twelve kinds of sons (2.128–2.132) — categories of the ancient family, most of them (niyoga, a purchased son, etc.) long obsolete; modern law recognises only natural and lawfully adopted children.</Explanation>
+        <Explanation lang="te" source="ai-draft">‘దత్తక’ — ఈ వర్గం నేటికీ హిందూ దత్తత మరియు భరణ చట్టం, 1956 రూపంలో కొనసాగుతోంది. పన్నెండు రకాల పుత్రులు (2.128–2.132) — ప్రాచీన కుటుంబ వ్యవస్థ వర్గాలు, వీటిలో చాలా (నియోగం, కొనుగోలు చేసిన పుత్రుడు మొ.) ఇప్పుడు ప్రచలితం కావు; ఆధునిక చట్టం ఔరస సంతానాన్నీ చట్టబద్ధంగా దత్తత తీసుకున్న సంతానాన్నీ మాత్రమే గుర్తిస్తుంది.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="अक्षतायाम्" type="सुबन्त" base="अक्षता" linga="स्त्री" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="क्षतायाम्" type="सुबन्त" base="क्षता" linga="स्त्री" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="वा" type="अव्यय" base="वा" karaka="विकल्प" />
+          <Pada form="जातः" type="कृदन्त" base="जन्" dhatu="जनी प्रादुर्भावे" gana="दिवादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" sutra="निष्ठा (३.२.१०२); जनसनखनां सञ्झलोः (६.४.४२)" />
+          <Pada form="पौनर्भवः" type="सुबन्त" base="पौनर्भव" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="सुतः" type="सुबन्त" base="सुत" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="दद्यात्" type="तिङन्त" base="दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="माता" type="सुबन्त" base="मातृ" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="पिता" type="सुबन्त" base="पितृ" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="वा" type="अव्यय" base="वा" karaka="विकल्प" />
+          <Pada form="यम्" type="सुबन्त (सर्वनाम)" base="यद्" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="सः" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="पुत्रः" type="सुबन्त" base="पुत्र" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="दत्तकः" type="सुबन्त" base="दत्तक" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="भवेत्" type="तिङन्त" base="भू" dhatu="भू सत्तायाम्" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="दद्यान्माता" split="दद्यात् + माता" type="अनुनासिक" sutra="यरोऽनुनासिकेऽनुनासिको वा (८.४.४५)" />
+          <Sandhiccheda result="स पुत्रो दत्तको भवेत्" split="सः + पुत्रः + दत्तकः + भवेत्" type="सु-लोप; उत्व" sutra="एतत्तदोः सुलोपोऽकोरनञ्समासे हलि (६.१.१३२); ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="अक्षता" vigraha="न क्षता" type="नञ् तत्पुरुष" sutra="नञ् (२.२.६)" />
+          <Samasta word="पौनर्भवः" vigraha="पुनर्भ्वाः अपत्यम्" type="तद्धित (अण्)" sutra="तस्यापत्यम् (४.१.९२)" />
+        </Samasa>
       </Shloka>
       <Shloka number="131" id="ys-0500">
         <SanskritText>क्रीतश्च ताभ्यां विक्रीतः कृत्रिमः स्यात्स्वयंकृतः। दत्त्वात्मा तु स्वयंदत्तो गर्भे विन्नः सहोढजः॥</SanskritText>
@@ -23195,11 +23641,39 @@
         </Padaccheda>
         <Anvaya>ताभ्यां विक्रीतः क्रीतः; स्वयंकृतः कृत्रिमः स्यात्; आत्मा दत्त्वा तु स्वयंदत्तः; गर्भे विन्नः (च) सहोढजः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="म-विपुला, पथ्या" source="computed" pattern="ऽऽ।ऽऽऽऽऽ | ऽ।ऽऽ।ऽ।ऽ | ऽऽऽऽ।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">ताभ्याम् विक्रीतः क्रीतः = उन (माता-पिता) द्वारा बेचा गया ‘क्रीत’; स्वयंकृतः कृत्रिमः स्यात् = (व्यक्ति द्वारा) स्वयं (पुत्र) बनाया गया ‘कृत्रिम’; आत्मा दत्त्वा तु स्वयंदत्तः = स्वयं को (पुत्र रूप में) सौंपने वाला ‘स्वयंदत्त’; गर्भे विन्नः सहोढजः = गर्भवती रहते विवाहित (स्त्री) का पुत्र ‘सहोढज’</Padartha>
+        <Meaning lang="hi" source="ai-draft">माता-पिता द्वारा बेचा गया ‘क्रीत’; (व्यक्ति द्वारा) स्वयं पुत्र बनाया गया ‘कृत्रिम’; स्वयं को (किसी को पुत्र रूप में) सौंपने वाला ‘स्वयंदत्त’; और गर्भावस्था में विवाहित स्त्री का पुत्र ‘सहोढज’ है।</Meaning>
+        <Meaning lang="en" source="ai-draft">One sold by them (the parents) is the krīta (bought); one made a son by (the man) himself is the kṛtrima; one who gives himself is the svayaṃdatta; and one whose mother was married while pregnant is the sahoḍhaja.</Meaning>
+        <Meaning lang="te" source="ai-draft">తల్లిదండ్రులు అమ్మినవాడు ‘క్రీతుడు’; (వ్యక్తి) స్వయంగా కుమారునిగా చేసుకున్నవాడు ‘కృత్రిముడు’; తనను తాను (కుమారునిగా) అర్పించుకున్నవాడు ‘స్వయందత్తుడు’; గర్భవతిగా ఉండగా వివాహమైన స్త్రీ కుమారుడు ‘సహోఢజుడు’.</Meaning>
+        <Explanation lang="hi" source="ai-draft">‘क्रीत’ (बेचा गया) पुत्र — आधुनिक विधि में बच्चों का क्रय-विक्रय दण्डनीय अपराध है। बारह प्रकार के पुत्र (२.१२८–२.१३२) — प्राचीन परिवार-व्यवस्था की श्रेणियाँ, जिनमें से अधिकांश (जैसे नियोग, क्रीत पुत्र) अब अप्रचलित हैं; आधुनिक विधि में औरस और विधिवत् दत्तक सन्तान ही मान्य है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The ‘krīta’ (purchased) son — buying or selling children is a criminal offence in modern law. The twelve kinds of sons (2.128–2.132) — categories of the ancient family, most of them (niyoga, a purchased son, etc.) long obsolete; modern law recognises only natural and lawfully adopted children.</Explanation>
+        <Explanation lang="te" source="ai-draft">‘క్రీత’ (కొనుగోలు చేసిన) పుత్రుడు — ఆధునిక చట్టంలో పిల్లల క్రయవిక్రయాలు శిక్షార్హమైన నేరం. పన్నెండు రకాల పుత్రులు (2.128–2.132) — ప్రాచీన కుటుంబ వ్యవస్థ వర్గాలు, వీటిలో చాలా (నియోగం, కొనుగోలు చేసిన పుత్రుడు మొ.) ఇప్పుడు ప్రచలితం కావు; ఆధునిక చట్టం ఔరస సంతానాన్నీ చట్టబద్ధంగా దత్తత తీసుకున్న సంతానాన్నీ మాత్రమే గుర్తిస్తుంది.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="क्रीतः" type="सुबन्त" base="क्रीत" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="ताभ्याम्" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="तृतीया" vachana="द्वि" karaka="कर्ता (अनुक्त)" />
+          <Pada form="विक्रीतः" type="कृदन्त" base="वि + क्री" dhatu="डुक्रीञ् द्रव्यविनिमये" gana="क्र्यादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="कृत्रिमः" type="सुबन्त" base="कृत्रिम" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="ड्वितः क्त्रिः (३.३.८८); क्त्रेर्मम्नित्यम् (४.४.२०)" />
+          <Pada form="स्यात्" type="तिङन्त" base="अस्" dhatu="अस भुवि" gana="अदादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="स्वयंकृतः" type="सुबन्त" base="स्वयंकृत" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="दत्त्वा" type="कृदन्त" base="दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pratyaya="क्त्वा" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१)" />
+          <Pada form="आत्मा" type="सुबन्त" base="आत्मन्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्म (आर्ष प्रथमा)" note="अर्थतः ‘आत्मानम्’; आर्ष प्रयोग।" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="विशेष" />
+          <Pada form="स्वयंदत्तः" type="सुबन्त" base="स्वयंदत्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="गर्भे" type="सुबन्त" base="गर्भ" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="विन्नः" type="कृदन्त" base="विद्" dhatu="विद्लृ लाभे" gana="तुदादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" sutra="निष्ठा (३.२.१०२); नुदविदोन्दत्राघ्राह्रीभ्योऽन्यतरस्याम् (८.२.५६)" />
+          <Pada form="सहोढजः" type="सुबन्त" base="सहोढज" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="क्रीतश्च" split="क्रीतः + च" type="विसर्ग → श्" sutra="विसर्जनीयस्य सः (८.३.३४); स्तोः श्चुना श्चुः (८.४.४०)" />
+          <Sandhiccheda result="दत्त्वात्मा" split="दत्त्वा + आत्मा" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="सहोढजः" split="सह + ऊढजः" type="गुण" sutra="आद्गुणः (६.१.८७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="स्वयंकृतः" vigraha="स्वयं कृतः" type="सुप्सुपा" sutra="सह सुपा (२.१.४)" />
+          <Samasta word="सहोढजः" vigraha="सह ऊढायाः जातः" type="उपपद तत्पुरुष" sutra="पञ्चम्यामजातौ (३.२.९८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="132" id="ys-0501">
         <SanskritText>उत्सृष्टो गृह्यते यस्तु सोऽपविद्धो भवेत्सुतः। पिण्डदोऽंशहरश्चैषां पूर्वाभावे परः परः॥</SanskritText>
@@ -23222,11 +23696,43 @@
         </Padaccheda>
         <Anvaya>यः तु उत्सृष्टः गृह्यते, सः सुतः अपविद्धः भवेत्; एषां पूर्वाभावे परः परः पिण्डदः अंशहरः च।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽऽ।ऽऽ। | ऽ।ऽऽ।ऽ।ऽ | ऽ।ऽ।।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">यः तु उत्सृष्टः गृह्यते = जो (माता-पिता द्वारा) त्यागा हुआ (किसी द्वारा) अपनाया जाए; सः सुतः अपविद्धः भवेत् = वह पुत्र ‘अपविद्ध’ है; एषाम् पूर्वाभावे परः परः = इनमें पहले के न होने पर बाद वाला-बाद वाला; पिण्डदः अंशहरः च = पिण्ड देने वाला और भाग लेने वाला है</Padartha>
+        <Meaning lang="hi" source="ai-draft">जो (माता-पिता द्वारा) त्यागा गया बालक (किसी द्वारा) अपनाया जाए, वह ‘अपविद्ध’ पुत्र है। इन (बारह) में पहले वाले के अभाव में अगला-अगला पिण्ड देने वाला और भाग लेने वाला होता है।</Meaning>
+        <Meaning lang="en" source="ai-draft">A child abandoned (by his parents) and taken in is the apaviddha. Among these (twelve), each later one offers the funeral cake and takes the share only in the absence of the earlier.</Meaning>
+        <Meaning lang="te" source="ai-draft">(తల్లిదండ్రులు) విడిచిపెట్టిన బాలుడు (ఎవరిచేతనైనా) స్వీకరించబడితే అతడు ‘అపవిద్ధ’ పుత్రుడు. ఈ (పన్నెండుగురి)లో ముందువాడు లేనప్పుడు తరువాతి-తరువాతివాడు పిండప్రదాత, భాగహరుడు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">बारह पुत्रों का क्रम — पूर्ववर्ती के अभाव में ही परवर्ती का अधिकार। बारह प्रकार के पुत्र (२.१२८–२.१३२) — प्राचीन परिवार-व्यवस्था की श्रेणियाँ, जिनमें से अधिकांश (जैसे नियोग, क्रीत पुत्र) अब अप्रचलित हैं; आधुनिक विधि में औरस और विधिवत् दत्तक सन्तान ही मान्य है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The order of the twelve sons — each takes only when the earlier ones are absent. The twelve kinds of sons (2.128–2.132) — categories of the ancient family, most of them (niyoga, a purchased son, etc.) long obsolete; modern law recognises only natural and lawfully adopted children.</Explanation>
+        <Explanation lang="te" source="ai-draft">పన్నెండు పుత్రుల క్రమం — ముందువాడు లేనప్పుడే తరువాతివానికి హక్కు. పన్నెండు రకాల పుత్రులు (2.128–2.132) — ప్రాచీన కుటుంబ వ్యవస్థ వర్గాలు, వీటిలో చాలా (నియోగం, కొనుగోలు చేసిన పుత్రుడు మొ.) ఇప్పుడు ప్రచలితం కావు; ఆధునిక చట్టం ఔరస సంతానాన్నీ చట్టబద్ధంగా దత్తత తీసుకున్న సంతానాన్నీ మాత్రమే గుర్తిస్తుంది.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="उत्सृष्टः" type="कृदन्त" base="उत् + सृज्" dhatu="सृज विसर्गे" gana="तुदादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="गृह्यते" type="तिङन्त" base="ग्रह्" dhatu="ग्रह उपादाने" gana="क्र्यादि" pada="आत्मनेपद (कर्मवाच्य)" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३); ग्रहिज्यावयि… (६.१.१६)" />
+          <Pada form="यः" type="सुबन्त (सर्वनाम)" base="यद्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्म (उक्त)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="विशेष" />
+          <Pada form="सः" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="अपविद्धः" type="सुबन्त" base="अपविद्ध" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="भवेत्" type="तिङन्त" base="भू" dhatu="भू सत्तायाम्" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="सुतः" type="सुबन्त" base="सुत" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="पिण्डदः" type="सुबन्त" base="पिण्डद" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="आतोऽनुपसर्गे कः (३.२.३)" />
+          <Pada form="अंशहरः" type="सुबन्त" base="अंशहर" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="हरतेरनुद्यमनेऽच् (३.२.९)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="एषाम्" type="सुबन्त (सर्वनाम)" base="इदम्" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="निर्धारण" sutra="यतश्च निर्धारणम् (२.३.४१)" />
+          <Pada form="पूर्वाभावे" type="सुबन्त" base="पूर्वाभाव" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="परः" type="सुबन्त (सर्वनाम)" base="पर" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="परः" type="सुबन्त (सर्वनाम)" base="पर" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य (वीप्सा)" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="उत्सृष्टो गृह्यते" split="उत्सृष्टः + गृह्यते" type="उत्व" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="यस्तु" split="यः + तु" type="स्" sutra="विसर्जनीयस्य सः (८.३.३४)" />
+          <Sandhiccheda result="सोऽपविद्धो भवेत्सुतः" split="सः + अपविद्धः + भवेत् + सुतः" type="पूर्वरूप; उत्व" sutra="ससजुषो रुः (८.२.६६); अतो रोरप्लुतादप्लुते (६.१.११३); आद्गुणः (६.१.८७); एङः पदान्तादति (६.१.१०९); ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="पिण्डदोऽंशहरश्चैषाम्" split="पिण्डदः + अंशहरः + च + एषाम्" type="पूर्वरूप; श्; वृद्धि" sutra="ससजुषो रुः (८.२.६६); अतो रोरप्लुतादप्लुते (६.१.११३); आद्गुणः (६.१.८७); एङः पदान्तादति (६.१.१०९); विसर्जनीयस्य सः (८.३.३४); स्तोः श्चुना श्चुः (८.४.४०); वृद्धिरेचि (६.१.८८)" />
+          <Sandhiccheda result="पूर्वाभावे" split="पूर्व + अभावे" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="पिण्डदः" vigraha="पिण्डं ददाति इति" type="उपपद तत्पुरुष" sutra="उपपदमतिङ् (२.२.१९)" />
+          <Samasta word="अंशहरः" vigraha="अंशं हरति इति" type="उपपद तत्पुरुष" sutra="उपपदमतिङ् (२.२.१९)" />
+          <Samasta word="पूर्वाभावः" vigraha="पूर्वस्य अभावः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="133" id="ys-0502">
         <SanskritText>सजातीयेष्वयं प्रोक्तस्तनयेषु मया विधिः। जातोऽपि दास्यां शूद्रेण कामतोऽंशहरो भवेत्॥</SanskritText>
@@ -23247,11 +23753,38 @@
         </Padaccheda>
         <Anvaya>अयं विधिः मया सजातीयेषु तनयेषु प्रोक्तः; शूद्रेण दास्यां जातः अपि कामतः अंशहरः भवेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या, म-विपुला" source="computed" pattern="।ऽऽऽ।ऽऽऽ | ।।ऽ।।ऽ।ऽ | ऽऽ।ऽऽऽऽ। | ऽ।ऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">अयम् विधिः मया सजातीयेषु तनयेषु प्रोक्तः = यह नियम मैंने समान जाति के पुत्रों के विषय में कहा है; शूद्रेण दास्याम् जातः अपि = शूद्र द्वारा दासी से उत्पन्न (पुत्र) भी; कामतः अंशहरः भवेत् = (पिता की) इच्छा से भाग पाने वाला हो सकता है</Padartha>
+        <Meaning lang="hi" source="ai-draft">यह नियम मैंने समान जाति के पुत्रों के लिए कहा है; शूद्र द्वारा दासी से उत्पन्न पुत्र भी (पिता की) इच्छा से भाग पा सकता है।</Meaning>
+        <Meaning lang="en" source="ai-draft">This rule I have declared for sons of the same caste; a son born to a Śūdra of a slave woman may also take a share at (his father's) will.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఈ నియమం నేను సజాతీయ పుత్రుల విషయంలో చెప్పాను; శూద్రునికి దాసి వల్ల పుట్టిన కుమారుడు కూడా (తండ్రి) ఇష్టంతో భాగం పొందవచ్చు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">‘दासी’ — दासता से जुड़ी ग्रन्थ-काल की व्यवस्था; आधुनिक भारत में दासता और बंधुआ श्रम संविधान (अनुच्छेद २३) द्वारा प्रतिबन्धित हैं। दायविभाग प्रकरण (२.११४–२.१४९): पैतृक सम्पत्ति का बँटवारा, उत्तराधिकार का क्रम और स्त्रीधन।</Explanation>
+        <Explanation lang="en" source="ai-draft">‘Dāsī’ reflects the institution of servitude of the text's time; slavery and bonded labour are prohibited by the Indian Constitution (Article 23). The section on partition and inheritance (2.114–2.149): division of family property, order of succession and women's property.</Explanation>
+        <Explanation lang="te" source="ai-draft">‘దాసి’ — గ్రంథకాలపు దాస్య వ్యవస్థకు సంబంధించినది; ఆధునిక భారతదేశంలో దాస్యం, వెట్టిచాకిరి రాజ్యాంగం (అధికరణం 23) ద్వారా నిషిద్ధం. దాయవిభాగ ప్రకరణం (2.114–2.149): కుటుంబ ఆస్తి విభజన, వారసత్వ క్రమం, స్త్రీధనం.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="सजातीयेषु" type="सुबन्त" base="सजातीय" linga="पुं" vibhakti="सप्तमी" vachana="बहु" karaka="विषय" sutra="जात्यन्ताच्छ बन्धुनि (५.४.९)" />
+          <Pada form="अयम्" type="सुबन्त (सर्वनाम)" base="इदम्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="प्रोक्तः" type="कृदन्त" base="प्र + वच्" dhatu="वच परिभाषणे" gana="अदादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="निष्ठा (३.२.१०२); वचिस्वपियजादीनां किति (६.१.१५)" />
+          <Pada form="तनयेषु" type="सुबन्त" base="तनय" linga="पुं" vibhakti="सप्तमी" vachana="बहु" karaka="विषय" />
+          <Pada form="मया" type="सुबन्त (सर्वनाम)" base="अस्मद्" vibhakti="तृतीया" vachana="एक" karaka="कर्ता (अनुक्त)" />
+          <Pada form="विधिः" type="सुबन्त" base="विधि" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="जातः" type="कृदन्त" base="जन्" dhatu="जनी प्रादुर्भावे" gana="दिवादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="अपि" type="अव्यय" base="अपि" karaka="अतिशय" />
+          <Pada form="दास्याम्" type="सुबन्त" base="दासी" linga="स्त्री" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="शूद्रेण" type="सुबन्त" base="शूद्र" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="कर्ता (अनुक्त)" />
+          <Pada form="कामतः" type="अव्यय" base="कामतः" karaka="हेतु (तसि)" />
+          <Pada form="अंशहरः" type="सुबन्त" base="अंशहर" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="भवेत्" type="तिङन्त" base="भू" dhatu="भू सत्तायाम्" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="सजातीयेष्वयम्" split="सजातीयेषु + अयम्" type="यण्" sutra="इको यणचि (६.१.७७)" />
+          <Sandhiccheda result="प्रोक्तस्तनयेषु" split="प्रोक्तः + तनयेषु" type="स्" sutra="विसर्जनीयस्य सः (८.३.३४)" />
+          <Sandhiccheda result="जातोऽपि" split="जातः + अपि" type="पूर्वरूप" sutra="ससजुषो रुः (८.२.६६); अतो रोरप्लुतादप्लुते (६.१.११३); आद्गुणः (६.१.८७); एङः पदान्तादति (६.१.१०९)" />
+          <Sandhiccheda result="कामतोऽंशहरो भवेत्" split="कामतः + अंशहरः + भवेत्" type="पूर्वरूप; उत्व" sutra="ससजुषो रुः (८.२.६६); अतो रोरप्लुतादप्लुते (६.१.११३); आद्गुणः (६.१.८७); एङः पदान्तादति (६.१.१०९); ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="सजातीयः" vigraha="समाना जातिः यस्य सः" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+        </Samasa>
       </Shloka>
       <Shloka number="134" id="ys-0503">
         <SanskritText>मृते पितरि कुर्युस्तं भ्रातरस्त्वर्धभागिकम्। अभ्रातृको हरेत्सर्वं दुहितॄणां सुतादृते॥</SanskritText>
@@ -23272,11 +23805,39 @@
         </Padaccheda>
         <Anvaya>पितरि मृते भ्रातरः तु तम् अर्धभागिकं कुर्युः; अभ्रातृकः दुहितॄणां सुतात् ऋते सर्वं हरेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽ।।।ऽऽऽ | ऽ।ऽऽ।ऽ।। | ऽऽ।ऽ।ऽऽऽ | ।।ऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">पितरि मृते = पिता के मरने पर; भ्रातरः तु तम् अर्धभागिकम् कुर्युः = भाई उस (दासी-पुत्र) को आधे भाग का अधिकारी बनाएँ; अभ्रातृकः = (जिसके) भाई न हों (ऐसा दासी-पुत्र); दुहितॄणाम् सुतात् ऋते = पुत्रियों के पुत्र (दौहित्र) के न होने पर; सर्वम् हरेत् = सब (सम्पत्ति) ले</Padartha>
+        <Meaning lang="hi" source="ai-draft">पिता के देहान्त पर भाई उस (दासी-पुत्र) को (एक भाई के) आधे भाग का अधिकारी बनाएँ; यदि भाई न हों और पुत्रियों के पुत्र (दौहित्र) भी न हों, तो वह सब सम्पत्ति ले।</Meaning>
+        <Meaning lang="en" source="ai-draft">When the father is dead, the brothers should give him (the slave woman's son) half a share; if he has no brothers and there are no daughters' sons, he takes all.</Meaning>
+        <Meaning lang="te" source="ai-draft">తండ్రి మరణించినప్పుడు సోదరులు ఆ (దాసీపుత్రుని)కి (ఒక సోదరుని) సగం భాగం ఇవ్వాలి; సోదరులు లేకపోతే, కుమార్తెల కుమారులు (దౌహిత్రులు) కూడా లేకపోతే, అతడు మొత్తం ఆస్తిని తీసుకుంటాడు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">शूद्र के दासी-पुत्र का भाग (पिछला श्लोक जारी)। दायविभाग प्रकरण (२.११४–२.१४९): पैतृक सम्पत्ति का बँटवारा, उत्तराधिकार का क्रम और स्त्रीधन।</Explanation>
+        <Explanation lang="en" source="ai-draft">The share of a Śūdra's son by a slave woman (continuing the previous verse). The section on partition and inheritance (2.114–2.149): division of family property, order of succession and women's property.</Explanation>
+        <Explanation lang="te" source="ai-draft">శూద్రుని దాసీపుత్రుని భాగం (మునుపటి శ్లోకం కొనసాగింపు). దాయవిభాగ ప్రకరణం (2.114–2.149): కుటుంబ ఆస్తి విభజన, వారసత్వ క్రమం, స్త్రీధనం.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="मृते" type="कृदन्त" base="मृ" dhatu="मृङ् प्राणत्यागे" gana="तुदादि" pratyaya="क्त" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="पितरि" type="सुबन्त" base="पितृ" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="कुर्युः" type="तिङन्त" base="कृ" dhatu="डुकृञ् करणे" gana="तनादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="बहु" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="तम्" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="भ्रातरः" type="सुबन्त" base="भ्रातृ" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="पादपूरण" />
+          <Pada form="अर्धभागिकम्" type="सुबन्त" base="अर्धभागिक" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="विधेय (कर्म)" />
+          <Pada form="अभ्रातृकः" type="सुबन्त" base="अभ्रातृक" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="नद्यृतश्च (५.४.१५३)" />
+          <Pada form="हरेत्" type="तिङन्त" base="हृ" dhatu="हृञ् हरणे" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="सर्वम्" type="सुबन्त" base="सर्व" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="दुहितॄणाम्" type="सुबन्त" base="दुहितृ" linga="स्त्री" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="सुतात्" type="सुबन्त" base="सुत" linga="पुं" vibhakti="पञ्चमी" vachana="एक" karaka="वर्जन" />
+          <Pada form="ऋते" type="अव्यय" base="ऋते" karaka="वर्जन" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="कुर्युस्तम्" split="कुर्युः + तम्" type="स्" sutra="विसर्जनीयस्य सः (८.३.३४)" />
+          <Sandhiccheda result="भ्रातरस्त्वर्धभागिकम्" split="भ्रातरः + तु + अर्धभागिकम्" type="स्; यण्" sutra="विसर्जनीयस्य सः (८.३.३४); इको यणचि (६.१.७७)" />
+          <Sandhiccheda result="अभ्रातृको हरेत्" split="अभ्रातृकः + हरेत्" type="उत्व" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="सुतादृते" split="सुतात् + ऋते" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="अर्धभागिकः" vigraha="अर्धः भागः अस्य अस्ति" type="तद्धित (ठन्)" sutra="अत इनिठनौ (५.२.११५)" />
+          <Samasta word="अभ्रातृकः" vigraha="अविद्यमानाः भ्रातरः यस्य सः" type="नञ् बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+        </Samasa>
       </Shloka>
       <Shloka number="135" id="ys-0504">
         <SanskritText>पत्नी दुहितरश्चैव पितरौ भ्रातरस्तथा। तत्सुता गोत्रजा बन्धुशिष्यसब्रह्मचारिणः॥</SanskritText>
@@ -23294,11 +23855,35 @@
         </Padaccheda>
         <Anvaya>(२.१३५–१३६) पत्नी, दुहितरः च एव, पितरौ, तथा भ्रातरः, तत्सुताः, गोत्रजाः, बन्धुशिष्यसब्रह्मचारिणः —</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽ।।।ऽऽ। | ।।ऽऽ।ऽ।ऽ | ऽ।ऽऽ।ऽऽ। | ऽ।ऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">पत्नी = पत्नी; दुहितरः च एव = और पुत्रियाँ; पितरौ = माता-पिता; भ्रातरः तथा = तथा भाई; तत्सुताः = उनके (भाइयों के) पुत्र; गोत्रजाः = गोत्र के लोग; बन्धु-शिष्य-सब्रह्मचारिणः = बन्धु, शिष्य और सहपाठी — (वाक्य अगले श्लोक में पूरा)</Padartha>
+        <Meaning lang="hi" source="ai-draft">पत्नी, पुत्रियाँ, माता-पिता, भाई, भाइयों के पुत्र, गोत्र के लोग, बन्धु, शिष्य और सहपाठी — (अगले श्लोक में जारी)।</Meaning>
+        <Meaning lang="en" source="ai-draft">The wife, the daughters, the parents, the brothers, their sons, the gotra kinsmen, cognates, the pupil and the fellow student — (continued in the next verse).</Meaning>
+        <Meaning lang="te" source="ai-draft">భార్య, కుమార్తెలు, తల్లిదండ్రులు, సోదరులు, సోదరుల కుమారులు, గోత్రజులు, బంధువులు, శిష్యుడు, సహాధ్యాయి — (తదుపరి శ్లోకంలో కొనసాగుతుంది).</Meaning>
+        <Explanation lang="hi" source="ai-draft">पुत्रहीन व्यक्ति के उत्तराधिकारियों का क्रम (२.१३५–२.१३६ एक वाक्य) — पत्नी को प्रथम स्थान देना इस ग्रन्थ की उल्लेखनीय विशेषता है, जिसे मिताक्षरा ने भी स्वीकार किया।</Explanation>
+        <Explanation lang="en" source="ai-draft">The order of heirs to a sonless man (2.135–2.136 are one sentence) — placing the widow first is a notable feature of this text, upheld by the Mitākṣarā.</Explanation>
+        <Explanation lang="te" source="ai-draft">పుత్రహీనుని వారసుల క్రమం (2.135–2.136 ఒకే వాక్యం) — భార్యకు ప్రథమ స్థానం ఇవ్వడం ఈ గ్రంథపు విశేష లక్షణం, మితాక్షరా కూడా దీనిని అంగీకరించింది.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="पत्नी" type="सुबन्त" base="पत्नी" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="दुहितरः" type="सुबन्त" base="दुहितृ" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="एव" type="अव्यय" base="एव" karaka="अवधारण" />
+          <Pada form="पितरौ" type="सुबन्त" base="पितृ" linga="पुं" vibhakti="प्रथमा" vachana="द्वि" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" note="माता च पिता च — पिता मात्रा (१.२.७०)।" />
+          <Pada form="भ्रातरः" type="सुबन्त" base="भ्रातृ" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तथा" type="अव्यय" base="तथा" karaka="समुच्चय" />
+          <Pada form="तत्सुताः" type="सुबन्त" base="तत्सुत" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="गोत्रजाः" type="सुबन्त" base="गोत्रज" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="बन्धुशिष्यसब्रह्मचारिणः" type="सुबन्त" base="बन्धुशिष्यसब्रह्मचारिन्" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="दुहितरश्चैव" split="दुहितरः + च + एव" type="श्; वृद्धि" sutra="विसर्जनीयस्य सः (८.३.३४); स्तोः श्चुना श्चुः (८.४.४०); वृद्धिरेचि (६.१.८८)" />
+          <Sandhiccheda result="भ्रातरस्तथा" split="भ्रातरः + तथा" type="स्" sutra="विसर्जनीयस्य सः (८.३.३४)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="तत्सुताः" vigraha="तेषां सुताः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="गोत्रजाः" vigraha="गोत्रे जाताः" type="उपपद तत्पुरुष" sutra="सप्तम्यां जनेर्डः (३.२.९७)" />
+          <Samasta word="बन्धुशिष्यसब्रह्मचारिणः" vigraha="बन्धवः च शिष्याः च सब्रह्मचारिणः च" type="इतरेतर द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+        </Samasa>
       </Shloka>
       <Shloka number="136" id="ys-0505">
         <SanskritText>एषामभावे पूर्वस्य धनभागुत्तरोत्तरः। स्वर्यातस्य ह्यपुत्रस्य सर्ववर्णेष्वयं विधिः॥</SanskritText>
@@ -23317,11 +23902,36 @@
         </Padaccheda>
         <Anvaya>एषां पूर्वस्य अभावे उत्तरोत्तरः धनभाक्; स्वर्यातस्य अपुत्रस्य हि सर्ववर्णेषु अयं विधिः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="म-विपुला, पथ्या" source="computed" pattern="ऽऽ।ऽऽऽऽ। | ।।ऽऽ।ऽ।ऽ | ऽऽऽऽ।ऽऽ। | ऽ।ऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">एषाम् पूर्वस्य अभावे = इनमें पहले वाले के न होने पर; उत्तरोत्तरः धनभाक् = अगला-अगला धन का अधिकारी है; स्वर्यातस्य अपुत्रस्य हि = स्वर्ग सिधारे पुत्रहीन (व्यक्ति) के (धन के विषय में); सर्ववर्णेषु अयम् विधिः = सभी वर्णों में यही नियम है</Padartha>
+        <Meaning lang="hi" source="ai-draft">— इनमें पहले वाले के न होने पर अगला-अगला (पुत्रहीन मृत व्यक्ति के) धन का अधिकारी है; पुत्रहीन मृत व्यक्ति के धन के विषय में सभी वर्णों में यही नियम है।</Meaning>
+        <Meaning lang="en" source="ai-draft">— in the absence of each earlier one, the next in order takes the wealth; this is the rule for all varṇas regarding (the estate of) a man who has died without a son.</Meaning>
+        <Meaning lang="te" source="ai-draft">— వీరిలో ముందువారు లేనప్పుడు తరువాతి-తరువాతివారు (పుత్రహీనుడై మరణించినవాని) ధనానికి హక్కుదారులు; పుత్రహీనుడై మరణించినవాని ధనం విషయంలో అన్ని వర్ణాలకూ ఇదే నియమం.</Meaning>
+        <Explanation lang="hi" source="ai-draft">पुत्रहीन व्यक्ति के उत्तराधिकारियों का क्रम (२.१३५–२.१३६ एक वाक्य) — पत्नी को प्रथम स्थान देना इस ग्रन्थ की उल्लेखनीय विशेषता है, जिसे मिताक्षरा ने भी स्वीकार किया।</Explanation>
+        <Explanation lang="en" source="ai-draft">The order of heirs to a sonless man (2.135–2.136 are one sentence) — placing the widow first is a notable feature of this text, upheld by the Mitākṣarā.</Explanation>
+        <Explanation lang="te" source="ai-draft">పుత్రహీనుని వారసుల క్రమం (2.135–2.136 ఒకే వాక్యం) — భార్యకు ప్రథమ స్థానం ఇవ్వడం ఈ గ్రంథపు విశేష లక్షణం, మితాక్షరా కూడా దీనిని అంగీకరించింది.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="एषाम्" type="सुबन्त (सर्वनाम)" base="इदम्" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="निर्धारण" sutra="यतश्च निर्धारणम् (२.३.४१)" />
+          <Pada form="अभावे" type="सुबन्त" base="अभाव" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="पूर्वस्य" type="सुबन्त (सर्वनाम)" base="पूर्व" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="धनभाक्" type="सुबन्त" base="धनभाज्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="भजो ण्विः (३.२.६२)" />
+          <Pada form="उत्तरोत्तरः" type="सुबन्त" base="उत्तरोत्तर" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="स्वर्यातस्य" type="कृदन्त" base="स्वर् + या" dhatu="या प्रापणे" gana="अदादि" pratyaya="क्त" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="विशेषण" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="हि" type="अव्यय" base="हि" karaka="अवधारण" />
+          <Pada form="अपुत्रस्य" type="सुबन्त" base="अपुत्र" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="सर्ववर्णेषु" type="सुबन्त" base="सर्ववर्ण" linga="पुं" vibhakti="सप्तमी" vachana="बहु" karaka="विषय" />
+          <Pada form="अयम्" type="सुबन्त (सर्वनाम)" base="इदम्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="विधिः" type="सुबन्त" base="विधि" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="धनभागुत्तरोत्तरः" split="धनभाक् + उत्तर + उत्तरः" type="जश्त्व; गुण" sutra="झलां जशोऽन्ते (८.२.३९); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="ह्यपुत्रस्य" split="हि + अपुत्रस्य" type="यण्" sutra="इको यणचि (६.१.७७)" />
+          <Sandhiccheda result="सर्ववर्णेष्वयम्" split="सर्ववर्णेषु + अयम्" type="यण्" sutra="इको यणचि (६.१.७७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="उत्तरोत्तरः" vigraha="उत्तरः उत्तरः" type="द्विरुक्ति (वीप्सा)" sutra="नित्यवीप्सयोः (८.१.४)" />
+          <Samasta word="सर्ववर्णाः" vigraha="सर्वे वर्णाः" type="कर्मधारय" sutra="विशेषणं विशेष्येण बहुलम् (२.१.५७)" />
+        </Samasa>
       </Shloka>
       <Shloka number="137" id="ys-0506">
         <SanskritText>वानप्रस्थयतिब्रह्मचारिणां रिक्थभागिनः। क्रमेणाचार्यसच्छिष्यधर्मभ्रात्रेकतीर्थिनः॥</SanskritText>
@@ -23333,11 +23943,30 @@
         </Padaccheda>
         <Anvaya>वानप्रस्थयतिब्रह्मचारिणां रिक्थभागिनः क्रमेण आचार्यसच्छिष्यधर्मभ्रात्रेकतीर्थिनः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽ।।ऽऽ। | ऽ।ऽऽ।ऽ।ऽ | ।ऽऽऽ।ऽऽ। | ऽऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">वानप्रस्थ-यति-ब्रह्मचारिणाम् = वानप्रस्थ, संन्यासी और ब्रह्मचारी के; रिक्थभागिनः क्रमेण = उत्तराधिकारी क्रम से; आचार्य-सच्छिष्य-धर्मभ्रातृ-एकतीर्थिनः = आचार्य, सच्छिष्य, धर्मभाई और एक ही तीर्थ (आश्रम) वाले हैं</Padartha>
+        <Meaning lang="hi" source="ai-draft">वानप्रस्थ, संन्यासी और ब्रह्मचारी के उत्तराधिकारी क्रम से (उलटे क्रम में) आचार्य, सत् शिष्य और एक ही आश्रम वाले धर्मभाई होते हैं।</Meaning>
+        <Meaning lang="en" source="ai-draft">The heirs of a forest hermit, an ascetic and a celibate student are, in (reverse) order, the teacher, a virtuous pupil, and a spiritual brother of the same hermitage.</Meaning>
+        <Meaning lang="te" source="ai-draft">వానప్రస్థుడు, సన్యాసి, బ్రహ్మచారి — వీరి వారసులు క్రమంగా (విలోమ క్రమంలో) ఆచార్యుడు, సచ్ఛిష్యుడు, ఒకే ఆశ్రమంలోని ధర్మసోదరుడు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">‘क्रमेण’ को टीकाकार विलोम क्रम से लेते हैं: ब्रह्मचारी का आचार्य, संन्यासी का सच्छिष्य, वानप्रस्थ का धर्मभ्राता। दायविभाग प्रकरण (२.११४–२.१४९): पैतृक सम्पत्ति का बँटवारा, उत्तराधिकार का क्रम और स्त्रीधन।</Explanation>
+        <Explanation lang="en" source="ai-draft">Commentators take ‘krameṇa’ in reverse order: the teacher for the student, the good pupil for the ascetic, the spiritual brother for the hermit. The section on partition and inheritance (2.114–2.149): division of family property, order of succession and women's property.</Explanation>
+        <Explanation lang="te" source="ai-draft">‘క్రమేణ’ను వ్యాఖ్యాతలు విలోమ క్రమంలో తీసుకుంటారు: బ్రహ్మచారికి ఆచార్యుడు, సన్యాసికి సచ్ఛిష్యుడు, వానప్రస్థునికి ధర్మసోదరుడు. దాయవిభాగ ప్రకరణం (2.114–2.149): కుటుంబ ఆస్తి విభజన, వారసత్వ క్రమం, స్త్రీధనం.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="वानप्रस्थयतिब्रह्मचारिणाम्" type="सुबन्त" base="वानप्रस्थयतिब्रह्मचारिन्" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="रिक्थभागिनः" type="सुबन्त" base="रिक्थभागिन्" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="क्रमेण" type="सुबन्त" base="क्रम" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="प्रकार" />
+          <Pada form="आचार्यसच्छिष्यधर्मभ्रात्रेकतीर्थिनः" type="सुबन्त" base="आचार्यसच्छिष्यधर्मभ्रात्रेकतीर्थिन्" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="क्रमेणाचार्य" split="क्रमेण + आचार्य" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="सच्छिष्य" split="सत् + शिष्य" type="श्चुत्व; छत्व" sutra="स्तोः श्चुना श्चुः (८.४.४०); शश्छोऽटि (८.४.६३)" />
+          <Sandhiccheda result="धर्मभ्रात्रेकतीर्थिनः" split="धर्मभ्रातृ + एकतीर्थिनः" type="यण्" sutra="इको यणचि (६.१.७७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="वानप्रस्थयतिब्रह्मचारिणः" vigraha="वानप्रस्थः च यतिः च ब्रह्मचारी च" type="इतरेतर द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+          <Samasta word="आचार्य…एकतीर्थिनः" vigraha="आचार्यः च सच्छिष्यः च धर्मभ्राता च एकतीर्थी च" type="इतरेतर द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+          <Samasta word="एकतीर्थी" vigraha="एकं तीर्थम् अस्य अस्ति" type="तद्धित (इनि)" sutra="अत इनिठनौ (५.२.११५)" />
+        </Samasa>
       </Shloka>
       <Shloka number="138" id="ys-0507">
         <SanskritText>संसृष्टिनस्तु संसृष्टी सोदरस्य तु सोदरः। दद्यादपहरेच्चांशं जातस्य च मृतस्य च॥</SanskritText>
@@ -23359,11 +23988,37 @@
         </Padaccheda>
         <Anvaya>संसृष्टिनः तु संसृष्टी, सोदरस्य तु सोदरः, जातस्य अंशं दद्यात्, मृतस्य च अपहरेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽ।ऽ।ऽऽऽ | ऽ।ऽ।।ऽ।ऽ | ऽऽ।।।ऽऽऽ | ऽऽ।।।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">संसृष्टिनः तु संसृष्टी = पुनः मिले (मृत) भाई का (भाग) पुनः मिला भाई; सोदरस्य तु सोदरः = सगे भाई का सगा भाई; जातस्य अंशम् दद्यात् = (बाद में) जन्मे (पुत्र) को भाग दे; मृतस्य च अपहरेत् = और मरे (भाई) का भाग ले</Padartha>
+        <Meaning lang="hi" source="ai-draft">पुनः साझा हुए भाई का भाग पुनः साझा हुआ भाई ले, और सगे भाई का सगा भाई; (मृत्यु के बाद) जन्मे पुत्र को वह भाग लौटा दे, और (पुत्रहीन) मृत का भाग ले।</Meaning>
+        <Meaning lang="en" source="ai-draft">A reunited coparcener takes (the share of) a reunited one, a uterine brother that of a uterine brother; he must give the share to a son born (afterwards), and takes that of one who dies (sonless).</Meaning>
+        <Meaning lang="te" source="ai-draft">మళ్ళీ కలిసిన సోదరుని భాగాన్ని మళ్ళీ కలిసిన సోదరుడు, సొంత సోదరుని భాగాన్ని సొంత సోదరుడు తీసుకోవాలి; (తరువాత) పుట్టిన కుమారునికి ఆ భాగం ఇవ్వాలి, (పుత్రహీనుడై) మరణించినవాని భాగం తీసుకోవాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">संसृष्टी = बँटवारे के बाद फिर से साझा परिवार में मिलने वाला (reunited coparcener)। दायविभाग प्रकरण (२.११४–२.१४९): पैतृक सम्पत्ति का बँटवारा, उत्तराधिकार का क्रम और स्त्रीधन।</Explanation>
+        <Explanation lang="en" source="ai-draft">Saṃsṛṣṭin = a coparcener who has reunited in a joint family after partition. The section on partition and inheritance (2.114–2.149): division of family property, order of succession and women's property.</Explanation>
+        <Explanation lang="te" source="ai-draft">సంసృష్టి = విభజన తరువాత మళ్ళీ ఉమ్మడి కుటుంబంలో కలిసినవాడు (reunited coparcener). దాయవిభాగ ప్రకరణం (2.114–2.149): కుటుంబ ఆస్తి విభజన, వారసత్వ క్రమం, స్త్రీధనం.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="संसृष्टिनः" type="सुबन्त" base="संसृष्टिन्" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="विशेष" />
+          <Pada form="संसृष्टी" type="सुबन्त" base="संसृष्टिन्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="सोदरस्य" type="सुबन्त" base="सोदर" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="विशेष" />
+          <Pada form="सोदरः" type="सुबन्त" base="सोदर" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="दद्यात्" type="तिङन्त" base="दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="अपहरेत्" type="तिङन्त" base="अप + हृ" dhatu="हृञ् हरणे" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="अंशम्" type="सुबन्त" base="अंश" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="जातस्य" type="सुबन्त" base="जात" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्प्रदान (षष्ठी)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="मृतस्य" type="सुबन्त" base="मृत" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="संसृष्टिनस्तु" split="संसृष्टिनः + तु" type="स्" sutra="विसर्जनीयस्य सः (८.३.३४)" />
+          <Sandhiccheda result="दद्यादपहरेच्चांशम्" split="दद्यात् + अपहरेत् + च + अंशम्" type="जश्त्व; श्चुत्व; दीर्घ" sutra="झलां जशोऽन्ते (८.२.३९); स्तोः श्चुना श्चुः (८.४.४०); अकः सवर्णे दीर्घः (६.१.१०१)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="सोदरः" vigraha="समानम् उदरं यस्य सः" type="बहुव्रीहि" sutra="समानस्य छन्दस्यमूर्धप्रभृत्युदर्केषु (६.३.८४)" />
+        </Samasa>
       </Shloka>
       <Shloka number="139" id="ys-0508">
         <SanskritText>अन्योदर्यस्तु संसृष्टी नान्योदर्यो धनं हरेत्। असंसृष्ट्यपि वादद्यात्संसृष्टो नान्यमातृजः॥</SanskritText>
@@ -23385,11 +24040,40 @@
         </Padaccheda>
         <Anvaya>अन्योदर्यः तु संसृष्टी (धनं हरेत्); अन्योदर्यः (असंसृष्टी) धनं न हरेत्; असंसृष्टी अपि (सोदरः) वा आदद्यात्; संसृष्टः अन्यमातृजः न।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽऽ।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ | ।ऽऽ।।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">अन्योदर्यः तु संसृष्टी = सौतेला भाई यदि पुनः साझा हो तो (धन ले); अन्योदर्यः (असंसृष्टी) धनम् न हरेत् = (पर साझा न हुआ) सौतेला भाई धन न ले; असंसृष्टी अपि (सोदरः) वा आदद्यात् = साझा न हुआ (सगा भाई) भी ले सकता है; संसृष्टः अन्यमातृजः न = (केवल) साझा हुआ सौतेला भाई नहीं (अकेले)</Padartha>
+        <Meaning lang="hi" source="ai-draft">सौतेला भाई यदि पुनः साझा हुआ हो तो धन ले; (साझा न हुआ) सौतेला भाई धन न ले। सगा भाई साझा न होने पर भी (साझा हुए सौतेले भाई के साथ) धन ले सकता है, केवल साझा हुआ सौतेला भाई (अकेले) नहीं।</Meaning>
+        <Meaning lang="en" source="ai-draft">A half-brother who is reunited takes the wealth; a half-brother not reunited does not. A uterine brother, even if not reunited, may take (jointly); a reunited half-brother does not (take it alone).</Meaning>
+        <Meaning lang="te" source="ai-draft">సవతి సోదరుడు మళ్ళీ కలిసి ఉంటే ధనం తీసుకోవచ్చు; (కలవని) సవతి సోదరుడు తీసుకోకూడదు. సొంత సోదరుడు కలవకపోయినా (కలిసిన సవతి సోదరునితో పాటు) తీసుకోవచ్చు; కలిసిన సవతి సోదరుడు ఒక్కడే కాదు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">मूल पाठ ‘वादद्यात्’ = वा + आदद्यात्। टीकाकार इसका अर्थ विस्तार से समझाते हैं। संसृष्टी = बँटवारे के बाद फिर से साझा परिवार में मिलने वाला (reunited coparcener)।</Explanation>
+        <Explanation lang="en" source="ai-draft">The text's ‘vādadyāt’ = vā + ādadyāt. Commentators explain the rule at length. Saṃsṛṣṭin = a coparcener who has reunited in a joint family after partition.</Explanation>
+        <Explanation lang="te" source="ai-draft">మూలంలో ‘వాదద్యాత్’ = వా + ఆదద్యాత్. వ్యాఖ్యాతలు దీనిని విస్తారంగా వివరిస్తారు. సంసృష్టి = విభజన తరువాత మళ్ళీ ఉమ్మడి కుటుంబంలో కలిసినవాడు (reunited coparcener).</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="अन्योदर्यः" type="सुबन्त" base="अन्योदर्य" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="सोदराद्यः (४.४.१०९) — यत्" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="विशेष" />
+          <Pada form="संसृष्टी" type="सुबन्त" base="संसृष्टिन्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="अन्योदर्यः" type="सुबन्त" base="अन्योदर्य" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="धनम्" type="सुबन्त" base="धन" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="हरेत्" type="तिङन्त" base="हृ" dhatu="हृञ् हरणे" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="असंसृष्टी" type="सुबन्त" base="असंसृष्टिन्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="अपि" type="अव्यय" base="अपि" karaka="अतिशय" />
+          <Pada form="वा" type="अव्यय" base="वा" karaka="विकल्प" />
+          <Pada form="आदद्यात्" type="तिङन्त" base="आ + दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="संसृष्टः" type="सुबन्त" base="संसृष्ट" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="अन्यमातृजः" type="सुबन्त" base="अन्यमातृज" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="अन्योदर्यस्तु" split="अन्योदर्यः + तु" type="स्" sutra="विसर्जनीयस्य सः (८.३.३४)" />
+          <Sandhiccheda result="नान्योदर्यो धनम्" split="न + अन्योदर्यः + धनम्" type="दीर्घ; उत्व" sutra="अकः सवर्णे दीर्घः (६.१.१०१); ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="असंसृष्ट्यपि वादद्यात्" split="असंसृष्टी + अपि + वा + आदद्यात्" type="यण्; दीर्घ" sutra="इको यणचि (६.१.७७); अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="संसृष्टो नान्यमातृजः" split="संसृष्टः + न + अन्यमातृजः" type="उत्व; दीर्घ" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७); अकः सवर्णे दीर्घः (६.१.१०१)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="अन्योदर्यः" vigraha="अन्यस्याः उदरे भवः" type="तद्धित" sutra="तत्र भवः (४.३.५३)" />
+          <Samasta word="अन्यमातृजः" vigraha="अन्यस्याः मातुः जातः" type="उपपद तत्पुरुष" sutra="पञ्चम्यामजातौ (३.२.९८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="140" id="ys-0509">
         <SanskritText>क्लीबोऽथ पतितस्तज्जः पङ्गुरुन्मत्तको जडः। अन्धोऽचिकित्स्यरोगाद्या भर्तव्याः स्युर्निरंशकाः॥</SanskritText>
@@ -23409,11 +24093,41 @@
         </Padaccheda>
         <Anvaya>क्लीबः, अथ पतितः, तज्जः, पङ्गुः, उन्मत्तकः, जडः, अन्धः, अचिकित्स्यरोगाद्याः (च) निरंशकाः भर्तव्याः स्युः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽ।।।ऽऽऽ | ऽ।ऽऽ।ऽ।ऽ | ऽऽ।ऽ।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">क्लीबः = नपुंसक; अथ पतितः = और पतित; तज्जः = उस (पतित) का पुत्र; पङ्गुः = लँगड़ा; उन्मत्तकः = उन्मत्त; जडः = जड़ (मन्दबुद्धि); अन्धः = अन्धा; अचिकित्स्यरोगाद्याः = असाध्य रोगी आदि; निरंशकाः भर्तव्याः स्युः = (ये) बिना भाग के, (केवल) भरण-पोषण पाने योग्य हैं</Padartha>
+        <Meaning lang="hi" source="ai-draft">नपुंसक, पतित, पतित का पुत्र, लँगड़ा, उन्मत्त, जड़, अन्धा और असाध्य रोगी आदि — इन्हें भाग नहीं मिलता, पर इनका भरण-पोषण किया जाए।</Meaning>
+        <Meaning lang="en" source="ai-draft">The impotent, the outcaste and his son, the lame, the insane, the idiot, the blind, those with incurable disease and the like get no share but are to be maintained.</Meaning>
+        <Meaning lang="te" source="ai-draft">నపుంసకుడు, పతితుడు, పతితుని కుమారుడు, కుంటివాడు, ఉన్మత్తుడు, జడుడు, అంధుడు, అసాధ్య రోగి మొదలైనవారు — వీరికి భాగం లేదు, కానీ వీరిని పోషించాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">शारीरिक या मानसिक अक्षमता के आधार पर उत्तराधिकार से वंचित करना ग्रन्थ-काल की व्यवस्था है; हिन्दू उत्तराधिकार अधिनियम, १९५६ (धारा २८) किसी रोग, दोष या विकलांगता के आधार पर उत्तराधिकार से वंचित करना निषिद्ध करता है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Excluding people from inheritance for physical or mental disability reflects the text's time; the Hindu Succession Act, 1956 (s. 28) bars disqualification on the ground of any disease, defect or deformity.</Explanation>
+        <Explanation lang="te" source="ai-draft">శారీరక లేదా మానసిక వైకల్యం ఆధారంగా వారసత్వం నుండి మినహాయించడం గ్రంథకాలపు వ్యవస్థ; హిందూ వారసత్వ చట్టం, 1956 (సెక్షన్ 28) ఏ వ్యాధి, లోపం, వైకల్యం ఆధారంగానూ అనర్హత విధించడాన్ని నిషేధిస్తుంది.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="क्लीबः" type="सुबन्त" base="क्लीब" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="अथ" type="अव्यय" base="अथ" karaka="समुच्चय" />
+          <Pada form="पतितः" type="सुबन्त" base="पतित" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तज्जः" type="सुबन्त" base="तज्ज" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="पङ्गुः" type="सुबन्त" base="पङ्गु" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="उन्मत्तकः" type="सुबन्त" base="उन्मत्तक" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="जडः" type="सुबन्त" base="जड" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="अन्धः" type="सुबन्त" base="अन्ध" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="अचिकित्स्यरोगाद्याः" type="सुबन्त" base="अचिकित्स्यरोगाद्य" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="भर्तव्याः" type="कृदन्त" base="भृ" dhatu="भृञ् भरणे" gana="भ्वादि" pratyaya="तव्यत्" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" />
+          <Pada form="स्युः" type="तिङन्त" base="अस्" dhatu="अस भुवि" gana="अदादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="बहु" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="निरंशकाः" type="सुबन्त" base="निरंशक" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="क्लीबोऽथ" split="क्लीबः + अथ" type="पूर्वरूप" sutra="ससजुषो रुः (८.२.६६); अतो रोरप्लुतादप्लुते (६.१.११३); आद्गुणः (६.१.८७); एङः पदान्तादति (६.१.१०९)" />
+          <Sandhiccheda result="पतितस्तज्जः" split="पतितः + तज्जः" type="स्" sutra="विसर्जनीयस्य सः (८.३.३४)" />
+          <Sandhiccheda result="तज्जः" split="तत् + जः" type="श्चुत्व (जश्त्व)" sutra="झलां जशोऽन्ते (८.२.३९); स्तोः श्चुना श्चुः (८.४.४०)" />
+          <Sandhiccheda result="पङ्गुरुन्मत्तको जडः" split="पङ्गुः + उन्मत्तकः + जडः" type="रुत्व; उत्व" sutra="ससजुषो रुः (८.२.६६) — र् शेष; ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="अन्धोऽचिकित्स्य" split="अन्धः + अचिकित्स्य" type="पूर्वरूप" sutra="ससजुषो रुः (८.२.६६); अतो रोरप्लुतादप्लुते (६.१.११३); आद्गुणः (६.१.८७); एङः पदान्तादति (६.१.१०९)" />
+          <Sandhiccheda result="स्युर्निरंशकाः" split="स्युः + निरंशकाः" type="रुत्व" sutra="ससजुषो रुः (८.२.६६) — र् शेष" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="तज्जः" vigraha="तस्मात् जातः" type="उपपद तत्पुरुष" sutra="पञ्चम्यामजातौ (३.२.९८)" />
+          <Samasta word="अचिकित्स्यरोगाद्याः" vigraha="अचिकित्स्यः रोगः येषां ते, ते आद्याः येषाम्" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+          <Samasta word="निरंशकः" vigraha="निर्गतः अंशात्" type="प्रादि बहुव्रीहि" sutra="निरादयः क्रान्ताद्यर्थे पञ्चम्या (वार्तिक)" />
+        </Samasa>
       </Shloka>
       <Shloka number="141" id="ys-0510">
         <SanskritText>औरसाः क्षेत्रजास्त्वेषां निर्दोषा भागहारिणः। सुताश्चैषां प्रभर्तव्या यावद्वै भर्तृसात्कृताः॥</SanskritText>
@@ -23434,11 +24148,38 @@
         </Padaccheda>
         <Anvaya>एषां तु औरसाः क्षेत्रजाः निर्दोषाः भागहारिणः; एषां सुताः च यावत् भर्तृसात्कृताः, (तावत्) प्रभर्तव्याः वै।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽ।ऽऽ।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ | ।ऽऽऽ।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">एषाम् तु औरसाः क्षेत्रजाः = इनके औरस और क्षेत्रज पुत्र; निर्दोषाः भागहारिणः = (यदि) निर्दोष हों तो भाग पाने वाले हैं; एषाम् सुताः च = और इनकी पुत्रियाँ; यावत् भर्तृसात्कृताः = जब तक पति को सौंपी न जाएँ (विवाह न हो); प्रभर्तव्याः वै = (तब तक) पालनीय हैं</Padartha>
+        <Meaning lang="hi" source="ai-draft">इनके (पिछले श्लोक में कहे अक्षम व्यक्तियों के) औरस और क्षेत्रज पुत्र यदि स्वयं निर्दोष हों तो भाग पाते हैं; और इनकी पुत्रियों का विवाह होने तक भरण-पोषण किया जाए।</Meaning>
+        <Meaning lang="en" source="ai-draft">Their natural or kṣetraja sons, if free from defect, take shares; and their daughters are to be maintained until they are given to husbands.</Meaning>
+        <Meaning lang="te" source="ai-draft">వీరి (మునుపటి శ్లోకంలోనివారి) ఔరస, క్షేత్రజ పుత్రులు స్వయంగా దోషరహితులైతే భాగం పొందుతారు; వీరి కుమార్తెలకు వివాహం అయ్యేవరకు పోషణ ఇవ్వాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">अयोग्य व्यक्ति की सन्तान का अधिकार सुरक्षित। शारीरिक या मानसिक अक्षमता के आधार पर उत्तराधिकार से वंचित करना ग्रन्थ-काल की व्यवस्था है; हिन्दू उत्तराधिकार अधिनियम, १९५६ (धारा २८) किसी रोग, दोष या विकलांगता के आधार पर उत्तराधिकार से वंचित करना निषिद्ध करता है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The rights of the excluded person's children are preserved. Excluding people from inheritance for physical or mental disability reflects the text's time; the Hindu Succession Act, 1956 (s. 28) bars disqualification on the ground of any disease, defect or deformity.</Explanation>
+        <Explanation lang="te" source="ai-draft">అనర్హుని సంతానం హక్కు రక్షించబడుతుంది. శారీరక లేదా మానసిక వైకల్యం ఆధారంగా వారసత్వం నుండి మినహాయించడం గ్రంథకాలపు వ్యవస్థ; హిందూ వారసత్వ చట్టం, 1956 (సెక్షన్ 28) ఏ వ్యాధి, లోపం, వైకల్యం ఆధారంగానూ అనర్హత విధించడాన్ని నిషేధిస్తుంది.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="औरसाः" type="सुबन्त" base="औरस" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="क्षेत्रजाः" type="सुबन्त" base="क्षेत्रज" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="विशेष" />
+          <Pada form="एषाम्" type="सुबन्त (सर्वनाम)" base="इदम्" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="निर्दोषाः" type="सुबन्त" base="निर्दोष" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विशेषण" />
+          <Pada form="भागहारिणः" type="सुबन्त" base="भागहारिन्" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="सुताः" type="सुबन्त" base="सुता" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="कर्म (उक्त)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="एषाम्" type="सुबन्त (सर्वनाम)" base="इदम्" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="प्रभर्तव्याः" type="कृदन्त" base="प्र + भृ" dhatu="भृञ् भरणे" gana="भ्वादि" pratyaya="तव्यत्" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" />
+          <Pada form="यावत्" type="अव्यय" base="यावत्" karaka="काल" />
+          <Pada form="वै" type="अव्यय" base="वै" karaka="अवधारण" />
+          <Pada form="भर्तृसात्कृताः" type="सुबन्त" base="भर्तृसात्कृत" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="तदधीनवचने (५.४.५४) — साति" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="क्षेत्रजास्त्वेषाम्" split="क्षेत्रजाः + तु + एषाम्" type="स्; यण्" sutra="विसर्जनीयस्य सः (८.३.३४); इको यणचि (६.१.७७)" />
+          <Sandhiccheda result="सुताश्चैषाम्" split="सुताः + च + एषाम्" type="श्; वृद्धि" sutra="विसर्जनीयस्य सः (८.३.३४); स्तोः श्चुना श्चुः (८.४.४०); वृद्धिरेचि (६.१.८८)" />
+          <Sandhiccheda result="यावद्वै" split="यावत् + वै" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="निर्दोषः" vigraha="निर्गतः दोषात्" type="प्रादि बहुव्रीहि" sutra="निरादयः क्रान्ताद्यर्थे पञ्चम्या (वार्तिक)" />
+          <Samasta word="भागहारी" vigraha="भागं हरति इति" type="उपपद तत्पुरुष" sutra="सुप्यजातौ णिनिस्ताच्छील्ये (३.२.७८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="142" id="ys-0511">
         <SanskritText>अपुत्रा योषितश्चैषां भर्तव्याः साधुवृत्तयः। निर्वास्या व्यभिचारिण्यः प्रतिकूलास्तथैव च॥</SanskritText>
@@ -23458,11 +24199,37 @@
         </Padaccheda>
         <Anvaya>एषाम् अपुत्राः साधुवृत्तयः योषितः च भर्तव्याः; व्यभिचारिण्यः तथा एव प्रतिकूलाः च निर्वास्याः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽऽऽ।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ | ऽऽऽ।।ऽऽऽ | ।।ऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">एषाम् अपुत्राः साधुवृत्तयः योषितः च = इनकी पुत्रहीन, सदाचारी पत्नियाँ; भर्तव्याः = पालनीय हैं; व्यभिचारिण्यः तथा एव प्रतिकूलाः च = (पर) व्यभिचारिणी और विरोधी (पत्नियाँ); निर्वास्याः = निकाल दी जाएँ</Padartha>
+        <Meaning lang="hi" source="ai-draft">इनकी पुत्रहीन, सदाचारी पत्नियों का भरण-पोषण किया जाए; पर व्यभिचारिणी और विरोधी पत्नियों को निकाल दिया जाए।</Meaning>
+        <Meaning lang="en" source="ai-draft">Their sonless wives of good conduct are to be maintained; but those who are unchaste or hostile are to be turned out.</Meaning>
+        <Meaning lang="te" source="ai-draft">వీరి పుత్రహీనులైన, సదాచారులైన భార్యలను పోషించాలి; కానీ వ్యభిచారిణులను, ప్రతికూలురను వెళ్ళగొట్టాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">आचरण के आधार पर पत्नी का भरण-पोषण छीनना ग्रन्थ-काल की धारणा है; आधुनिक विधि में भरण-पोषण के अधिकार अलग विधिक कसौटियों से तय होते हैं। शारीरिक या मानसिक अक्षमता के आधार पर उत्तराधिकार से वंचित करना ग्रन्थ-काल की व्यवस्था है; हिन्दू उत्तराधिकार अधिनियम, १९५६ (धारा २८) किसी रोग, दोष या विकलांगता के आधार पर उत्तराधिकार से वंचित करना निषिद्ध करता है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Withdrawing a wife's maintenance for conduct reflects the views of the text's time; modern law decides maintenance by separate legal tests. Excluding people from inheritance for physical or mental disability reflects the text's time; the Hindu Succession Act, 1956 (s. 28) bars disqualification on the ground of any disease, defect or deformity.</Explanation>
+        <Explanation lang="te" source="ai-draft">ప్రవర్తన ఆధారంగా భార్య పోషణను తొలగించడం గ్రంథకాలపు దృష్టి; ఆధునిక చట్టంలో భరణ హక్కులు వేరే చట్టపరమైన ప్రమాణాలతో నిర్ణయించబడతాయి. శారీరక లేదా మానసిక వైకల్యం ఆధారంగా వారసత్వం నుండి మినహాయించడం గ్రంథకాలపు వ్యవస్థ; హిందూ వారసత్వ చట్టం, 1956 (సెక్షన్ 28) ఏ వ్యాధి, లోపం, వైకల్యం ఆధారంగానూ అనర్హత విధించడాన్ని నిషేధిస్తుంది.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="अपुत्राः" type="सुबन्त" base="अपुत्रा" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="विशेषण" />
+          <Pada form="योषितः" type="सुबन्त" base="योषित्" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="कर्म (उक्त)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="एषाम्" type="सुबन्त (सर्वनाम)" base="इदम्" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="भर्तव्याः" type="कृदन्त" base="भृ" dhatu="भृञ् भरणे" gana="भ्वादि" pratyaya="तव्यत्" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" />
+          <Pada form="साधुवृत्तयः" type="सुबन्त" base="साधुवृत्ति" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="विशेषण" />
+          <Pada form="निर्वास्याः" type="कृदन्त" base="निर् + वस् + णिच्" dhatu="वस निवासे" gana="भ्वादि" pratyaya="ण्यत्" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="ऋहलोर्ण्यत् (३.१.१२४)" />
+          <Pada form="व्यभिचारिण्यः" type="सुबन्त" base="व्यभिचारिणी" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="कर्म (उक्त)" />
+          <Pada form="प्रतिकूलाः" type="सुबन्त" base="प्रतिकूला" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="कर्म (उक्त)" />
+          <Pada form="तथा" type="अव्यय" base="तथा" karaka="समुच्चय" />
+          <Pada form="एव" type="अव्यय" base="एव" karaka="अवधारण" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="अपुत्रा योषितश्चैषाम्" split="अपुत्राः + योषितः + च + एषाम्" type="विसर्ग-लोप; श्; वृद्धि" sutra="भोभगोअघोअपूर्वस्य योऽशि (८.३.१७); हलि सर्वेषाम् (८.३.२२); विसर्जनीयस्य सः (८.३.३४); स्तोः श्चुना श्चुः (८.४.४०); वृद्धिरेचि (६.१.८८)" />
+          <Sandhiccheda result="निर्वास्या व्यभिचारिण्यः" split="निर्वास्याः + व्यभिचारिण्यः" type="विसर्ग-लोप" sutra="भोभगोअघोअपूर्वस्य योऽशि (८.३.१७); हलि सर्वेषाम् (८.३.२२)" />
+          <Sandhiccheda result="प्रतिकूलास्तथैव" split="प्रतिकूलाः + तथा + एव" type="स्; वृद्धि" sutra="विसर्जनीयस्य सः (८.३.३४); वृद्धिरेचि (६.१.८८)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="अपुत्रा" vigraha="अविद्यमानः पुत्रः यस्याः सा" type="नञ् बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+          <Samasta word="साधुवृत्तिः" vigraha="साधु वृत्तं यस्याः सा" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+        </Samasa>
       </Shloka>
       <Shloka number="143" id="ys-0512">
         <SanskritText>पितृमातृपतिभ्रातृदत्तमध्यग्न्युपागतम्। आधिवेदनिकाद्यं च स्त्रीधनं परिकीर्तितम्॥</SanskritText>
@@ -23476,11 +24243,31 @@
         </Padaccheda>
         <Anvaya>पितृमातृपतिभ्रातृदत्तम्, अध्यग्न्युपागतम्, आधिवेदनिकाद्यं च स्त्रीधनं परिकीर्तितम्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।।ऽ।।ऽऽ। | ऽ।ऽऽ।ऽ।। | ऽ।ऽ।।ऽऽऽ | ऽ।ऽ।।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">पितृ-मातृ-पति-भ्रातृ-दत्तम् = पिता, माता, पति और भाई द्वारा दिया गया; अध्यग्नि-उपागतम् = (विवाह की) अग्नि के समक्ष प्राप्त; आधिवेदनिक-आद्यम् च = और (दूसरे विवाह पर) अधिवेदन के समय दिया गया आदि; स्त्रीधनम् परिकीर्तितम् = स्त्रीधन कहा गया है</Padartha>
+        <Meaning lang="hi" source="ai-draft">पिता, माता, पति और भाई द्वारा दिया गया, विवाह की अग्नि के समक्ष प्राप्त, और (पति के दूसरे विवाह के समय) अधिवेदन-निमित्त दिया गया धन आदि — ‘स्त्रीधन’ कहलाता है।</Meaning>
+        <Meaning lang="en" source="ai-draft">What is given by the father, mother, husband or brother, what is received before the (marriage) fire, what is given on the husband's taking another wife (ādhivedanika) and the like — these are called strīdhana.</Meaning>
+        <Meaning lang="te" source="ai-draft">తండ్రి, తల్లి, భర్త, సోదరుడు ఇచ్చినది, (వివాహ) అగ్ని సమక్షంలో పొందినది, (భర్త మరో వివాహం చేసుకున్నప్పుడు) ఆధివేదనికంగా ఇచ్చినది మొదలైనవి — ‘స్త్రీధనం’ అనబడతాయి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">स्त्रीधन (२.१४३–२.१४८): स्त्री की अपनी सम्पत्ति, जिस पर उसका स्वतन्त्र अधिकार है — यह ग्रन्थ इसकी व्यापक परिभाषा देता है। मिताक्षरा ने ‘आद्य’ शब्द से इसे स्त्री द्वारा किसी भी रूप में प्राप्त सम्पत्ति तक विस्तृत किया।</Explanation>
+        <Explanation lang="en" source="ai-draft">Strīdhana (2.143–2.148): a woman's own property, over which she has independent rights — this text defines it broadly. The Mitākṣarā reads ‘ādya’ (and the like) to extend it to property a woman acquires in any way.</Explanation>
+        <Explanation lang="te" source="ai-draft">స్త్రీధనం (2.143–2.148): స్త్రీ సొంత ఆస్తి, దానిపై ఆమెకు స్వతంత్ర హక్కు — ఈ గ్రంథం దానికి విస్తృత నిర్వచనం ఇస్తుంది. మితాక్షరా ‘ఆద్య’ (మొదలైనవి) అనే పదంతో దీనిని స్త్రీ ఏ విధంగా పొందిన ఆస్తికైనా విస్తరించింది.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="पितृमातृपतिभ्रातृदत्तम्" type="सुबन्त" base="पितृमातृपतिभ्रातृदत्त" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="अध्यग्न्युपागतम्" type="सुबन्त" base="अध्यग्न्युपागत" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="आधिवेदनिकाद्यम्" type="सुबन्त" base="आधिवेदनिकाद्य" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="स्त्रीधनम्" type="सुबन्त" base="स्त्रीधन" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="परिकीर्तितम्" type="कृदन्त" base="परि + कीर्त्" dhatu="कॄत संशब्दने" gana="चुरादि" pratyaya="क्त" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="निष्ठा (३.२.१०२); उपधायाश्च (७.१.१०१)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="भ्रातृदत्तमध्यग्न्युपागतम्" split="भ्रातृदत्तम् + अधि + अग्नि + उपागतम्" type="यण्" sutra="इको यणचि (६.१.७७)" />
+          <Sandhiccheda result="आधिवेदनिकाद्यम्" split="आधिवेदनिक + आद्यम्" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="पितृमातृपतिभ्रातृदत्तम्" vigraha="पितृमातृपतिभ्रातृभिः दत्तम्" type="तृतीया तत्पुरुष (द्वन्द्वगर्भ)" sutra="कर्तृकरणे कृता बहुलम् (२.१.३२)" />
+          <Samasta word="अध्यग्नि" vigraha="अग्नौ इति" type="अव्ययीभाव" sutra="अव्ययं विभक्तिसमीपसमृद्धि… (२.१.६)" />
+          <Samasta word="आधिवेदनिकम्" vigraha="अधिवेदनाय दत्तम्" type="तद्धित (ठञ्)" sutra="तस्मै प्रभवति… (बाहुलक)" />
+        </Samasa>
       </Shloka>
       <Shloka number="144" id="ys-0513">
         <SanskritText>बन्धुदत्तं तथा शुल्कमन्वाधेयकमेव च। अतीतायामप्रजसि बान्धवास्तदवाप्नुयुः॥</SanskritText>
@@ -23499,11 +24286,36 @@
         </Padaccheda>
         <Anvaya>बन्धुदत्तं, तथा शुल्कम्, अन्वाधेयकम् एव च (स्त्रीधनम्); अप्रजसि अतीतायां बान्धवाः तत् अवाप्नुयुः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या, भ-विपुला" source="computed" pattern="ऽ।ऽऽ।ऽऽ। | ऽऽऽ।।ऽ।। | ।ऽऽऽऽ।।। | ऽ।ऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">बन्धुदत्तम् = (माता-पिता के) बन्धुओं द्वारा दिया गया; तथा शुल्कम् = तथा शुल्क (कन्या के लिए मिला मूल्य); अन्वाधेयकम् एव च = और विवाह के बाद (ससुराल/मायके से) मिला; अप्रजसि अतीतायाम् = सन्तानहीन (स्त्री) के मरने पर; बान्धवाः तत् अवाप्नुयुः = (उसके) बन्धु वह (धन) पाते हैं</Padartha>
+        <Meaning lang="hi" source="ai-draft">बन्धुओं द्वारा दिया गया, शुल्क, और विवाह के बाद मिला (अन्वाधेयक) धन भी (स्त्रीधन है); सन्तानहीन स्त्री के मरने पर यह उसके बन्धुओं को मिलता है।</Meaning>
+        <Meaning lang="en" source="ai-draft">What is given by kinsmen, the bride-price (śulka) and gifts received after marriage (anvādheyaka) (are also strīdhana); if she dies without issue, her kinsmen take it.</Meaning>
+        <Meaning lang="te" source="ai-draft">బంధువులు ఇచ్చినది, శుల్కం, వివాహం తరువాత పొందినది (అన్వాధేయకం) కూడా (స్త్రీధనమే); సంతానహీనయై ఆమె మరణిస్తే దానిని ఆమె బంధువులు పొందుతారు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">स्त्रीधन (२.१४३–२.१४८): स्त्री की अपनी सम्पत्ति, जिस पर उसका स्वतन्त्र अधिकार है — यह ग्रन्थ इसकी व्यापक परिभाषा देता है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Strīdhana (2.143–2.148): a woman's own property, over which she has independent rights — this text defines it broadly.</Explanation>
+        <Explanation lang="te" source="ai-draft">స్త్రీధనం (2.143–2.148): స్త్రీ సొంత ఆస్తి, దానిపై ఆమెకు స్వతంత్ర హక్కు — ఈ గ్రంథం దానికి విస్తృత నిర్వచనం ఇస్తుంది.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="बन्धुदत्तम्" type="सुबन्त" base="बन्धुदत्त" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तथा" type="अव्यय" base="तथा" karaka="समुच्चय" />
+          <Pada form="शुल्कम्" type="सुबन्त" base="शुल्क" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="अन्वाधेयकम्" type="सुबन्त" base="अन्वाधेयक" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="एव" type="अव्यय" base="एव" karaka="अवधारण" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="अतीतायाम्" type="कृदन्त" base="अति + इ" dhatu="इण् गतौ" gana="अदादि" pratyaya="क्त" linga="स्त्री" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="अप्रजसि" type="सुबन्त" base="अप्रजस्" linga="स्त्री" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="नित्यमसिच् प्रजामेधयोः (५.४.१२२)" />
+          <Pada form="बान्धवाः" type="सुबन्त" base="बान्धव" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तत्" type="सुबन्त (सर्वनाम)" base="तद्" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="अवाप्नुयुः" type="तिङन्त" base="अव + आप्" dhatu="आप्लृ व्याप्तौ" gana="स्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="बहु" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="शुल्कमन्वाधेयकमेव" split="शुल्कम् + अनु + आधेयकम् + एव" type="यण्" sutra="इको यणचि (६.१.७७)" />
+          <Sandhiccheda result="अतीतायामप्रजसि" split="अति + इतायाम् + अप्रजसि" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="बान्धवास्तदवाप्नुयुः" split="बान्धवाः + तत् + अवाप्नुयुः" type="स्; जश्त्व" sutra="विसर्जनीयस्य सः (८.३.३४); झलां जशोऽन्ते (८.२.३९)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="बन्धुदत्तम्" vigraha="बन्धुभिः दत्तम्" type="तृतीया तत्पुरुष" sutra="कर्तृकरणे कृता बहुलम् (२.१.३२)" />
+          <Samasta word="अप्रजाः" vigraha="अविद्यमाना प्रजा यस्याः सा" type="नञ् बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+        </Samasa>
       </Shloka>
       <Shloka number="145" id="ys-0514">
         <SanskritText>अप्रजस्त्रीधनं भर्तुर्ब्राह्मादिषु चतुर्ष्वपि। दुहितॄणां प्रसूता चेच्छेषेषु पितृगामि तत्॥</SanskritText>
@@ -23522,11 +24334,36 @@
         </Padaccheda>
         <Anvaya>ब्राह्मादिषु चतुर्षु अपि अप्रजस्त्रीधनं भर्तुः; प्रसूता चेत् दुहितॄणाम्; शेषेषु तत् पितृगामि।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽ।ऽऽ।ऽऽऽ | ऽऽ।।।ऽ।। | ।।ऽऽ।ऽऽऽ | ऽऽ।।।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">ब्राह्मादिषु चतुर्षु अपि = ब्राह्म आदि चारों (प्रशस्त विवाहों) में; अप्रजस्त्रीधनम् भर्तुः = सन्तानहीन स्त्री का स्त्रीधन पति का (होता है); प्रसूता चेत् दुहितॄणाम् = यदि सन्तान हो तो पुत्रियों का; शेषेषु तत् पितृगामि = शेष (विवाहों) में वह पिता (के परिवार) को जाता है</Padartha>
+        <Meaning lang="hi" source="ai-draft">ब्राह्म आदि चार (प्रशस्त) विवाहों में सन्तानहीन स्त्री का स्त्रीधन पति को मिलता है; यदि उसकी सन्तान हो तो पुत्रियों को; और शेष (विवाह-प्रकारों) में वह (स्त्री के) पिता (के परिवार) को जाता है।</Meaning>
+        <Meaning lang="en" source="ai-draft">In the four (approved) forms of marriage beginning with Brāhma, the strīdhana of a childless woman goes to the husband; if she has issue, to the daughters; in the other forms, it goes to her father('s family).</Meaning>
+        <Meaning lang="te" source="ai-draft">బ్రాహ్మాది నాలుగు (ప్రశస్త) వివాహాలలో సంతానహీన స్త్రీ స్త్రీధనం భర్తకు చెందుతుంది; ఆమెకు సంతానం ఉంటే కుమార్తెలకు; మిగిలిన (వివాహ రూపాలలో) అది (ఆమె) తండ్రి (కుటుంబాని)కి వెళ్తుంది.</Meaning>
+        <Explanation lang="hi" source="ai-draft">स्त्रीधन का उत्तराधिकार — पुत्रियों को प्राथमिकता। स्त्रीधन (२.१४३–२.१४८): स्त्री की अपनी सम्पत्ति, जिस पर उसका स्वतन्त्र अधिकार है — यह ग्रन्थ इसकी व्यापक परिभाषा देता है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Succession to strīdhana — daughters come first. Strīdhana (2.143–2.148): a woman's own property, over which she has independent rights — this text defines it broadly.</Explanation>
+        <Explanation lang="te" source="ai-draft">స్త్రీధన వారసత్వం — కుమార్తెలకు ప్రాధాన్యం. స్త్రీధనం (2.143–2.148): స్త్రీ సొంత ఆస్తి, దానిపై ఆమెకు స్వతంత్ర హక్కు — ఈ గ్రంథం దానికి విస్తృత నిర్వచనం ఇస్తుంది.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="अप्रजस्त्रीधनम्" type="सुबन्त" base="अप्रजस्त्रीधन" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="भर्तुः" type="सुबन्त" base="भर्तृ" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="ब्राह्मादिषु" type="सुबन्त" base="ब्राह्मादि" linga="पुं" vibhakti="सप्तमी" vachana="बहु" karaka="विषय" />
+          <Pada form="चतुर्षु" type="सुबन्त (संख्या)" base="चतुर्" linga="पुं" vibhakti="सप्तमी" vachana="बहु" karaka="विशेषण" />
+          <Pada form="अपि" type="अव्यय" base="अपि" karaka="समुच्चय" />
+          <Pada form="दुहितॄणाम्" type="सुबन्त" base="दुहितृ" linga="स्त्री" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="प्रसूता" type="कृदन्त" base="प्र + सू" dhatu="षूङ् प्राणिप्रसवे" gana="अदादि" pratyaya="क्त" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="चेत्" type="अव्यय" base="चेत्" karaka="शर्त" />
+          <Pada form="शेषेषु" type="सुबन्त" base="शेष" linga="पुं" vibhakti="सप्तमी" vachana="बहु" karaka="विषय" />
+          <Pada form="पितृगामि" type="सुबन्त" base="पितृगामिन्" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="सुप्यजातौ णिनिस्ताच्छील्ये (३.२.७८)" />
+          <Pada form="तत्" type="सुबन्त (सर्वनाम)" base="तद्" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="भर्तुर्ब्राह्मादिषु" split="भर्तुः + ब्राह्म + आदिषु" type="रुत्व; दीर्घ" sutra="ससजुषो रुः (८.२.६६) — र् शेष; अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="चतुर्ष्वपि" split="चतुर्षु + अपि" type="यण्" sutra="इको यणचि (६.१.७७)" />
+          <Sandhiccheda result="प्रसूता चेच्छेषेषु" split="चेत् + शेषेषु" type="श्चुत्व; छत्व" sutra="स्तोः श्चुना श्चुः (८.४.४०); शश्छोऽटि (८.४.६३)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="अप्रजस्त्रीधनम्" vigraha="अप्रजसः स्त्रियाः धनम्" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="ब्राह्मादयः" vigraha="ब्राह्मः आदिः येषां ते" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+        </Samasa>
       </Shloka>
       <Shloka number="146" id="ys-0515">
         <SanskritText>दत्त्वा कन्यां हरन्दण्ड्यो व्ययं दद्याच्च सोदयम्। मृतायां दत्तमादद्यात्परिशोध्योभयव्ययम्॥</SanskritText>
@@ -23547,11 +24384,38 @@
         </Padaccheda>
         <Anvaya>कन्यां दत्त्वा हरन् दण्ड्यः, सोदयं व्ययं च दद्यात्; मृतायाम् उभयव्ययं परिशोध्य दत्तम् आदद्यात्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽऽ।ऽऽऽ | ।ऽऽऽ।ऽ।। | ।ऽऽऽ।ऽऽऽ | ।।ऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">कन्याम् दत्त्वा हरन् दण्ड्यः = कन्या (का वाग्दान) देकर (वापस) लेने वाला दण्डनीय है; सोदयम् व्ययम् च दद्यात् = और (वर पक्ष का) व्यय ब्याज सहित दे; मृतायाम् = (वाग्दत्त कन्या के) मरने पर; उभयव्ययम् परिशोध्य = दोनों पक्षों का व्यय घटाकर; दत्तम् आदद्यात् = (वर) अपना दिया हुआ वापस ले</Padartha>
+        <Meaning lang="hi" source="ai-draft">कन्या का वाग्दान करके (बिना कारण) वापस लेने वाला दण्डनीय है और उसे (वर पक्ष का) व्यय ब्याज सहित लौटाना होगा; (विवाह से पहले) कन्या की मृत्यु हो जाए तो दोनों पक्षों का व्यय घटाकर (वर) अपना दिया हुआ वापस ले।</Meaning>
+        <Meaning lang="en" source="ai-draft">One who withdraws a girl after promising her in marriage is to be fined and must repay (the suitor's) expenses with interest; if she dies (before marriage), (the suitor) takes back what he gave, after deducting the expenses of both sides.</Meaning>
+        <Meaning lang="te" source="ai-draft">కన్యను వాగ్దానం చేసి (కారణం లేకుండా) వెనక్కి తీసుకున్నవాడు శిక్షార్హుడు, (వరపక్షపు) ఖర్చును వడ్డీతో చెల్లించాలి; (వివాహానికి ముందు) కన్య మరణిస్తే ఇరుపక్షాల ఖర్చు తీసివేసి (వరుడు) తాను ఇచ్చినది తిరిగి తీసుకోవాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">वाग्दान भंग का दण्ड और कन्या की मृत्यु पर हिसाब। स्त्रीधन (२.१४३–२.१४८): स्त्री की अपनी सम्पत्ति, जिस पर उसका स्वतन्त्र अधिकार है — यह ग्रन्थ इसकी व्यापक परिभाषा देता है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The penalty for breaking a betrothal, and the settlement if the bride dies. Strīdhana (2.143–2.148): a woman's own property, over which she has independent rights — this text defines it broadly.</Explanation>
+        <Explanation lang="te" source="ai-draft">వాగ్దాన భంగానికి శిక్ష, కన్య మరణిస్తే లెక్క. స్త్రీధనం (2.143–2.148): స్త్రీ సొంత ఆస్తి, దానిపై ఆమెకు స్వతంత్ర హక్కు — ఈ గ్రంథం దానికి విస్తృత నిర్వచనం ఇస్తుంది.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="दत्त्वा" type="कृदन्त" base="दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pratyaya="क्त्वा" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१)" />
+          <Pada form="कन्याम्" type="सुबन्त" base="कन्या" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="हरन्" type="कृदन्त" base="हृ" dhatu="हृञ् हरणे" gana="भ्वादि" pratyaya="शतृ" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="लटः शतृशानचावप्रथमासमानाधिकरणे (३.२.१२४)" />
+          <Pada form="दण्ड्यः" type="कृदन्त" base="दण्ड्" dhatu="दण्ड दण्डनिपातने" gana="चुरादि" pratyaya="यत्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="अचो यत् (३.१.९७)" />
+          <Pada form="व्ययम्" type="सुबन्त" base="व्यय" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="दद्यात्" type="तिङन्त" base="दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="सोदयम्" type="सुबन्त" base="सोदय" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण" />
+          <Pada form="मृतायाम्" type="सुबन्त" base="मृता" linga="स्त्री" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="दत्तम्" type="सुबन्त" base="दत्त" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="आदद्यात्" type="तिङन्त" base="आ + दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="परिशोध्य" type="कृदन्त" base="परि + शुध् + णिच्" dhatu="शुध शौचे" gana="दिवादि" pratyaya="ल्यप्" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१); समासेऽनञ्पूर्वे क्त्वो ल्यप् (७.१.३७)" />
+          <Pada form="उभयव्ययम्" type="सुबन्त" base="उभयव्यय" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="हरन्दण्ड्यो व्ययम्" split="हरन् + दण्ड्यः + व्ययम्" type="उत्व" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="दद्याच्च" split="दद्यात् + च" type="श्चुत्व" sutra="स्तोः श्चुना श्चुः (८.४.४०)" />
+          <Sandhiccheda result="मृतायां दत्तमादद्यात्परिशोध्योभय" split="मृतायाम् + … + परिशोध्य + उभय" type="अनुस्वार; गुण" sutra="मोऽनुस्वारः (८.३.२३); आद्गुणः (६.१.८७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="सोदयः" vigraha="उदयेन सह" type="बहुव्रीहि" sutra="तेन सहेति तुल्ययोगे (२.२.२८)" />
+          <Samasta word="उभयव्ययः" vigraha="उभयोः व्ययः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="147" id="ys-0516">
         <SanskritText>दुर्भिक्षे धर्मकार्ये च व्याधौ संप्रतिरोधके। गृहीतं स्त्रीधनं भर्ता न स्त्रियै दातुमर्हति॥</SanskritText>
@@ -23571,11 +24435,32 @@
         </Padaccheda>
         <Anvaya>दुर्भिक्षे, धर्मकार्ये, व्याधौ, संप्रतिरोधके च गृहीतं स्त्रीधनं भर्ता स्त्रियै दातुं न अर्हति।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽऽ।ऽऽऽ | ऽऽऽ।।ऽ।ऽ | ।ऽऽऽ।ऽऽऽ | ऽ।ऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">दुर्भिक्षे = अकाल में; धर्मकार्ये च = और धार्मिक कार्य में; व्याधौ = रोग में; संप्रतिरोधके = (शत्रु या राजा द्वारा) बन्दी बनाए जाने पर; गृहीतम् स्त्रीधनम् = लिया गया स्त्रीधन; भर्ता स्त्रियै दातुम् न अर्हति = पति स्त्री को लौटाने को बाध्य नहीं</Padartha>
+        <Meaning lang="hi" source="ai-draft">अकाल, धार्मिक कार्य, रोग या बन्दी बनाए जाने (के संकट) में पति ने जो स्त्रीधन लिया हो, उसे वह स्त्री को लौटाने को बाध्य नहीं।</Meaning>
+        <Meaning lang="en" source="ai-draft">Strīdhana taken by the husband in famine, for a religious duty, in illness or when imprisoned, he is not obliged to repay to his wife.</Meaning>
+        <Meaning lang="te" source="ai-draft">కరువు, ధార్మిక కార్యం, అనారోగ్యం, బందీగా ఉండటం (వంటి ఆపదల)లో భర్త తీసుకున్న స్త్రీధనాన్ని అతడు భార్యకు తిరిగి ఇవ్వనక్కర్లేదు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">स्त्रीधन पर पति का सीमित अधिकार — केवल आपत्ति में; अन्यथा लौटाना होगा। स्त्रीधन (२.१४३–२.१४८): स्त्री की अपनी सम्पत्ति, जिस पर उसका स्वतन्त्र अधिकार है — यह ग्रन्थ इसकी व्यापक परिभाषा देता है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The husband's limited right over strīdhana — only in distress; otherwise he must return it. Strīdhana (2.143–2.148): a woman's own property, over which she has independent rights — this text defines it broadly.</Explanation>
+        <Explanation lang="te" source="ai-draft">స్త్రీధనంపై భర్తకు పరిమిత హక్కు — ఆపదలో మాత్రమే; లేకపోతే తిరిగి ఇవ్వాలి. స్త్రీధనం (2.143–2.148): స్త్రీ సొంత ఆస్తి, దానిపై ఆమెకు స్వతంత్ర హక్కు — ఈ గ్రంథం దానికి విస్తృత నిర్వచనం ఇస్తుంది.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="दुर्भिक्षे" type="सुबन्त" base="दुर्भिक्ष" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="धर्मकार्ये" type="सुबन्त" base="धर्मकार्य" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="निमित्त" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="व्याधौ" type="सुबन्त" base="व्याधि" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="संप्रतिरोधके" type="सुबन्त" base="संप्रतिरोधक" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="गृहीतम्" type="कृदन्त" base="ग्रह्" dhatu="ग्रह उपादाने" gana="क्र्यादि" pratyaya="क्त" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण" sutra="निष्ठा (३.२.१०२); ग्रहोऽलिटि दीर्घः (७.२.३७)" />
+          <Pada form="स्त्रीधनम्" type="सुबन्त" base="स्त्रीधन" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="भर्ता" type="सुबन्त" base="भर्तृ" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="स्त्रियै" type="सुबन्त" base="स्त्री" linga="स्त्री" vibhakti="चतुर्थी" vachana="एक" karaka="सम्प्रदान" sutra="चतुर्थी सम्प्रदाने (२.३.१३)" />
+          <Pada form="दातुम्" type="कृदन्त" base="दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pratyaya="तुमुन्" karaka="क्रियार्थ" />
+          <Pada form="अर्हति" type="तिङन्त" base="अर्ह्" dhatu="अर्ह पूजायाम्" gana="भ्वादि" pada="परस्मैपद" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३)" />
+        </Vyakarana>
+        <Samasa source="ai-draft">
+          <Samasta word="दुर्भिक्षम्" vigraha="भिक्षायाः अभावः" type="अव्ययीभाव" sutra="अव्ययं विभक्ति… (२.१.६) — दुर् = अभाव" />
+          <Samasta word="धर्मकार्यम्" vigraha="धर्मस्य कार्यम्" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="148" id="ys-0517">
         <SanskritText>अधिविन्नस्त्रियै दद्यादाधिवेदनिकं समम्। न दत्तं स्त्रीधनं यस्यै दत्ते त्वर्धं प्रकल्पयेत्॥</SanskritText>
@@ -23595,11 +24480,35 @@
         </Padaccheda>
         <Anvaya>यस्यै स्त्रीधनं न दत्तं, (तस्यै) अधिविन्नस्त्रियै समम् आधिवेदनिकं दद्यात्; दत्ते तु अर्धं प्रकल्पयेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।।ऽऽ।ऽऽऽ | ऽ।ऽ।।ऽ।। | ।ऽऽऽ।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">यस्यै स्त्रीधनम् न दत्तम् = जिसे स्त्रीधन नहीं दिया गया; अधिविन्नस्त्रियै = (पति के दूसरे विवाह से) अधिविन्न (पहली) पत्नी को; समम् आधिवेदनिकम् दद्यात् = (दूसरे विवाह के व्यय के) बराबर आधिवेदनिक दे; दत्ते तु अर्धम् प्रकल्पयेत् = (स्त्रीधन) दिया गया हो तो आधा दे</Padartha>
+        <Meaning lang="hi" source="ai-draft">पति दूसरा विवाह करे तो पहली पत्नी को, जिसे स्त्रीधन न मिला हो, (नए विवाह के व्यय के) बराबर ‘आधिवेदनिक’ दे; यदि उसे स्त्रीधन मिल चुका हो तो आधा दे।</Meaning>
+        <Meaning lang="en" source="ai-draft">To a wife superseded (by the husband's new marriage) who has received no strīdhana, he should give compensation equal (to the cost of the new marriage); if strīdhana has been given, half.</Meaning>
+        <Meaning lang="te" source="ai-draft">భర్త మరో వివాహం చేసుకుంటే, స్త్రీధనం అందని మొదటి భార్యకు (కొత్త వివాహ ఖర్చుకు) సమానమైన ‘ఆధివేదనికం’ ఇవ్వాలి; స్త్రీధనం ఇప్పటికే ఇచ్చి ఉంటే సగం.</Meaning>
+        <Explanation lang="hi" source="ai-draft">अधिवेदन (पति का दूसरा विवाह) पर पहली पत्नी को क्षतिपूर्ति। आधुनिक हिन्दू विवाह अधिनियम, १९५५ में द्विविवाह वर्जित है। स्त्रीधन (२.१४३–२.१४८): स्त्री की अपनी सम्पत्ति, जिस पर उसका स्वतन्त्र अधिकार है — यह ग्रन्थ इसकी व्यापक परिभाषा देता है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Compensation to the first wife when the husband takes another. Bigamy is prohibited under the Hindu Marriage Act, 1955. Strīdhana (2.143–2.148): a woman's own property, over which she has independent rights — this text defines it broadly.</Explanation>
+        <Explanation lang="te" source="ai-draft">భర్త మరో వివాహం చేసుకుంటే మొదటి భార్యకు పరిహారం. హిందూ వివాహ చట్టం, 1955 ప్రకారం ద్విభార్యత్వం నిషిద్ధం. స్త్రీధనం (2.143–2.148): స్త్రీ సొంత ఆస్తి, దానిపై ఆమెకు స్వతంత్ర హక్కు — ఈ గ్రంథం దానికి విస్తృత నిర్వచనం ఇస్తుంది.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="अधिविन्नस्त्रियै" type="सुबन्त" base="अधिविन्नस्त्री" linga="स्त्री" vibhakti="चतुर्थी" vachana="एक" karaka="सम्प्रदान" sutra="चतुर्थी सम्प्रदाने (२.३.१३)" />
+          <Pada form="दद्यात्" type="तिङन्त" base="दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="आधिवेदनिकम्" type="सुबन्त" base="आधिवेदनिक" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="समम्" type="सुबन्त" base="सम" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="दत्तम्" type="कृदन्त" base="दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pratyaya="क्त" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="स्त्रीधनम्" type="सुबन्त" base="स्त्रीधन" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="यस्यै" type="सुबन्त (सर्वनाम)" base="यद्" linga="स्त्री" vibhakti="चतुर्थी" vachana="एक" karaka="सम्प्रदान" sutra="चतुर्थी सम्प्रदाने (२.३.१३)" />
+          <Pada form="दत्ते" type="सुबन्त" base="दत्त" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="विशेष" />
+          <Pada form="अर्धम्" type="सुबन्त" base="अर्ध" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="प्रकल्पयेत्" type="तिङन्त" base="प्र + कृप् + णिच्" dhatu="कृपू सामर्थ्ये" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१); कृपो रो लः (८.२.१८)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="अधिविन्नस्त्रियै दद्यादाधिवेदनिकम्" split="दद्यात् + आधिवेदनिकम्" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="दत्ते त्वर्धम्" split="दत्ते + तु + अर्धम्" type="यण्" sutra="इको यणचि (६.१.७७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="अधिविन्नस्त्री" vigraha="अधिविन्ना स्त्री" type="कर्मधारय" sutra="पुंवत् कर्मधारय… (६.३.४२)" />
+        </Samasa>
       </Shloka>
       <Shloka number="149" id="ys-0518">
         <SanskritText>विभागनिह्नवे ज्ञातिबन्धुसाक्ष्यभिलेखितैः। विभागभावना ज्ञेया गृहक्षेत्रैश्च यौतकैः॥</SanskritText>
@@ -23614,11 +24523,32 @@
         </Padaccheda>
         <Anvaya>विभागनिह्नवे ज्ञातिबन्धुसाक्ष्यभिलेखितैः यौतकैः गृहक्षेत्रैः च विभागभावना ज्ञेया।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽ।ऽ।ऽऽ। | ऽ।ऽ।।ऽ।ऽ | ।ऽ।ऽ।ऽऽऽ | ।ऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">विभागनिह्नवे = बँटवारे से इनकार किए जाने पर; ज्ञाति-बन्धु-साक्षि-अभिलेखितैः = जाति-बन्धुओं, बन्धुओं, साक्षियों और लिखित पत्रों से; यौतकैः गृहक्षेत्रैः च = और अलग-अलग (भोगे जा रहे) घर-खेतों से; विभागभावना ज्ञेया = बँटवारे का प्रमाण जानना चाहिए</Padartha>
+        <Meaning lang="hi" source="ai-draft">यदि (कोई) बँटवारे से इनकार करे, तो जाति-बन्धुओं, सम्बन्धियों, साक्षियों और लिखित पत्रों से, तथा अलग-अलग (भोगे जा रहे) घरों और खेतों से बँटवारे का प्रमाण जाना जाए।</Meaning>
+        <Meaning lang="en" source="ai-draft">When a partition is denied, it is to be proved by kinsmen, relatives, witnesses and written records, and by houses and fields held separately.</Meaning>
+        <Meaning lang="te" source="ai-draft">(ఎవరైనా) విభజనను నిరాకరిస్తే, జ్ఞాతులు, బంధువులు, సాక్షులు, లిఖిత పత్రాల ద్వారా, వేర్వేరుగా (అనుభవిస్తున్న) ఇళ్ళు, పొలాల ద్వారా విభజనను నిరూపించాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">बँटवारे के प्रमाण — साक्ष्य, दस्तावेज़ और पृथक् कब्ज़ा। दायविभाग प्रकरण यहाँ पूरा होता है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Proof of partition — witnesses, documents and separate possession. This ends the section on partition and inheritance.</Explanation>
+        <Explanation lang="te" source="ai-draft">విభజనకు రుజువులు — సాక్షులు, పత్రాలు, వేర్వేరు స్వాధీనం. దాయవిభాగ ప్రకరణం ఇక్కడ పూర్తవుతుంది.</Explanation>
         <Topic key="inheritance">Inheritance</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="विभागनिह्नवे" type="सुबन्त" base="विभागनिह्नव" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="ज्ञातिबन्धुसाक्ष्यभिलेखितैः" type="सुबन्त" base="ज्ञातिबन्धुसाक्ष्यभिलेखित" linga="नपुं" vibhakti="तृतीया" vachana="बहु" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+          <Pada form="विभागभावना" type="सुबन्त" base="विभागभावना" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="ज्ञेया" type="कृदन्त" base="ज्ञा" dhatu="ज्ञा अवबोधने" gana="क्र्यादि" pratyaya="यत्" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="अचो यत् (३.१.९७); ईद्यति (६.४.६५)" />
+          <Pada form="गृहक्षेत्रैः" type="सुबन्त" base="गृहक्षेत्र" linga="नपुं" vibhakti="तृतीया" vachana="बहु" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="यौतकैः" type="सुबन्त" base="यौतक" linga="नपुं" vibhakti="तृतीया" vachana="बहु" karaka="विशेषण" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="साक्ष्यभिलेखितैः" split="साक्षि + अभिलेखितैः" type="यण्" sutra="इको यणचि (६.१.७७)" />
+          <Sandhiccheda result="गृहक्षेत्रैश्च" split="गृहक्षेत्रैः + च" type="विसर्ग → श्" sutra="विसर्जनीयस्य सः (८.३.३४); स्तोः श्चुना श्चुः (८.४.४०)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="विभागनिह्नवः" vigraha="विभागस्य निह्नवः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="ज्ञाति…अभिलेखितानि" vigraha="ज्ञातयः च बन्धवः च साक्षिणः च अभिलेखितानि च" type="इतरेतर द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+          <Samasta word="गृहक्षेत्राणि" vigraha="गृहाणि च क्षेत्राणि च" type="इतरेतर द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+        </Samasa>
       </Shloka>
     </Section>
     <Section number="9" name="सीमाविवादप्रकरणम्" subject="Boundary disputes">
