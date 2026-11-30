@@ -30,10 +30,10 @@ All 1,011 shlokas of the Yājñavalkya Smṛti (3 adhyāyas, 43 prakaraṇas) en
 | SanskritText (mūla), Padaccheda, Anvaya | 1,011 / 1,011 | Rooma · Tejaswini · Bolli Sathyam |
 | Topic | 1,011 / 1,011 (assigned by prakaraṇa; to be refined) | Vishnu Narayana |
 | Chandas (metre) | 1,011 / 1,011 (computed by `scripts/chandas.py`) | — |
-| Padartha, Hindi meaning, explanation | 405 / 1,011 (chapter 1 complete; 2.1–2.36) | Ravi Sharma |
-| English meaning | 405 / 1,011 (chapter 1 complete; 2.1–2.36) | Ravi Sharma |
-| Telugu meaning and explanation | 146 / 1,011 (1.1–1.50, 1.309–1.368, 2.1–2.36) | Ravi Sharma |
-| Dhāturūpa / śabdarūpa, kāraka, Pāṇinian sūtras, sandhi, samāsa | 405 / 1,011 (chapter 1 complete; 2.1–2.36) | Bolli Sathyam |
+| Padartha, Hindi meaning, explanation | 433 / 1,011 (chapter 1 complete; 2.1–2.64) | Ravi Sharma |
+| English meaning | 433 / 1,011 (chapter 1 complete; 2.1–2.64) | Ravi Sharma |
+| Telugu meaning and explanation | 174 / 1,011 (1.1–1.50, 1.309–1.368, 2.1–2.64) | Ravi Sharma |
+| Dhāturūpa / śabdarūpa, kāraka, Pāṇinian sūtras, sandhi, samāsa | 433 / 1,011 (chapter 1 complete; 2.1–2.64) | Bolli Sathyam |
 
 Run `python scripts/dharmashastra.py validate data/Yajnavalkya_Smriti.xml` for current numbers.
 
