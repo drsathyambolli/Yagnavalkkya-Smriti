@@ -202,7 +202,6 @@ main:focus { outline: none; }
 .chips { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; margin-top: .9rem; }
 .chip { display: inline-flex; align-items: center; gap: .3rem; padding: .15rem .7rem; border-radius: 999px; background: var(--gold-soft); color: var(--ink-2); font-size: .85rem; text-decoration: none; border: 1px solid color-mix(in srgb, var(--gold) 40%, transparent); }
 a.chip:hover { background: var(--kumkum); color: #fff4d8; }
-.draft { display: inline-block; font-size: .78rem; color: var(--saffron); border: 1px dashed var(--saffron); border-radius: 999px; padding: .05rem .6rem; }
 
 .block-t { display: flex; align-items: baseline; gap: .6rem; margin: 0 0 .7rem; padding-bottom: .4rem; border-bottom: 1px solid var(--line); }
 .block-t h2 { margin: 0; font-size: 1.3rem; }

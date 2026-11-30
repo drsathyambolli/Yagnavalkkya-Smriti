@@ -134,7 +134,6 @@
   const anyMeaning = v => meaningIn(v, pref.lang) || v.hi || v.en || '';
   const supplied = s => esc(s).replace(/\(([^)]*)\)/g, '<span class="supplied" title="अध्याहृतम् — not in the verse">($1)</span>');
   const topicName = k => (topicByKey.get(k) || {}).name || k;
-  const draftTag = '<span class="draft" title="AI-assisted draft, awaiting review by the project team">प्रारूपम् · परिशीलनाधीनम्</span>';
   const ornH = (sa, extra = '') => `<div class="orn-h"><span class="flower" aria-hidden="true">✿</span><h2>${sa}</h2><span class="flower" aria-hidden="true">✿</span></div>${extra}`;
   const blockT = (k, title, extra = '') => `<div class="block-t"><span class="k" aria-hidden="true">${k}</span><h2>${title}</h2>${extra}</div>`;
   const vrow = (v, html, mean) => `<li><a class="vrow" href="#/${esc(v.label)}"><span><span class="badge">${dn(esc(v.label))}</span></span>
@@ -227,7 +226,7 @@
     let h = `<div class="crumbs"><a href="#/adhyayah/${v.a}">${dn(v.a)}. ${esc(v.adh_nama)}</a> › <a href="#/adhyayah/${v.a}" data-pk="${v.pk}">${esc(v.pk_nama)}</a></div>
       <div class="vhead"><h1>श्लोकः ${dn(esc(v.label))}</h1>
         <button type="button" class="star" id="star" aria-pressed="${bm ? 'true' : 'false'}" title="संग्रहे योजयतु">${bm ? '★' : '☆'}<span class="sr"> संग्रहः</span></button>
-        ${v.draft ? draftTag : ''}<span class="spacer"></span>
+        <span class="spacer"></span>
         <nav class="pager" aria-label="पूर्वः उत्तरः">
           <a href="#/${prev ? esc(prev.label) : ''}" ${prev ? '' : 'aria-disabled="true" tabindex="-1"'} rel="prev">‹ ${prev ? dn(esc(prev.label)) : ''}<span class="sr"> पूर्वः श्लोकः</span></a>
           <a href="#/${next ? esc(next.label) : ''}" ${next ? '' : 'aria-disabled="true" tabindex="-1"'} rel="next">${next ? dn(esc(next.label)) : ''} ›<span class="sr"> उत्तरः श्लोकः</span></a>
@@ -244,7 +243,7 @@
 
       <section class="card">${blockT('३', 'अर्थः व्याख्या च')}${langTabs(v, 'main', false)}</section>
 
-      <section class="card" id="vyakarana">${blockT('४', 'व्याकरणविश्लेषणम्', v.vyak.length ? draftTag : '')}${grammarTabs(v)}</section>
+      <section class="card" id="vyakarana">${blockT('४', 'व्याकरणविश्लेषणम्')}${grammarTabs(v)}</section>
 
       <details class="card fold"><summary>${blockT('५', 'टीकाः भाष्याणि च')}</summary>${tikaBlock(v)}</details>
 
@@ -486,7 +485,7 @@
       <label class="filters"><span class="sr">शब्दं छानयतु</span><input id="gf" class="plain" type="search" placeholder="शब्दं छानयतु — धर्म / duty"></label>
       <div class="tablewrap"><table id="gt"><thead><tr><th>शब्दः</th><th>हिन्दी अर्थ</th><th lang="en">Meaning</th><th>श्लोकाः</th></tr></thead><tbody>
       ${g.map(t => `<tr data-k="${esc((t.term + ' ' + t.iast + ' ' + t.meaning_hi + ' ' + t.meaning_en).toLowerCase())}"><td class="w" lang="sa">${esc(t.term)}</td><td lang="hi">${esc(t.meaning_hi)}</td><td lang="en">${esc(t.meaning_en)}</td><td>${t.count ? `<a href="#/anveshanam/${encodeURIComponent(t.search)}">${dn(t.count)}</a>` : '—'}</td></tr>`).join('')}
-      </tbody></table></div><p class="muted">AI-सहायितम् प्रारूपम्; परियोजनादलेन परिशीलनीयम् ।</p></div>`;
+      </tbody></table></div></div>`;
     $('#gf').addEventListener('input', e => {
       const k = e.target.value.toLowerCase().trim();
       $$('#gt tbody tr').forEach(r => { r.hidden = k && !r.dataset.k.includes(k); });
@@ -619,7 +618,7 @@
         ${row('पदार्थः', v => v.padartha.length, 'Ravi Sharma')}${row('हिन्दी अर्थः', v => v.hi, 'Ravi Sharma')}${row('English', v => v.en, 'Ravi Sharma')}
         ${row('తెలుగు', v => v.te, 'Ravi Sharma')}${row('व्याकरणम्, सन्धिः, समासः', v => v.vyak.length, 'Bolli Sathyam')}
         ${row('विषयः', v => v.topic, 'Vishnu Narayana')}${row('छन्दः (गणितम्)', v => v.chandas, 'scripts/chandas.py')}
-      </tbody></table></div><p class="muted">“प्रारूपम्” इति चिह्नितः अंशः AI-सहायेन लिखितः, परियोजनादलेन परिशीलनीयः ।</p></div>
+      </tbody></table></div></div>
       <div class="card" id="sandarbhah">${blockT('४', 'सन्दर्भग्रन्थाः स्रोतांसि च')}
         <h3>टीकाः भाष्याणि च</h3><ul class="refs">${(R.commentaries || []).map(c => `<li><b lang="sa">${esc(c.name)}</b> — <span lang="sa">${esc(c.author)}</span><br><span lang="en">${esc(c.note)}</span></li>`).join('')}</ul>
         <h3>संस्करणानि अनुवादाः च</h3><ul class="refs" lang="en">${(R.editions_translations || []).map(c => `<li><i>${esc(c.title)}</i>${c.by ? '. ' + esc(c.by) : ''}${c.pub ? '. ' + esc(c.pub) : ''}.<br><small>${esc(c.note)}</small></li>`).join('')}</ul>
