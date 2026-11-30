@@ -2353,11 +2353,39 @@
         </Padaccheda>
         <Anvaya>वेदं व्रतानि वा उभयम् एव वा पारं नीत्वा, गुरवे वरं दत्त्वा, तदनुज्ञया वा स्नायात्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।।ऽ।।ऽऽऽ | ऽऽऽ।।ऽ।ऽ | ऽऽ।ऽ।ऽऽऽ | ऽऽ।।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">वेदम् व्रतानि वा उभयम् एव वा = वेद, या व्रत, या दोनों; पारम् नीत्वा = पूरा करके; गुरवे = गुरु को; वरम् दत्त्वा = (यथाशक्ति) दक्षिणा देकर; वा तदनुज्ञया = अथवा उनकी अनुमति से; स्नायात् = स्नान (समावर्तन) करे</Padartha>
+        <Meaning lang="hi" source="ai-draft">वेद, या व्रत, या दोनों को पूरा करके, गुरु को (यथाशक्ति) दक्षिणा देकर अथवा उनकी अनुमति से स्नान (समावर्तन) करे।</Meaning>
+        <Meaning lang="en" source="ai-draft">Having completed the Veda, or the vows, or both, he should take the graduation bath after giving the teacher a gift, or with his permission.</Meaning>
+        <Explanation lang="hi" source="ai-draft">समावर्तन — विद्यार्थी-जीवन की समाप्ति का स्नान — विवाह से पहले का अन्तिम संस्कार है। इसी से विवाह-प्रकरण आरम्भ होता है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The graduation bath (samāvartana) ends studentship and is the last rite before marriage, so the marriage section begins with it.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="गुरवे" type="सुबन्त" base="गुरु" linga="पुं" vibhakti="चतुर्थी" vachana="एक" karaka="सम्प्रदान" sutra="चतुर्थी सम्प्रदाने (२.३.१३)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="पादपूरण" />
+          <Pada form="वरम्" type="सुबन्त" base="वर" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="दत्त्वा" type="कृदन्त" base="दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pratyaya="क्त्वा" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१); दो दद् घोः (७.४.४६)" />
+          <Pada form="स्नायात्" type="तिङन्त" base="स्ना" dhatu="ष्णा शौचे" gana="अदादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="वा" type="अव्यय" base="वा" karaka="विकल्प" />
+          <Pada form="तदनुज्ञया" type="सुबन्त" base="तदनुज्ञा" linga="स्त्री" vibhakti="तृतीया" vachana="एक" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+          <Pada form="वेदम्" type="सुबन्त" base="वेद" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="व्रतानि" type="सुबन्त" base="व्रत" linga="नपुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="वा" type="अव्यय" base="वा" karaka="विकल्प" />
+          <Pada form="पारम्" type="सुबन्त" base="पार" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म (गौण)" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="नीत्वा" type="कृदन्त" base="नी" dhatu="णीञ् प्रापणे" gana="भ्वादि" pratyaya="क्त्वा" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१)" />
+          <Pada form="हि" type="अव्यय" base="हि" karaka="पादपूरण" />
+          <Pada form="उभयम्" type="सुबन्त" base="उभय" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="एव" type="अव्यय" base="एव" karaka="अवधारण" />
+          <Pada form="वा" type="अव्यय" base="वा" karaka="विकल्प" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="गुरवे" split="गुरु + ए" type="गुण (घि-संज्ञा)" sutra="घेर्ङिति (७.३.१११); एचोऽयवायावः (६.१.७८)" />
+          <Sandhiccheda result="वरं दत्त्वा" split="वरम् + दत्त्वा" type="अनुस्वार" sutra="मोऽनुस्वारः (८.३.२३)" />
+          <Sandhiccheda result="स्नायाद्वा" split="स्नायात् + वा" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="ह्युभयमेव" split="हि + उभयम् + एव" type="यण्" sutra="इको यणचि (६.१.७७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="तदनुज्ञा" vigraha="तस्य अनुज्ञा" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="52" id="ys-0052">
         <SanskritText>अविप्लुतब्रह्मचर्यो लक्षण्यां स्त्रियमुद्वहेत्। अनन्यपूर्विकां कान्तामसपिण्डां यवीयसीम्॥</SanskritText>
@@ -2373,11 +2401,31 @@
         </Padaccheda>
         <Anvaya>(१.५२–५४) अविप्लुतब्रह्मचर्यः लक्षण्याम् अनन्यपूर्विकां कान्ताम् असपिण्डां यवीयसीं स्त्रियम् उद्वहेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="र-विपुला, पथ्या" source="computed" pattern="।ऽ।ऽऽ।ऽऽ | ऽऽऽ।।ऽ।ऽ | ।ऽ।ऽ।ऽऽऽ | ।।ऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">अविप्लुतब्रह्मचर्यः = जिसका ब्रह्मचर्य खण्डित नहीं हुआ; लक्षण्याम् = शुभ लक्षणों वाली; अनन्यपूर्विकाम् = जो पहले किसी अन्य की न रही हो; कान्ताम् = सुन्दर; असपिण्डाम् = जो सपिण्ड न हो; यवीयसीम् = (आयु में) छोटी; स्त्रियम् = स्त्री से; उद्वहेत् = विवाह करे</Padartha>
+        <Meaning lang="hi" source="ai-draft">जिसका ब्रह्मचर्य खण्डित नहीं हुआ, वह (पुरुष) शुभ लक्षणों वाली, पहले किसी अन्य की न रही, सुन्दर, असपिण्ड और आयु में छोटी स्त्री से विवाह करे।</Meaning>
+        <Meaning lang="en" source="ai-draft">One whose studentship has been unbroken should marry a woman with auspicious marks, not previously given to another, attractive, not a sapiṇḍa, and younger than himself.</Meaning>
+        <Explanation lang="hi" source="ai-draft">श्लोक १.५२–१.५४ एक साथ कन्या के गुण बताते हैं। ‘असपिण्ड’ की सीमा अगले श्लोक में दी गई है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Verses 1.52–1.54 together give the qualities of the bride. The limit of ‘not a sapiṇḍa’ is defined in the next verse.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="अविप्लुतब्रह्मचर्यः" type="सुबन्त" base="अविप्लुतब्रह्मचर्य" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="लक्षण्याम्" type="सुबन्त" base="लक्षण्या" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (स्त्रियम्)" />
+          <Pada form="स्त्रियम्" type="सुबन्त" base="स्त्री" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="उद्वहेत्" type="तिङन्त" base="उत् + वह्" dhatu="वह प्रापणे" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="अनन्यपूर्विकाम्" type="सुबन्त" base="अनन्यपूर्विका" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (स्त्रियम्)" />
+          <Pada form="कान्ताम्" type="सुबन्त" base="कान्ता" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (स्त्रियम्)" />
+          <Pada form="असपिण्डाम्" type="सुबन्त" base="असपिण्डा" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (स्त्रियम्)" />
+          <Pada form="यवीयसीम्" type="सुबन्त" base="यवीयसी" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (स्त्रियम्)" sutra="स्थूलदूरयुवह्रस्वक्षिप्रक्षुद्राणां यणादिपरं पूर्वस्य च गुणः (६.४.१५६); उगितश्च (४.१.६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="अविप्लुतब्रह्मचर्यो लक्षण्याम्" split="…चर्यः + लक्षण्याम्" type="विसर्ग (उत्व)" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="लक्षण्यां स्त्रियम्" split="लक्षण्याम् + स्त्रियम्" type="अनुस्वार" sutra="मोऽनुस्वारः (८.३.२३)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="अविप्लुतब्रह्मचर्यः" vigraha="अविप्लुतं ब्रह्मचर्यं यस्य सः" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+          <Samasta word="अनन्यपूर्विका" vigraha="न अन्यः पूर्वः यस्याः सा" type="नञ्-बहुव्रीहि (कप्)" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+          <Samasta word="असपिण्डा" vigraha="न सपिण्डा" type="नञ् तत्पुरुष" sutra="नञ् (२.२.६)" />
+        </Samasa>
       </Shloka>
       <Shloka number="53" id="ys-0053">
         <SanskritText>अरोगिणीं भ्रातृमतीमसमानार्षगोत्रजान्। पञ्चमात्सप्तमादूर्ध्वं मातृतः पितृतस्तथा॥</SanskritText>
@@ -2394,11 +2442,32 @@
         </Padaccheda>
         <Anvaya>अरोगिणीं भ्रातृमतीम् असमानार्षगोत्रजां, मातृतः पञ्चमात् तथा पितृतः सप्तमात् ऊर्ध्वं (जातां स्त्रियम् उद्वहेत्)।</Anvaya>
         <Chandas name="अनुष्टुप्" type="भ-विपुला, पथ्या" source="computed" pattern="।ऽ।ऽऽ।।ऽ | ।।ऽऽ।ऽ।ऽ | ऽ।ऽऽ।ऽऽऽ | ऽ।ऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">अरोगिणीम् = रोग-रहित; भ्रातृमतीम् = भाई वाली; असमानार्षगोत्रजाम् = जो समान आर्ष (प्रवर) और गोत्र में उत्पन्न न हो; मातृतः पञ्चमात् = माता की ओर से पाँचवीं (पीढ़ी) के; तथा पितृतः सप्तमात् = और पिता की ओर से सातवीं के; ऊर्ध्वम् = बाद की</Padartha>
+        <Meaning lang="hi" source="ai-draft">रोग-रहित, भाई वाली, समान प्रवर और गोत्र में न जन्मी, माता की ओर से पाँचवीं और पिता की ओर से सातवीं पीढ़ी के बाद की (कन्या से विवाह करे)।</Meaning>
+        <Meaning lang="en" source="ai-draft">One free from disease, who has a brother, not born of the same ṛṣi-lineage (pravara) or gotra, and beyond the fifth degree on the mother's side and the seventh on the father's side.</Meaning>
+        <Explanation lang="hi" source="ai-draft">यहाँ सपिण्ड-सम्बन्ध की सीमा दी गई है: मातृ-पक्ष में पाँच, पितृ-पक्ष में सात पीढ़ियाँ। सगोत्र और समान-प्रवर विवाह भी वर्जित।</Explanation>
+        <Explanation lang="en" source="ai-draft">This sets the sapiṇḍa limit: five generations on the mother's side and seven on the father's. Marriage within the same gotra or pravara is also barred.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="अरोगिणीम्" type="सुबन्त" base="अरोगिणी" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (स्त्रियम्)" />
+          <Pada form="भ्रातृमतीम्" type="सुबन्त" base="भ्रातृमती" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (स्त्रियम्)" sutra="तदस्यास्त्यस्मिन्निति मतुप् (५.२.९४); उगितश्च (४.१.६)" />
+          <Pada form="असमानार्षगोत्रजाम्" type="सुबन्त" base="असमानार्षगोत्रजा" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (स्त्रियम्)" />
+          <Pada form="पञ्चमात्" type="सुबन्त" base="पञ्चम" linga="पुं" vibhakti="पञ्चमी" vachana="एक" karaka="अवधि (ऊर्ध्वम् के योग में)" sutra="अन्यारादितरर्तेदिक्शब्दाञ्चूत्तरपदाजाहियुक्ते (२.३.२९)" />
+          <Pada form="सप्तमात्" type="सुबन्त" base="सप्तम" linga="पुं" vibhakti="पञ्चमी" vachana="एक" karaka="अवधि (ऊर्ध्वम् के योग में)" sutra="अन्यारादितरर्तेदिक्शब्दाञ्चूत्तरपदाजाहियुक्ते (२.३.२९)" />
+          <Pada form="ऊर्ध्वम्" type="अव्यय" base="ऊर्ध्वम्" karaka="दिशा/काल-वाचक" />
+          <Pada form="मातृतः" type="अव्यय" base="मातृ + तसिल्" karaka="पक्षवाचक" />
+          <Pada form="पितृतः" type="अव्यय" base="पितृ + तसिल्" karaka="पक्षवाचक" />
+          <Pada form="तथा" type="अव्यय" base="तथा" karaka="समुच्चय" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="अरोगिणीं भ्रातृमतीम्" split="अरोगिणीम् + भ्रातृमतीम्" type="अनुस्वार" sutra="मोऽनुस्वारः (८.३.२३)" />
+          <Sandhiccheda result="असमानार्ष" split="असमान + आर्ष" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="पञ्चमात्सप्तमादूर्ध्वम्" split="पञ्चमात् + सप्तमात् + ऊर्ध्वम्" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="पितृतस्तथा" split="पितृतः + तथा" type="विसर्ग → स्" sutra="विसर्जनीयस्य सः (८.३.३४)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="असमानार्षगोत्रजा" vigraha="समाने आर्षगोत्रे (न), तत्र जाता" type="नञ् + उपपद तत्पुरुष" sutra="उपपदमतिङ् (२.२.१९)" />
+        </Samasa>
       </Shloka>
       <Shloka number="54" id="ys-0054">
         <SanskritText>दशपूरुषविख्याताच्छ्रोत्रियाणां महाकुलात्। स्फीतादपि न संचारिरोगदोषसमन्वितात्॥</SanskritText>
@@ -2413,11 +2482,30 @@
         </Padaccheda>
         <Anvaya>श्रोत्रियाणां दशपूरुषविख्यातात् महाकुलात् (उद्वहेत्); स्फीतात् अपि संचारिरोगदोषसमन्वितात् (कुलात्) न (उद्वहेत्)।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।।ऽ।।ऽऽऽ | ऽ।ऽऽ।ऽ।ऽ | ऽऽ।।।ऽऽ। | ऽ।ऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">श्रोत्रियाणाम् = श्रोत्रियों (वेदज्ञों) के; दशपूरुषविख्यातात् = दस पीढ़ियों से प्रसिद्ध; महाकुलात् = महान् कुल से (विवाह करे); स्फीतात् अपि = समृद्ध होने पर भी; संचारिरोगदोषसमन्वितात् = संक्रामक रोग-दोष वाले (कुल से); न = नहीं</Padartha>
+        <Meaning lang="hi" source="ai-draft">श्रोत्रियों के दस पीढ़ियों से प्रसिद्ध महान् कुल से (कन्या ले); पर समृद्ध होने पर भी संक्रामक रोग या दोष वाले कुल से नहीं।</Meaning>
+        <Meaning lang="en" source="ai-draft">From a great family of Vedic scholars renowned for ten generations; but not from one afflicted with hereditary disease or defect, however prosperous.</Meaning>
+        <Explanation lang="hi" source="ai-draft">कन्या के कुल की परख: विद्या-परम्परा और कुल-ख्याति; धन की अपेक्षा स्वास्थ्य को प्रधान माना गया।</Explanation>
+        <Explanation lang="en" source="ai-draft">The bride's family is judged by its tradition of learning and its reputation; health is put above wealth.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="दशपूरुषविख्यातात्" type="सुबन्त" base="दशपूरुषविख्यात" linga="नपुं" vibhakti="पञ्चमी" vachana="एक" karaka="अपादान" sutra="अपादाने पञ्चमी (२.३.२८)" />
+          <Pada form="श्रोत्रियाणाम्" type="सुबन्त" base="श्रोत्रिय" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="महाकुलात्" type="सुबन्त" base="महाकुल" linga="नपुं" vibhakti="पञ्चमी" vachana="एक" karaka="अपादान" sutra="अपादाने पञ्चमी (२.३.२८)" />
+          <Pada form="स्फीतात्" type="सुबन्त" base="स्फीत" linga="नपुं" vibhakti="पञ्चमी" vachana="एक" karaka="विशेषण (कुलात्)" />
+          <Pada form="अपि" type="अव्यय" base="अपि" karaka="विरोध" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="संचारिरोगदोषसमन्वितात्" type="सुबन्त" base="संचारिरोगदोषसमन्वित" linga="नपुं" vibhakti="पञ्चमी" vachana="एक" karaka="अपादान-विशेषण" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="दशपूरुषविख्याताच्छ्रोत्रियाणाम्" split="…विख्यातात् + श्रोत्रियाणाम्" type="श्चुत्व; श् → छ्" sutra="स्तोः श्चुना श्चुः (८.४.४०); शश्छोऽटि (८.४.६३)" />
+          <Sandhiccheda result="स्फीतादपि" split="स्फीतात् + अपि" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="दशपूरुषविख्यातम्" vigraha="दशसु पूरुषेषु विख्यातम्" type="सप्तमी तत्पुरुष" />
+          <Samasta word="महाकुलम्" vigraha="महत् कुलम्" type="कर्मधारय" sutra="आन्महतः समानाधिकरणजातीययोः (६.३.४६)" />
+          <Samasta word="संचारिरोगदोषसमन्वितम्" vigraha="संचारिणः रोगाः दोषाः च, तैः समन्वितम्" type="तृतीया तत्पुरुष" sutra="कर्तृकरणे कृता बहुलम् (२.१.३२)" />
+        </Samasa>
       </Shloka>
       <Shloka number="55" id="ys-0055">
         <SanskritText>एतैरेव गुणैर्युक्तः सवर्णः श्रोत्रियो वरः। यत्नात्परीक्षितः पुंस्त्वे युवा धीमान्जनप्रियः॥</SanskritText>
@@ -2438,11 +2526,35 @@
         </Padaccheda>
         <Anvaya>एतैः एव गुणैः युक्तः, सवर्णः, श्रोत्रियः, पुंस्त्वे यत्नात् परीक्षितः, युवा, धीमान्, जनप्रियः (च) वरः (भवेत्)।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽ।।ऽऽऽ | ।ऽऽऽ।ऽ।ऽ | ऽऽ।ऽ।ऽऽऽ | ।ऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">एतैः एव गुणैः युक्तः = इन्हीं गुणों से युक्त; सवर्णः = समान वर्ण का; श्रोत्रियः = वेदज्ञ; पुंस्त्वे यत्नात् परीक्षितः = पुंसत्व (प्रजनन-सामर्थ्य) में यत्नपूर्वक परखा गया; युवा = युवा; धीमान् = बुद्धिमान्; जनप्रियः = लोकप्रिय; वरः = वर (हो)</Padartha>
+        <Meaning lang="hi" source="ai-draft">वर इन्हीं गुणों से युक्त हो — समान वर्ण का, श्रोत्रिय, पुंसत्व में यत्नपूर्वक परखा हुआ, युवा, बुद्धिमान् और लोकप्रिय।</Meaning>
+        <Meaning lang="en" source="ai-draft">The groom should have these same qualities: of the same varṇa, learned in the Veda, carefully tested for virility, young, intelligent and well liked.</Meaning>
+        <Explanation lang="hi" source="ai-draft">कन्या के समान वर के भी गुण बताए गए हैं।</Explanation>
+        <Explanation lang="en" source="ai-draft">The qualities required of the groom, parallel to those of the bride.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="एतैः" type="सुबन्त (सर्वनाम)" base="एतद्" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="विशेषण (गुणैः)" />
+          <Pada form="एव" type="अव्यय" base="एव" karaka="अवधारण" />
+          <Pada form="गुणैः" type="सुबन्त" base="गुण" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+          <Pada form="युक्तः" type="कृदन्त" base="युज्" dhatu="युजिर् योगे" gana="रुधादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (वरः)" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="सवर्णः" type="सुबन्त" base="सवर्ण" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (वरः)" />
+          <Pada form="श्रोत्रियः" type="सुबन्त" base="श्रोत्रिय" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (वरः)" />
+          <Pada form="वरः" type="सुबन्त" base="वर" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="यत्नात्" type="सुबन्त" base="यत्न" linga="पुं" vibhakti="पञ्चमी" vachana="एक" karaka="हेतु" />
+          <Pada form="परीक्षितः" type="कृदन्त" base="परि + ईक्ष्" dhatu="ईक्ष दर्शने" gana="भ्वादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (वरः)" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="पुंस्त्वे" type="सुबन्त" base="पुंस्त्व" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="विषय (अधिकरण)" sutra="सप्तम्यधिकरणे च (२.३.३६); तस्य भावस्त्वतलौ (५.१.११९)" />
+          <Pada form="युवा" type="सुबन्त" base="युवन्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (वरः)" />
+          <Pada form="धीमान्" type="सुबन्त" base="धीमत्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (वरः)" sutra="तदस्यास्त्यस्मिन्निति मतुप् (५.२.९४)" />
+          <Pada form="जनप्रियः" type="सुबन्त" base="जनप्रिय" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (वरः)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="एतैरेव गुणैर्युक्तः" split="एतैः + एव + गुणैः + युक्तः" type="विसर्ग → र्" sutra="ससजुषो रुः (८.२.६६) — र् शेष" />
+          <Sandhiccheda result="सवर्णः श्रोत्रियो वरः" split="सवर्णः + श्रोत्रियः + वरः" type="विसर्ग (उत्व)" sutra="वा शरि (८.३.३६); ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="सवर्णः" vigraha="समानः वर्णः यस्य सः" type="बहुव्रीहि" sutra="समानस्य छन्दस्यमूर्धप्रभृत्युदर्केषु (६.३.८४)" />
+          <Samasta word="जनप्रियः" vigraha="जनानां प्रियः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="56" id="ys-0056">
         <SanskritText>यदुच्यते द्विजातीनां शूद्राद्दारोपसंग्रहः। नैतन्मम मतं यस्मात्तत्रायं जायते स्वयम्॥</SanskritText>
@@ -2464,11 +2576,38 @@
         </Padaccheda>
         <Anvaya>द्विजातीनां शूद्रात् दारोपसंग्रहः इति यत् उच्यते, एतत् मम मतं न; यस्मात् तत्र अयं स्वयं जायते।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽ।ऽ।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ | ऽऽ।।।ऽऽऽ | ऽऽऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">द्विजातीनाम् = द्विजों का; शूद्रात् = शूद्र (कुल) से; दारोपसंग्रहः = पत्नी-ग्रहण (विवाह); यत् उच्यते = जो कहा जाता है; एतत् मम मतम् न = यह मेरा मत नहीं; यस्मात् = क्योंकि; तत्र = उसमें; अयम् = यह (पति); स्वयम् जायते = स्वयं (पुत्र रूप में) जन्म लेता है</Padartha>
+        <Meaning lang="hi" source="ai-draft">द्विजों का शूद्र (कुल की कन्या) से विवाह जो (कुछ स्मृतियों में) कहा जाता है, वह मेरा मत नहीं; क्योंकि उसमें यह (पति) स्वयं (पुत्र रूप में) जन्म लेता है।</Meaning>
+        <Meaning lang="en" source="ai-draft">What is said (by some) — that twice-born men may take a wife from a Śūdra family — is not my view, for a man is himself born again in her (as his son).</Meaning>
+        <Explanation lang="hi" source="ai-draft">याज्ञवल्क्य यहाँ अन्य स्मृतियों के एक मत को अस्वीकार करते हैं — यह ग्रन्थ के कुछ ऐसे स्थलों में है जहाँ लेखक अपना मत (‘मम मतम्’) स्पष्ट कहता है। यह श्लोक ग्रन्थ-काल की सामाजिक व्यवस्था का वर्णन करता है; आधुनिक विधि इससे भिन्न है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Yājñavalkya rejects a view found in other smṛtis; it is one of the few places where the author states his own opinion (‘mama matam’). The verse describes the social order of its own time; modern law is different.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="यत्" type="सुबन्त (सर्वनाम)" base="यद्" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्म (कर्मवाच्य में उक्त)" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="उच्यते" type="तिङन्त" base="वच्" dhatu="वच परिभाषणे" gana="अदादि" pada="आत्मनेपद (कर्मणि)" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३); वचिस्वपियजादीनां किति (६.१.१५)" />
+          <Pada form="द्विजातीनाम्" type="सुबन्त" base="द्विजाति" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="शूद्रात्" type="सुबन्त" base="शूद्र" linga="पुं" vibhakti="पञ्चमी" vachana="एक" karaka="अपादान" sutra="अपादाने पञ्चमी (२.३.२८)" />
+          <Pada form="दारोपसंग्रहः" type="सुबन्त" base="दारोपसंग्रह" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="एतत्" type="सुबन्त (सर्वनाम)" base="एतद्" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="मम" type="सुबन्त (सर्वनाम)" base="अस्मद्" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="मतम्" type="कृदन्त" base="मन्" dhatu="मन ज्ञाने" gana="दिवादि" pratyaya="क्त" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="निष्ठा (३.२.१०२); मतिबुद्धिपूजार्थेभ्यश्च (३.२.१८८)" />
+          <Pada form="यस्मात्" type="अव्यय" base="यस्मात्" karaka="हेतु (क्योंकि)" />
+          <Pada form="तत्र" type="अव्यय" base="तत्र" karaka="अधिकरण" />
+          <Pada form="अयम्" type="सुबन्त (सर्वनाम)" base="इदम्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="जायते" type="तिङन्त" base="जन्" dhatu="जनी प्रादुर्भावे" gana="दिवादि" pada="आत्मनेपद" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३); ज्ञाजनोर्जा (७.३.७९)" />
+          <Pada form="स्वयम्" type="अव्यय" base="स्वयम्" karaka="अवधारण" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="यदुच्यते" split="यत् + उच्यते" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="शूद्राद्दारोप" split="शूद्रात् + दारोप…" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="दारोपसंग्रहः" split="दार + उपसंग्रहः" type="गुण" sutra="आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="नैतन्मम" split="न + एतत् + मम" type="वृद्धि; अनुनासिक" sutra="वृद्धिरेचि (६.१.८८); यरोऽनुनासिकेऽनुनासिको वा (८.४.४५)" />
+          <Sandhiccheda result="यस्मात्तत्रायम्" split="यस्मात् + तत्र + अयम्" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="दारोपसंग्रहः" vigraha="दाराणाम् उपसंग्रहः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="57" id="ys-0057">
         <SanskritText>तिस्रो वर्णानुपूर्व्येण द्वे तथैका यथाक्रमम्। ब्राह्मणक्षत्रियविशां भार्या स्वा शूद्रजन्मनः॥</SanskritText>
@@ -2486,11 +2625,33 @@
         </Padaccheda>
         <Anvaya>ब्राह्मणक्षत्रियविशां यथाक्रमं वर्णानुपूर्व्येण तिस्रः, द्वे, तथा एका भार्याः (भवन्ति); शूद्रजन्मनः स्वा (एव) भार्या।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या, न-विपुला" source="computed" pattern="ऽऽऽऽ।ऽऽऽ | ऽ।ऽऽ।ऽ।। | ऽ।ऽऽ।।।ऽ | ऽऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">ब्राह्मणक्षत्रियविशाम् = ब्राह्मण, क्षत्रिय और वैश्य की; वर्णानुपूर्व्येण = वर्णों के क्रम से; यथाक्रमम् = क्रमशः; तिस्रः = तीन; द्वे = दो; तथा एका = और एक (पत्नियाँ हो सकती हैं); शूद्रजन्मनः = शूद्र की; स्वा = अपने (वर्ण की ही); भार्या = पत्नी</Padartha>
+        <Meaning lang="hi" source="ai-draft">वर्णों के क्रम से ब्राह्मण की तीन (वर्णों की), क्षत्रिय की दो और वैश्य की एक (अपने ही वर्ण की) पत्नी हो सकती है; शूद्र की पत्नी अपने ही वर्ण की होती है।</Meaning>
+        <Meaning lang="en" source="ai-draft">In the order of the varṇas, a Brāhmaṇa may have wives of three classes, a Kṣatriya of two and a Vaiśya of one; a Śūdra's wife is of his own class.</Meaning>
+        <Explanation lang="hi" source="ai-draft">पिछले श्लोक के अनुसार शूद्र-कन्या को छोड़कर, उच्च वर्ण का पुरुष अपने से नीचे के (द्विज) वर्णों में विवाह कर सकता था (अनुलोम)। यह श्लोक ग्रन्थ-काल की सामाजिक व्यवस्था का वर्णन करता है; आधुनिक विधि इससे भिन्न है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Excluding the Śūdra bride (as in the previous verse), a man could marry within his own and the lower twice-born classes (anuloma marriage). The verse describes the social order of its own time; modern law is different.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="तिस्रः" type="सुबन्त (संख्या)" base="त्रि" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="त्रिचतुरोः स्त्रियां तिसृचतसृ (७.२.९९)" />
+          <Pada form="वर्णानुपूर्व्येण" type="सुबन्त" base="वर्णानुपूर्व्य" linga="नपुं" vibhakti="तृतीया" vachana="एक" karaka="प्रकार (तृतीया)" sutra="प्रकृत्यादिभ्य उपसंख्यानम् (वार्तिक)" />
+          <Pada form="द्वे" type="सुबन्त (संख्या)" base="द्वि" linga="स्त्री" vibhakti="प्रथमा" vachana="द्वि" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तथा" type="अव्यय" base="तथा" karaka="समुच्चय" />
+          <Pada form="एका" type="सुबन्त (संख्या)" base="एक" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="यथाक्रमम्" type="अव्यय" base="यथाक्रमम्" karaka="क्रियाविशेषण (अव्ययीभाव)" />
+          <Pada form="ब्राह्मणक्षत्रियविशाम्" type="सुबन्त" base="ब्राह्मणक्षत्रियविश्" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="भार्या" type="सुबन्त" base="भार्या" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="स्वा" type="सुबन्त (सर्वनाम)" base="स्व" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="शूद्रजन्मनः" type="सुबन्त" base="शूद्रजन्मन्" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="तिस्रो वर्ण" split="तिस्रः + वर्ण" type="विसर्ग (उत्व)" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="वर्णानुपूर्व्येण" split="वर्ण + आनुपूर्व्येण" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="तथैका" split="तथा + एका" type="वृद्धि" sutra="वृद्धिरेचि (६.१.८८)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="वर्णानुपूर्व्यम्" vigraha="वर्णानाम् आनुपूर्व्यम्" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="शूद्रजन्मा" vigraha="शूद्रात् जन्म यस्य सः" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+        </Samasa>
       </Shloka>
       <Shloka number="58" id="ys-0058">
         <SanskritText>ब्राह्मो विवाह आहूय दीयते शक्त्यलंकृता। तज्जः पुनात्युभयतः पुरुषानेकविंशतिम्॥</SanskritText>
@@ -2508,11 +2669,34 @@
         </Padaccheda>
         <Anvaya>(वरम्) आहूय शक्त्यलंकृता (कन्या) दीयते (इति) ब्राह्मः विवाहः; तज्जः उभयतः एकविंशतिं पुरुषान् पुनाति।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या, न-विपुला" source="computed" pattern="ऽऽ।ऽ।ऽऽ। | ऽ।ऽऽ।ऽ।ऽ | ऽऽ।ऽ।।।ऽ | ।।ऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">(वरम्) आहूय = (वर को) बुलाकर; शक्त्यलंकृता = यथाशक्ति अलंकृत (कन्या); दीयते = दी जाती है; ब्राह्मः विवाहः = (यह) ब्राह्म विवाह (है); तज्जः = उससे उत्पन्न (पुत्र); उभयतः = दोनों (पितृ और मातृ) कुलों के; एकविंशतिम् पुरुषान् = इक्कीस पीढ़ियों को; पुनाति = पवित्र करता है</Padartha>
+        <Meaning lang="hi" source="ai-draft">वर को बुलाकर यथाशक्ति अलंकृत कन्या दी जाती है — यह ब्राह्म विवाह है; उससे उत्पन्न पुत्र दोनों कुलों की इक्कीस पीढ़ियों को पवित्र करता है।</Meaning>
+        <Meaning lang="en" source="ai-draft">When the girl, adorned as far as one can afford, is given after inviting the groom, it is the Brāhma marriage; a son born of it purifies twenty-one generations on both sides.</Meaning>
+        <Explanation lang="hi" source="ai-draft">आठ प्रकार के विवाहों का वर्णन यहाँ से आरम्भ होता है (१.५८–१.६१)। ब्राह्म विवाह सर्वश्रेष्ठ माना गया है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The eight forms of marriage are described in 1.58–1.61. The Brāhma form is regarded as the best.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="ब्राह्मः" type="सुबन्त" base="ब्राह्म" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (विवाहः)" sutra="तस्येदम् (४.३.१२०)" />
+          <Pada form="विवाहः" type="सुबन्त" base="विवाह" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="आहूय" type="कृदन्त" base="आ + ह्वे" dhatu="ह्वेञ् स्पर्धायां शब्दे च" gana="भ्वादि" pratyaya="ल्यप्" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१); समासेऽनञ्पूर्वे क्त्वो ल्यप् (७.१.३७); ह्वः सम्प्रसारणम् (६.१.३२)" />
+          <Pada form="दीयते" type="तिङन्त" base="दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pada="आत्मनेपद (कर्मणि)" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३); सार्वधातुके यक् (३.१.६७); घुमास्थागापाजहातिसां हलि (६.४.६६)" />
+          <Pada form="शक्त्यलंकृता" type="कृदन्त" base="अलम् + कृ" dhatu="डुकृञ् करणे" gana="तनादि" pratyaya="क्त" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="कर्म (कर्मवाच्य में उक्त)" sutra="निष्ठा (३.२.१०२); भूषणेऽलम् (१.४.६४)" />
+          <Pada form="तज्जः" type="सुबन्त" base="तज्ज" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="पुनाति" type="तिङन्त" base="पू" dhatu="पूञ् पवने" gana="क्र्यादि" pada="परस्मैपद" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३); प्वादीनां ह्रस्वः (७.३.८०)" />
+          <Pada form="उभयतः" type="अव्यय" base="उभय + तसिल्" karaka="पक्षवाचक" />
+          <Pada form="पुरुषान्" type="सुबन्त" base="पुरुष" linga="पुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="एकविंशतिम्" type="सुबन्त (संख्या)" base="एकविंशति" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (पुरुषान्)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="ब्राह्मो विवाह आहूय" split="ब्राह्मः + विवाहः + आहूय" type="विसर्ग (उत्व); विसर्ग-लोप" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७); भोभगोअघोअपूर्वस्य योऽशि (८.३.१७); लोपः शाकल्यस्य (८.३.१९)" />
+          <Sandhiccheda result="शक्त्यलंकृता" split="शक्ति + अलंकृता" type="यण्" sutra="इको यणचि (६.१.७७)" />
+          <Sandhiccheda result="तज्जः" split="तत् + जः" type="श्चुत्व" sutra="स्तोः श्चुना श्चुः (८.४.४०)" />
+          <Sandhiccheda result="पुनात्युभयतः" split="पुनाति + उभयतः" type="यण्" sutra="इको यणचि (६.१.७७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="शक्त्यलंकृता" vigraha="शक्त्या अलंकृता" type="तृतीया तत्पुरुष" sutra="कर्तृकरणे कृता बहुलम् (२.१.३२)" />
+          <Samasta word="तज्जः" vigraha="तस्मात् जातः" type="उपपद तत्पुरुष" sutra="पञ्चम्यामजातौ (३.२.९८); उपपदमतिङ् (२.२.१९)" />
+        </Samasa>
       </Shloka>
       <Shloka number="59" id="ys-0059">
         <SanskritText>यज्ञस्थ ऋत्विजे दैव आदायार्षस्तु गोद्वयम्। चतुर्दश प्रथमजः पुनात्युत्तरजश्च षट्॥</SanskritText>
@@ -2533,11 +2717,37 @@
         </Padaccheda>
         <Anvaya>यज्ञस्थे ऋत्विजे (दानं) दैवः; गोद्वयम् आदाय (दानं) तु आर्षः; प्रथमजः चतुर्दश, उत्तरजः च षट् पुनाति।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या, न-विपुला" source="computed" pattern="ऽऽ।ऽ।ऽऽ। | ऽऽऽऽ।ऽ।। | ।ऽ।ऽ।।।ऽ | ।ऽऽ।।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">यज्ञस्थे ऋत्विजे = यज्ञ में स्थित ऋत्विक् को (दान) — दैवः = दैव विवाह; गोद्वयम् आदाय = (वर से) दो गायें लेकर (दान) — आर्षः तु = आर्ष विवाह; प्रथमजः = पहले (दैव) से उत्पन्न; चतुर्दश = चौदह को; उत्तरजः च = और बाद वाले (आर्ष) से उत्पन्न; षट् = छह को; पुनाति = पवित्र करता है</Padartha>
+        <Meaning lang="hi" source="ai-draft">यज्ञ में स्थित ऋत्विक् को (कन्या दी जाए) — यह दैव विवाह है; (वर से) दो गायें लेकर (दी जाए) — यह आर्ष विवाह है। पहले से उत्पन्न (पुत्र) चौदह को और दूसरे से उत्पन्न छह को पवित्र करता है।</Meaning>
+        <Meaning lang="en" source="ai-draft">Given to an officiating priest during a sacrifice, it is the Daiva marriage; given after receiving a pair of cattle, the Ārṣa. A son of the first purifies fourteen (generations), of the second six.</Meaning>
+        <Explanation lang="hi" source="ai-draft">दैव और आर्ष विवाह। ‘पुनाति’ से विवाह-प्रकारों का क्रमिक महत्व बताया गया है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The Daiva and Ārṣa forms. The numbers of generations purified rank the forms of marriage.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="यज्ञस्थे" type="सुबन्त" base="यज्ञस्थ" linga="पुं" vibhakti="चतुर्थी" vachana="एक" karaka="विशेषण (ऋत्विजे)" note="‘यज्ञस्थ’ ऋत्विक् का विशेषण; चतुर्थी।" />
+          <Pada form="ऋत्विजे" type="सुबन्त" base="ऋत्विज्" linga="पुं" vibhakti="चतुर्थी" vachana="एक" karaka="सम्प्रदान" sutra="चतुर्थी सम्प्रदाने (२.३.१३)" />
+          <Pada form="दैवः" type="सुबन्त" base="दैव" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय (विवाहः)" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="आदाय" type="कृदन्त" base="आ + दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pratyaya="ल्यप्" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१); समासेऽनञ्पूर्वे क्त्वो ल्यप् (७.१.३७)" />
+          <Pada form="आर्षः" type="सुबन्त" base="आर्ष" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय (विवाहः)" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="विशेषण-द्योतक" />
+          <Pada form="गोद्वयम्" type="सुबन्त" base="गोद्वय" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="चतुर्दश" type="सुबन्त (संख्या)" base="चतुर्दशन्" linga="त्रि" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म (पुरुषान् अध्याहृत)" sutra="कर्मणि द्वितीया (२.३.२); षड्भ्यो लुक् (७.१.२२)" />
+          <Pada form="प्रथमजः" type="सुबन्त" base="प्रथमज" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="पुनाति" type="तिङन्त" base="पू" dhatu="पूञ् पवने" gana="क्र्यादि" pada="परस्मैपद" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३); प्वादीनां ह्रस्वः (७.३.८०)" />
+          <Pada form="उत्तरजः" type="सुबन्त" base="उत्तरज" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="षट्" type="सुबन्त (संख्या)" base="षष्" linga="त्रि" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२); षड्भ्यो लुक् (७.१.२२)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="यज्ञस्थ ऋत्विजे" split="यज्ञस्थे + ऋत्विजे" type="अय् → य्-लोप" sutra="एचोऽयवायावः (६.१.७८); लोपः शाकल्यस्य (८.३.१९)" />
+          <Sandhiccheda result="दैव आदायार्षस्तु" split="दैवः + आदाय + आर्षः + तु" type="विसर्ग-लोप; दीर्घ; स्" sutra="भोभगोअघोअपूर्वस्य योऽशि (८.३.१७); लोपः शाकल्यस्य (८.३.१९); अकः सवर्णे दीर्घः (६.१.१०१); विसर्जनीयस्य सः (८.३.३४)" />
+          <Sandhiccheda result="पुनात्युत्तरजश्च" split="पुनाति + उत्तरजः + च" type="यण्; श्" sutra="इको यणचि (६.१.७७); विसर्जनीयस्य सः (८.३.३४); स्तोः श्चुना श्चुः (८.४.४०)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="यज्ञस्थः" vigraha="यज्ञे तिष्ठति इति" type="उपपद तत्पुरुष" sutra="सुपि स्थः (३.२.४)" />
+          <Samasta word="गोद्वयम्" vigraha="गवोः द्वयम्" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="प्रथमजः" vigraha="प्रथमात् जातः" type="उपपद तत्पुरुष" sutra="पञ्चम्यामजातौ (३.२.९८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="60" id="ys-0060">
         <SanskritText>इत्युक्त्वा चरतां धर्मं सह या दीयतेऽर्थिने। स कायः पावयेत्तज्जः षट्षड्वंश्यान्सहात्मना॥</SanskritText>
@@ -2562,11 +2772,38 @@
         </Padaccheda>
         <Anvaya>‘सह धर्मं चरताम्’ इति उक्त्वा या अर्थिने दीयते, सः कायः; तज्जः आत्मना सह षट् षट् वंश्यान् पावयेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽ।।ऽऽऽ | ।।ऽऽ।ऽ।ऽ | ।ऽऽऽ।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">‘सह धर्मम् चरताम्’ इति उक्त्वा = ‘तुम दोनों साथ-साथ धर्म का आचरण करो’ ऐसा कहकर; या अर्थिने दीयते = जो (कन्या) याचक (वर) को दी जाती है; सः कायः = वह काय (प्राजापत्य) विवाह (है); तज्जः = उससे उत्पन्न; आत्मना सह = अपने सहित; षट् षट् वंश्यान् = (आगे-पीछे के) छह-छह वंशजों को; पावयेत् = पवित्र करता है</Padartha>
+        <Meaning lang="hi" source="ai-draft">‘तुम दोनों साथ-साथ धर्म का आचरण करो’ ऐसा कहकर जो (कन्या) याचना करने वाले (वर) को दी जाती है, वह काय (प्राजापत्य) विवाह है; उससे उत्पन्न (पुत्र) अपने सहित छह-छह वंशजों को पवित्र करता है।</Meaning>
+        <Meaning lang="en" source="ai-draft">When she is given to a suitor with the words ‘Practise dharma together’, it is the Kāya (Prājāpatya) marriage; a son of it purifies six generations before and six after, along with himself.</Meaning>
+        <Explanation lang="hi" source="ai-draft">चौथा प्रशस्त विवाह — काय या प्राजापत्य। ब्राह्म, दैव, आर्ष और काय — ये चार धर्मानुकूल विवाह माने गए।</Explanation>
+        <Explanation lang="en" source="ai-draft">The fourth approved form, the Kāya or Prājāpatya. Brāhma, Daiva, Ārṣa and Kāya are the four forms counted as righteous.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="इति" type="अव्यय" base="इति" karaka="उद्धरण-सूचक" />
+          <Pada form="उक्त्वा" type="कृदन्त" base="वच्" dhatu="वच परिभाषणे" gana="अदादि" pratyaya="क्त्वा" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१); वचिस्वपियजादीनां किति (६.१.१५)" />
+          <Pada form="चरताम्" type="तिङन्त" base="चर्" dhatu="चर गतौ" gana="भ्वादि" pada="परस्मैपद" lakara="लोट्" purusha="प्रथम" vachana="द्वि" karaka="क्रिया" sutra="लोट् च (३.३.१६२)" note="उद्धरण के भीतर: ‘(वर-वधू) दोनों आचरण करें’।" />
+          <Pada form="धर्मम्" type="सुबन्त" base="धर्म" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="सह" type="अव्यय" base="सह" karaka="सह-अर्थ" />
+          <Pada form="या" type="सुबन्त (सर्वनाम)" base="यद्" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="कर्म (कर्मवाच्य में उक्त)" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="दीयते" type="तिङन्त" base="दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pada="आत्मनेपद (कर्मणि)" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३); घुमास्थागापाजहातिसां हलि (६.४.६६)" />
+          <Pada form="अर्थिने" type="सुबन्त" base="अर्थिन्" linga="पुं" vibhakti="चतुर्थी" vachana="एक" karaka="सम्प्रदान" sutra="चतुर्थी सम्प्रदाने (२.३.१३)" />
+          <Pada form="सः" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="कायः" type="सुबन्त" base="काय" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="पावयेत्" type="तिङन्त" base="पू + णिच्" dhatu="पूञ् पवने" gana="क्र्यादि" pada="परस्मैपद (णिजन्त)" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१); हेतुमति च (३.१.२६)" />
+          <Pada form="तज्जः" type="सुबन्त" base="तज्ज" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="षट्" type="सुबन्त (संख्या)" base="षष्" linga="त्रि" vibhakti="द्वितीया" vachana="बहु" karaka="विशेषण (वंश्यान्)" />
+          <Pada form="षट्" type="सुबन्त (संख्या)" base="षष्" linga="त्रि" vibhakti="द्वितीया" vachana="बहु" karaka="विशेषण (वंश्यान्) — वीप्सा" sutra="नित्यवीप्सयोः (८.१.४)" />
+          <Pada form="वंश्यान्" type="सुबन्त" base="वंश्य" linga="पुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="सह" type="अव्यय" base="सह" karaka="सह-अर्थ" />
+          <Pada form="आत्मना" type="सुबन्त" base="आत्मन्" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="सह-योग" sutra="सहयुक्तेऽप्रधाने (२.३.१९)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="इत्युक्त्वा" split="इति + उक्त्वा" type="यण्" sutra="इको यणचि (६.१.७७)" />
+          <Sandhiccheda result="चरतां धर्मम्" split="चरताम् + धर्मम्" type="अनुस्वार" sutra="मोऽनुस्वारः (८.३.२३)" />
+          <Sandhiccheda result="दीयतेऽर्थिने" split="दीयते + अर्थिने" type="पूर्वरूप" sutra="एङः पदान्तादति (६.१.१०९)" />
+          <Sandhiccheda result="स कायः" split="सः + कायः" type="सु-लोप" sutra="एतत्तदोः सुलोपोऽकोरनञ्समासे हलि (६.१.१३२)" />
+          <Sandhiccheda result="सहात्मना" split="सह + आत्मना" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+        </Sandhi>
       </Shloka>
       <Shloka number="61" id="ys-0061">
         <SanskritText>आसुरो द्रविणादानाद्गान्धर्वः समयान्मिथः। राक्षसो युद्धहरणात्पैशाचः कन्यकाछलात्॥</SanskritText>
@@ -2583,11 +2820,34 @@
         </Padaccheda>
         <Anvaya>द्रविणादानात् आसुरः, मिथः समयात् गान्धर्वः, युद्धहरणात् राक्षसः, कन्यकाछलात् पैशाचः (विवाहः)।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या, न-विपुला" source="computed" pattern="ऽ।ऽ।।ऽऽऽ | ऽऽऽ।।ऽ।ऽ | ऽ।ऽऽ।।।ऽ | ऽऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">द्रविणादानात् = (कन्या के लिए) धन लेने से; आसुरः = आसुर (विवाह); मिथः समयात् = परस्पर सहमति से; गान्धर्वः = गान्धर्व; युद्धहरणात् = युद्ध करके हरण से; राक्षसः = राक्षस; कन्यकाछलात् = कन्या को छल से (प्राप्त करने) से; पैशाचः = पैशाच (विवाह होता है)</Padartha>
+        <Meaning lang="hi" source="ai-draft">(कन्या के बदले) धन लेने से आसुर, परस्पर सहमति से गान्धर्व, युद्ध में हरण करने से राक्षस, और कन्या को छल से (प्राप्त करने) से पैशाच विवाह होता है।</Meaning>
+        <Meaning lang="en" source="ai-draft">It is Āsura when money is taken (for the girl), Gāndharva when by mutual agreement, Rākṣasa when she is carried off by force, and Paiśāca when she is obtained by deceit.</Meaning>
+        <Explanation lang="hi" source="ai-draft">शेष चार विवाह-प्रकार। ये पहले चार की तुलना में निन्दित माने गए; पैशाच सबसे निम्न।</Explanation>
+        <Explanation lang="en" source="ai-draft">The remaining four forms. They are ranked below the first four; the Paiśāca is the lowest.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="आसुरः" type="सुबन्त" base="आसुर" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय (विवाहः)" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="द्रविणादानात्" type="सुबन्त" base="द्रविणादान" linga="नपुं" vibhakti="पञ्चमी" vachana="एक" karaka="हेतु" note="हेतु-अर्थ में पञ्चमी।" />
+          <Pada form="गान्धर्वः" type="सुबन्त" base="गान्धर्व" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय (विवाहः)" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="समयात्" type="सुबन्त" base="समय" linga="पुं" vibhakti="पञ्चमी" vachana="एक" karaka="हेतु" />
+          <Pada form="मिथः" type="अव्यय" base="मिथः" karaka="परस्पर" />
+          <Pada form="राक्षसः" type="सुबन्त" base="राक्षस" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय (विवाहः)" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="युद्धहरणात्" type="सुबन्त" base="युद्धहरण" linga="नपुं" vibhakti="पञ्चमी" vachana="एक" karaka="हेतु" />
+          <Pada form="पैशाचः" type="सुबन्त" base="पैशाच" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय (विवाहः)" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="कन्यकाछलात्" type="सुबन्त" base="कन्यकाछल" linga="नपुं" vibhakti="पञ्चमी" vachana="एक" karaka="हेतु" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="आसुरो द्रविणादानात्" split="आसुरः + द्रविण + आदानात्" type="विसर्ग (उत्व); दीर्घ" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७); अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="द्रविणादानाद्गान्धर्वः" split="…आदानात् + गान्धर्वः" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="समयान्मिथः" split="समयात् + मिथः" type="अनुनासिक" sutra="यरोऽनुनासिकेऽनुनासिको वा (८.४.४५)" />
+          <Sandhiccheda result="राक्षसो युद्ध" split="राक्षसः + युद्ध" type="विसर्ग (उत्व)" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="द्रविणादानम्" vigraha="द्रविणस्य आदानम्" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="युद्धहरणम्" vigraha="युद्धेन हरणम्" type="तृतीया तत्पुरुष" sutra="कर्तृकरणे कृता बहुलम् (२.१.३२)" />
+          <Samasta word="कन्यकाछलम्" vigraha="कन्यकायाः छलम्" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="62" id="ys-0062">
         <SanskritText>पाणिर्ग्राह्यः सवर्णासु गृह्णीयात्क्षत्रिया शरम्। वैश्या प्रतोदमादद्याद्वेदने त्वग्रजन्मनः॥</SanskritText>
@@ -2607,11 +2867,35 @@
         </Padaccheda>
         <Anvaya>सवर्णासु पाणिः ग्राह्यः; अग्रजन्मनः वेदने तु क्षत्रिया शरं गृह्णीयात्, वैश्या प्रतोदम् आदद्यात्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽऽ।ऽऽ। | ऽऽऽऽ।ऽ।। | ऽऽ।ऽ।ऽऽऽ | ऽ।ऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">सवर्णासु = समान वर्ण की (कन्याओं के विवाह) में; पाणिः ग्राह्यः = हाथ पकड़ा जाए; अग्रजन्मनः वेदने तु = उच्च वर्ण के (वर से) विवाह में तो; क्षत्रिया = क्षत्रिय कन्या; शरम् गृह्णीयात् = बाण पकड़े; वैश्या = वैश्य कन्या; प्रतोदम् आददात् = चाबुक (प्रतोद) पकड़े</Padartha>
+        <Meaning lang="hi" source="ai-draft">समान वर्ण की (कन्या के विवाह) में पाणिग्रहण होता है; उच्च वर्ण के (वर से) विवाह में क्षत्रिय कन्या बाण और वैश्य कन्या चाबुक पकड़े।</Meaning>
+        <Meaning lang="en" source="ai-draft">With brides of the same varṇa the hand is taken; when marrying a man of higher varṇa, a Kṣatriya bride should hold an arrow and a Vaiśya bride a goad.</Meaning>
+        <Explanation lang="hi" source="ai-draft">पाणिग्रहण के स्थान पर अनुलोम विवाह में प्रतीकात्मक वस्तु (बाण, प्रतोद) का ग्रहण। यह श्लोक ग्रन्थ-काल की सामाजिक व्यवस्था का वर्णन करता है; आधुनिक विधि इससे भिन्न है।</Explanation>
+        <Explanation lang="en" source="ai-draft">In anuloma marriages a symbolic object (arrow, goad) is held in place of the hand-clasp. The verse describes the social order of its own time; modern law is different.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="पाणिः" type="सुबन्त" base="पाणि" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्म (कर्मवाच्य में उक्त)" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="ग्राह्यः" type="कृदन्त" base="ग्रह्" dhatu="ग्रह उपादाने" gana="क्र्यादि" pratyaya="ण्यत्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="ऋहलोर्ण्यत् (३.१.१२४)" />
+          <Pada form="सवर्णासु" type="सुबन्त" base="सवर्णा" linga="स्त्री" vibhakti="सप्तमी" vachana="बहु" karaka="अधिकरण (विषय)" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="गृह्णीयात्" type="तिङन्त" base="ग्रह्" dhatu="ग्रह उपादाने" gana="क्र्यादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१); ग्रहिज्यावयिव्यधिवष्टिविचतिवृश्चतिपृच्छतिभृज्जतीनां ङिति च (६.१.१६)" />
+          <Pada form="क्षत्रिया" type="सुबन्त" base="क्षत्रिया" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="शरम्" type="सुबन्त" base="शर" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="वैश्या" type="सुबन्त" base="वैश्या" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="प्रतोदम्" type="सुबन्त" base="प्रतोद" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="आदद्यात्" type="तिङन्त" base="आ + दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="वेदने" type="सुबन्त" base="वेदन" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण (विषय)" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="विरोध-द्योतक" />
+          <Pada form="अग्रजन्मनः" type="सुबन्त" base="अग्रजन्मन्" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="पाणिर्ग्राह्यः" split="पाणिः + ग्राह्यः" type="विसर्ग → र्" sutra="ससजुषो रुः (८.२.६६) — र् शेष" />
+          <Sandhiccheda result="प्रतोदमादद्याद्वेदने" split="प्रतोदम् + आदद्यात् + वेदने" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="त्वग्रजन्मनः" split="तु + अग्रजन्मनः" type="यण्" sutra="इको यणचि (६.१.७७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="सवर्णा" vigraha="समानः वर्णः यस्याः सा" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+          <Samasta word="अग्रजन्मा" vigraha="अग्रं जन्म यस्य सः" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+        </Samasa>
       </Shloka>
       <Shloka number="63" id="ys-0063">
         <SanskritText>पिता पितामहो भ्राता सकुल्यो जननी तथा। कन्याप्रदः पूर्वनाशे प्रकृतिस्थः परः परः॥</SanskritText>
@@ -2630,11 +2914,35 @@
         </Padaccheda>
         <Anvaya>पिता, पितामहः, भ्राता, सकुल्यः, तथा जननी (इति) कन्याप्रदः; पूर्वनाशे प्रकृतिस्थः परः परः (कन्याप्रदः)।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या, र-विपुला" source="computed" pattern="।ऽ।ऽ।ऽऽऽ | ।ऽऽ।।ऽ।ऽ | ऽऽ।ऽऽ।ऽऽ | ।।ऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">पिता = पिता; पितामहः = पितामह; भ्राता = भाई; सकुल्यः = कुल का (सम्बन्धी); तथा जननी = और माता; कन्याप्रदः = कन्यादान करने वाले (हैं); पूर्वनाशे = पहले के न रहने पर; प्रकृतिस्थः = स्वस्थ-चित्त; परः परः = अगला-अगला</Padartha>
+        <Meaning lang="hi" source="ai-draft">पिता, पितामह, भाई, कुल के (सम्बन्धी) और माता — (क्रम से) कन्यादान करने वाले हैं; पहले के न रहने पर अगला-अगला, यदि वह स्वस्थ-चित्त हो।</Meaning>
+        <Meaning lang="en" source="ai-draft">The father, the paternal grandfather, a brother, a kinsman, and the mother are, in that order, the givers of a girl; if the earlier is dead, each next one, provided he is of sound mind.</Meaning>
+        <Explanation lang="hi" source="ai-draft">कन्यादान का अधिकार किसे है, इसका क्रम।</Explanation>
+        <Explanation lang="en" source="ai-draft">The order of persons entitled to give a girl in marriage.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="पिता" type="सुबन्त" base="पितृ" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="पितामहः" type="सुबन्त" base="पितामह" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="भ्राता" type="सुबन्त" base="भ्रातृ" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="सकुल्यः" type="सुबन्त" base="सकुल्य" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="जननी" type="सुबन्त" base="जननी" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तथा" type="अव्यय" base="तथा" karaka="समुच्चय" />
+          <Pada form="कन्याप्रदः" type="सुबन्त" base="कन्याप्रद" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="आतोऽनुपसर्गे कः (३.२.३)" />
+          <Pada form="पूर्वनाशे" type="सुबन्त" base="पूर्वनाश" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="प्रकृतिस्थः" type="सुबन्त" base="प्रकृतिस्थ" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (परः)" />
+          <Pada form="परः" type="सुबन्त" base="पर" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="परः" type="सुबन्त" base="पर" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य — वीप्सा" sutra="नित्यवीप्सयोः (८.१.४)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="पितामहो भ्राता" split="पितामहः + भ्राता" type="विसर्ग (उत्व)" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="सकुल्यो जननी" split="सकुल्यः + जननी" type="विसर्ग (उत्व)" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="परः परः" split="परः + परः" type="विसर्ग यथावत्" sutra="कुप्वोः ≍क≍पौ च (८.३.३७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="कन्याप्रदः" vigraha="कन्यां प्रददाति इति" type="उपपद तत्पुरुष" sutra="उपपदमतिङ् (२.२.१९)" />
+          <Samasta word="पूर्वनाशः" vigraha="पूर्वस्य नाशः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="प्रकृतिस्थः" vigraha="प्रकृतौ तिष्ठति इति" type="उपपद तत्पुरुष" sutra="सुपि स्थः (३.२.४)" />
+        </Samasa>
       </Shloka>
       <Shloka number="64" id="ys-0064">
         <SanskritText>अप्रयच्छन्समाप्नोति भ्रूणहत्यामृतावृतौ। गम्यं त्वभावे दातॄणां कन्या कुर्यात्स्वयंवरम्॥</SanskritText>
@@ -2654,11 +2962,34 @@
         </Padaccheda>
         <Anvaya>अप्रयच्छन् ऋतौ ऋतौ भ्रूणहत्यां समाप्नोति; दातॄणाम् अभावे तु कन्या गम्यं स्वयंवरं कुर्यात्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या, म-विपुला" source="computed" pattern="ऽ।ऽऽ।ऽऽऽ | ऽ।ऽऽ।ऽ।ऽ | ऽऽ।ऽऽऽऽऽ | ऽऽऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">अप्रयच्छन् = (कन्या का) दान न करता हुआ (दाता); ऋतौ ऋतौ = प्रत्येक ऋतु में; भ्रूणहत्याम् = भ्रूणहत्या (के पाप) को; समाप्नोति = प्राप्त होता है; दातॄणाम् अभावे तु = दाताओं के न होने पर तो; कन्या = कन्या; गम्यम् = योग्य (वर) का; स्वयंवरम् कुर्यात् = स्वयं वरण करे</Padartha>
+        <Meaning lang="hi" source="ai-draft">(योग्य समय पर) कन्या का दान न करने वाला (दाता) प्रत्येक ऋतु में भ्रूणहत्या के पाप का भागी होता है; दाताओं के न होने पर कन्या स्वयं योग्य वर का वरण करे।</Meaning>
+        <Meaning lang="en" source="ai-draft">One who fails to give her away incurs the sin of killing an embryo at each of her seasons; if there are no givers, the girl may herself choose a suitable husband.</Meaning>
+        <Explanation lang="hi" source="ai-draft">कन्यादान में विलम्ब को दोष माना गया है। अभिभावक न होने पर कन्या को स्वयंवर का अधिकार दिया गया है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Delay in arranging a girl's marriage is treated as a fault. If she has no guardian, she may choose her own husband.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="अप्रयच्छन्" type="कृदन्त" base="नञ् + प्र + दा" dhatu="दाण् दाने" gana="भ्वादि" pratyaya="शतृ" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="लटः शतृशानचावप्रथमासमानाधिकरणे (३.२.१२४); पाघ्राध्मास्था… (७.३.७८)" />
+          <Pada form="समाप्नोति" type="तिङन्त" base="सम् + आ + आप्" dhatu="आप्लृ व्याप्तौ" gana="स्वादि" pada="परस्मैपद" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३)" />
+          <Pada form="भ्रूणहत्याम्" type="सुबन्त" base="भ्रूणहत्या" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="ऋतौ" type="सुबन्त" base="ऋतु" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण (काल)" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="ऋतौ" type="सुबन्त" base="ऋतु" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण (काल) — वीप्सा" sutra="नित्यवीप्सयोः (८.१.४)" />
+          <Pada form="गम्यम्" type="कृदन्त" base="गम्" dhatu="गम्लृ गतौ" gana="भ्वादि" pratyaya="यत्" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (स्वयंवरम्)" sutra="अचो यत् (३.१.९७); पोरदुपधात् (३.१.९८)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="विरोध-द्योतक" />
+          <Pada form="अभावे" type="सुबन्त" base="अभाव" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="दातॄणाम्" type="सुबन्त" base="दातृ" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०); नामि (६.४.३)" />
+          <Pada form="कन्या" type="सुबन्त" base="कन्या" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="कुर्यात्" type="तिङन्त" base="कृ" dhatu="डुकृञ् करणे" gana="तनादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="स्वयंवरम्" type="सुबन्त" base="स्वयंवर" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="ऋतावृतौ" split="ऋतौ + ऋतौ" type="आव्" sutra="एचोऽयवायावः (६.१.७८)" />
+          <Sandhiccheda result="गम्यं त्वभावे" split="गम्यम् + तु + अभावे" type="अनुस्वार; यण्" sutra="मोऽनुस्वारः (८.३.२३); इको यणचि (६.१.७७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="भ्रूणहत्या" vigraha="भ्रूणस्य हत्या" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="स्वयंवरः" vigraha="स्वयं वरणम्" type="सुप्सुपा समास" sutra="सह सुपा (२.१.४)" />
+        </Samasa>
       </Shloka>
       <Shloka number="65" id="ys-0065">
         <SanskritText>सकृत्प्रदीयते कन्या हरंस्तां चोरदण्डभाक्। दत्तामपि हरेत्पूर्वाच्छ्रेयांश्चेद्वर आव्रजेत्॥</SanskritText>
@@ -2680,11 +3011,36 @@
         </Padaccheda>
         <Anvaya>कन्या सकृत् प्रदीयते; तां हरन् चोरदण्डभाक्; श्रेयान् वरः चेत् आव्रजेत्, दत्ताम् अपि पूर्वात् हरेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽ।ऽ।ऽऽऽ | ।ऽऽऽ।ऽ।ऽ | ऽऽ।।।ऽऽऽ | ऽऽऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">कन्या सकृत् प्रदीयते = कन्या एक ही बार दी जाती है; ताम् हरन् = उसे (देने के बाद) छीनने वाला; चोरदण्डभाक् = चोर के दण्ड का भागी; श्रेयान् वरः चेत् आव्रजेत् = यदि (पहले से) श्रेष्ठ वर आ जाए; दत्ताम् अपि = (वाणी से) दी गई को भी; पूर्वात् हरेत् = पहले (वर) से वापस ले ले</Padartha>
+        <Meaning lang="hi" source="ai-draft">कन्या एक ही बार दी जाती है; उसे (देने के बाद) छीनने वाला चोर के दण्ड का भागी है। यदि (पहले से) श्रेष्ठ वर आ जाए, तो (वचन से) दी गई कन्या को भी पहले वर से वापस ले सकता है।</Meaning>
+        <Meaning lang="en" source="ai-draft">A girl is given only once; one who takes her back is liable to a thief's punishment. But if a better suitor comes, he may take back even a girl (only verbally) promised to the earlier one.</Meaning>
+        <Explanation lang="hi" source="ai-draft">विवाह के बाद कन्या वापस नहीं ली जा सकती। अपवाद केवल वाग्दान (सगाई) की अवस्था में — यदि अधिक योग्य वर मिले।</Explanation>
+        <Explanation lang="en" source="ai-draft">A bride cannot be taken back after the marriage. The exception applies only at the betrothal stage, if a better groom appears.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="सकृत्" type="अव्यय" base="सकृत्" karaka="संख्या-क्रियाविशेषण (एक बार)" />
+          <Pada form="प्रदीयते" type="तिङन्त" base="प्र + दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pada="आत्मनेपद (कर्मणि)" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३); घुमास्थागापाजहातिसां हलि (६.४.६६)" />
+          <Pada form="कन्या" type="सुबन्त" base="कन्या" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="कर्म (कर्मवाच्य में उक्त)" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="हरन्" type="कृदन्त" base="हृ" dhatu="हृञ् हरणे" gana="भ्वादि" pratyaya="शतृ" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="लटः शतृशानचावप्रथमासमानाधिकरणे (३.२.१२४)" />
+          <Pada form="ताम्" type="सुबन्त (सर्वनाम)" base="तद्" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="चोरदण्डभाक्" type="सुबन्त" base="चोरदण्डभाज्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="भजो ण्विः (३.२.६२)" />
+          <Pada form="दत्ताम्" type="कृदन्त" base="दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pratyaya="क्त" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="निष्ठा (३.२.१०२); दो दद् घोः (७.४.४६)" />
+          <Pada form="अपि" type="अव्यय" base="अपि" karaka="अतिशय" />
+          <Pada form="हरेत्" type="तिङन्त" base="हृ" dhatu="हृञ् हरणे" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="पूर्वात्" type="सुबन्त" base="पूर्व" linga="पुं" vibhakti="पञ्चमी" vachana="एक" karaka="अपादान" sutra="अपादाने पञ्चमी (२.३.२८)" />
+          <Pada form="श्रेयान्" type="सुबन्त" base="श्रेयस्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (वरः)" sutra="द्विवचनविभज्योपपदे तरबीयसुनौ (५.३.५७); प्रशस्यस्य श्रः (५.३.६०)" />
+          <Pada form="चेत्" type="अव्यय" base="चेत्" karaka="शर्त (यदि)" />
+          <Pada form="वरः" type="सुबन्त" base="वर" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="आव्रजेत्" type="तिङन्त" base="आ + व्रज्" dhatu="व्रज गतौ" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="हरंस्ताम्" split="हरन् + ताम्" type="न् → रु → स्, अनुस्वार" sutra="नश्छव्यप्रशान् (८.३.७); अत्रानुनासिकः पूर्वस्य तु वा (८.३.२); विसर्जनीयस्य सः (८.३.३४)" />
+          <Sandhiccheda result="चोरदण्डभाक्" split="चोरदण्डभाज् (पदान्त)" type="कुत्व; चर्त्व" sutra="चोः कुः (८.२.३०); वावसाने (८.४.५६)" />
+          <Sandhiccheda result="पूर्वाच्छ्रेयांश्चेद्वर आव्रजेत्" split="पूर्वात् + श्रेयान् + चेत् + वरः + आव्रजेत्" type="श्चुत्व, छत्व; रु; जश्त्व; विसर्ग-लोप" sutra="स्तोः श्चुना श्चुः (८.४.४०); शश्छोऽटि (८.४.६३); नश्छव्यप्रशान् (८.३.७); अत्रानुनासिकः पूर्वस्य तु वा (८.३.२); विसर्जनीयस्य सः (८.३.३४); झलां जशोऽन्ते (८.२.३९); भोभगोअघोअपूर्वस्य योऽशि (८.३.१७); लोपः शाकल्यस्य (८.३.१९)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="चोरदण्डभाक्" vigraha="चोरस्य दण्डं भजते इति" type="उपपद तत्पुरुष" sutra="उपपदमतिङ् (२.२.१९)" />
+        </Samasa>
       </Shloka>
       <Shloka number="66" id="ys-0066">
         <SanskritText>अनाख्याय ददद्दोषं दण्ड्य उत्तमसाहसम्। अदुष्टां तु त्यजन्दण्ड्यो दूषयंस्तु मृषा शतम्॥</SanskritText>
@@ -2705,11 +3061,36 @@
         </Padaccheda>
         <Anvaya>दोषम् अनाख्याय ददत् उत्तमसाहसं दण्ड्यः; अदुष्टां तु त्यजन् दण्ड्यः; मृषा दूषयन् तु शतं (दण्ड्यः)।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽऽ।।ऽऽऽ | ऽ।ऽ।।ऽ।। | ।ऽऽऽ।ऽऽऽ | ऽ।ऽ।।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">दोषम् अनाख्याय = दोष बताए बिना; ददत् = (कन्या) देने वाला; उत्तमसाहसम् दण्ड्यः = उत्तम-साहस (सबसे बड़े) दण्ड के योग्य; अदुष्टाम् तु त्यजन् = निर्दोष (पत्नी) को त्यागने वाला; दण्ड्यः = दण्डनीय (है); मृषा दूषयन् तु = झूठा दोष लगाने वाला; शतम् = सौ (पण) (दण्ड्य)</Padartha>
+        <Meaning lang="hi" source="ai-draft">(कन्या का) दोष बताए बिना उसे देने वाला उत्तम-साहस दण्ड के योग्य है; निर्दोष (पत्नी) को त्यागने वाला भी दण्डनीय है; और झूठा दोष लगाने वाला सौ (पण) दण्ड के योग्य है।</Meaning>
+        <Meaning lang="en" source="ai-draft">One who gives (a girl) without disclosing her defects should be fined the highest amercement; one who abandons a blameless (wife) is also punishable; one who falsely accuses her, a hundred (paṇas).</Meaning>
+        <Explanation lang="hi" source="ai-draft">विवाह-सम्बन्ध में छल और अन्याय के लिए दण्ड। ‘उत्तमसाहस’ धर्मशास्त्र में सबसे बड़ा आर्थिक दण्ड है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Penalties for deceit and injustice in marriage. The ‘highest amercement’ (uttama-sāhasa) is the largest fine in Dharmaśāstra.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="अनाख्याय" type="कृदन्त" base="नञ् + आ + ख्या" dhatu="ख्या प्रकथने" gana="अदादि" pratyaya="ल्यप्" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१); समासेऽनञ्पूर्वे क्त्वो ल्यप् (७.१.३७)" />
+          <Pada form="ददत्" type="कृदन्त" base="दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pratyaya="शतृ" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="लटः शतृशानचावप्रथमासमानाधिकरणे (३.२.१२४); नाभ्यस्ताच्छतुः (७.१.७८)" />
+          <Pada form="दोषम्" type="सुबन्त" base="दोष" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="दण्ड्यः" type="सुबन्त" base="दण्ड्य" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="दण्डादिभ्यो यत् (५.१.६६)" />
+          <Pada form="उत्तमसाहसम्" type="सुबन्त" base="उत्तमसाहस" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म (अकथित)" sutra="अकथितं च (१.४.५१)" />
+          <Pada form="अदुष्टाम्" type="कृदन्त" base="नञ् + दुष्" dhatu="दुष वैकृत्ये" gana="दिवादि" pratyaya="क्त" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="विरोध-द्योतक" />
+          <Pada form="त्यजन्" type="कृदन्त" base="त्यज्" dhatu="त्यज हानौ" gana="भ्वादि" pratyaya="शतृ" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="लटः शतृशानचावप्रथमासमानाधिकरणे (३.२.१२४)" />
+          <Pada form="दण्ड्यः" type="सुबन्त" base="दण्ड्य" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="दण्डादिभ्यो यत् (५.१.६६)" />
+          <Pada form="दूषयन्" type="कृदन्त" base="दुष् + णिच्" dhatu="दुष वैकृत्ये" gana="दिवादि" pratyaya="शतृ" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="लटः शतृशानचावप्रथमासमानाधिकरणे (३.२.१२४); दोषो णौ (६.४.९०)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="विरोध-द्योतक" />
+          <Pada form="मृषा" type="अव्यय" base="मृषा" karaka="असत्य" />
+          <Pada form="शतम्" type="सुबन्त" base="शत" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म (अकथित)" sutra="अकथितं च (१.४.५१)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="ददद्दोषम्" split="ददत् + दोषम्" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="दण्ड्य उत्तम" split="दण्ड्यः + उत्तम" type="विसर्ग-लोप" sutra="भोभगोअघोअपूर्वस्य योऽशि (८.३.१७); लोपः शाकल्यस्य (८.३.१९)" />
+          <Sandhiccheda result="त्यजन्दण्ड्यो दूषयंस्तु" split="त्यजन् + दण्ड्यः + दूषयन् + तु" type="विसर्ग (उत्व); न् → रु → स्" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७); नश्छव्यप्रशान् (८.३.७); अत्रानुनासिकः पूर्वस्य तु वा (८.३.२); विसर्जनीयस्य सः (८.३.३४)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="उत्तमसाहसम्" vigraha="उत्तमं साहसम्" type="कर्मधारय" sutra="विशेषणं विशेष्येण बहुलम् (२.१.५७)" />
+          <Samasta word="अदुष्टा" vigraha="न दुष्टा" type="नञ् तत्पुरुष" sutra="नञ् (२.२.६)" />
+        </Samasa>
       </Shloka>
       <Shloka number="67" id="ys-0067">
         <SanskritText>अक्षता च क्षता चैव पुनर्भूः संस्कृता पुनः। स्वैरिणी या पतिं हित्वा सवर्णं कामतः श्रयेत्॥</SanskritText>
@@ -2732,11 +3113,38 @@
         </Padaccheda>
         <Anvaya>अक्षता क्षता च एव पुनः संस्कृता पुनर्भूः; या पतिं हित्वा कामतः सवर्णं श्रयेत् (सा) स्वैरिणी।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽ।ऽऽ।ऽऽ। | ।ऽऽऽ।ऽ।ऽ | ऽ।ऽऽ।ऽऽऽ | ।ऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">अक्षता = (पहले विवाह में) अक्षत; क्षता च एव = या क्षत; पुनः संस्कृता = फिर से (विवाह-)संस्कार की गई; पुनर्भूः = पुनर्भू (कहलाती है); या पतिम् हित्वा = जो पति को छोड़कर; कामतः = अपनी इच्छा से; सवर्णम् श्रयेत् = समान वर्ण के (पुरुष) का आश्रय ले; स्वैरिणी = स्वैरिणी (कहलाती है)</Padartha>
+        <Meaning lang="hi" source="ai-draft">(पहले विवाह में) अक्षत हो या क्षत, जिसका फिर से विवाह-संस्कार हुआ हो, वह ‘पुनर्भू’ है; जो पति को छोड़कर अपनी इच्छा से समान वर्ण के पुरुष का आश्रय ले, वह ‘स्वैरिणी’ है।</Meaning>
+        <Meaning lang="en" source="ai-draft">A woman, whether virgin or not, who is married a second time is a punarbhū; one who leaves her husband and of her own will goes to a man of her own varṇa is a svairiṇī.</Meaning>
+        <Explanation lang="hi" source="ai-draft">पुनर्विवाहित स्त्री के दो प्रकार की परिभाषा; ये शब्द आगे पुत्रों के प्रकार (पौनर्भव आदि) में काम आते हैं। यह श्लोक ग्रन्थ-काल की सामाजिक व्यवस्था का वर्णन करता है; आधुनिक विधि इससे भिन्न है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Definitions of two kinds of remarried woman; the terms are used later for classes of sons (e.g. paunarbhava). The verse describes the social order of its own time; modern law is different.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="अक्षता" type="सुबन्त" base="अक्षता" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="क्षता" type="कृदन्त" base="क्षण्" dhatu="क्षणु हिंसायाम्" gana="तनादि" pratyaya="क्त" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" sutra="निष्ठा (३.२.१०२); अनुदात्तोपदेशवनतितनोत्यादीनामनुनासिकलोपो झलि क्ङिति (६.४.३७)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="एव" type="अव्यय" base="एव" karaka="अवधारण" />
+          <Pada form="पुनर्भूः" type="सुबन्त" base="पुनर्भू" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="संस्कृता" type="कृदन्त" base="सम् + कृ" dhatu="डुकृञ् करणे" gana="तनादि" pratyaya="क्त" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="निष्ठा (३.२.१०२); सम्परिभ्यां करोतौ भूषणे (६.१.१३७)" />
+          <Pada form="पुनः" type="अव्यय" base="पुनः" karaka="पुनरावृत्ति" />
+          <Pada form="स्वैरिणी" type="सुबन्त" base="स्वैरिणी" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="या" type="सुबन्त (सर्वनाम)" base="यद्" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="पतिम्" type="सुबन्त" base="पति" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="हित्वा" type="कृदन्त" base="हा" dhatu="ओहाक् त्यागे" gana="जुहोत्यादि" pratyaya="क्त्वा" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१); जहातेश्च क्त्वि (७.४.४३)" />
+          <Pada form="सवर्णम्" type="सुबन्त" base="सवर्ण" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="कामतः" type="अव्यय" base="काम + तसिल्" karaka="प्रकारवाचक" />
+          <Pada form="श्रयेत्" type="तिङन्त" base="श्रि" dhatu="श्रिञ् सेवायाम्" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="चैव" split="च + एव" type="वृद्धि" sutra="वृद्धिरेचि (६.१.८८)" />
+          <Sandhiccheda result="पतिं हित्वा" split="पतिम् + हित्वा" type="अनुस्वार" sutra="मोऽनुस्वारः (८.३.२३)" />
+          <Sandhiccheda result="सवर्णं कामतः" split="सवर्णम् + कामतः" type="अनुस्वार" sutra="मोऽनुस्वारः (८.३.२३)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="अक्षता" vigraha="न क्षता" type="नञ् तत्पुरुष" sutra="नञ् (२.२.६)" />
+          <Samasta word="पुनर्भूः" vigraha="पुनः भवति इति" type="उपपद तत्पुरुष (क्विप्)" sutra="भुवः संज्ञान्तरयोः (३.२.१७९)" />
+        </Samasa>
       </Shloka>
       <Shloka number="68" id="ys-0068">
         <SanskritText>अपुत्रां गुर्वनुज्ञातो देवरः पुत्रकाम्यया। सपिण्डो वा सगोत्रो वा घृताभ्यक्त ऋतावियात्॥</SanskritText>
@@ -2755,11 +3163,35 @@
         </Padaccheda>
         <Anvaya>गुर्वनुज्ञातः देवरः सपिण्डः सगोत्रः वा घृताभ्यक्तः (सन्) पुत्रकाम्यया अपुत्राम् ऋतौ इयात्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽऽऽ।ऽऽऽ | ऽ।ऽऽ।ऽ।ऽ | ।ऽऽऽ।ऽऽऽ | ।ऽऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">अपुत्राम् = पुत्रहीन (विधवा) के पास; गुर्वनुज्ञातः = गुरुजनों की अनुमति पाकर; देवरः = देवर; सपिण्डः वा सगोत्रः वा = या सपिण्ड या सगोत्र (पुरुष); घृताभ्यक्तः = शरीर पर घी लगाए हुए; पुत्रकाम्यया = पुत्र की इच्छा से; ऋतौ = ऋतुकाल में; इयात् = जाए</Padartha>
+        <Meaning lang="hi" source="ai-draft">पुत्रहीन (विधवा) के पास गुरुजनों की अनुमति से देवर, या सपिण्ड, या सगोत्र पुरुष, शरीर पर घी लगाकर, केवल पुत्र की इच्छा से, ऋतुकाल में जाए।</Meaning>
+        <Meaning lang="en" source="ai-draft">With the elders' permission, a husband's brother, or a sapiṇḍa, or a man of the same gotra, his body anointed with ghee, may approach a sonless (widow) in her season, solely from the desire for a son.</Meaning>
+        <Explanation lang="hi" source="ai-draft">यह ‘नियोग’ की प्राचीन विधि है, जिसका उद्देश्य केवल मृत पति के वंश के लिए पुत्र प्राप्त करना था। कठोर नियम (अनुमति, घी, केवल ऋतु में) इसे कामना से अलग रखते हैं। यह श्लोक ग्रन्थ-काल की सामाजिक व्यवस्था का वर्णन करता है; आधुनिक विधि इससे भिन्न है।</Explanation>
+        <Explanation lang="en" source="ai-draft">This describes niyoga, an ancient practice whose only aim was a son for the dead husband's line. Its strict conditions (permission, ghee, only in season) separate it from desire. The verse describes the social order of its own time; modern law is different.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="अपुत्राम्" type="सुबन्त" base="अपुत्रा" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म (गत्यर्थक धातु)" sutra="गत्यर्थकर्मणि द्वितीयाचतुर्थ्यौ चेष्टायामनध्वनि (२.३.१२)" />
+          <Pada form="गुर्वनुज्ञातः" type="कृदन्त" base="अनु + ज्ञा" dhatu="ज्ञा अवबोधने" gana="क्र्यादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (कर्ता)" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="देवरः" type="सुबन्त" base="देवर" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="पुत्रकाम्यया" type="सुबन्त" base="पुत्रकाम्या" linga="स्त्री" vibhakti="तृतीया" vachana="एक" karaka="हेतु" sutra="हेतौ (२.३.२३)" />
+          <Pada form="सपिण्डः" type="सुबन्त" base="सपिण्ड" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="वा" type="अव्यय" base="वा" karaka="विकल्प" />
+          <Pada form="सगोत्रः" type="सुबन्त" base="सगोत्र" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="वा" type="अव्यय" base="वा" karaka="विकल्प" />
+          <Pada form="घृताभ्यक्तः" type="कृदन्त" base="अभि + अञ्ज्" dhatu="अञ्जू व्यक्तिम्रक्षणकान्तिगतिषु" gana="रुधादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (कर्ता)" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="ऋतौ" type="सुबन्त" base="ऋतु" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण (काल)" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="इयात्" type="तिङन्त" base="इ" dhatu="इण् गतौ" gana="अदादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="गुर्वनुज्ञातो देवरः" split="गुरु + अनुज्ञातः + देवरः" type="यण्; विसर्ग (उत्व)" sutra="इको यणचि (६.१.७७); ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="सपिण्डो वा सगोत्रो वा" split="सपिण्डः + वा; सगोत्रः + वा" type="विसर्ग (उत्व)" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="घृताभ्यक्त ऋतावियात्" split="घृताभ्यक्तः + ऋतौ + इयात्" type="विसर्ग-लोप; आव्" sutra="भोभगोअघोअपूर्वस्य योऽशि (८.३.१७); लोपः शाकल्यस्य (८.३.१९); एचोऽयवायावः (६.१.७८)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="अपुत्रा" vigraha="अविद्यमानः पुत्रः यस्याः सा" type="नञ्-बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+          <Samasta word="गुर्वनुज्ञातः" vigraha="गुरुभिः अनुज्ञातः" type="तृतीया तत्पुरुष" sutra="कर्तृकरणे कृता बहुलम् (२.१.३२)" />
+          <Samasta word="घृताभ्यक्तः" vigraha="घृतेन अभ्यक्तः" type="तृतीया तत्पुरुष" sutra="कर्तृकरणे कृता बहुलम् (२.१.३२)" />
+        </Samasa>
       </Shloka>
       <Shloka number="69" id="ys-0069">
         <SanskritText>आगर्भसंभवाद्गच्छेत्पतितस्त्वन्यथा भवेत्। अनेन विधिना जातः क्षेत्रजोऽस्य भवेत्सुतः॥</SanskritText>
@@ -2780,11 +3212,36 @@
         </Padaccheda>
         <Anvaya>आगर्भसंभवात् गच्छेत्; अन्यथा तु पतितः भवेत्; अनेन विधिना जातः सुतः अस्य क्षेत्रजः भवेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽ।ऽ।ऽऽऽ | ।।ऽऽ।ऽ।ऽ | ।ऽ।।।ऽऽऽ | ऽ।ऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">आगर्भसंभवात् = गर्भ ठहरने तक (ही); गच्छेत् = जाए; अन्यथा तु = अन्यथा तो; पतितः भवेत् = पतित होता है; अनेन विधिना जातः सुतः = इस विधि से उत्पन्न पुत्र; अस्य = उस (मृत पति) का; क्षेत्रजः भवेत् = क्षेत्रज (पुत्र) होता है</Padartha>
+        <Meaning lang="hi" source="ai-draft">गर्भ ठहरने तक ही (उसके पास) जाए; अन्यथा पतित होता है। इस विधि से उत्पन्न पुत्र उस (मृत पति) का क्षेत्रज पुत्र होता है।</Meaning>
+        <Meaning lang="en" source="ai-draft">He may go to her only until she conceives; otherwise he becomes an outcaste. A son born by this procedure is the kṣetraja son of the (dead) husband.</Meaning>
+        <Explanation lang="hi" source="ai-draft">नियोग की सीमा और उसका परिणाम: पुत्र मृत पति का माना जाता है (‘क्षेत्रज’ — पत्नी रूपी क्षेत्र से उत्पन्न)।</Explanation>
+        <Explanation lang="en" source="ai-draft">The limit of niyoga and its result: the son belongs to the dead husband (‘kṣetraja’, born of his ‘field’, the wife).</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="आगर्भसंभवात्" type="सुबन्त" base="गर्भसंभव" linga="पुं" vibhakti="पञ्चमी" vachana="एक" karaka="मर्यादा" sutra="आङ् मर्यादावचने (१.४.८९); पञ्चम्यपाङ्परिभिः (२.३.१०)" />
+          <Pada form="गच्छेत्" type="तिङन्त" base="गम्" dhatu="गम्लृ गतौ" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१); इषुगमियमां छः (७.३.७७)" />
+          <Pada form="पतितः" type="कृदन्त" base="पत्" dhatu="पत्लृ गतौ" gana="भ्वादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="विरोध-द्योतक" />
+          <Pada form="अन्यथा" type="अव्यय" base="अन्यथा" karaka="प्रकारवाचक" />
+          <Pada form="भवेत्" type="तिङन्त" base="भू" dhatu="भू सत्तायाम्" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="अनेन" type="सुबन्त (सर्वनाम)" base="इदम्" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="विशेषण (विधिना)" />
+          <Pada form="विधिना" type="सुबन्त" base="विधि" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+          <Pada form="जातः" type="कृदन्त" base="जन्" dhatu="जनी प्रादुर्भावे" gana="दिवादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (सुतः)" sutra="निष्ठा (३.२.१०२); जनसनखनां सञ्झलोः (६.४.४२)" />
+          <Pada form="क्षेत्रजः" type="सुबन्त" base="क्षेत्रज" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="अस्य" type="सुबन्त (सर्वनाम)" base="इदम्" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="भवेत्" type="तिङन्त" base="भू" dhatu="भू सत्तायाम्" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="सुतः" type="सुबन्त" base="सुत" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="आगर्भसंभवाद्गच्छेत्" split="…संभवात् + गच्छेत्" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="पतितस्त्वन्यथा" split="पतितः + तु + अन्यथा" type="विसर्ग → स्; यण्" sutra="विसर्जनीयस्य सः (८.३.३४); इको यणचि (६.१.७७)" />
+          <Sandhiccheda result="क्षेत्रजोऽस्य" split="क्षेत्रजः + अस्य" type="विसर्ग (उत्व) + पूर्वरूप" sutra="ससजुषो रुः (८.२.६६); अतो रोरप्लुतादप्लुते (६.१.११३); आद्गुणः (६.१.८७); एङः पदान्तादति (६.१.१०९)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="गर्भसंभवः" vigraha="गर्भस्य संभवः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="क्षेत्रजः" vigraha="क्षेत्रे जातः" type="उपपद तत्पुरुष" sutra="सप्तम्यां जनेर्डः (३.२.९७)" />
+        </Samasa>
       </Shloka>
       <Shloka number="70" id="ys-0070">
         <SanskritText>हृताधिकारां मलिनां पिण्डमात्रोपजीविनाम्। परिभूतामधःशय्यां वासयेद्व्यभिचारिणीम्॥</SanskritText>
@@ -2799,11 +3256,31 @@
         </Padaccheda>
         <Anvaya>व्यभिचारिणीं हृताधिकारां मलिनां पिण्डमात्रोपजीविनीं परिभूताम् अधःशय्यां वासयेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="भ-विपुला, पथ्या" source="computed" pattern="।ऽ।ऽऽ।।ऽ | ऽ।ऽऽ।ऽ।ऽ | ।।ऽऽ।ऽऽऽ | ऽ।ऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">व्यभिचारिणीम् = व्यभिचारिणी (पत्नी) को; हृताधिकाराम् = अधिकार छीनकर; मलिनाम् = मलिन वेश में; पिण्डमात्रोपजीविनीम् = केवल भोजन-मात्र पर जीवित; परिभूताम् = तिरस्कृत; अधःशय्याम् = भूमि पर सोने वाली; वासयेत् = रखे</Padartha>
+        <Meaning lang="hi" source="ai-draft">व्यभिचारिणी (पत्नी) को अधिकार छीनकर, मलिन वेश में, केवल भोजन-मात्र देकर, तिरस्कृत करके और भूमि पर सुलाकर (घर में) रखे।</Meaning>
+        <Meaning lang="en" source="ai-draft">An unfaithful wife should be kept (in the house) stripped of her rights, in soiled clothes, given only enough food to live, humbled, and sleeping on the ground.</Meaning>
+        <Explanation lang="hi" source="ai-draft">व्यभिचारिणी पत्नी को घर से निकालने के स्थान पर (प्रायश्चित्त-काल में) घर में ही रखने का विधान। पाठ-टिप्पणी: मूल में ‘…उपजीविनाम्’ लिखा है, जबकि व्याकरण-सम्मत रूप ‘…उपजीविनीम्’ है (पदच्छेद में यही लिया गया)। यह श्लोक ग्रन्थ-काल की सामाजिक व्यवस्था का वर्णन करता है; आधुनिक विधि इससे भिन्न है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Instead of expulsion, the unfaithful wife is kept in the house under restrictions (during expiation). Text note: the mūla reads ‘…upajīvinām’, but the grammatical form is ‘…upajīvinīm’, as in the padaccheda. The verse describes the social order of its own time; modern law is different.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="हृताधिकाराम्" type="सुबन्त" base="हृताधिकारा" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (व्यभिचारिणीम्)" />
+          <Pada form="मलिनाम्" type="सुबन्त" base="मलिना" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (व्यभिचारिणीम्)" />
+          <Pada form="पिण्डमात्रोपजीविनीम्" type="सुबन्त" base="पिण्डमात्रोपजीविनी" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (व्यभिचारिणीम्)" note="मूल में ‘…जीविनाम्’ पाठ है; ‘…जीविनीम्’ व्याकरण-सम्मत।" />
+          <Pada form="परिभूताम्" type="कृदन्त" base="परि + भू" dhatu="भू सत्तायाम्" gana="भ्वादि" pratyaya="क्त" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (व्यभिचारिणीम्)" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="अधःशय्याम्" type="सुबन्त" base="अधःशय्या" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (व्यभिचारिणीम्)" />
+          <Pada form="वासयेत्" type="तिङन्त" base="वस् + णिच्" dhatu="वस निवासे" gana="भ्वादि" pada="परस्मैपद (णिजन्त)" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१); हेतुमति च (३.१.२६)" />
+          <Pada form="व्यभिचारिणीम्" type="सुबन्त" base="व्यभिचारिणी" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="हृताधिकाराम्" split="हृत + अधिकाराम्" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="पिण्डमात्रोपजीविनीम्" split="पिण्डमात्र + उपजीविनीम्" type="गुण" sutra="आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="वासयेद्व्यभिचारिणीम्" split="वासयेत् + व्यभिचारिणीम्" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="हृताधिकारा" vigraha="हृतः अधिकारः यस्याः सा" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+          <Samasta word="पिण्डमात्रोपजीविनी" vigraha="पिण्डमात्रेण उपजीवति इति" type="उपपद तत्पुरुष" sutra="उपपदमतिङ् (२.२.१९)" />
+          <Samasta word="अधःशय्या" vigraha="अधः शय्या यस्याः सा" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+        </Samasa>
       </Shloka>
       <Shloka number="71" id="ys-0071">
         <SanskritText>सोमः शौचं ददावासां गन्धर्वश्च शुभां गिरम्। पावकः सर्वमेध्यत्वं मेध्या वै योषितो ह्यतः॥</SanskritText>
@@ -2826,11 +3303,38 @@
         </Padaccheda>
         <Anvaya>आसां सोमः शौचं, गन्धर्वः च शुभां गिरं, पावकः सर्वमेध्यत्वं ददौ; अतः हि योषितः मेध्याः वै।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽऽ।ऽऽऽ | ऽऽऽ।।ऽ।। | ऽ।ऽऽ।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">आसाम् = इन (स्त्रियों) को; सोमः = सोम ने; शौचम् = शुचिता; गन्धर्वः च = और गन्धर्व ने; शुभाम् गिरम् = मधुर वाणी; पावकः = अग्नि ने; सर्वमेध्यत्वम् = सर्वथा पवित्रता; ददौ = दी; अतः हि = इसीलिए; योषितः = स्त्रियाँ; मेध्याः वै = निश्चय ही पवित्र (हैं)</Padartha>
+        <Meaning lang="hi" source="ai-draft">सोम ने इन (स्त्रियों) को शुचिता, गन्धर्व ने मधुर वाणी और अग्नि ने सर्वथा पवित्रता दी; इसीलिए स्त्रियाँ निश्चय ही पवित्र हैं।</Meaning>
+        <Meaning lang="en" source="ai-draft">Soma gave them purity, the Gandharva a sweet voice, and Fire complete purity; therefore women are indeed pure.</Meaning>
+        <Explanation lang="hi" source="ai-draft">स्त्रियों की स्वाभाविक पवित्रता का कथन — यह पिछले और अगले श्लोकों (दोष और शुद्धि) की पृष्ठभूमि है।</Explanation>
+        <Explanation lang="en" source="ai-draft">A statement of women's inherent purity, which frames the rules on fault and purification around it.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="सोमः" type="सुबन्त" base="सोम" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="शौचम्" type="सुबन्त" base="शौच" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="ददौ" type="तिङन्त" base="दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pada="परस्मैपद" lakara="लिट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="परोक्षे लिट् (३.२.११५); आत औ णलः (७.१.३४)" />
+          <Pada form="आसाम्" type="सुबन्त (सर्वनाम)" base="इदम्" linga="स्त्री" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध (सम्प्रदान-अर्थ)" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="गन्धर्वः" type="सुबन्त" base="गन्धर्व" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="शुभाम्" type="सुबन्त" base="शुभा" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (गिरम्)" />
+          <Pada form="गिरम्" type="सुबन्त" base="गिर्" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="पावकः" type="सुबन्त" base="पावक" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="सर्वमेध्यत्वम्" type="सुबन्त" base="सर्वमेध्यत्व" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="मेध्याः" type="सुबन्त" base="मेध्या" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="वै" type="अव्यय" base="वै" karaka="अवधारण" />
+          <Pada form="योषितः" type="सुबन्त" base="योषित्" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="हि" type="अव्यय" base="हि" karaka="हेतु" />
+          <Pada form="अतः" type="अव्यय" base="अतः" karaka="हेतु" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="सोमः शौचम्" split="सोमः + शौचम्" type="विसर्ग यथावत्" sutra="वा शरि (८.३.३६)" />
+          <Sandhiccheda result="ददावासाम्" split="ददौ + आसाम्" type="आव्" sutra="एचोऽयवायावः (६.१.७८)" />
+          <Sandhiccheda result="गन्धर्वश्च" split="गन्धर्वः + च" type="विसर्ग → श्" sutra="विसर्जनीयस्य सः (८.३.३४); स्तोः श्चुना श्चुः (८.४.४०)" />
+          <Sandhiccheda result="मेध्या वै योषितो ह्यतः" split="मेध्याः + वै; योषितः + हि + अतः" type="विसर्ग-लोप; उत्व; यण्" sutra="भोभगोअघोअपूर्वस्य योऽशि (८.३.१७); हलि सर्वेषाम् (८.३.२२); ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७); इको यणचि (६.१.७७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="सर्वमेध्यत्वम्" vigraha="सर्वथा मेध्यस्य भावः" type="तद्धित (त्व) + कर्मधारय" sutra="तस्य भावस्त्वतलौ (५.१.११९)" />
+        </Samasa>
       </Shloka>
       <Shloka number="72" id="ys-0072">
         <SanskritText>व्यभिचारादृतौ शुद्धिर्गर्भे त्यागो विधीयते। गर्भभर्तृवधादौ च तथा महति पातके॥</SanskritText>
@@ -2849,11 +3353,33 @@
         </Padaccheda>
         <Anvaya>व्यभिचारात् (दुष्टायाः) ऋतौ शुद्धिः; गर्भे (सति) गर्भभर्तृवधादौ च तथा महति पातके त्यागः विधीयते।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।।ऽऽ।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ | ऽ।ऽ।।ऽऽ। | ।ऽ।।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">व्यभिचारात् = (मानसिक) व्यभिचार से (हुए दोष) की; ऋतौ शुद्धिः = ऋतु (रजोदर्शन) से शुद्धि (होती है); गर्भे = गर्भ रह जाने पर; गर्भभर्तृवधादौ च = और गर्भ-हत्या, पति-हत्या आदि में; तथा महति पातके = तथा महापातक में; त्यागः विधीयते = त्याग विहित है</Padartha>
+        <Meaning lang="hi" source="ai-draft">व्यभिचार (के दोष) की शुद्धि ऋतु (रजोदर्शन) से होती है; पर गर्भ रह जाने पर, गर्भ-हत्या या पति-हत्या आदि में, तथा किसी महापातक में (स्त्री का) त्याग विहित है।</Meaning>
+        <Meaning lang="en" source="ai-draft">For unchastity, purification comes with her next menstruation; but if she conceives (from it), or in cases of killing an embryo or her husband, or of a grave sin, abandonment is prescribed.</Meaning>
+        <Explanation lang="hi" source="ai-draft">टीकाकार यहाँ ‘व्यभिचार’ को मुख्यतः मानसिक या असम्पन्न दोष के रूप में लेते हैं; गम्भीर अपराधों में त्याग का विधान। यह श्लोक ग्रन्थ-काल की सामाजिक व्यवस्था का वर्णन करता है; आधुनिक विधि इससे भिन्न है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Commentators take ‘unchastity’ here mainly as a mental or unconsummated fault; for grave offences abandonment is prescribed. The verse describes the social order of its own time; modern law is different.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="व्यभिचारात्" type="सुबन्त" base="व्यभिचार" linga="पुं" vibhakti="पञ्चमी" vachana="एक" karaka="हेतु" />
+          <Pada form="ऋतौ" type="सुबन्त" base="ऋतु" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण (काल)" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="शुद्धिः" type="सुबन्त" base="शुद्धि" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="गर्भे" type="सुबन्त" base="गर्भ" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="त्यागः" type="सुबन्त" base="त्याग" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्म (कर्मवाच्य में उक्त)" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="विधीयते" type="तिङन्त" base="वि + धा" dhatu="डुधाञ् धारणपोषणयोः" gana="जुहोत्यादि" pada="आत्मनेपद (कर्मणि)" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३); घुमास्थागापाजहातिसां हलि (६.४.६६)" />
+          <Pada form="गर्भभर्तृवधादौ" type="सुबन्त" base="गर्भभर्तृवधादि" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण (विषय)" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="तथा" type="अव्यय" base="तथा" karaka="समुच्चय" />
+          <Pada form="महति" type="सुबन्त" base="महत्" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="विशेषण (पातके)" />
+          <Pada form="पातके" type="सुबन्त" base="पातक" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण (विषय)" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="व्यभिचारादृतौ" split="व्यभिचारात् + ऋतौ" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="शुद्धिर्गर्भे" split="शुद्धिः + गर्भे" type="विसर्ग → र्" sutra="ससजुषो रुः (८.२.६६) — र् शेष" />
+          <Sandhiccheda result="त्यागो विधीयते" split="त्यागः + विधीयते" type="विसर्ग (उत्व)" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="गर्भभर्तृवधादिः" vigraha="गर्भः च भर्ता च (द्वन्द्व), तयोः वधः (षष्ठी), सः आदिः यस्य" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+        </Samasa>
       </Shloka>
       <Shloka number="73" id="ys-0073">
         <SanskritText>सुरापी व्याधिता धूर्ता वन्ध्यार्थघ्न्यप्रियंवदा। स्त्रीप्रसूश्चाधिवेत्तव्या पुरुषद्वेषिणी तथा॥</SanskritText>
@@ -2872,11 +3398,35 @@
         </Padaccheda>
         <Anvaya>सुरापी, व्याधिता, धूर्ता, वन्ध्या, अर्थघ्नी, अप्रियंवदा, स्त्रीप्रसूः, तथा पुरुषद्वेषिणी च अधिवेत्तव्या।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽऽऽ।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ | ऽ।ऽऽ।ऽऽऽ | ।।ऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">सुरापी = मद्य पीने वाली; व्याधिता = (असाध्य) रोगी; धूर्ता = धूर्त; वन्ध्या = बाँझ; अर्थघ्नी = धन नष्ट करने वाली; अप्रियंवदा = अप्रिय बोलने वाली; स्त्रीप्रसूः = केवल कन्याएँ जनने वाली; तथा पुरुषद्वेषिणी च = और पति से द्वेष करने वाली; अधिवेत्तव्या = (उसके रहते) दूसरा विवाह किया जा सकता है</Padartha>
+        <Meaning lang="hi" source="ai-draft">मद्य पीने वाली, (असाध्य) रोगी, धूर्त, बाँझ, धन नष्ट करने वाली, अप्रिय बोलने वाली, केवल कन्याएँ जनने वाली और पति से द्वेष करने वाली (पत्नी) के रहते (पुरुष) दूसरा विवाह कर सकता है।</Meaning>
+        <Meaning lang="en" source="ai-draft">A wife who drinks liquor, is chronically ill, deceitful, barren, wasteful of wealth, harsh of speech, bears only daughters, or hates her husband may be superseded by another wife.</Meaning>
+        <Explanation lang="hi" source="ai-draft">‘अधिवेदन’ — पहली पत्नी के रहते दूसरा विवाह — के कारण। अगला श्लोक पहली पत्नी के भरण-पोषण का दायित्व बताता है। यह श्लोक ग्रन्थ-काल की सामाजिक व्यवस्था का वर्णन करता है; आधुनिक विधि इससे भिन्न है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Grounds for ‘adhivedana’, taking a second wife while the first lives. The next verse makes the husband responsible for maintaining the first wife. The verse describes the social order of its own time; modern law is different.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="सुरापी" type="सुबन्त" base="सुरापी" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="सुराशीध्वोः पिबतेः (३.२.८); टिड्ढाणञ्… (४.१.१५)" />
+          <Pada form="व्याधिता" type="सुबन्त" base="व्याधिता" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="तदस्य संजातं तारकादिभ्य इतच् (५.२.३६)" />
+          <Pada form="धूर्ता" type="सुबन्त" base="धूर्ता" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="वन्ध्या" type="सुबन्त" base="वन्ध्या" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="अर्थघ्नी" type="सुबन्त" base="अर्थघ्नी" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="अप्रियंवदा" type="सुबन्त" base="अप्रियंवदा" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रियवशे वदः खच् (३.२.३८)" />
+          <Pada form="स्त्रीप्रसूः" type="सुबन्त" base="स्त्रीप्रसू" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="अधिवेत्तव्या" type="कृदन्त" base="अधि + विद्" dhatu="विद्लृ लाभे" gana="तुदादि" pratyaya="तव्य" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="तव्यत्तव्यानीयरः (३.१.९६)" />
+          <Pada form="पुरुषद्वेषिणी" type="सुबन्त" base="पुरुषद्वेषिणी" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तथा" type="अव्यय" base="तथा" karaka="समुच्चय" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="वन्ध्यार्थघ्न्यप्रियंवदा" split="वन्ध्या + अर्थघ्नी + अप्रियंवदा" type="दीर्घ; यण्" sutra="अकः सवर्णे दीर्घः (६.१.१०१); इको यणचि (६.१.७७)" />
+          <Sandhiccheda result="स्त्रीप्रसूश्चाधिवेत्तव्या" split="स्त्रीप्रसूः + च + अधिवेत्तव्या" type="विसर्ग → श्; दीर्घ" sutra="विसर्जनीयस्य सः (८.३.३४); स्तोः श्चुना श्चुः (८.४.४०); अकः सवर्णे दीर्घः (६.१.१०१)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="सुरापी" vigraha="सुरां पिबति इति" type="उपपद तत्पुरुष" sutra="उपपदमतिङ् (२.२.१९)" />
+          <Samasta word="अर्थघ्नी" vigraha="अर्थं हन्ति इति" type="उपपद तत्पुरुष" sutra="उपपदमतिङ् (२.२.१९)" />
+          <Samasta word="स्त्रीप्रसूः" vigraha="स्त्रियः प्रसूते इति" type="उपपद तत्पुरुष" sutra="उपपदमतिङ् (२.२.१९)" />
+          <Samasta word="पुरुषद्वेषिणी" vigraha="पुरुषं द्वेष्टि इति" type="उपपद तत्पुरुष" sutra="उपपदमतिङ् (२.२.१९)" />
+        </Samasa>
       </Shloka>
       <Shloka number="74" id="ys-0074">
         <SanskritText>अधिविन्ना तु भर्तव्या महदेनोऽन्यथा भवेत्। यत्रानुकूल्यं दंपत्योस्त्रिवर्गस्तत्र वर्धते॥</SanskritText>
@@ -2897,11 +3447,36 @@
         </Padaccheda>
         <Anvaya>अधिविन्ना तु भर्तव्या; अन्यथा महत् एनः भवेत्; यत्र दंपत्योः आनुकूल्यं तत्र त्रिवर्गः वर्धते।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या, म-विपुला" source="computed" pattern="।।ऽऽ।ऽऽऽ | ।।ऽऽ।ऽ।ऽ | ऽऽ।ऽऽऽऽऽ | ।ऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">अधिविन्ना तु = जिस पर दूसरा विवाह किया गया, वह (पहली पत्नी) भी; भर्तव्या = भरण-पोषण के योग्य (है); अन्यथा = अन्यथा; महत् एनः भवेत् = बड़ा पाप होता है; यत्र दंपत्योः आनुकूल्यम् = जहाँ पति-पत्नी में अनुकूलता है; तत्र = वहाँ; त्रिवर्गः वर्धते = धर्म, अर्थ और काम बढ़ते हैं</Padartha>
+        <Meaning lang="hi" source="ai-draft">जिस (पहली पत्नी) के रहते दूसरा विवाह किया गया, उसका भी भरण-पोषण करना चाहिए; अन्यथा बड़ा पाप होता है। जहाँ पति-पत्नी में अनुकूलता है, वहाँ धर्म, अर्थ और काम (त्रिवर्ग) बढ़ते हैं।</Meaning>
+        <Meaning lang="en" source="ai-draft">The superseded wife must still be maintained; otherwise it is a great sin. Where husband and wife are in harmony, the three aims of life (dharma, artha, kāma) prosper.</Meaning>
+        <Explanation lang="hi" source="ai-draft">दूसरा विवाह होने पर भी पहली पत्नी के भरण-पोषण का दायित्व; और दाम्पत्य-सामंजस्य की प्रशंसा।</Explanation>
+        <Explanation lang="en" source="ai-draft">The duty to maintain the first wife after a second marriage, and praise of harmony between spouses.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="अधिविन्ना" type="कृदन्त" base="अधि + विद्" dhatu="विद्लृ लाभे" gana="तुदादि" pratyaya="क्त" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="निष्ठा (३.२.१०२); नुदविदोन्दत्राघ्राह्रीभ्योऽन्यतरस्याम् (८.२.५६)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="अवधारण" />
+          <Pada form="भर्तव्या" type="कृदन्त" base="भृ" dhatu="भृञ् भरणे" gana="भ्वादि" pratyaya="तव्य" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="तव्यत्तव्यानीयरः (३.१.९६)" />
+          <Pada form="महत्" type="सुबन्त" base="महत्" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (एनः)" />
+          <Pada form="एनः" type="सुबन्त" base="एनस्" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="अन्यथा" type="अव्यय" base="अन्यथा" karaka="प्रकारवाचक" />
+          <Pada form="भवेत्" type="तिङन्त" base="भू" dhatu="भू सत्तायाम्" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="यत्र" type="अव्यय" base="यत्र" karaka="अधिकरण (जहाँ)" />
+          <Pada form="आनुकूल्यम्" type="सुबन्त" base="आनुकूल्य" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता (‘अस्ति’ अध्याहृत)" sutra="गुणवचनब्राह्मणादिभ्यः कर्मणि च (५.१.१२४)" />
+          <Pada form="दंपत्योः" type="सुबन्त" base="दंपती" linga="पुं" vibhakti="षष्ठी" vachana="द्वि" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="त्रिवर्गः" type="सुबन्त" base="त्रिवर्ग" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तत्र" type="अव्यय" base="तत्र" karaka="अधिकरण (वहाँ)" />
+          <Pada form="वर्धते" type="तिङन्त" base="वृध्" dhatu="वृधु वृद्धौ" gana="भ्वादि" pada="आत्मनेपद" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="महदेनोऽन्यथा" split="महत् + एनः + अन्यथा" type="जश्त्व; उत्व + पूर्वरूप" sutra="झलां जशोऽन्ते (८.२.३९); ससजुषो रुः (८.२.६६); अतो रोरप्लुतादप्लुते (६.१.११३); आद्गुणः (६.१.८७); एङः पदान्तादति (६.१.१०९)" />
+          <Sandhiccheda result="यत्रानुकूल्यम्" split="यत्र + आनुकूल्यम्" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="दंपत्योस्त्रिवर्गस्तत्र" split="दंपत्योः + त्रिवर्गः + तत्र" type="विसर्ग → स्" sutra="विसर्जनीयस्य सः (८.३.३४)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="त्रिवर्गः" vigraha="त्रयाणां वर्गः" type="षष्ठी तत्पुरुष (संख्यापूर्व)" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="दंपती" vigraha="जाया च पतिः च" type="द्वन्द्व (दम्-आदेश)" sutra="राजदन्तादिषु परम् (२.२.३१)" />
+        </Samasa>
       </Shloka>
       <Shloka number="75" id="ys-0075">
         <SanskritText>मृते जीवति वा पत्यौ या नान्यमुपगच्छति। सेह कीर्तिमवाप्नोति मोदते चोमया सह॥</SanskritText>
@@ -2925,11 +3500,35 @@
         </Padaccheda>
         <Anvaya>पत्यौ मृते जीवति वा या अन्यं न उपगच्छति, सा इह कीर्तिम् अवाप्नोति, उमया सह मोदते च।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽऽ।।ऽऽऽ | ऽऽ।।।ऽ।। | ऽ।ऽ।।ऽऽ। | ऽ।ऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">पत्यौ मृते जीवति वा = पति के मरने पर या जीते रहते; या अन्यम् न उपगच्छति = जो दूसरे (पुरुष) के पास नहीं जाती; सा = वह; इह कीर्तिम् अवाप्नोति = इस लोक में कीर्ति पाती है; उमया सह मोदते च = और (परलोक में) उमा के साथ आनन्द करती है</Padartha>
+        <Meaning lang="hi" source="ai-draft">पति के मरने पर या जीते रहते जो (स्त्री) दूसरे पुरुष के पास नहीं जाती, वह इस लोक में कीर्ति पाती है और (परलोक में) उमा (पार्वती) के साथ आनन्द करती है।</Meaning>
+        <Meaning lang="en" source="ai-draft">A woman who does not go to another man, whether her husband is dead or alive, wins fame in this world and rejoices with Umā (in the next).</Meaning>
+        <Explanation lang="hi" source="ai-draft">पातिव्रत्य की प्रशंसा। ध्यान दें कि यह विधवा-पुनर्विवाह का निषेध-वाक्य नहीं, फल-कथन है (पुनर्भू का उल्लेख १.६७ में है)।</Explanation>
+        <Explanation lang="en" source="ai-draft">Praise of a wife's fidelity. It is a statement of reward, not a prohibition of remarriage (the remarried punarbhū is recognised in 1.67).</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="मृते" type="कृदन्त" base="मृ" dhatu="मृङ् प्राणत्यागे" gana="तुदादि" pratyaya="क्त" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="निष्ठा (३.२.१०२); यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="जीवति" type="कृदन्त" base="जीव्" dhatu="जीव प्राणधारणे" gana="भ्वादि" pratyaya="शतृ" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="लटः शतृशानचावप्रथमासमानाधिकरणे (३.२.१२४)" />
+          <Pada form="वा" type="अव्यय" base="वा" karaka="विकल्प" />
+          <Pada form="पत्यौ" type="सुबन्त" base="पति" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७); पतिः समास एव (१.४.८)" />
+          <Pada form="या" type="सुबन्त (सर्वनाम)" base="यद्" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="अन्यम्" type="सुबन्त (सर्वनाम)" base="अन्य" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म (गत्यर्थक धातु)" sutra="गत्यर्थकर्मणि द्वितीयाचतुर्थ्यौ चेष्टायामनध्वनि (२.३.१२)" />
+          <Pada form="उपगच्छति" type="तिङन्त" base="उप + गम्" dhatu="गम्लृ गतौ" gana="भ्वादि" pada="परस्मैपद" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३); इषुगमियमां छः (७.३.७७)" />
+          <Pada form="सा" type="सुबन्त (सर्वनाम)" base="तद्" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="इह" type="अव्यय" base="इह" karaka="स्थानवाचक" />
+          <Pada form="कीर्तिम्" type="सुबन्त" base="कीर्ति" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="अवाप्नोति" type="तिङन्त" base="अव + आप्" dhatu="आप्लृ व्याप्तौ" gana="स्वादि" pada="परस्मैपद" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३)" />
+          <Pada form="मोदते" type="तिङन्त" base="मुद्" dhatu="मुद हर्षे" gana="भ्वादि" pada="आत्मनेपद" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="उमया" type="सुबन्त" base="उमा" linga="स्त्री" vibhakti="तृतीया" vachana="एक" karaka="सह-योग" sutra="सहयुक्तेऽप्रधाने (२.३.१९)" />
+          <Pada form="सह" type="अव्यय" base="सह" karaka="सह-अर्थ" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="नान्यमुपगच्छति" split="न + अन्यम् + उपगच्छति" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="सेह" split="सा + इह" type="गुण" sutra="आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="चोमया" split="च + उमया" type="गुण" sutra="आद्गुणः (६.१.८७)" />
+        </Sandhi>
       </Shloka>
       <Shloka number="76" id="ys-0076">
         <SanskritText>आज्ञासंपादिनीं दक्षां वीरसूं प्रियवादिनीम्। त्यजन्दाप्यस्तृतीयांशमद्रव्यो भरणं स्त्रियाः॥</SanskritText>
@@ -2947,11 +3546,34 @@
         </Padaccheda>
         <Anvaya>आज्ञासंपादिनीं दक्षां वीरसूं प्रियवादिनीं त्यजन् तृतीयांशं दाप्यः; अद्रव्यः (तु) स्त्रियाः भरणं (दाप्यः)।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽऽ।ऽऽऽ | ऽ।ऽ।।ऽ।ऽ | ।ऽऽऽ।ऽऽ। | ऽऽऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">आज्ञासंपादिनीम् = आज्ञा का पालन करने वाली; दक्षाम् = कुशल; वीरसूम् = वीर (पुत्र) को जन्म देने वाली; प्रियवादिनीम् = प्रिय बोलने वाली (पत्नी) को; त्यजन् = त्यागने वाला; तृतीयांशम् दाप्यः = (अपनी सम्पत्ति का) तीसरा भाग (उसे) दिलवाया जाए; अद्रव्यः = धनहीन (हो तो); स्त्रियाः भरणम् = स्त्री का भरण-पोषण (दिलवाया जाए)</Padartha>
+        <Meaning lang="hi" source="ai-draft">आज्ञा मानने वाली, कुशल, वीर (पुत्र) को जन्म देने वाली और प्रिय बोलने वाली पत्नी को त्यागने वाले से (राजा) उसकी सम्पत्ति का तीसरा भाग (पत्नी को) दिलवाए; यदि वह धनहीन हो तो स्त्री का भरण-पोषण दिलवाए।</Meaning>
+        <Meaning lang="en" source="ai-draft">A man who abandons an obedient, capable wife who has borne a son and speaks kindly should be made to give her a third of his property; if he has no property, her maintenance.</Meaning>
+        <Explanation lang="hi" source="ai-draft">निर्दोष पत्नी के परित्याग पर आर्थिक दण्ड और उसके भरण-पोषण का अधिकार — पत्नी के आर्थिक संरक्षण का प्रावधान।</Explanation>
+        <Explanation lang="en" source="ai-draft">A financial penalty for abandoning a blameless wife, and her right to maintenance — a provision for her economic protection.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="आज्ञासंपादिनीम्" type="सुबन्त" base="आज्ञासंपादिनी" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (स्त्रियम् अध्याहृत)" />
+          <Pada form="दक्षाम्" type="सुबन्त" base="दक्षा" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण" />
+          <Pada form="वीरसूम्" type="सुबन्त" base="वीरसू" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण" />
+          <Pada form="प्रियवादिनीम्" type="सुबन्त" base="प्रियवादिनी" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण" />
+          <Pada form="त्यजन्" type="कृदन्त" base="त्यज्" dhatu="त्यज हानौ" gana="भ्वादि" pratyaya="शतृ" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="लटः शतृशानचावप्रथमासमानाधिकरणे (३.२.१२४)" />
+          <Pada form="दाप्यः" type="कृदन्त" base="दा + णिच्" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pratyaya="यत्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="अचो यत् (३.१.९७); अर्त्तिह्रीव्लीरीक्नूयीक्ष्माय्यातां पुङ्णौ (७.३.३६)" />
+          <Pada form="तृतीयांशम्" type="सुबन्त" base="तृतीयांश" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म (मुख्य)" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="अद्रव्यः" type="सुबन्त" base="अद्रव्य" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="भरणम्" type="सुबन्त" base="भरण" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="स्त्रियाः" type="सुबन्त" base="स्त्री" linga="स्त्री" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="त्यजन्दाप्यस्तृतीयांशमद्रव्यो भरणम्" split="त्यजन् + दाप्यः + तृतीयांशम् + अद्रव्यः + भरणम्" type="विसर्ग → स्; उत्व" sutra="विसर्जनीयस्य सः (८.३.३४); ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="तृतीयांश" split="तृतीय + अंश" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="आज्ञासंपादिनी" vigraha="आज्ञां संपादयति इति" type="उपपद तत्पुरुष" sutra="उपपदमतिङ् (२.२.१९)" />
+          <Samasta word="वीरसूः" vigraha="वीरं सूते इति" type="उपपद तत्पुरुष (क्विप्)" sutra="सत्सूद्विष… क्विप् (३.२.६१)" />
+          <Samasta word="तृतीयांशः" vigraha="तृतीयः अंशः" type="कर्मधारय" sutra="विशेषणं विशेष्येण बहुलम् (२.१.५७)" />
+          <Samasta word="अद्रव्यः" vigraha="अविद्यमानं द्रव्यं यस्य सः" type="नञ्-बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+        </Samasa>
       </Shloka>
       <Shloka number="77" id="ys-0077">
         <SanskritText>स्त्रीभिर्भर्तृवचः कार्यमेष धर्मः परः स्त्रियाः। आशुद्धेः संप्रतीक्ष्यो हि महापातकदूषितः॥</SanskritText>
@@ -2970,11 +3592,34 @@
         </Padaccheda>
         <Anvaya>स्त्रीभिः भर्तृवचः कार्यम्; एषः स्त्रियाः परः धर्मः; महापातकदूषितः (भर्ता) हि आशुद्धेः संप्रतीक्ष्यः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽ।।ऽऽ। | ऽ।ऽऽ।ऽ।ऽ | ऽऽऽऽ।ऽऽ। | ।ऽऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">स्त्रीभिः = स्त्रियों द्वारा; भर्तृवचः कार्यम् = पति का वचन माना जाना चाहिए; एषः = यह; स्त्रियाः परः धर्मः = स्त्री का परम धर्म (है); महापातकदूषितः हि = (पर) महापातक से दूषित (पति) की तो; आशुद्धेः = शुद्धि तक; संप्रतीक्ष्यः = प्रतीक्षा करनी चाहिए</Padartha>
+        <Meaning lang="hi" source="ai-draft">स्त्रियों को पति का वचन मानना चाहिए — यह स्त्री का परम धर्म है। (पर यदि पति) महापातक से दूषित हो, तो उसकी शुद्धि (प्रायश्चित्त) होने तक प्रतीक्षा करनी चाहिए।</Meaning>
+        <Meaning lang="en" source="ai-draft">Women should do what their husband says; this is a woman's highest duty. But a husband defiled by a grave sin should be waited upon (only) until he is purified.</Meaning>
+        <Explanation lang="hi" source="ai-draft">पत्नी के कर्तव्य के साथ एक सीमा भी: महापातकी पति की आज्ञा का पालन प्रायश्चित्त होने तक स्थगित रहता है। यह श्लोक ग्रन्थ-काल की सामाजिक व्यवस्था का वर्णन करता है; आधुनिक विधि इससे भिन्न है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Alongside the wife's duty there is a limit: obedience to a husband guilty of a grave sin is suspended until he has done penance. The verse describes the social order of its own time; modern law is different.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="स्त्रीभिः" type="सुबन्त" base="स्त्री" linga="स्त्री" vibhakti="तृतीया" vachana="बहु" karaka="कर्ता (कर्मवाच्य में अनुक्त)" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+          <Pada form="भर्तृवचः" type="सुबन्त" base="भर्तृवचस्" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्म (कर्मवाच्य में उक्त)" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="कार्यम्" type="कृदन्त" base="कृ" dhatu="डुकृञ् करणे" gana="तनादि" pratyaya="ण्यत्" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="ऋहलोर्ण्यत् (३.१.१२४)" />
+          <Pada form="एषः" type="सुबन्त (सर्वनाम)" base="एतद्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="धर्मः" type="सुबन्त" base="धर्म" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="परः" type="सुबन्त" base="पर" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (धर्मः)" />
+          <Pada form="स्त्रियाः" type="सुबन्त" base="स्त्री" linga="स्त्री" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="आशुद्धेः" type="सुबन्त" base="शुद्धि" linga="स्त्री" vibhakti="पञ्चमी" vachana="एक" karaka="मर्यादा" sutra="आङ् मर्यादावचने (१.४.८९); पञ्चम्यपाङ्परिभिः (२.३.१०)" />
+          <Pada form="संप्रतीक्ष्यः" type="कृदन्त" base="सम् + प्रति + ईक्ष्" dhatu="ईक्ष दर्शने" gana="भ्वादि" pratyaya="ण्यत्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="ऋहलोर्ण्यत् (३.१.१२४)" />
+          <Pada form="हि" type="अव्यय" base="हि" karaka="विशेषण-द्योतक" />
+          <Pada form="महापातकदूषितः" type="सुबन्त" base="महापातकदूषित" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्म (कर्मवाच्य में उक्त)" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="स्त्रीभिर्भर्तृवचः" split="स्त्रीभिः + भर्तृवचः" type="विसर्ग → र्" sutra="ससजुषो रुः (८.२.६६) — र् शेष" />
+          <Sandhiccheda result="कार्यमेष धर्मः" split="कार्यम् + एषः + धर्मः" type="सु-लोप" sutra="एतत्तदोः सुलोपोऽकोरनञ्समासे हलि (६.१.१३२)" />
+          <Sandhiccheda result="संप्रतीक्ष्यो हि" split="संप्रतीक्ष्यः + हि" type="विसर्ग (उत्व)" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="भर्तृवचः" vigraha="भर्तुः वचः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="महापातकदूषितः" vigraha="महापातकेन दूषितः" type="तृतीया तत्पुरुष" sutra="कर्तृकरणे कृता बहुलम् (२.१.३२)" />
+        </Samasa>
       </Shloka>
       <Shloka number="78" id="ys-0078">
         <SanskritText>लोकानन्त्यं दिवः प्राप्तिः पुत्रपौत्रप्रपौत्रकैः। यस्मात्तस्मात्स्त्रियः सेव्याः कर्तव्याश्च सुरक्षिताः॥</SanskritText>
@@ -2993,11 +3638,33 @@
         </Padaccheda>
         <Anvaya>यस्मात् पुत्रपौत्रप्रपौत्रकैः लोकानन्त्यं दिवः प्राप्तिः (च भवति), तस्मात् स्त्रियः सेव्याः सुरक्षिताः च कर्तव्याः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽऽ।ऽऽऽ | ऽ।ऽऽ।ऽ।ऽ | ऽऽऽऽ।ऽऽऽ | ऽऽऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">यस्मात् = क्योंकि; पुत्रपौत्रप्रपौत्रकैः = पुत्र, पौत्र और प्रपौत्रों से; लोकानन्त्यम् = लोकों की अनन्तता; दिवः प्राप्तिः = और स्वर्ग की प्राप्ति (होती है); तस्मात् = इसलिए; स्त्रियः सेव्याः = स्त्रियों का सम्मान करना चाहिए; सुरक्षिताः च कर्तव्याः = और उन्हें सुरक्षित रखना चाहिए</Padartha>
+        <Meaning lang="hi" source="ai-draft">क्योंकि पुत्र, पौत्र और प्रपौत्रों से लोकों की अनन्तता और स्वर्ग की प्राप्ति होती है, इसलिए स्त्रियों का सम्मान करना चाहिए और उन्हें सुरक्षित रखना चाहिए।</Meaning>
+        <Meaning lang="en" source="ai-draft">Since through sons, grandsons and great-grandsons one gains endless worlds and heaven, women should be honoured and well protected.</Meaning>
+        <Explanation lang="hi" source="ai-draft">स्त्रियों के सम्मान और रक्षा का हेतु — वंश-परम्परा।</Explanation>
+        <Explanation lang="en" source="ai-draft">The reason given for honouring and protecting women: the continuation of the family line.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="लोकानन्त्यम्" type="सुबन्त" base="लोकानन्त्य" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="दिवः" type="सुबन्त" base="दिव्" linga="स्त्री" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="प्राप्तिः" type="सुबन्त" base="प्राप्ति" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="पुत्रपौत्रप्रपौत्रकैः" type="सुबन्त" base="पुत्रपौत्रप्रपौत्रक" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="करण / हेतु" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+          <Pada form="यस्मात्" type="अव्यय" base="यस्मात्" karaka="हेतु" />
+          <Pada form="तस्मात्" type="अव्यय" base="तस्मात्" karaka="हेतु" />
+          <Pada form="स्त्रियः" type="सुबन्त" base="स्त्री" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="कर्म (कर्मवाच्य में उक्त)" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="सेव्याः" type="कृदन्त" base="सेव्" dhatu="षेवृ सेवने" gana="भ्वादि" pratyaya="ण्यत्" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="ऋहलोर्ण्यत् (३.१.१२४)" />
+          <Pada form="कर्तव्याः" type="कृदन्त" base="कृ" dhatu="डुकृञ् करणे" gana="तनादि" pratyaya="तव्य" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="तव्यत्तव्यानीयरः (३.१.९६)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="सुरक्षिताः" type="कृदन्त" base="सु + रक्ष्" dhatu="रक्ष पालने" gana="भ्वादि" pratyaya="क्त" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय (पूरक)" sutra="निष्ठा (३.२.१०२)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="लोकानन्त्यम्" split="लोक + आनन्त्यम्" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="कर्तव्याश्च" split="कर्तव्याः + च" type="विसर्ग → श्" sutra="विसर्जनीयस्य सः (८.३.३४); स्तोः श्चुना श्चुः (८.४.४०)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="लोकानन्त्यम्" vigraha="लोकानाम् आनन्त्यम्" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="पुत्रपौत्रप्रपौत्रकाः" vigraha="पुत्राः च पौत्राः च प्रपौत्रकाः च" type="इतरेतर द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+        </Samasa>
       </Shloka>
       <Shloka number="79" id="ys-0079">
         <SanskritText>षोडशर्तुनिशाः स्त्रीणां तस्मिन्युग्मासु संविशेत्। ब्रह्मचार्येव पर्वाण्याद्याश्चतस्रस्तु वर्जयेत्॥</SanskritText>
@@ -3018,11 +3685,35 @@
         </Padaccheda>
         <Anvaya>स्त्रीणां षोडश ऋतुनिशाः; तस्मिन् युग्मासु संविशेत्; (एवं) ब्रह्मचारी एव (भवति); पर्वाणि आद्याः चतस्रः तु वर्जयेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽ।ऽ।।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ | ऽ।ऽऽ।ऽऽऽ | ऽ।ऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">स्त्रीणाम् = स्त्रियों की; षोडश ऋतुनिशाः = सोलह ऋतु-रात्रियाँ (हैं); तस्मिन् = उस (ऋतुकाल) में; युग्मासु = सम (रात्रियों) में; संविशेत् = (पत्नी के साथ) शयन करे; ब्रह्मचारी एव = (ऐसा करने वाला) ब्रह्मचारी ही (है); पर्वाणि = पर्व (के दिन); आद्याः चतस्रः तु = और आरम्भ की चार (रात्रियाँ); वर्जयेत् = छोड़ दे</Padartha>
+        <Meaning lang="hi" source="ai-draft">स्त्रियों की ऋतु-रात्रियाँ सोलह होती हैं; उनमें सम रात्रियों में (पत्नी के साथ) शयन करे — (ऐसा करने वाला) ब्रह्मचारी ही है; पर्व के दिन और आरम्भ की चार रात्रियाँ छोड़ दे।</Meaning>
+        <Meaning lang="en" source="ai-draft">A woman's season lasts sixteen nights; in it he should lie with her on the even nights — (so doing) he remains a brahmacārin — avoiding the parvan days and the first four nights.</Meaning>
+        <Explanation lang="hi" source="ai-draft">गृहस्थ के लिए नियमित दाम्पत्य-आचरण के नियम; नियम-पालन करने वाले गृहस्थ को भी ‘ब्रह्मचारी’ कहा गया है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Rules of conjugal conduct for the householder; one who keeps them is said to remain a ‘brahmacārin’.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="षोडश" type="सुबन्त (संख्या)" base="षोडशन्" linga="त्रि" vibhakti="प्रथमा" vachana="बहु" karaka="विशेषण (ऋतुनिशाः)" />
+          <Pada form="ऋतुनिशाः" type="सुबन्त" base="ऋतुनिशा" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="स्त्रीणाम्" type="सुबन्त" base="स्त्री" linga="स्त्री" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="तस्मिन्" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण (ऋतौ)" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="युग्मासु" type="सुबन्त" base="युग्मा" linga="स्त्री" vibhakti="सप्तमी" vachana="बहु" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="संविशेत्" type="तिङन्त" base="सम् + विश्" dhatu="विश प्रवेशने" gana="तुदादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="ब्रह्मचारी" type="सुबन्त" base="ब्रह्मचारिन्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="एव" type="अव्यय" base="एव" karaka="अवधारण" />
+          <Pada form="पर्वाणि" type="सुबन्त" base="पर्वन्" linga="नपुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="आद्याः" type="सुबन्त" base="आद्या" linga="स्त्री" vibhakti="द्वितीया" vachana="बहु" karaka="विशेषण (चतस्रः)" />
+          <Pada form="चतस्रः" type="सुबन्त (संख्या)" base="चतुर्" linga="स्त्री" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२); त्रिचतुरोः स्त्रियां तिसृचतसृ (७.२.९९)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="समुच्चय" />
+          <Pada form="वर्जयेत्" type="तिङन्त" base="वर्ज्" dhatu="वृजी वर्जने" gana="चुरादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="षोडशर्तुनिशाः" split="षोडश + ऋतुनिशाः" type="गुण (अर्)" sutra="आद्गुणः (६.१.८७); उरण् रपरः (१.१.५१)" />
+          <Sandhiccheda result="ब्रह्मचार्येव" split="ब्रह्मचारी + एव" type="यण्" sutra="इको यणचि (६.१.७७)" />
+          <Sandhiccheda result="पर्वाण्याद्याश्चतस्रस्तु" split="पर्वाणि + आद्याः + चतस्रः + तु" type="यण्; श्; स्" sutra="इको यणचि (६.१.७७); विसर्जनीयस्य सः (८.३.३४); स्तोः श्चुना श्चुः (८.४.४०); विसर्जनीयस्य सः (८.३.३४)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="ऋतुनिशाः" vigraha="ऋतोः निशाः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="80" id="ys-0080">
         <SanskritText>एवं गच्छन्स्त्रियं क्षामां मघां मूलं च वर्जयेत्। सुस्थ इन्दौ सकृत्पुत्रं लक्षण्यं जनयेत्पुमान्॥</SanskritText>
@@ -3045,11 +3736,36 @@
         </Padaccheda>
         <Anvaya>एवं स्त्रियं गच्छन् क्षामां (स्त्रियं) मघां मूलं च वर्जयेत्; सुस्थे इन्दौ सकृत् (गच्छन्) पुमान् लक्षण्यं पुत्रं जनयेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽऽ।ऽऽऽ | ।ऽऽऽ।ऽ।ऽ | ऽ।ऽऽ।ऽऽऽ | ऽऽऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">एवम् स्त्रियम् गच्छन् = इस प्रकार स्त्री के पास जाता हुआ; क्षामाम् = दुर्बल (स्त्री) को; मघाम् मूलम् च = और मघा तथा मूल (नक्षत्रों) को; वर्जयेत् = छोड़ दे; सुस्थे इन्दौ = चन्द्रमा के शुभ स्थिति में होने पर; सकृत् = एक बार (जाकर); पुमान् = पुरुष; लक्षण्यम् पुत्रम् = शुभ-लक्षण पुत्र; जनयेत् = उत्पन्न करता है</Padartha>
+        <Meaning lang="hi" source="ai-draft">इस प्रकार (पत्नी के पास) जाते हुए दुर्बल (स्त्री) तथा मघा और मूल नक्षत्रों को छोड़ दे; चन्द्रमा के शुभ स्थिति में होने पर एक बार (जाकर) पुरुष शुभ-लक्षण पुत्र उत्पन्न करता है।</Meaning>
+        <Meaning lang="en" source="ai-draft">When approaching his wife in this way, he should avoid (a time when she is) weak and the asterisms Maghā and Mūla; when the moon is well placed, a man (approaching) once begets a son with auspicious marks.</Meaning>
+        <Explanation lang="hi" source="ai-draft">गर्भाधान के लिए शुभ-अशुभ समय और नक्षत्रों का विचार — ज्योतिष का धर्मशास्त्र में प्रयोग।</Explanation>
+        <Explanation lang="en" source="ai-draft">Auspicious and inauspicious times and asterisms for conception — astrology applied within Dharmaśāstra.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="एवम्" type="अव्यय" base="एवम्" karaka="प्रकारवाचक" />
+          <Pada form="गच्छन्" type="कृदन्त" base="गम्" dhatu="गम्लृ गतौ" gana="भ्वादि" pratyaya="शतृ" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (कर्ता)" sutra="लटः शतृशानचावप्रथमासमानाधिकरणे (३.२.१२४); इषुगमियमां छः (७.३.७७)" />
+          <Pada form="स्त्रियम्" type="सुबन्त" base="स्त्री" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="क्षामाम्" type="कृदन्त" base="क्षै" dhatu="क्षै क्षये" gana="भ्वादि" pratyaya="क्त" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="निष्ठा (३.२.१०२); क्षायो मः (८.२.५३)" />
+          <Pada form="मघाम्" type="सुबन्त" base="मघा" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="मूलम्" type="सुबन्त" base="मूल" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="वर्जयेत्" type="तिङन्त" base="वर्ज्" dhatu="वृजी वर्जने" gana="चुरादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="सुस्थे" type="सुबन्त" base="सुस्थ" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="विशेषण (इन्दौ)" />
+          <Pada form="इन्दौ" type="सुबन्त" base="इन्दु" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="सकृत्" type="अव्यय" base="सकृत्" karaka="संख्या-क्रियाविशेषण" />
+          <Pada form="पुत्रम्" type="सुबन्त" base="पुत्र" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="लक्षण्यम्" type="सुबन्त" base="लक्षण्य" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (पुत्रम्)" />
+          <Pada form="जनयेत्" type="तिङन्त" base="जन् + णिच्" dhatu="जनी प्रादुर्भावे" gana="दिवादि" pada="परस्मैपद (णिजन्त)" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१); हेतुमति च (३.१.२६); जनीजॄष्क्नसुरञ्जोऽमन्ताश्च (गणसूत्र)" />
+          <Pada form="पुमान्" type="सुबन्त" base="पुंस्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="एवं गच्छन्स्त्रियम्" split="एवम् + गच्छन् + स्त्रियम्" type="अनुस्वार" sutra="मोऽनुस्वारः (८.३.२३)" />
+          <Sandhiccheda result="सुस्थ इन्दौ" split="सुस्थे + इन्दौ" type="अय् → य्-लोप" sutra="एचोऽयवायावः (६.१.७८); लोपः शाकल्यस्य (८.३.१९)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="सुस्थः" vigraha="सुष्ठु तिष्ठति इति" type="उपपद तत्पुरुष" sutra="सुपि स्थः (३.२.४)" />
+        </Samasa>
       </Shloka>
       <Shloka number="81" id="ys-0081">
         <SanskritText>यथाकामी भवेद्वापि स्त्रीणां वरमनुस्मरन्। स्वदारनिरतश्चैव स्त्रियो रक्ष्या यतः स्मृताः॥</SanskritText>
@@ -3071,11 +3787,37 @@
         </Padaccheda>
         <Anvaya>स्त्रीणां वरम् अनुस्मरन् यथाकामी वा अपि भवेत्, स्वदारनिरतः च एव (भवेत्), यतः स्त्रियः रक्ष्याः स्मृताः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽऽऽ।ऽऽऽ | ऽऽ।।।ऽ।। | ।ऽ।।।ऽऽऽ | ।ऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">स्त्रीणाम् वरम् अनुस्मरन् = स्त्रियों को मिले वरदान का स्मरण करते हुए; यथाकामी वा अपि भवेत् = इच्छानुसार (जाने वाला) भी हो सकता है; स्वदारनिरतः च एव = (पर) अपनी पत्नी में ही रत (रहे); यतः = क्योंकि; स्त्रियः रक्ष्याः स्मृताः = स्त्रियाँ रक्षणीय कही गई हैं</Padartha>
+        <Meaning lang="hi" source="ai-draft">अथवा स्त्रियों को मिले वरदान का स्मरण करते हुए (ऋतु-नियम के बिना) इच्छानुसार भी (पत्नी के पास) जा सकता है, पर अपनी पत्नी में ही रत रहे; क्योंकि स्त्रियाँ रक्षणीय कही गई हैं।</Meaning>
+        <Meaning lang="en" source="ai-draft">Or, remembering the boon granted to women, he may (approach his wife) as he wishes, remaining devoted to his own wife; for women are declared to be in need of protection.</Meaning>
+        <Explanation lang="hi" source="ai-draft">‘स्त्रियों का वरदान’ — एक पौराणिक कथा (इन्द्र द्वारा दिया गया वर) की ओर संकेत, जिसके अनुसार ऋतु-नियम के बाहर भी पत्नी-सहवास दोष नहीं। मुख्य बात: स्वदार-निष्ठा।</Explanation>
+        <Explanation lang="en" source="ai-draft">‘The boon to women’ refers to a Purāṇic story (a boon from Indra) under which intercourse with one's wife outside the season is no fault. The key point is fidelity to one's own wife.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="यथाकामी" type="सुबन्त" base="यथाकामिन्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="भवेत्" type="तिङन्त" base="भू" dhatu="भू सत्तायाम्" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="वा" type="अव्यय" base="वा" karaka="विकल्प" />
+          <Pada form="अपि" type="अव्यय" base="अपि" karaka="समुच्चय" />
+          <Pada form="स्त्रीणाम्" type="सुबन्त" base="स्त्री" linga="स्त्री" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="वरम्" type="सुबन्त" base="वर" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="अनुस्मरन्" type="कृदन्त" base="अनु + स्मृ" dhatu="स्मृ चिन्तायाम्" gana="भ्वादि" pratyaya="शतृ" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (कर्ता)" sutra="लटः शतृशानचावप्रथमासमानाधिकरणे (३.२.१२४)" />
+          <Pada form="स्वदारनिरतः" type="सुबन्त" base="स्वदारनिरत" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="एव" type="अव्यय" base="एव" karaka="अवधारण" />
+          <Pada form="स्त्रियः" type="सुबन्त" base="स्त्री" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="रक्ष्याः" type="कृदन्त" base="रक्ष्" dhatu="रक्ष पालने" gana="भ्वादि" pratyaya="ण्यत्" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="ऋहलोर्ण्यत् (३.१.१२४)" />
+          <Pada form="यतः" type="अव्यय" base="यतः" karaka="हेतु" />
+          <Pada form="स्मृताः" type="कृदन्त" base="स्मृ" dhatu="स्मृ चिन्तायाम्" gana="भ्वादि" pratyaya="क्त" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय क्रिया" sutra="निष्ठा (३.२.१०२)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="भवेद्वापि" split="भवेत् + वा + अपि" type="जश्त्व; दीर्घ" sutra="झलां जशोऽन्ते (८.२.३९); अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="स्वदारनिरतश्चैव" split="…निरतः + च + एव" type="विसर्ग → श्; वृद्धि" sutra="विसर्जनीयस्य सः (८.३.३४); स्तोः श्चुना श्चुः (८.४.४०); वृद्धिरेचि (६.१.८८)" />
+          <Sandhiccheda result="स्त्रियो रक्ष्या यतः स्मृताः" split="स्त्रियः + रक्ष्याः + यतः + स्मृताः" type="उत्व; विसर्ग-लोप" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७); भोभगोअघोअपूर्वस्य योऽशि (८.३.१७); हलि सर्वेषाम् (८.३.२२)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="यथाकामी" vigraha="यथाकामं (वर्तते) इति" type="तद्धित (इनि)" />
+          <Samasta word="स्वदारनिरतः" vigraha="स्वदारेषु निरतः" type="सप्तमी तत्पुरुष" sutra="सप्तमी शौण्डैः (२.१.४०)" />
+        </Samasa>
       </Shloka>
       <Shloka number="82" id="ys-0082">
         <SanskritText>भर्तृभ्रातृपितृज्ञातिश्वश्रूश्वशुरदेवरैः। बन्धुभिश्च स्त्रियः पूज्या भूषणाच्छादनाशनैः॥</SanskritText>
@@ -3089,11 +3831,28 @@
         </Padaccheda>
         <Anvaya>भर्तृभ्रातृपितृज्ञातिश्वश्रूश्वशुरदेवरैः बन्धुभिः च स्त्रियः भूषणाच्छादनाशनैः पूज्याः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽ।।ऽऽऽ | ऽऽ।।।ऽ।ऽ | ऽ।ऽऽ।ऽऽऽ | ऽ।ऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">भर्तृभ्रातृपितृज्ञातिश्वश्रूश्वशुरदेवरैः = पति, भाई, पिता, ज्ञाति, सास, ससुर और देवर द्वारा; बन्धुभिः च = और बन्धुओं द्वारा; स्त्रियः = स्त्रियाँ; भूषणाच्छादनाशनैः = आभूषण, वस्त्र और भोजन से; पूज्याः = सम्मानित की जानी चाहिए</Padartha>
+        <Meaning lang="hi" source="ai-draft">पति, भाई, पिता, ज्ञाति, सास, ससुर, देवर और अन्य बन्धुओं को आभूषण, वस्त्र और भोजन से स्त्रियों का सम्मान करना चाहिए।</Meaning>
+        <Meaning lang="en" source="ai-draft">Women should be honoured with ornaments, clothes and food by their husbands, brothers, fathers, kinsmen, mothers-in-law, fathers-in-law, brothers-in-law and other relatives.</Meaning>
+        <Explanation lang="hi" source="ai-draft">परिवार के सभी सदस्यों का स्त्रियों के प्रति सम्मान और भरण-पोषण का दायित्व।</Explanation>
+        <Explanation lang="en" source="ai-draft">All members of the family share the duty to honour and provide for women.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="भर्तृभ्रातृपितृज्ञातिश्वश्रूश्वशुरदेवरैः" type="सुबन्त" base="भर्तृभ्रातृपितृज्ञातिश्वश्रूश्वशुरदेवर" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="कर्ता (कर्मवाच्य में अनुक्त)" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+          <Pada form="बन्धुभिः" type="सुबन्त" base="बन्धु" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="कर्ता (अनुक्त)" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="स्त्रियः" type="सुबन्त" base="स्त्री" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="कर्म (कर्मवाच्य में उक्त)" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="पूज्याः" type="कृदन्त" base="पूज्" dhatu="पूज पूजायाम्" gana="चुरादि" pratyaya="ण्यत्" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="ऋहलोर्ण्यत् (३.१.१२४)" />
+          <Pada form="भूषणाच्छादनाशनैः" type="सुबन्त" base="भूषणाच्छादनाशन" linga="नपुं" vibhakti="तृतीया" vachana="बहु" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="बन्धुभिश्च" split="बन्धुभिः + च" type="विसर्ग → श्" sutra="विसर्जनीयस्य सः (८.३.३४); स्तोः श्चुना श्चुः (८.४.४०)" />
+          <Sandhiccheda result="भूषणाच्छादनाशनैः" split="भूषण + आच्छादन + अशनैः" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="भर्तृ…देवराः" vigraha="भर्ता च भ्राता च पिता च ज्ञातिः च श्वश्रूः च श्वशुरः च देवरः च" type="इतरेतर द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+          <Samasta word="भूषणाच्छादनाशनानि" vigraha="भूषणं च आच्छादनं च अशनं च" type="इतरेतर द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+        </Samasa>
       </Shloka>
       <Shloka number="83" id="ys-0083">
         <SanskritText>संयतोपस्करा दक्षा हृष्टा व्ययपराङ्मुखी। कुर्याच्छ्वशुरयोः पादवन्दनं भर्तृतत्परा॥</SanskritText>
@@ -3109,11 +3868,32 @@
         </Padaccheda>
         <Anvaya>संयतोपस्करा दक्षा हृष्टा व्ययपराङ्मुखी भर्तृतत्परा (च सती) श्वशुरयोः पादवन्दनं कुर्यात्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽ।ऽऽ।ऽऽऽ | ऽऽ।।।ऽ।ऽ | ऽऽ।।।ऽऽ। | ऽ।ऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">संयतोपस्करा = घर की सामग्री सँभालकर रखने वाली; दक्षा = कुशल; हृष्टा = प्रसन्न; व्ययपराङ्मुखी = व्यय से विमुख (मितव्ययी); भर्तृतत्परा = पति में तत्पर (पत्नी); श्वशुरयोः = सास-ससुर के; पादवन्दनम् कुर्यात् = चरणों की वन्दना करे</Padartha>
+        <Meaning lang="hi" source="ai-draft">घर की सामग्री सँभालकर रखने वाली, कुशल, प्रसन्नचित्त, मितव्ययी और पति में तत्पर (पत्नी) सास-ससुर के चरणों की वन्दना करे।</Meaning>
+        <Meaning lang="en" source="ai-draft">Keeping the household goods in order, capable, cheerful, sparing in expense and devoted to her husband, she should pay homage at the feet of her parents-in-law.</Meaning>
+        <Explanation lang="hi" source="ai-draft">गृहिणी के कर्तव्य: गृह-प्रबन्धन, मितव्ययिता और बड़ों का सम्मान।</Explanation>
+        <Explanation lang="en" source="ai-draft">The duties of the housewife: managing the household, thrift and respect for elders.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="संयतोपस्करा" type="सुबन्त" base="संयतोपस्करा" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (कर्ता)" />
+          <Pada form="दक्षा" type="सुबन्त" base="दक्षा" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (कर्ता)" />
+          <Pada form="हृष्टा" type="कृदन्त" base="हृष्" dhatu="हृष तुष्टौ" gana="दिवादि" pratyaya="क्त" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (कर्ता)" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="व्ययपराङ्मुखी" type="सुबन्त" base="व्ययपराङ्मुखी" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (कर्ता)" />
+          <Pada form="कुर्यात्" type="तिङन्त" base="कृ" dhatu="डुकृञ् करणे" gana="तनादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="श्वशुरयोः" type="सुबन्त" base="श्वशुर" linga="पुं" vibhakti="षष्ठी" vachana="द्वि" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०); श्वशुरः श्वश्र्वा (१.२.७१)" note="एकशेष: श्वश्रूः च श्वशुरः च = श्वशुरौ।" />
+          <Pada form="पादवन्दनम्" type="सुबन्त" base="पादवन्दन" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="भर्तृतत्परा" type="सुबन्त" base="भर्तृतत्परा" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="संयतोपस्करा" split="संयत + उपस्करा" type="गुण" sutra="आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="कुर्याच्छ्वशुरयोः" split="कुर्यात् + श्वशुरयोः" type="श्चुत्व; श् → छ्" sutra="स्तोः श्चुना श्चुः (८.४.४०); शश्छोऽटि (८.४.६३)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="संयतोपस्करा" vigraha="संयतः उपस्करः यया सा" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+          <Samasta word="व्ययपराङ्मुखी" vigraha="व्ययात् पराङ्मुखी" type="पञ्चमी तत्पुरुष" />
+          <Samasta word="पादवन्दनम्" vigraha="पादयोः वन्दनम्" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="भर्तृतत्परा" vigraha="भर्तरि तत्परा" type="सप्तमी तत्पुरुष" />
+        </Samasa>
       </Shloka>
       <Shloka number="84" id="ys-0084">
         <SanskritText>क्रीडां शरीरसंस्कारं समाजोत्सवदर्शनम्। हास्यं परगृहे यानं त्यजेत्प्रोषितभर्तृका॥</SanskritText>
@@ -3129,11 +3909,31 @@
         </Padaccheda>
         <Anvaya>प्रोषितभर्तृका क्रीडां शरीरसंस्कारं समाजोत्सवदर्शनं हास्यं परगृहे यानं (च) त्यजेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽ।ऽ।ऽऽऽ | ।ऽऽ।।ऽ।। | ऽऽ।।।ऽऽऽ | ।ऽऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">प्रोषितभर्तृका = जिसका पति परदेश गया हो; क्रीडाम् = क्रीडा (खेल-विनोद); शरीरसंस्कारम् = शरीर-शृंगार; समाजोत्सवदर्शनम् = सभाओं और उत्सवों को देखना; हास्यम् = हास-परिहास; परगृहे यानम् = पराए घर जाना; त्यजेत् = छोड़ दे</Padartha>
+        <Meaning lang="hi" source="ai-draft">जिसका पति परदेश गया हो, वह (स्त्री) खेल-विनोद, शरीर-शृंगार, सभाओं और उत्सवों को देखना, हास-परिहास और पराए घर जाना छोड़ दे।</Meaning>
+        <Meaning lang="en" source="ai-draft">A woman whose husband is abroad should give up amusements, adorning her body, watching assemblies and festivals, laughter, and visiting other people's houses.</Meaning>
+        <Explanation lang="hi" source="ai-draft">पति की अनुपस्थिति में पत्नी के आचरण-नियम। यह श्लोक ग्रन्थ-काल की सामाजिक व्यवस्था का वर्णन करता है; आधुनिक विधि इससे भिन्न है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Rules of conduct for a wife while her husband is away. The verse describes the social order of its own time; modern law is different.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="क्रीडाम्" type="सुबन्त" base="क्रीडा" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="शरीरसंस्कारम्" type="सुबन्त" base="शरीरसंस्कार" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="समाजोत्सवदर्शनम्" type="सुबन्त" base="समाजोत्सवदर्शन" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="हास्यम्" type="सुबन्त" base="हास्य" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="परगृहे" type="सुबन्त" base="परगृह" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="यानम्" type="सुबन्त" base="यान" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="त्यजेत्" type="तिङन्त" base="त्यज्" dhatu="त्यज हानौ" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="प्रोषितभर्तृका" type="सुबन्त" base="प्रोषितभर्तृका" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६); नद्यृतश्च (५.४.१५३)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="क्रीडां शरीर" split="क्रीडाम् + शरीर" type="अनुस्वार" sutra="मोऽनुस्वारः (८.३.२३)" />
+          <Sandhiccheda result="समाजोत्सव" split="समाज + उत्सव" type="गुण" sutra="आद्गुणः (६.१.८७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="शरीरसंस्कारः" vigraha="शरीरस्य संस्कारः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="समाजोत्सवदर्शनम्" vigraha="समाजाः च उत्सवाः च (द्वन्द्व) → तेषां दर्शनम्" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="प्रोषितभर्तृका" vigraha="प्रोषितः भर्ता यस्याः सा" type="बहुव्रीहि (कप्)" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+        </Samasa>
       </Shloka>
       <Shloka number="85" id="ys-0085">
         <SanskritText>रक्षेत्कन्यां पिता विन्नां पतिः पुत्रास्तु वार्धके। अभावे ज्ञातयस्तेषां न स्वातन्त्र्यं क्वचित्स्त्रियाः॥</SanskritText>
@@ -3156,11 +3956,34 @@
         </Padaccheda>
         <Anvaya>कन्यां पिता, विन्नां पतिः, वार्धके तु पुत्राः रक्षेयुः; तेषाम् अभावे ज्ञातयः; स्त्रियाः क्वचित् स्वातन्त्र्यं न।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽऽ।ऽऽऽ | ।ऽऽऽ।ऽ।ऽ | ।ऽऽऽ।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">कन्याम् पिता = कन्या की पिता; विन्नाम् पतिः = विवाहिता की पति; वार्धके तु पुत्राः = और वृद्धावस्था में पुत्र; रक्षेत् = रक्षा करे; तेषाम् अभावे = उनके न होने पर; ज्ञातयः = ज्ञातिजन; स्त्रियाः क्वचित् स्वातन्त्र्यम् न = स्त्री की कहीं भी स्वतन्त्रता नहीं (कही गई)</Padartha>
+        <Meaning lang="hi" source="ai-draft">कन्या की रक्षा पिता करे, विवाहिता की पति, और वृद्धावस्था में पुत्र; इनके न होने पर ज्ञातिजन। स्त्री की कहीं भी स्वतन्त्रता नहीं (कही गई)।</Meaning>
+        <Meaning lang="en" source="ai-draft">The father should protect her as a girl, the husband once married, and the sons in old age; failing them, the kinsmen. A woman is never independent.</Meaning>
+        <Explanation lang="hi" source="ai-draft">यह प्रसिद्ध श्लोक (मनुस्मृति ९.३ से तुलनीय) जीवन भर स्त्री के संरक्षक-क्रम का विधान करता है। टीकाकार ‘स्वातन्त्र्य’ का अर्थ प्रायः धार्मिक-आर्थिक कार्यों में स्वतन्त्र निर्णय लेते हैं। यह श्लोक ग्रन्थ-काल की सामाजिक व्यवस्था का वर्णन करता है; आधुनिक विधि इससे भिन्न है।</Explanation>
+        <Explanation lang="en" source="ai-draft">This well-known verse (compare Manusmṛti 9.3) sets out who guards a woman at each stage of life. Commentators usually take ‘independence’ to mean acting alone in religious and economic matters. The verse describes the social order of its own time; modern law is different.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="रक्षेत्" type="तिङन्त" base="रक्ष्" dhatu="रक्ष पालने" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" note="पुत्राः, ज्ञातयः के साथ बहुवचन ‘रक्षेयुः’ अर्थतः अनुवृत्त।" />
+          <Pada form="कन्याम्" type="सुबन्त" base="कन्या" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="पिता" type="सुबन्त" base="पितृ" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="विन्नाम्" type="कृदन्त" base="विद्" dhatu="विद्लृ लाभे" gana="तुदादि" pratyaya="क्त" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="निष्ठा (३.२.१०२); नुदविदोन्दत्राघ्राह्रीभ्योऽन्यतरस्याम् (८.२.५६)" />
+          <Pada form="पतिः" type="सुबन्त" base="पति" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="पुत्राः" type="सुबन्त" base="पुत्र" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="विशेषण-द्योतक" />
+          <Pada form="वार्धके" type="सुबन्त" base="वार्धक" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण (काल)" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="अभावे" type="सुबन्त" base="अभाव" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="ज्ञातयः" type="सुबन्त" base="ज्ञाति" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तेषाम्" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="स्वातन्त्र्यम्" type="सुबन्त" base="स्वातन्त्र्य" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता (‘अस्ति’ अध्याहृत)" sutra="गुणवचनब्राह्मणादिभ्यः कर्मणि च (५.१.१२४)" />
+          <Pada form="क्वचित्" type="अव्यय" base="क्वचित्" karaka="स्थान/काल-वाचक" />
+          <Pada form="स्त्रियाः" type="सुबन्त" base="स्त्री" linga="स्त्री" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="पुत्रास्तु" split="पुत्राः + तु" type="विसर्ग → स्" sutra="विसर्जनीयस्य सः (८.३.३४)" />
+          <Sandhiccheda result="ज्ञातयस्तेषाम्" split="ज्ञातयः + तेषाम्" type="विसर्ग → स्" sutra="विसर्जनीयस्य सः (८.३.३४)" />
+          <Sandhiccheda result="तेषां न" split="तेषाम् + न" type="अनुस्वार" sutra="मोऽनुस्वारः (८.३.२३)" />
+        </Sandhi>
       </Shloka>
       <Shloka number="86" id="ys-0086">
         <SanskritText>पितृमातृसुतभ्रातृश्वश्रूश्वशुरमातुलैः। हीना न स्याद्विना भर्त्रा गर्हणीयान्यथा भवेत्॥</SanskritText>
@@ -3177,11 +4000,30 @@
         </Padaccheda>
         <Anvaya>भर्त्रा विना (स्त्री) पितृमातृसुतभ्रातृश्वश्रूश्वशुरमातुलैः हीना न स्यात्; अन्यथा गर्हणीया भवेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।।ऽ।।ऽऽऽ | ऽऽ।।।ऽ।ऽ | ऽऽऽऽ।ऽऽऽ | ऽ।ऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">भर्त्रा विना = पति के बिना (रहने पर); पितृमातृसुतभ्रातृश्वश्रूश्वशुरमातुलैः = पिता, माता, पुत्र, भाई, सास, ससुर और मामा से; हीना न स्यात् = रहित न रहे; अन्यथा = अन्यथा; गर्हणीया भवेत् = निन्दनीय होती है</Padartha>
+        <Meaning lang="hi" source="ai-draft">पति के बिना (रहने पर) स्त्री पिता, माता, पुत्र, भाई, सास, ससुर और मामा से अलग न रहे; अन्यथा वह निन्दनीय होती है।</Meaning>
+        <Meaning lang="en" source="ai-draft">When without her husband, she should not live apart from her father, mother, son, brother, mother-in-law, father-in-law or maternal uncle; otherwise she incurs blame.</Meaning>
+        <Explanation lang="hi" source="ai-draft">पिछले श्लोक का विस्तार: पति की अनुपस्थिति में स्त्री परिवार के संरक्षण में रहे। यह श्लोक ग्रन्थ-काल की सामाजिक व्यवस्था का वर्णन करता है; आधुनिक विधि इससे भिन्न है।</Explanation>
+        <Explanation lang="en" source="ai-draft">An extension of the previous verse: without her husband, a woman should live under her family's protection. The verse describes the social order of its own time; modern law is different.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="पितृमातृसुतभ्रातृश्वश्रूश्वशुरमातुलैः" type="सुबन्त" base="पितृमातृसुतभ्रातृश्वश्रूश्वशुरमातुल" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="‘हीन’ के योग में तृतीया" />
+          <Pada form="हीना" type="कृदन्त" base="हा" dhatu="ओहाक् त्यागे" gana="जुहोत्यादि" pratyaya="क्त" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="स्यात्" type="तिङन्त" base="अस्" dhatu="अस भुवि" gana="अदादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="विना" type="अव्यय" base="विना" karaka="वर्जन" />
+          <Pada form="भर्त्रा" type="सुबन्त" base="भर्तृ" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="‘विना’ के योग में तृतीया" sutra="पृथग्विनानानाभिस्तृतीयाऽन्यतरस्याम् (२.३.३२)" />
+          <Pada form="गर्हणीया" type="कृदन्त" base="गर्ह्" dhatu="गर्ह कुत्सायाम्" gana="भ्वादि" pratyaya="अनीयर्" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="तव्यत्तव्यानीयरः (३.१.९६)" />
+          <Pada form="अन्यथा" type="अव्यय" base="अन्यथा" karaka="प्रकारवाचक" />
+          <Pada form="भवेत्" type="तिङन्त" base="भू" dhatu="भू सत्तायाम्" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="स्याद्विना" split="स्यात् + विना" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="गर्हणीयान्यथा" split="गर्हणीया + अन्यथा" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="पितृ…मातुलाः" vigraha="पिता च माता च सुतः च भ्राता च श्वश्रूः च श्वशुरः च मातुलः च" type="इतरेतर द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+        </Samasa>
       </Shloka>
       <Shloka number="87" id="ys-0087">
         <SanskritText>पतिप्रियहिते युक्ता स्वाचारा विजितेन्द्रिया। सेह कीर्तिमवाप्नोति प्रेत्य चानुत्तमां गतिम्॥</SanskritText>
@@ -3201,11 +4043,37 @@
         </Padaccheda>
         <Anvaya>पतिप्रियहिते युक्ता स्वाचारा विजितेन्द्रिया (या), सा इह कीर्तिं प्रेत्य च अनुत्तमां गतिम् अवाप्नोति।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽ।।।ऽऽऽ | ऽऽऽ।।ऽ।ऽ | ऽ।ऽ।।ऽऽऽ | ऽ।ऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">पतिप्रियहिते युक्ता = पति के प्रिय और हित में लगी; स्वाचारा = सदाचारिणी; विजितेन्द्रिया = जितेन्द्रिय (स्त्री); सा = वह; इह कीर्तिम् = इस लोक में कीर्ति; प्रेत्य च = और मरकर; अनुत्तमाम् गतिम् = उत्तम गति; अवाप्नोति = पाती है</Padartha>
+        <Meaning lang="hi" source="ai-draft">पति के प्रिय और हित में लगी, सदाचारिणी और जितेन्द्रिय स्त्री इस लोक में कीर्ति और मरने के बाद उत्तम गति पाती है।</Meaning>
+        <Meaning lang="en" source="ai-draft">A woman devoted to her husband's pleasure and welfare, of good conduct and self-controlled, gains fame in this world and the highest state after death.</Meaning>
+        <Explanation lang="hi" source="ai-draft">सद्गुणी पत्नी के फल का कथन; १.७५ के समान।</Explanation>
+        <Explanation lang="en" source="ai-draft">The reward of a virtuous wife, as in 1.75.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="पतिप्रियहिते" type="सुबन्त" base="पतिप्रियहित" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण (विषय)" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="युक्ता" type="कृदन्त" base="युज्" dhatu="युजिर् योगे" gana="रुधादि" pratyaya="क्त" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (कर्ता)" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="स्वाचारा" type="सुबन्त" base="स्वाचारा" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (कर्ता)" />
+          <Pada form="विजितेन्द्रिया" type="सुबन्त" base="विजितेन्द्रिया" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (कर्ता)" />
+          <Pada form="सा" type="सुबन्त (सर्वनाम)" base="तद्" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="इह" type="अव्यय" base="इह" karaka="स्थानवाचक" />
+          <Pada form="कीर्तिम्" type="सुबन्त" base="कीर्ति" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="अवाप्नोति" type="तिङन्त" base="अव + आप्" dhatu="आप्लृ व्याप्तौ" gana="स्वादि" pada="परस्मैपद" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३)" />
+          <Pada form="प्रेत्य" type="कृदन्त" base="प्र + इ" dhatu="इण् गतौ" gana="अदादि" pratyaya="ल्यप्" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१); समासेऽनञ्पूर्वे क्त्वो ल्यप् (७.१.३७); ह्रस्वस्य पिति कृति तुक् (६.१.७१)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="अनुत्तमाम्" type="सुबन्त" base="अनुत्तमा" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (गतिम्)" />
+          <Pada form="गतिम्" type="सुबन्त" base="गति" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="स्वाचारा" split="सु + आचारा" type="यण्" sutra="इको यणचि (६.१.७७)" />
+          <Sandhiccheda result="सेह" split="सा + इह" type="गुण" sutra="आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="चानुत्तमाम्" split="च + अनुत्तमाम्" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="पतिप्रियहितम्" vigraha="पत्युः प्रियं च हितं च" type="षष्ठी तत्पुरुष (द्वन्द्वगर्भ)" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="स्वाचारा" vigraha="शोभनः आचारः यस्याः सा" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+          <Samasta word="विजितेन्द्रिया" vigraha="विजितानि इन्द्रियाणि यया सा" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+          <Samasta word="अनुत्तमा" vigraha="न विद्यते उत्तमा यस्याः सा" type="नञ्-बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+        </Samasa>
       </Shloka>
       <Shloka number="88" id="ys-0088">
         <SanskritText>सत्यामन्यां सवर्णायां धर्मकार्यं न कारयेत्। सवर्णासु विधौ धर्म्ये ज्येष्ठया न विनेतरा॥</SanskritText>
@@ -3226,11 +4094,34 @@
         </Padaccheda>
         <Anvaya>सवर्णायां सत्याम् अन्यां धर्मकार्यं न कारयेत्; सवर्णासु (बह्वीषु) धर्म्ये विधौ ज्येष्ठया विना इतरा न (कारयेत्)।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽऽ।ऽऽऽ | ऽ।ऽऽ।ऽ।ऽ | ।ऽऽ।।ऽऽऽ | ऽ।ऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">सवर्णायाम् सत्याम् = सवर्णा (पत्नी) के रहते; अन्याम् = दूसरी (असवर्णा पत्नी) से; धर्मकार्यम् न कारयेत् = धर्मकार्य न कराए; सवर्णासु = अनेक सवर्णा (पत्नियों) में; धर्म्ये विधौ = धार्मिक विधि में; ज्येष्ठया विना = ज्येष्ठा के बिना; इतरा न = दूसरी (से) नहीं</Padartha>
+        <Meaning lang="hi" source="ai-draft">सवर्णा पत्नी के रहते दूसरी (असवर्णा) पत्नी से धर्मकार्य न कराए; अनेक सवर्णा पत्नियों में धार्मिक विधि में ज्येष्ठा (पत्नी) के बिना दूसरी (से न कराए)।</Meaning>
+        <Meaning lang="en" source="ai-draft">While a wife of the same varṇa is living, he should not have another (of a different varṇa) perform religious rites; among wives of the same varṇa, no other should do so in a religious rite without the senior wife.</Meaning>
+        <Explanation lang="hi" source="ai-draft">धार्मिक अनुष्ठानों में पत्नी की सहभागिता का क्रम: सवर्णा और ज्येष्ठा को प्राथमिकता।</Explanation>
+        <Explanation lang="en" source="ai-draft">The order of wives' participation in religious rites: the wife of the same varṇa, and the senior wife, come first.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="सत्याम्" type="कृदन्त" base="अस्" dhatu="अस भुवि" gana="अदादि" pratyaya="शतृ" linga="स्त्री" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="लटः शतृशानचावप्रथमासमानाधिकरणे (३.२.१२४); यस्य च भावेन भावलक्षणम् (२.३.३७); श्नसोरल्लोपः (६.४.१११)" />
+          <Pada form="अन्याम्" type="सुबन्त (सर्वनाम)" base="अन्य" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म (गौण, प्रयोज्य कर्ता)" sutra="हृक्रोरन्यतरस्याम् (१.४.५३)" />
+          <Pada form="सवर्णायाम्" type="सुबन्त" base="सवर्णा" linga="स्त्री" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="धर्मकार्यम्" type="सुबन्त" base="धर्मकार्य" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म (मुख्य)" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="कारयेत्" type="तिङन्त" base="कृ + णिच्" dhatu="डुकृञ् करणे" gana="तनादि" pada="परस्मैपद (णिजन्त)" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१); हेतुमति च (३.१.२६)" />
+          <Pada form="सवर्णासु" type="सुबन्त" base="सवर्णा" linga="स्त्री" vibhakti="सप्तमी" vachana="बहु" karaka="निर्धारण" sutra="यतश्च निर्धारणम् (२.३.४१)" />
+          <Pada form="विधौ" type="सुबन्त" base="विधि" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="धर्म्ये" type="सुबन्त" base="धर्म्य" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="विशेषण (विधौ)" sutra="धर्मपथ्यर्थन्यायादनपेते (४.४.९२)" />
+          <Pada form="ज्येष्ठया" type="सुबन्त" base="ज्येष्ठा" linga="स्त्री" vibhakti="तृतीया" vachana="एक" karaka="‘विना’ के योग में तृतीया" sutra="पृथग्विनानानाभिस्तृतीयाऽन्यतरस्याम् (२.३.३२)" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="विना" type="अव्यय" base="विना" karaka="वर्जन" />
+          <Pada form="इतरा" type="सुबन्त (सर्वनाम)" base="इतर" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="धर्मकार्यं न" split="धर्मकार्यम् + न" type="अनुस्वार" sutra="मोऽनुस्वारः (८.३.२३)" />
+          <Sandhiccheda result="विनेतरा" split="विना + इतरा" type="गुण" sutra="आद्गुणः (६.१.८७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="धर्मकार्यम्" vigraha="धर्मस्य कार्यम्" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="89" id="ys-0089">
         <SanskritText>दाहयित्वाग्निहोत्रेण स्त्रियं वृत्तवतीं पतिः। आहरेद्विधिवद्दारानग्नींश्चैवाविलम्बयन्॥</SanskritText>
@@ -3250,11 +4141,33 @@
         </Padaccheda>
         <Anvaya>पतिः वृत्तवतीं स्त्रियम् अग्निहोत्रेण दाहयित्वा अविलम्बयन् विधिवत् दारान् अग्नीन् च एव आहरेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽ।ऽऽ।ऽऽऽ | ।ऽऽ।।ऽ।ऽ | ऽ।ऽ।।ऽऽऽ | ऽऽऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">पतिः = पति; वृत्तवतीम् स्त्रियम् = सदाचारिणी पत्नी का; अग्निहोत्रेण = अग्निहोत्र (की अग्नि) से; दाहयित्वा = दाह-संस्कार करके; अविलम्बयन् = बिना विलम्ब; विधिवत् = विधिपूर्वक; दारान् = (दूसरी) पत्नी; अग्नीन् च एव = और अग्नियों को; आहरेत् = ले आए</Padartha>
+        <Meaning lang="hi" source="ai-draft">सदाचारिणी पत्नी (की मृत्यु होने पर उस) का अग्निहोत्र की अग्नि से दाह-संस्कार करके पति बिना विलम्ब विधिपूर्वक (दूसरी) पत्नी और (नई) अग्नियों का आधान करे।</Meaning>
+        <Meaning lang="en" source="ai-draft">Having cremated his virtuous wife with the sacred fires of the Agnihotra, the husband should, without delay, take a wife and establish the fires again according to rule.</Meaning>
+        <Explanation lang="hi" source="ai-draft">गृहस्थ के यज्ञ-कर्म पत्नी के साथ ही होते हैं, इसलिए पत्नी की मृत्यु पर पुनर्विवाह और अग्न्याधान का विधान। इसी से विवाह-प्रकरण पूरा होता है।</Explanation>
+        <Explanation lang="en" source="ai-draft">A householder's rites require a wife, so on her death he should remarry and set up the fires again. This ends the section on marriage.</Explanation>
         <Topic key="family">Marriage and family</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="दाहयित्वा" type="कृदन्त" base="दह् + णिच्" dhatu="दह भस्मीकरणे" gana="भ्वादि" pratyaya="क्त्वा" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१); हेतुमति च (३.१.२६)" />
+          <Pada form="अग्निहोत्रेण" type="सुबन्त" base="अग्निहोत्र" linga="नपुं" vibhakti="तृतीया" vachana="एक" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+          <Pada form="स्त्रियम्" type="सुबन्त" base="स्त्री" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="वृत्तवतीम्" type="सुबन्त" base="वृत्तवती" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (स्त्रियम्)" sutra="तदस्यास्त्यस्मिन्निति मतुप् (५.२.९४); उगितश्च (४.१.६)" />
+          <Pada form="पतिः" type="सुबन्त" base="पति" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="आहरेत्" type="तिङन्त" base="आ + हृ" dhatu="हृञ् हरणे" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="विधिवत्" type="अव्यय" base="विधिवत्" karaka="क्रियाविशेषण" sutra="तेन तुल्यं क्रिया चेद्वतिः (५.१.११५)" />
+          <Pada form="दारान्" type="सुबन्त" base="दार" linga="पुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" note="‘दार’ नित्य पुंलिङ्ग बहुवचन।" />
+          <Pada form="अग्नीन्" type="सुबन्त" base="अग्नि" linga="पुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="एव" type="अव्यय" base="एव" karaka="अवधारण" />
+          <Pada form="अविलम्बयन्" type="कृदन्त" base="नञ् + वि + लम्ब् + णिच्" dhatu="लबि अवस्रंसने" gana="भ्वादि" pratyaya="शतृ" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (कर्ता)" sutra="लटः शतृशानचावप्रथमासमानाधिकरणे (३.२.१२४)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="दाहयित्वाग्निहोत्रेण" split="दाहयित्वा + अग्निहोत्रेण" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="आहरेद्विधिवद्दारानग्नींश्चैवाविलम्बयन्" split="आहरेत् + विधिवत् + दारान् + अग्नीन् + च + एव + अविलम्बयन्" type="जश्त्व; रु, श्चुत्व; वृद्धि; दीर्घ" sutra="झलां जशोऽन्ते (८.२.३९); नश्छव्यप्रशान् (८.३.७); अत्रानुनासिकः पूर्वस्य तु वा (८.३.२); विसर्जनीयस्य सः (८.३.३४); स्तोः श्चुना श्चुः (८.४.४०); वृद्धिरेचि (६.१.८८); अकः सवर्णे दीर्घः (६.१.१०१)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="अग्निहोत्रम्" vigraha="अग्नये होत्रम्" type="चतुर्थी तत्पुरुष" sutra="चतुर्थी तदर्थार्थबलिहितसुखरक्षितैः (२.१.३६)" />
+        </Samasa>
       </Shloka>
     </Section>
     <Section number="4" name="वर्णजातिविवेकप्रकरणम्" subject="Varṇas and mixed castes">
