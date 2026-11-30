@@ -29,8 +29,10 @@
         <Padartha lang="hi" source="ai-draft">मुनयः = मुनियों ने; योगीश्वरम् = योगियों के स्वामी; याज्ञवल्क्यम् = याज्ञवल्क्य की; संपूज्य = भली-भाँति पूजा करके; अब्रुवन् = कहा; नः = हमें; वर्णाश्रमेतराणाम् = वर्णों, आश्रमों और अन्यों के; धर्मान् = धर्मों को; अशेषतः = सम्पूर्ण रूप से; ब्रूहि = बताइए</Padartha>
         <Meaning lang="hi" source="ai-draft">मुनियों ने योगियों के स्वामी याज्ञवल्क्य की भली-भाँति पूजा करके कहा — “हमें वर्णों, आश्रमों तथा अन्य (वर्ग के लोगों) के धर्म सम्पूर्ण रूप से बताइए।”</Meaning>
         <Meaning lang="en" source="team-draft">The sages honoured Yajnavalkya, lord of yogins, and said: “Tell us in full the duties of the varnas, the ashramas and the others.”</Meaning>
+        <Meaning lang="te" source="ai-draft">మునులు యోగీశ్వరుడైన యాజ్ఞవల్క్యుని చక్కగా పూజించి ఇలా అడిగారు: “వర్ణాల, ఆశ్రమాల మరియు ఇతరుల ధర్మాలను మాకు సంపూర్ణంగా చెప్పండి.”</Meaning>
         <Explanation lang="hi" source="ai-draft">ग्रन्थ संवाद-रूप में आरम्भ होता है। मुनि याज्ञवल्क्य से वर्ण, आश्रम और ‘इतर’ — अर्थात् वर्ण-आश्रम की सामान्य व्यवस्था से भिन्न (जैसे मिश्र जातियाँ) — सबके धर्म पूछते हैं। यही प्रश्न पूरे ग्रन्थ का विषय निर्धारित करता है।</Explanation>
         <Explanation lang="en" source="ai-draft">The text opens as a dialogue. The sages ask Yājñavalkya for the dharmas of the varṇas, the āśramas and the ‘others’ (those outside the usual scheme, such as mixed classes). This question sets the scope of the whole work.</Explanation>
+        <Explanation lang="te" source="ai-draft">గ్రంథం సంవాద రూపంలో ప్రారంభమవుతుంది. వర్ణ, ఆశ్రమ ధర్మాలు, ఈ పద్ధతికి వెలుపల ఉన్న ‘ఇతరుల’ ధర్మాల గురించి మునులు అడుగుతారు. ఈ ప్రశ్నే మొత్తం గ్రంథపు విషయ పరిధిని నిర్ణయిస్తుంది.</Explanation>
         <Topic key="dharma">Dharma</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="योगीश्वरम्" type="सुबन्त" base="योगीश्वर" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म (संपूज्य)" sutra="कर्मणि द्वितीया (२.३.२)" />
@@ -80,8 +82,10 @@
         <Padartha lang="hi" source="ai-draft">मिथिलास्थः = मिथिला में स्थित; सः = उन; योगीन्द्रः = योगिराज ने; क्षणम् = क्षण भर; ध्यात्वा = ध्यान करके; मुनीन् = मुनियों से; अब्रवीत् = कहा; यस्मिन् देशे = जिस देश में; कृष्णः मृगः = कृष्णसार मृग (काला हिरण); तस्मिन् = उस (देश) में; धर्मान् = धर्मों को; निबोधत = जानो</Padartha>
         <Meaning lang="hi" source="ai-draft">मिथिला में स्थित उन योगिराज ने क्षण भर ध्यान करके मुनियों से कहा — “जिस देश में कृष्णसार मृग (स्वाभाविक रूप से) विचरता है, उस देश में (पालनीय) धर्मों को जानो।”</Meaning>
         <Meaning lang="en" source="team-draft">That chief of yogins, who lived in Mithila, meditated for a moment and said to the sages: “Learn the duties that hold in the land where the black antelope roams.”</Meaning>
+        <Meaning lang="te" source="ai-draft">మిథిలలో నివసించే ఆ యోగీశ్వరుడు క్షణకాలం ధ్యానించి మునులతో ఇలా అన్నాడు: “కృష్ణమృగం సంచరించే దేశంలో పాటించవలసిన ధర్మాలను తెలుసుకోండి.”</Meaning>
         <Explanation lang="hi" source="ai-draft">याज्ञवल्क्य मिथिला (विदेह) में स्थित हैं। कृष्णसार मृग का स्वाभाविक निवास-क्षेत्र यज्ञ के योग्य भूमि का चिह्न माना गया है; इस प्रकार श्लोक बताता है कि आगे कहे जाने वाले धर्म मुख्यतः किस भूमि के लिए हैं।</Explanation>
         <Explanation lang="en" source="ai-draft">Yājñavalkya is in Mithilā. The natural range of the black antelope marks land fit for Vedic sacrifice, so the verse defines the region for which the dharmas that follow are prescribed.</Explanation>
+        <Explanation lang="te" source="ai-draft">యాజ్ఞవల్క్యుడు మిథిలలో ఉన్నాడు. కృష్ణమృగం సహజంగా సంచరించే ప్రదేశం యజ్ఞానికి యోగ్యమైన భూమిగా భావించబడింది; ఈ ధర్మాలు ఏ ప్రదేశానికి వర్తిస్తాయో ఈ శ్లోకం నిర్ణయిస్తుంది.</Explanation>
         <Topic key="dharma">Dharma</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="मिथिलास्थः" type="सुबन्त" base="मिथिलास्थ" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता का विशेषण" sutra="सुपि स्थः (३.२.४)" />
@@ -127,8 +131,10 @@
         <Padartha lang="hi" source="ai-draft">पुराणन्यायमीमांसाधर्मशास्त्राङ्गमिश्रिताः = पुराण, न्याय, मीमांसा, धर्मशास्त्र और (छह) वेदाङ्गों सहित; वेदाः = (चार) वेद; विद्यानाम् = विद्याओं के; धर्मस्य च = और धर्म के; चतुर्दश = चौदह; स्थानानि = स्थान (आधार)</Padartha>
         <Meaning lang="hi" source="ai-draft">पुराण, न्याय, मीमांसा, धर्मशास्त्र तथा (छह) अङ्गों से युक्त (चार) वेद — ये विद्याओं और धर्म के चौदह स्थान हैं।</Meaning>
         <Meaning lang="en" source="team-draft">The Vedas together with the Puranas, Nyaya, Mimamsa, the Dharmashastras and the Vedangas are the fourteen sources of knowledge and of dharma.</Meaning>
+        <Meaning lang="te" source="ai-draft">పురాణాలు, న్యాయం, మీమాంస, ధర్మశాస్త్రాలు, వేదాంగాలతో కూడిన వేదాలు — ఈ పద్నాలుగు విద్యలకు, ధర్మానికి స్థానాలు.</Meaning>
         <Explanation lang="hi" source="ai-draft">चौदह विद्यास्थान: चार वेद, छह वेदाङ्ग (शिक्षा, कल्प, व्याकरण, निरुक्त, छन्द, ज्योतिष), पुराण, न्याय, मीमांसा और धर्मशास्त्र। ये ज्ञान और धर्म — दोनों के आधार-स्रोत माने गए हैं।</Explanation>
         <Explanation lang="en" source="ai-draft">The fourteen seats of learning are the four Vedas, the six Vedāṅgas (phonetics, ritual, grammar, etymology, metre, astronomy), the Purāṇas, Nyāya, Mīmāṃsā and the Dharmaśāstras. They are the sources both of knowledge and of dharma.</Explanation>
+        <Explanation lang="te" source="ai-draft">నాలుగు వేదాలు, ఆరు వేదాంగాలు (శిక్ష, కల్పం, వ్యాకరణం, నిరుక్తం, ఛందస్సు, జ్యోతిషం), పురాణం, న్యాయం, మీమాంస, ధర్మశాస్త్రం — ఇవే పద్నాలుగు విద్యాస్థానాలు. ఇవి జ్ఞానానికీ ధర్మానికీ మూలాలు.</Explanation>
         <Topic key="dharma">Dharma</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="पुराणन्यायमीमांसाधर्मशास्त्राङ्गमिश्रिताः" type="सुबन्त (कृदन्त समास)" base="…मिश्रित" linga="पुं" vibhakti="प्रथमा" vachana="बहु" dhatu="मिश्र सम्पर्के" gana="चुरादि" pratyaya="क्त" karaka="विशेषण (वेदाः)" sutra="निष्ठा (३.२.१०२)" />
@@ -162,8 +168,10 @@
         <Padartha lang="hi" source="ai-draft">मनु, अत्रि, विष्णु, हारीत, याज्ञवल्क्य, उशनाः (शुक्र), अङ्गिराः; यम, आपस्तम्ब, संवर्त; कात्यायन और बृहस्पति — (ये धर्मशास्त्रकार हैं; वाक्य अगले श्लोक में पूरा होता है)</Padartha>
         <Meaning lang="hi" source="ai-draft">मनु, अत्रि, विष्णु, हारीत, याज्ञवल्क्य, उशना, अङ्गिरा, यम, आपस्तम्ब, संवर्त, कात्यायन और बृहस्पति — (अगले श्लोक से वाक्य पूरा होता है।)</Meaning>
         <Meaning lang="en" source="team-draft">Manu, Atri, Vishnu, Harita, Yajnavalkya, Ushanas, Angiras, Yama, Apastamba, Samvarta, Katyayana and Brihaspati… (continued in 1.5)</Meaning>
+        <Meaning lang="te" source="ai-draft">మను, అత్రి, విష్ణువు, హారీతుడు, యాజ్ఞవల్క్యుడు, ఉశనసుడు, అంగిరసుడు, యముడు, ఆపస్తంబుడు, సంవర్తుడు, కాత్యాయనుడు, బృహస్పతి… (తదుపరి శ్లోకంలో కొనసాగుతుంది)</Meaning>
         <Explanation lang="hi" source="ai-draft">श्लोक १.४–१.५ एक साथ (युग्म) बीस धर्मशास्त्रकारों के नाम गिनाते हैं। स्वयं याज्ञवल्क्य का नाम भी इस सूची में है। ‘…उशनोऽङ्गिराः’ का रूप पारम्परिक (आर्ष) पाठ है; इसके व्याकरणिक विश्लेषण पर नीचे टिप्पणी देखें।</Explanation>
         <Explanation lang="en" source="ai-draft">Verses 1.4–1.5 together list twenty authors of Dharmaśāstras; Yājñavalkya himself is among them. The form ‘…uśano ’ṅgirāḥ’ is a traditional (ārṣa) reading; see the grammar note.</Explanation>
+        <Explanation lang="te" source="ai-draft">1.4–1.5 శ్లోకాలు కలిసి ఇరవై మంది ధర్మశాస్త్రకర్తల పేర్లు చెబుతాయి; వారిలో యాజ్ఞవల్క్యుడు కూడా ఉన్నాడు. ‘…ఉశనోఽఙ్గిరాః’ అనే రూపం ఆర్ష ప్రయోగం.</Explanation>
         <Topic key="dharma">Dharma</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="मन्वत्रिविष्णुहारीतयाज्ञवल्क्योशनोऽङ्गिराः" type="सुबन्त (द्वन्द्व)" base="मनु … उशनस्, अङ्गिरस्" linga="पुं" vibhakti="प्रथमा" karaka="उद्देश्य (विधेय ‘धर्मशास्त्रप्रयोजकाः’, १.५ में)" note="पाठ में अन्तिम ‘अङ्गिराः’ एकवचन जैसा है, जबकि द्वन्द्व का बहुवचन रूप अपेक्षित होता। यह आर्ष/छन्दोनुरोधी प्रयोग माना जा सकता है; समीक्षक इसकी पुष्टि करें।" />
@@ -196,8 +204,10 @@
         <Padartha lang="hi" source="ai-draft">पराशरव्यासशङ्खलिखिताः = पराशर, व्यास, शङ्ख और लिखित; दक्षगौतमौ = दक्ष और गौतम; शातातपः = शातातप; वसिष्ठः च = और वसिष्ठ; धर्मशास्त्रप्रयोजकाः = धर्मशास्त्र के प्रवर्तक (रचयिता)</Padartha>
         <Meaning lang="hi" source="ai-draft">पराशर, व्यास, शङ्ख, लिखित, दक्ष, गौतम, शातातप और वसिष्ठ — (पूर्व श्लोक में कहे गए ऋषियों सहित) ये धर्मशास्त्र के प्रवर्तक हैं।</Meaning>
         <Meaning lang="en" source="team-draft">…Parashara, Vyasa, Shankha, Likhita, Daksha, Gautama, Shatatapa and Vasishtha are the authors of the Dharmashastras.</Meaning>
+        <Meaning lang="te" source="ai-draft">…పరాశరుడు, వ్యాసుడు, శంఖుడు, లిఖితుడు, దక్షుడు, గౌతముడు, శాతాతపుడు, వసిష్ఠుడు — వీరు ధర్మశాస్త్రాలను రచించినవారు.</Meaning>
         <Explanation lang="hi" source="ai-draft">पिछले श्लोक की सूची यहाँ पूरी होती है: कुल बीस धर्मशास्त्रकार। आगे के श्लोक बताते हैं कि धर्म किसे कहते हैं और उसके प्रमाण क्या हैं।</Explanation>
         <Explanation lang="en" source="ai-draft">The list from the previous verse is completed here: twenty authors of Dharmaśāstras in all. The following verses define dharma and its sources.</Explanation>
+        <Explanation lang="te" source="ai-draft">మునుపటి శ్లోకంలో ప్రారంభమైన జాబితా ఇక్కడ పూర్తవుతుంది — మొత్తం ఇరవై మంది ధర్మశాస్త్రకర్తలు. తరువాతి శ్లోకాలు ధర్మం యొక్క నిర్వచనాన్ని, మూలాలను చెబుతాయి.</Explanation>
         <Topic key="dharma">Dharma</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="पराशरव्यासशङ्खलिखिताः" type="सुबन्त (द्वन्द्व)" base="पराशरव्यासशङ्खलिखित" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
@@ -238,8 +248,10 @@
         <Padartha lang="hi" source="ai-draft">देशे = उचित स्थान में; काले = उचित समय में; उपायेन = उचित विधि से; श्रद्धासमन्वितम् = श्रद्धा से युक्त; यत् द्रव्यम् = जो द्रव्य (धन/वस्तु); पात्रे = सुपात्र को; प्रदीयते = दिया जाता है; तत् सकलम् = वह सब; धर्मलक्षणम् = धर्म का लक्षण</Padartha>
         <Meaning lang="hi" source="ai-draft">उचित देश और काल में, उचित विधि से, श्रद्धापूर्वक जो द्रव्य सुपात्र को दिया जाता है — वह सब धर्म का लक्षण है।</Meaning>
         <Meaning lang="en" source="team-draft">Whatever wealth is given with faith to a worthy recipient, at the right place and time and by the proper means – all of this is the mark of dharma.</Meaning>
+        <Meaning lang="te" source="ai-draft">సరైన దేశంలో, సరైన కాలంలో, సరైన విధానంలో, శ్రద్ధతో, యోగ్యుడైన పాత్రునికి ఇచ్చిన ధనం — ఇదంతా ధర్మానికి లక్షణం.</Meaning>
         <Explanation lang="hi" source="ai-draft">दान को उदाहरण बनाकर धर्म का लक्षण बताया गया है: देश, काल, उपाय (विधि), द्रव्य, श्रद्धा और पात्र — ये सब ठीक होने पर ही कर्म धर्म बनता है।</Explanation>
         <Explanation lang="en" source="ai-draft">Using the gift as the model act, the verse defines dharma: the right place, time, method, object, faith and recipient together make an act dharma.</Explanation>
+        <Explanation lang="te" source="ai-draft">దానాన్ని ఉదాహరణగా తీసుకొని ధర్మాన్ని నిర్వచిస్తుంది: దేశం, కాలం, ఉపాయం, ద్రవ్యం, శ్రద్ధ, పాత్రుడు — ఇవన్నీ కలిసినప్పుడే కర్మ ధర్మమవుతుంది.</Explanation>
         <Topic key="dharma">Dharma</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="देशे" type="सुबन्त" base="देश" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
@@ -285,8 +297,10 @@
         <Padartha lang="hi" source="ai-draft">श्रुतिः = वेद; स्मृतिः = स्मृति (धर्मशास्त्र); सदाचारः = सज्जनों का आचरण; स्वस्य आत्मनः प्रियम् = अपने को जो प्रिय (उचित लगे); सम्यक्संकल्पजः कामः = उचित संकल्प से उत्पन्न इच्छा; इदम् = यह; धर्ममूलम् = धर्म का मूल; स्मृतम् = कहा गया है</Padartha>
         <Meaning lang="hi" source="ai-draft">वेद, स्मृति, सदाचार, अपनी आत्मा को जो प्रिय (उचित) लगे, और उचित संकल्प से उत्पन्न कामना — इन्हें धर्म का मूल कहा गया है।</Meaning>
         <Meaning lang="en" source="team-draft">The Veda (shruti), the smriti, the conduct of good people, what is pleasing to oneself, and desire born of right resolve – this is declared to be the root of dharma.</Meaning>
+        <Meaning lang="te" source="ai-draft">శ్రుతి (వేదం), స్మృతి, సజ్జనుల ఆచారం, తనకు ప్రియమైనది, సత్సంకల్పం నుండి పుట్టిన కోరిక — ఇవి ధర్మానికి మూలమని చెప్పబడింది.</Meaning>
         <Explanation lang="hi" source="ai-draft">धर्म के पाँच प्रमाण (मूल) बताए गए हैं। सामान्यतः इनमें पहले वाला अधिक प्रामाणिक माना जाता है: श्रुति सबसे प्रबल है, और आत्मप्रियता व संकल्प का प्रमाण वहीं है जहाँ ऊपर के प्रमाण मौन हों।</Explanation>
         <Explanation lang="en" source="ai-draft">Five roots (sources) of dharma: Veda, smṛti, the conduct of good people, what is agreeable to oneself, and desire born of right intention. In general the earlier source is the stronger; the last two apply only where the others are silent.</Explanation>
+        <Explanation lang="te" source="ai-draft">ధర్మానికి ఐదు మూలాలు: వేదం, స్మృతి, సదాచారం, ఆత్మప్రియం, సంకల్పజ కామం. సాధారణంగా ముందున్న మూలమే బలమైనది; చివరి రెండు మిగతావి మౌనంగా ఉన్నప్పుడే వర్తిస్తాయి.</Explanation>
         <Topic key="dharma">Dharma</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="श्रुतिः" type="सुबन्त" base="श्रुति" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" />
@@ -331,8 +345,10 @@
         <Padartha lang="hi" source="ai-draft">इज्या = यज्ञ; आचार = सदाचरण; दम = इन्द्रिय-निग्रह; अहिंसा = अहिंसा; दान = दान; स्वाध्याय = वेदाध्ययन; कर्मणाम् = (इन) कर्मों में; योगेन = योग द्वारा; यत् आत्मदर्शनम् = जो आत्मा का दर्शन (साक्षात्कार) है; अयम् तु = यही; परमः धर्मः = परम धर्म</Padartha>
         <Meaning lang="hi" source="ai-draft">यज्ञ, सदाचार, इन्द्रिय-निग्रह, अहिंसा, दान और स्वाध्याय — इन कर्मों में भी योग द्वारा जो आत्म-दर्शन है, वही परम धर्म है।</Meaning>
         <Meaning lang="en" source="team-draft">Of sacrifice, good conduct, self-restraint, non-violence, charity, Vedic study and ritual action, the highest dharma is this: seeing the Self through yoga.</Meaning>
+        <Meaning lang="te" source="ai-draft">యజ్ఞం, ఆచారం, దమం, అహింస, దానం, స్వాధ్యాయం, కర్మ — వీటిలో యోగం ద్వారా ఆత్మను దర్శించడమే పరమ ధర్మం.</Meaning>
         <Explanation lang="hi" source="ai-draft">बाह्य कर्म — यज्ञ, दान आदि — धर्म हैं, पर इन सबमें श्रेष्ठ धर्म योग द्वारा आत्म-साक्षात्कार है। यह विचार ग्रन्थ के अन्त के अध्यात्म-भाग (यतिधर्म) की ओर संकेत करता है।</Explanation>
         <Explanation lang="en" source="ai-draft">Sacrifice, conduct, self-restraint, non-violence, giving and Vedic study are dharma, but the highest dharma among them is seeing the self through yoga. This points ahead to the spiritual teaching at the end of the work.</Explanation>
+        <Explanation lang="te" source="ai-draft">యజ్ఞాదులు ధర్మమే అయినా, వాటిలో అత్యున్నతమైనది యోగంతో ఆత్మదర్శనం. ఇది గ్రంథం చివర వచ్చే ఆధ్యాత్మిక బోధను సూచిస్తుంది.</Explanation>
         <Topic key="dharma">Dharma</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="इज्याचारदमाहिंसादानस्वाध्यायकर्मणाम्" type="सुबन्त (समास)" base="…कर्मन्" linga="नपुं" vibhakti="षष्ठी" vachana="बहु" karaka="निर्धारण" sutra="यतश्च निर्धारणम् (२.३.४१)" />
@@ -381,8 +397,10 @@
         <Padartha lang="hi" source="ai-draft">चत्वारः वेदधर्मज्ञाः = वेद और धर्म को जानने वाले चार (विद्वान्); त्रैविद्यम् एव वा = अथवा तीनों वेदों के ज्ञाताओं का समूह; पर्षत् = परिषद्; एकः वा अध्यात्मवित्तमः = अथवा अध्यात्म को सबसे अच्छा जानने वाला एक; सा यम् ब्रूते = वह (परिषद्) जिसे कहती है; सः धर्मः स्यात् = वह धर्म होता है</Padartha>
         <Meaning lang="hi" source="ai-draft">वेद और धर्म को जानने वाले चार (विद्वान्), अथवा तीनों वेदों के ज्ञाताओं की मण्डली — यह परिषद् है; अथवा अध्यात्म को सबसे उत्तम जानने वाला एक (विद्वान्) भी। वह (परिषद्) जिसे धर्म कहती है, वही धर्म होता है।</Meaning>
         <Meaning lang="en" source="team-draft">Four men who know the Veda and dharma, or those learned in the three Vedas, or even one supreme knower of the Self, form an assembly (parishad); whatever it declares is dharma.</Meaning>
+        <Meaning lang="te" source="ai-draft">వేదం, ధర్మం తెలిసిన నలుగురు, లేదా త్రివేదవేత్తలు, లేదా ఆత్మజ్ఞానుల్లో శ్రేష్ఠుడైన ఒక్కడైనా — ఇది పరిషత్తు; అది చెప్పేదే ధర్మం.</Meaning>
         <Explanation lang="hi" source="ai-draft">जहाँ शास्त्र में स्पष्ट निर्णय न मिले, वहाँ विद्वानों की परिषद् धर्म का निर्णय करती है। परिषद् के तीन रूप बताए गए: चार वेद-धर्मज्ञ, त्रैविद्य (तीन वेदों के ज्ञाता), या एक सर्वोत्तम अध्यात्मज्ञ।</Explanation>
         <Explanation lang="en" source="ai-draft">Where the texts give no clear rule, an assembly (pariṣad) of the learned decides what dharma is. It may be four men who know the Veda and dharma, a group learned in the three Vedas, or even one person supreme in knowledge of the self.</Explanation>
+        <Explanation lang="te" source="ai-draft">శాస్త్రంలో స్పష్టమైన నియమం లేని చోట పండితుల సభ (పరిషత్తు) ధర్మాన్ని నిర్ణయిస్తుంది. అది నలుగురు వేదధర్మజ్ఞులు కావచ్చు, త్రైవిద్యులు కావచ్చు, లేదా ఒక్క ఆత్మజ్ఞాని కూడా కావచ్చు.</Explanation>
         <Topic key="dharma">Dharma</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="चत्वारः" type="सुबन्त (संख्या)" base="चतुर्" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विशेषण" sutra="चतुरनडुहोरामुदात्तः (७.१.९८)" />
@@ -434,8 +452,10 @@
         <Padartha lang="hi" source="ai-draft">ब्रह्मक्षत्रियविट्शूद्राः = ब्राह्मण, क्षत्रिय, वैश्य और शूद्र; वर्णाः = (चार) वर्ण हैं; आद्याः त्रयः तु = पहले तीन तो; द्विजाः = द्विज हैं; तेषाम् = उनकी; निषेकाद्याः = गर्भाधान से आरम्भ होने वाली; श्मशानान्ताः = अन्त्येष्टि तक की; क्रियाः = क्रियाएँ (संस्कार); वै = निश्चय ही; मन्त्रतः = मन्त्रों के साथ (होती हैं)</Padartha>
         <Meaning lang="hi" source="ai-draft">ब्राह्मण, क्षत्रिय, वैश्य और शूद्र — ये (चार) वर्ण हैं; इनमें पहले तीन द्विज हैं। उनकी गर्भाधान से लेकर अन्त्येष्टि तक की सब क्रियाएँ मन्त्रों के साथ होती हैं।</Meaning>
         <Meaning lang="en" source="ai-draft">Brāhmaṇas, Kṣatriyas, Vaiśyas and Śūdras are the varṇas; the first three are twice-born. For them all rites, from conception to the cremation ground, are performed with mantras.</Meaning>
+        <Meaning lang="te" source="ai-draft">బ్రాహ్మణులు, క్షత్రియులు, వైశ్యులు, శూద్రులు — ఇవి వర్ణాలు; మొదటి మూడు ద్విజులు. వారికి గర్భాధానం నుండి శ్మశానం వరకు అన్ని సంస్కారాలు మంత్రపూర్వకంగా జరుగుతాయి.</Meaning>
         <Explanation lang="hi" source="ai-draft">ब्रह्मचारि-प्रकरण वर्णों के परिचय से आरम्भ होता है। ‘निषेक से श्मशान तक’ — यह पूरे जीवन के संस्कारों का संक्षिप्त नाम है; अगले श्लोक इन्हें क्रम से गिनाते हैं।</Explanation>
         <Explanation lang="en" source="ai-draft">The section opens by naming the varṇas. ‘From conception to the cremation ground’ sums up the whole series of life-cycle rites, which the next verses list in order.</Explanation>
+        <Explanation lang="te" source="ai-draft">ఈ ప్రకరణం వర్ణాల పేర్లతో ప్రారంభమవుతుంది. ‘గర్భం నుండి శ్మశానం వరకు’ అనేది జీవితపు సంస్కారాలన్నిటినీ సూచిస్తుంది; తరువాతి శ్లోకాలు వాటిని వరుసగా చెబుతాయి. ఇది గ్రంథకాలపు సామాజిక వ్యవస్థ; ఆధునిక చట్టం దీనికి భిన్నం.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="ब्रह्मक्षत्रियविट्शूद्राः" type="सुबन्त" base="ब्रह्मक्षत्रियविट्शूद्र" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -488,8 +508,10 @@
         <Padartha lang="hi" source="ai-draft">ऋतौ = ऋतुकाल में; गर्भाधानम् = गर्भाधान; स्पन्दनात् पुरा = (गर्भ के) हिलने से पहले; पुंसः सवनम् = पुंसवन; षष्ठे अष्टमे वा मासि = छठे या आठवें मास में; सीमन्तः = सीमन्तोन्नयन; जातकर्म च = और (जन्म होने पर) जातकर्म; एते = ये (संस्कार हैं)</Padartha>
         <Meaning lang="hi" source="ai-draft">ऋतुकाल में गर्भाधान, (गर्भ के) स्पन्दन से पहले पुंसवन, छठे या आठवें मास में सीमन्तोन्नयन, और (जन्म होने पर) जातकर्म — ये (संस्कार हैं)।</Meaning>
         <Meaning lang="en" source="ai-draft">Garbhādhāna (conception) in the fertile season; puṃsavana before the foetus quickens; sīmantonnayana in the sixth or eighth month; and jātakarman (at birth) — these are the rites.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఋతుకాలంలో గర్భాధానం, గర్భం చలించకముందు పుంసవనం, ఆరవ లేదా ఎనిమిదవ నెలలో సీమంతోన్నయనం, జన్మించినప్పుడు జాతకర్మ — ఇవి సంస్కారాలు.</Meaning>
         <Explanation lang="hi" source="ai-draft">जन्म से पहले के तीन संस्कार (गर्भाधान, पुंसवन, सीमन्तोन्नयन) और जन्म के समय का जातकर्म — प्रत्येक का समय भी बताया गया है।</Explanation>
         <Explanation lang="en" source="ai-draft">The three prenatal rites and the birth rite, each with its proper time.</Explanation>
+        <Explanation lang="te" source="ai-draft">మూడు జన్మపూర్వ సంస్కారాలు, జన్మ సంస్కారం — ఒక్కొక్కదానికి తగిన కాలం.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="गर्भाधानम्" type="सुबन्त" base="गर्भाधान" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -538,8 +560,10 @@
         <Padartha lang="hi" source="ai-draft">एकादशे अहनि = ग्यारहवें दिन; नाम = नामकरण; चतुर्थे मासि = चौथे महीने में; निष्क्रमः = निष्क्रमण (बच्चे को पहली बार घर से बाहर ले जाना); षष्ठे मासि = छठे महीने में; अन्नप्राशनम् = अन्नप्राशन; चूडा = चूडाकर्म (मुण्डन); यथाकुलम् = कुल-परम्परा के अनुसार; कार्या = करना चाहिए</Padartha>
         <Meaning lang="hi" source="ai-draft">ग्यारहवें दिन नामकरण, चौथे मास में निष्क्रमण, छठे मास में अन्नप्राशन, और चूडाकर्म कुल-परम्परा के अनुसार करना चाहिए।</Meaning>
         <Meaning lang="en" source="ai-draft">The naming on the eleventh day, the first outing in the fourth month, the first feeding with solid food in the sixth month; the tonsure should be done according to family custom.</Meaning>
+        <Meaning lang="te" source="ai-draft">పదకొండవ రోజున నామకరణం, నాలుగవ నెలలో నిష్క్రమణం, ఆరవ నెలలో అన్నప్రాశనం; చూడాకర్మ కులాచారం ప్రకారం చేయాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">जन्म के बाद के संस्कार। चूडाकर्म के लिए कोई निश्चित समय न देकर कुल-परम्परा को प्रमाण माना गया है।</Explanation>
         <Explanation lang="en" source="ai-draft">The rites after birth. For the tonsure no fixed time is given; family custom decides.</Explanation>
+        <Explanation lang="te" source="ai-draft">జన్మానంతర సంస్కారాలు. చూడాకర్మకు నిర్దిష్ట కాలం లేదు; కులాచారమే నిర్ణయిస్తుంది.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="अहनि" type="सुबन्त" base="अहन्" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण (काल)" sutra="सप्तम्यधिकरणे च (२.३.३६); विभाषा ङिश्योः (६.४.१३६)" />
@@ -585,8 +609,10 @@
         <Padartha lang="hi" source="ai-draft">एवम् = इस प्रकार; बीजगर्भसमुद्भवम् = बीज और गर्भ से उत्पन्न; एनः = दोष (पाप); शमम् याति = शान्त हो जाता है; स्त्रीणाम् = स्त्रियों की; एताः क्रियाः = ये क्रियाएँ; तूष्णीम् = बिना मन्त्र के; विवाहः तु = परन्तु विवाह; समन्त्रकः = मन्त्रों सहित (होता है)</Padartha>
         <Meaning lang="hi" source="ai-draft">इस प्रकार (इन संस्कारों से) बीज और गर्भ से उत्पन्न दोष शान्त हो जाता है। स्त्रियों की ये क्रियाएँ बिना मन्त्रों के होती हैं, परन्तु (उनका) विवाह मन्त्रों के साथ होता है।</Meaning>
         <Meaning lang="en" source="ai-draft">In this way the taint arising from seed and womb is removed. For women these rites are done silently (without mantras), but their marriage is done with mantras.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఇలా బీజం, గర్భం వల్ల వచ్చే దోషం తొలగిపోతుంది. స్త్రీలకు ఈ సంస్కారాలు మంత్రం లేకుండా జరుగుతాయి; కానీ వారి వివాహం మంత్రపూర్వకంగా జరుగుతుంది.</Meaning>
         <Explanation lang="hi" source="ai-draft">संस्कारों का प्रयोजन बताया गया — जन्म से जुड़े दोष का शमन। साथ ही स्त्रियों के संस्कारों का नियम दिया गया है।</Explanation>
         <Explanation lang="en" source="ai-draft">The purpose of the rites is stated: removing the taint connected with birth. A rule for women's rites is added.</Explanation>
+        <Explanation lang="te" source="ai-draft">సంస్కారాల ప్రయోజనం — జన్మకు సంబంధించిన దోషాన్ని తొలగించడం. స్త్రీల సంస్కారాల గురించి నియమం కూడా చెప్పబడింది.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="एवम्" type="अव्यय" base="एवम्" karaka="प्रकारवाचक" />
@@ -633,8 +659,10 @@
         <Padartha lang="hi" source="ai-draft">ब्राह्मणस्य = ब्राह्मण का; गर्भाष्टमे अष्टमे वा अब्दे = गर्भ से आठवें या (जन्म से) आठवें वर्ष में; उपनायनम् = उपनयन; राज्ञाम् = क्षत्रियों का; एकादशे = ग्यारहवें (वर्ष) में; विशाम् = वैश्यों का; सैके = (ग्यारह से) एक अधिक, अर्थात् बारहवें में; एके = कुछ (आचार्य); यथाकुलम् = कुल-परम्परा के अनुसार (मानते हैं)</Padartha>
         <Meaning lang="hi" source="ai-draft">ब्राह्मण का उपनयन गर्भ से आठवें या (जन्म से) आठवें वर्ष में, क्षत्रियों का ग्यारहवें में, और वैश्यों का बारहवें में होता है; कुछ (आचार्य) कुल-परम्परा के अनुसार (मानते हैं)।</Meaning>
         <Meaning lang="en" source="ai-draft">The upanayana of a Brāhmaṇa is in the eighth year from conception or the eighth year (from birth); of Kṣatriyas in the eleventh; of Vaiśyas in the twelfth; some hold that family custom decides.</Meaning>
+        <Meaning lang="te" source="ai-draft">బ్రాహ్మణునికి గర్భం నుండి లేదా జన్మ నుండి ఎనిమిదవ సంవత్సరంలో ఉపనయనం; క్షత్రియునికి పదకొండవ, వైశ్యునికి పన్నెండవ సంవత్సరంలో; కొందరు కులాచారం ప్రకారం అంటారు.</Meaning>
         <Explanation lang="hi" source="ai-draft">उपनयन — वेदाध्ययन के आरम्भ का संस्कार — का वर्णानुसार समय। ‘सैके’ = एक सहित (ग्यारह), अर्थात् बारहवाँ वर्ष।</Explanation>
         <Explanation lang="en" source="ai-draft">The age for upanayana, the rite that begins Vedic study, differs by varṇa. ‘Saike’ means ‘with one more’ (than eleven), that is, the twelfth year.</Explanation>
+        <Explanation lang="te" source="ai-draft">వేదాధ్యయనానికి ఆరంభమైన ఉపనయనపు వయస్సు వర్ణాన్ని బట్టి మారుతుంది. ‘సైకే’ అంటే ‘ఒకటి అధికంగా’ — అంటే పన్నెండవ సంవత్సరం.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="गर्भाष्टमे" type="सुबन्त" base="गर्भाष्टम" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण (काल)" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
@@ -680,8 +708,10 @@
         <Padartha lang="hi" source="ai-draft">गुरुः = गुरु; शिष्यम् = शिष्य का; उपनीय = उपनयन करके; एनम् = उसे; महाव्याहृतिपूर्वकम् = महाव्याहृतियों (भूः भुवः स्वः) के उच्चारणपूर्वक; वेदम् = वेद; अध्यापयेत् = पढ़ाए; शौचाचारान् च = और शौच तथा आचार; शिक्षयेत् = सिखाए</Padartha>
         <Meaning lang="hi" source="ai-draft">गुरु शिष्य का उपनयन करके उसे महाव्याहृतियों के उच्चारणपूर्वक वेद पढ़ाए और शौच तथा आचार के नियम सिखाए।</Meaning>
         <Meaning lang="en" source="ai-draft">Having initiated the pupil, the teacher should teach him the Veda, beginning with the great utterances (bhūḥ, bhuvaḥ, svaḥ), and should instruct him in purification and right conduct.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఉపనయనం చేసిన తరువాత గురువు శిష్యునికి మహావ్యాహృతులతో (భూః, భువః, సువః) ప్రారంభించి వేదం బోధించాలి; శౌచం, ఆచారం కూడా నేర్పాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">उपनयन के बाद गुरु के दो कर्तव्य: वेद पढ़ाना और शौच-आचार सिखाना। आगे के श्लोक (१.१६–१.३३) यही शौच-आचार विस्तार से बताते हैं।</Explanation>
         <Explanation lang="en" source="ai-draft">After initiation the teacher has two duties: to teach the Veda and to teach purity and conduct. Verses 1.16–1.33 set out those rules in detail.</Explanation>
+        <Explanation lang="te" source="ai-draft">ఉపనయనం తరువాత గురువుకు రెండు బాధ్యతలు: వేదం నేర్పడం, శౌచాచారాలు నేర్పడం. 1.16–1.33 శ్లోకాలు ఆ నియమాలను వివరిస్తాయి.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="उपनीय" type="कृदन्त" base="उप + नी" dhatu="णीञ् प्रापणे" gana="भ्वादि" pratyaya="ल्यप्" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१); समासेऽनञ्पूर्वे क्त्वो ल्यप् (७.१.३७)" />
@@ -724,8 +754,10 @@
         <Padartha lang="hi" source="ai-draft">दिवासंध्यासु = दिन में और सन्ध्याओं में; कर्णस्थब्रह्मसूत्रः = यज्ञोपवीत को कान पर रखे हुए; उदङ्मुखः = उत्तर की ओर मुख करके; मूत्रपुरीषे कुर्यात् = मल-मूत्र त्याग करे; रात्रौ चेत् = यदि रात हो तो; दक्षिणामुखः च = दक्षिण की ओर मुख करके</Padartha>
         <Meaning lang="hi" source="ai-draft">दिन में और सन्ध्या-समय यज्ञोपवीत को कान पर रखकर उत्तर की ओर मुख करके मल-मूत्र का त्याग करे; रात में हो तो दक्षिण की ओर मुख करके।</Meaning>
         <Meaning lang="en" source="ai-draft">By day and at twilight he should void urine and excrement facing north, with the sacred thread placed over his ear; at night, facing south.</Meaning>
+        <Meaning lang="te" source="ai-draft">పగలు, సంధ్యాకాలాల్లో యజ్ఞోపవీతాన్ని చెవిపై ఉంచుకొని ఉత్తరముఖంగా మలమూత్ర విసర్జన చేయాలి; రాత్రి దక్షిణముఖంగా.</Meaning>
         <Explanation lang="hi" source="ai-draft">शौच-विधि का आरम्भ। दिशा और यज्ञोपवीत की स्थिति के नियम।</Explanation>
         <Explanation lang="en" source="ai-draft">The rules of purification begin: the direction to face and where to keep the sacred thread.</Explanation>
+        <Explanation lang="te" source="ai-draft">శౌచ నియమాలు ప్రారంభం: ఏ దిక్కుకు తిరగాలి, యజ్ఞోపవీతం ఎక్కడ ఉంచాలి.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="दिवासंध्यासु" type="सुबन्त" base="दिवासंध्या" linga="स्त्री" vibhakti="सप्तमी" vachana="बहु" karaka="अधिकरण (काल)" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
@@ -768,8 +800,10 @@
         <Padartha lang="hi" source="ai-draft">गृहीतशिश्नः = शिश्न को पकड़े हुए; उत्थाय च = और उठकर; अतन्द्रितः = आलस्य छोड़कर; मृद्भिः = मिट्टी से; अभ्युद्धृतैः जलैः = (पात्र से) निकाले हुए जल से; गन्धलेपक्षयकरम् = गन्ध और लेप को दूर करने वाला; शौचम् कुर्यात् = शौच करे</Padartha>
         <Meaning lang="hi" source="ai-draft">शिश्न को पकड़े हुए उठकर, आलस्य छोड़कर, मिट्टी और (पात्र में) निकाले हुए जल से ऐसा शौच करे जिससे गन्ध और लेप दूर हो जाएँ।</Meaning>
         <Meaning lang="en" source="ai-draft">Rising while holding the organ, he should diligently purify himself with earth and with water drawn out (in a vessel), until smell and stain are removed.</Meaning>
+        <Meaning lang="te" source="ai-draft">లేచి, పాత్రలో తీసుకున్న నీటితో, మట్టితో, వాసన, మరక పోయేవరకు శ్రద్ధగా శుభ్రపరచుకోవాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">शौच की कसौटी बताई गई — गन्ध और लेप का पूरी तरह दूर होना। ‘अभ्युद्धृत’ जल का अर्थ है — जलाशय में सीधे नहीं, निकालकर।</Explanation>
         <Explanation lang="en" source="ai-draft">The test of purification is that no smell or stain remains. ‘Drawn-out’ water means water taken out of the source, not used in it directly.</Explanation>
+        <Explanation lang="te" source="ai-draft">శుద్ధికి గీటురాయి — వాసన, మరక మిగలకపోవడం. ‘ఉద్ధృత’ జలం అంటే జలాశయం నుండి బయటకు తీసిన నీరు.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="गृहीतशिश्नः" type="सुबन्त" base="गृहीतशिश्न" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (कर्ता)" />
@@ -815,8 +849,10 @@
         <Padartha lang="hi" source="ai-draft">द्विजः = द्विज; शुचौ देशे = पवित्र स्थान में; उपविष्टः = बैठकर; अन्तर्जानु = (हाथों को) घुटनों के बीच रखकर; उदङ्मुखः प्राक् वा = उत्तर या पूर्व की ओर मुख करके; ब्राह्मेण तीर्थेन = ब्राह्म तीर्थ से; नित्यम् = सदा; उपस्पृशेत् = आचमन करे</Padartha>
         <Meaning lang="hi" source="ai-draft">द्विज पवित्र स्थान में बैठकर, हाथों को घुटनों के बीच रखकर, उत्तर या पूर्व की ओर मुख करके, ब्राह्म तीर्थ से सदा आचमन करे।</Meaning>
         <Meaning lang="en" source="ai-draft">Seated in a clean place, with his hands between his knees, facing north or east, the twice-born should always sip water through the Brāhma tīrtha (of the hand).</Meaning>
+        <Meaning lang="te" source="ai-draft">పవిత్ర స్థలంలో కూర్చొని, చేతులను మోకాళ్ల మధ్య ఉంచి, ఉత్తరం లేదా తూర్పు ముఖంగా, ద్విజుడు ఎల్లప్పుడూ బ్రాహ్మతీర్థంతో ఆచమనం చేయాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">आचमन की विधि। ‘तीर्थ’ हाथ के वे भाग हैं जिनसे जल लिया जाता है; अगला श्लोक उन्हें बताता है।</Explanation>
         <Explanation lang="en" source="ai-draft">The procedure for ācamana (ritual sipping). The ‘tīrthas’ are parts of the hand through which water is taken; the next verse names them.</Explanation>
+        <Explanation lang="te" source="ai-draft">ఆచమన విధానం. ‘తీర్థాలు’ అంటే నీరు తీసుకొనే చేతి భాగాలు; తరువాతి శ్లోకం వాటి పేర్లు చెబుతుంది.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="अन्तर्जानु" type="अव्यय" base="अन्तर्जानु" karaka="क्रियाविशेषण (अव्ययीभाव)" />
@@ -857,8 +893,10 @@
         <Padartha lang="hi" source="ai-draft">कनिष्ठादेशिन्यङ्गुष्ठमूलानि = कनिष्ठा (छोटी उँगली), देशिनी (तर्जनी) और अँगूठे के मूल; करस्य अग्रम् च = और हथेली का अग्रभाग; अनुक्रमात् = क्रम से; प्रजापतिपितृब्रह्मदेवतीर्थानि = प्रजापति, पितृ, ब्रह्म और देव तीर्थ (हैं)</Padartha>
         <Meaning lang="hi" source="ai-draft">छोटी उँगली का मूल, तर्जनी का मूल, अँगूठे का मूल और हाथ का अग्रभाग — ये क्रम से प्रजापति-तीर्थ, पितृ-तीर्थ, ब्राह्म-तीर्थ और देव-तीर्थ हैं।</Meaning>
         <Meaning lang="en" source="ai-draft">The roots of the little finger, the index finger and the thumb, and the tip of the hand, are in order the tīrthas of Prajāpati, the ancestors, Brahmā and the gods.</Meaning>
+        <Meaning lang="te" source="ai-draft">చిటికెన వేలి మూలం, చూపుడు వేలి మూలం, బొటనవేలి మూలం, చేతి కొన — ఇవి వరుసగా ప్రజాపతి, పితృ, బ్రహ్మ, దేవ తీర్థాలు.</Meaning>
         <Explanation lang="hi" source="ai-draft">पिछले श्लोक के ‘ब्राह्म तीर्थ’ की व्याख्या: अँगूठे का मूल। विभिन्न कर्मों में जल अलग-अलग तीर्थ से दिया जाता है (जैसे पितरों को पितृ-तीर्थ से)।</Explanation>
         <Explanation lang="en" source="ai-draft">This explains the ‘Brāhma tīrtha’ of the previous verse: the root of the thumb. Different rites use different tīrthas, e.g. offerings to the ancestors are poured through the pitṛ-tīrtha.</Explanation>
+        <Explanation lang="te" source="ai-draft">మునుపటి శ్లోకంలోని ‘బ్రాహ్మతీర్థం’ బొటనవేలి మూలం. వేర్వేరు కర్మలకు వేర్వేరు తీర్థాలు — ఉదాహరణకు పితృ తర్పణం పితృతీర్థంతో.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="कनिष्ठादेशिन्यङ्गुष्ठमूलानि" type="सुबन्त" base="कनिष्ठादेशिन्यङ्गुष्ठमूल" linga="नपुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -900,8 +938,10 @@
         <Padartha lang="hi" source="ai-draft">प्रकृतिस्थाभिः = स्वाभाविक अवस्था वाले; फेनबुद्बुदैः हीनाभिः = झाग और बुलबुलों से रहित; अद्भिः तु = जल से ही; त्रिः अपः प्राश्य = तीन बार जल पीकर; द्विः उन्मृज्य = दो बार (ओठ) पोंछकर; अद्भिः = जल से; खानि = (मुख आदि के) छिद्रों का; समुपस्पृशेत् = स्पर्श करे</Padartha>
         <Meaning lang="hi" source="ai-draft">स्वाभाविक अवस्था वाले, झाग और बुलबुलों से रहित जल से ही — तीन बार जल पीकर, दो बार (ओठों को) पोंछकर, जल से इन्द्रियों के छिद्रों का स्पर्श करे।</Meaning>
         <Meaning lang="en" source="ai-draft">He should sip water three times, wipe (the lips) twice, and touch the orifices with water — water in its natural state, free of foam and bubbles.</Meaning>
+        <Meaning lang="te" source="ai-draft">మూడుసార్లు ఆచమనం చేసి, పెదవులను రెండుసార్లు తుడిచి, నీటితో ఇంద్రియ స్థానాలను తాకాలి — నురుగు, బుడగలు లేని, సహజ స్థితిలోని నీటితో.</Meaning>
         <Explanation lang="hi" source="ai-draft">आचमन का क्रम और योग्य जल के लक्षण। ‘प्रकृतिस्थ’ = गरम आदि न किया गया, स्वाभाविक जल।</Explanation>
         <Explanation lang="en" source="ai-draft">The sequence of ācamana and the kind of water to use. ‘In its natural state’ means not heated or otherwise altered.</Explanation>
+        <Explanation lang="te" source="ai-draft">ఆచమన క్రమం, ఉపయోగించవలసిన నీటి స్వభావం. ‘సహజ స్థితి’ అంటే వేడిచేయని, మార్పు చెందని నీరు.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="त्रिः" type="अव्यय" base="त्रिः" karaka="संख्या-क्रियाविशेषण" sutra="द्वित्रिचतुर्भ्यः सुच् (५.४.१८)" />
@@ -951,8 +991,10 @@
         <Padartha lang="hi" source="ai-draft">द्विजातयः = द्विज (ब्राह्मण, क्षत्रिय, वैश्य); यथासंख्यम् = क्रम से; हृत्कण्ठतालुगाभिः = हृदय, कण्ठ और तालु तक पहुँचने वाले (जल) से; शुध्येरन् = शुद्ध होते हैं; स्त्री च शूद्रः च = स्त्री और शूद्र; अन्ततः = (होंठों के) अन्त में; सकृत् स्पृष्टाभिः = एक बार स्पर्श किए (जल) से</Padartha>
         <Meaning lang="hi" source="ai-draft">ब्राह्मण, क्षत्रिय और वैश्य क्रमशः हृदय, कण्ठ और तालु तक पहुँचने वाले जल से शुद्ध होते हैं; स्त्री और शूद्र (होंठों से) एक बार स्पर्श किए जल से।</Meaning>
         <Meaning lang="en" source="ai-draft">The twice-born are purified by water reaching the heart, the throat and the palate respectively; a woman and a Śūdra by water touched once (to the lips).</Meaning>
+        <Meaning lang="te" source="ai-draft">ద్విజులు వరుసగా హృదయం, కంఠం, తాలువు వరకు చేరే నీటితో శుద్ధులవుతారు; స్త్రీ, శూద్రుడు నీటిని ఒక్కసారి పెదవులకు తాకించడంతో.</Meaning>
         <Explanation lang="hi" source="ai-draft">आचमन के जल की मात्रा वर्णानुसार अलग बताई गई है। ‘शुध्येरन्’ आत्मनेपद-रूप है जबकि धातु परस्मैपदी है — आर्ष प्रयोग।</Explanation>
         <Explanation lang="en" source="ai-draft">The amount of water sipped differs by class. ‘Śudhyeran’ is a middle-voice form of an active-voice root, an archaic (ārṣa) usage.</Explanation>
+        <Explanation lang="te" source="ai-draft">ఆచమన జల పరిమాణం వర్గాన్ని బట్టి మారుతుంది. ‘శుధ్యేరన్’ ఆర్ష ప్రయోగం. ఇది గ్రంథకాలపు వ్యవస్థ; ఆధునిక విలువలు భిన్నం.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="हृत्कण्ठतालुगाभिः" type="सुबन्त" base="हृत्कण्ठतालुगा" linga="स्त्री" vibhakti="तृतीया" vachana="बहु" karaka="करण (‘अद्भिः’ अध्याहृत)" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
@@ -999,8 +1041,10 @@
         <Padartha lang="hi" source="ai-draft">स्नानम् = स्नान; अब्दैवतैः मन्त्रैः मार्जनम् = जल-देवता वाले मन्त्रों से मार्जन (जल छिड़कना); प्राणसंयमः = प्राणायाम; सूर्यस्य उपस्थानम् च अपि = और सूर्य का उपस्थान (स्तुति); गायत्र्याः जपः = गायत्री का जप; प्रत्यहम् = प्रतिदिन</Padartha>
         <Meaning lang="hi" source="ai-draft">स्नान, जल-देवता वाले मन्त्रों से मार्जन, प्राणायाम, सूर्य का उपस्थान और गायत्री का जप — ये प्रतिदिन (करने चाहिए)।</Meaning>
         <Meaning lang="en" source="ai-draft">Bathing, sprinkling with mantras addressed to the Waters, breath-control, worship of the sun, and recitation of the Gāyatrī — these are to be done every day.</Meaning>
+        <Meaning lang="te" source="ai-draft">స్నానం, ఆపో మంత్రాలతో మార్జనం, ప్రాణాయామం, సూర్యోపస్థానం, గాయత్రీ జపం — ఇవి ప్రతిరోజూ చేయవలసినవి.</Meaning>
         <Explanation lang="hi" source="ai-draft">सन्ध्या-उपासना के अङ्ग गिनाए गए हैं; अगले तीन श्लोक इनकी विधि बताते हैं।</Explanation>
         <Explanation lang="en" source="ai-draft">The parts of the daily twilight worship (sandhyā) are listed; the next three verses give the procedure.</Explanation>
+        <Explanation lang="te" source="ai-draft">నిత్య సంధ్యావందనపు అంగాలు; తరువాతి మూడు శ్లోకాలు విధానాన్ని చెబుతాయి.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="स्नानम्" type="सुबन्त" base="स्नान" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -1045,8 +1089,10 @@
         <Padartha lang="hi" source="ai-draft">व्याहृतिपूर्विकाम् = व्याहृतियों से आरम्भ होने वाली; प्रतिप्रणवसंयुक्ताम् = प्रत्येक (भाग) के साथ प्रणव (ॐ) से युक्त; गायत्रीम् = गायत्री को; शिरसा सार्धम् = (गायत्री-)शिरस् मन्त्र के साथ; त्रिः जपेत् = तीन बार जपे; अयम् = यह; प्राणसंयमः = प्राणायाम (है)</Padartha>
         <Meaning lang="hi" source="ai-draft">व्याहृतियों से आरम्भ होने वाली और प्रत्येक के साथ ॐ से युक्त गायत्री को शिरस्-मन्त्र के साथ तीन बार (श्वास रोककर) जपे — यह प्राणायाम है।</Meaning>
         <Meaning lang="en" source="ai-draft">He should recite three times the Gāyatrī together with its Head, preceded by the Vyāhṛtis and joined with Om at each part — this is breath-control.</Meaning>
+        <Meaning lang="te" source="ai-draft">వ్యాహృతులతో ముందు, ప్రతి భాగంలో ఓంకారంతో కూడి, శిరస్సుతో సహా గాయత్రిని మూడుసార్లు జపించాలి — ఇదే ప్రాణాయామం.</Meaning>
         <Explanation lang="hi" source="ai-draft">प्राणायाम की परिभाषा: श्वास रोककर इस प्रकार गायत्री का तीन बार मानसिक जप।</Explanation>
         <Explanation lang="en" source="ai-draft">This defines prāṇāyāma: holding the breath while silently reciting the Gāyatrī in this form three times.</Explanation>
+        <Explanation lang="te" source="ai-draft">ప్రాణాయామ నిర్వచనం: శ్వాసను నిలిపి ఈ రూపంలో గాయత్రిని మనసులో మూడుసార్లు జపించడం.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="गायत्रीम्" type="सुबन्त" base="गायत्री" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
@@ -1089,8 +1135,10 @@
         <Padartha lang="hi" source="ai-draft">प्राणान् आयम्य = प्राणायाम करके; अब्दैवतेन तृचेन = जल-देवता वाली तीन ऋचाओं से; संप्रोक्ष्य = (अपने ऊपर) जल छिड़ककर; प्रत्यक् = पश्चिम की ओर (मुख करके); आतारकोदयात् = तारे निकलने तक; सावित्रीम् जपन् = सावित्री का जप करते हुए; आसीत = बैठे</Padartha>
         <Meaning lang="hi" source="ai-draft">प्राणायाम करके, जल-देवता वाली तीन ऋचाओं से (अपने ऊपर) जल छिड़ककर, पश्चिम की ओर मुख करके तारे निकलने तक सावित्री का जप करते हुए बैठे।</Meaning>
         <Meaning lang="en" source="ai-draft">Having controlled the breath and sprinkled himself with the triad of verses to the Waters, he should sit facing west, reciting the Sāvitrī until the stars appear.</Meaning>
+        <Meaning lang="te" source="ai-draft">ప్రాణాయామం చేసి, ఆపో మంత్రాల త్రయంతో తనను తాను ప్రోక్షించుకొని, నక్షత్రాలు కనిపించేవరకు పశ్చిమముఖంగా కూర్చొని సావిత్రిని జపించాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">सायं-सन्ध्या की विधि: बैठकर, पश्चिम-मुख, तारों के उदय तक।</Explanation>
         <Explanation lang="en" source="ai-draft">The evening sandhyā: seated, facing west, until the stars appear.</Explanation>
+        <Explanation lang="te" source="ai-draft">సాయంసంధ్య — కూర్చొని, పశ్చిమముఖంగా, నక్షత్రాలు కనిపించేవరకు.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="प्राणान्" type="सुबन्त" base="प्राण" linga="पुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
@@ -1138,8 +1186,10 @@
         <Padartha lang="hi" source="ai-draft">एवम् हि = इसी प्रकार; प्रातः = प्रातःकाल; प्राक् = पूर्व की ओर (मुख करके); आसूर्यदर्शनात् = सूर्य के दर्शन तक; संध्याम् तिष्ठेत् = सन्ध्या में खड़ा रहे; ततः = उसके बाद; उभयोः अपि संध्ययोः = दोनों ही सन्ध्याओं में; अग्निकार्यम् कुर्यात् = अग्निकार्य (समिधा-होम) करे</Padartha>
         <Meaning lang="hi" source="ai-draft">इसी प्रकार प्रातःकाल पूर्व की ओर मुख करके सूर्य के दर्शन तक सन्ध्या में खड़ा रहे। उसके बाद दोनों ही सन्ध्याओं में अग्निकार्य करे।</Meaning>
         <Meaning lang="en" source="ai-draft">In the same way, in the morning he should stand facing east until the sun is seen. After that he should perform the fire-offering at both twilights.</Meaning>
+        <Meaning lang="te" source="ai-draft">అలాగే ప్రాతఃకాలంలో సూర్యుడు కనిపించేవరకు తూర్పుముఖంగా నిలబడాలి. ఆ తరువాత రెండు సంధ్యలలోనూ అగ్నికార్యం చేయాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">प्रातः-सन्ध्या खड़े होकर, पूर्व-मुख, सूर्योदय तक। ब्रह्मचारी का अग्निकार्य (समिधा-आधान) दोनों सन्ध्याओं के बाद होता है।</Explanation>
         <Explanation lang="en" source="ai-draft">The morning sandhyā is done standing, facing east, until sunrise. The student's fire-offering of fuel-sticks follows both twilight worships.</Explanation>
+        <Explanation lang="te" source="ai-draft">ప్రాతఃసంధ్య నిలబడి, తూర్పుముఖంగా, సూర్యోదయం వరకు. రెండు సంధ్యల తరువాత బ్రహ్మచారి సమిధలతో అగ్నికార్యం చేస్తాడు.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="संध्याम्" type="सुबन्त" base="संध्या" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="अत्यन्तसंयोग (काल)" sutra="कालाध्वनोरत्यन्तसंयोगे (२.३.५)" />
@@ -1190,8 +1240,10 @@
         <Padartha lang="hi" source="ai-draft">ततः = उसके बाद; ‘असौ अहम्’ इति ब्रुवन् = ‘मैं अमुक हूँ’ ऐसा कहते हुए; वृद्धान् अभिवादयेत् = वृद्धों को प्रणाम करे; समाहितः = एकाग्र होकर; स्वाध्यायार्थम् = स्वाध्याय के लिए; गुरुम् च एव अपि = गुरु की भी; उपासीत = सेवा में उपस्थित हो</Padartha>
         <Meaning lang="hi" source="ai-draft">उसके बाद ‘मैं अमुक (नाम वाला) हूँ’ ऐसा कहते हुए वृद्धों को प्रणाम करे, और एकाग्र होकर स्वाध्याय के लिए गुरु के पास उपस्थित हो।</Meaning>
         <Meaning lang="en" source="ai-draft">Then he should greet his elders, saying ‘I am so-and-so’, and, attentive, should attend upon his teacher for study.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఆ తరువాత ‘నేను ఫలానా వాడిని’ అని చెబుతూ పెద్దలకు నమస్కరించి, ఏకాగ్రతతో అధ్యయనం కోసం గురువును సేవించాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">अभिवादन का नियम: प्रणाम करते समय अपना नाम बताना। ‘असौ’ के स्थान पर अपना नाम बोला जाता है।</Explanation>
         <Explanation lang="en" source="ai-draft">The rule of salutation: one states one's own name when greeting. ‘Asau’ (so-and-so) stands for the speaker's name.</Explanation>
+        <Explanation lang="te" source="ai-draft">అభివాదన నియమం: నమస్కరించేటప్పుడు తన పేరు చెప్పాలి. ‘అసౌ’ (ఫలానా) అనేది చెప్పేవాని పేరుకు బదులు.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="ततः" type="अव्यय" base="ततः" karaka="कालवाचक" />
@@ -1240,8 +1292,10 @@
         <Padartha lang="hi" source="ai-draft">आहूतः च अपि = बुलाए जाने पर ही; अधीयीत = पढ़े; लब्धम् च = और (भिक्षा आदि में) जो मिले; अस्मै = उन्हें (गुरु को); निवेदयेत् = निवेदित करे; मनोवाक्कायकर्मभिः = मन, वाणी, शरीर और कर्म से; नित्यम् = सदा; तस्य हितम् = उनका हित; आचरेत् = करे</Padartha>
         <Meaning lang="hi" source="ai-draft">(गुरु के) बुलाने पर ही पढ़े; जो कुछ (भिक्षा आदि में) मिले, वह गुरु को निवेदित करे; और मन, वाणी, शरीर तथा कर्म से सदा उनका हित करे।</Meaning>
         <Meaning lang="en" source="ai-draft">He should study when called; he should offer to the teacher whatever he receives; and always do what is good for him in thought, word, body and deed.</Meaning>
+        <Meaning lang="te" source="ai-draft">పిలిచినప్పుడు చదవాలి; తనకు లభించినది గురువుకు సమర్పించాలి; మనసు, మాట, శరీరం, కర్మలతో ఎల్లప్పుడూ గురువుకు హితం చేయాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">शिष्य का गुरु के प्रति आचरण: अनुशासन, निवेदन और सेवा।</Explanation>
         <Explanation lang="en" source="ai-draft">The pupil's conduct towards the teacher: discipline, handing over what he receives, and service.</Explanation>
+        <Explanation lang="te" source="ai-draft">శిష్యుడు గురువు పట్ల ఎలా ప్రవర్తించాలి: క్రమశిక్షణ, లభించినది అప్పగించడం, సేవ.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="आहूतः" type="कृदन्त" base="आ + ह्वे" dhatu="ह्वेञ् स्पर्धायां शब्दे च" gana="भ्वादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (कर्ता)" sutra="निष्ठा (३.२.१०२); ह्वः सम्प्रसारणम् (६.१.३२)" />
@@ -1282,8 +1336,10 @@
         <Padartha lang="hi" source="ai-draft">कृतज्ञ = कृतज्ञ; अद्रोही = द्रोह न करने वाला; मेधावी = बुद्धिमान्; शुचि = पवित्र; कल्य = स्वस्थ; अनसूयकाः = असूया न करने वाले; शक्त = (सेवा में) समर्थ; आप्त = अपना/विश्वसनीय; ज्ञानद = ज्ञान देने वाला; वित्तदाः = धन देने वाले; धर्मतः = धर्मानुसार; साधु = भली-भाँति; अध्याप्याः = पढ़ाने योग्य (हैं)</Padartha>
         <Meaning lang="hi" source="ai-draft">कृतज्ञ, द्रोह न करने वाले, मेधावी, पवित्र, स्वस्थ, असूया-रहित, समर्थ, अपने, ज्ञान देने वाले और धन देने वाले (शिष्य) धर्मानुसार भली-भाँति पढ़ाने योग्य हैं।</Meaning>
         <Meaning lang="en" source="ai-draft">The grateful, the loyal, the intelligent, the pure, the healthy, the unenvious, the capable, one's own kin, and those who give knowledge or wealth are fit to be taught, properly and according to dharma.</Meaning>
+        <Meaning lang="te" source="ai-draft">కృతజ్ఞుడు, ద్రోహం చేయనివాడు, మేధావి, శుచి, ఆరోగ్యవంతుడు, అసూయ లేనివాడు, సమర్థుడు, తన బంధువు, జ్ఞానం లేదా ధనం ఇచ్చేవాడు — వీరు ధర్మానుసారం బోధించదగినవారు.</Meaning>
         <Explanation lang="hi" source="ai-draft">योग्य शिष्य के लक्षण: नैतिक गुण (कृतज्ञता, अद्रोह), बौद्धिक योग्यता, और सम्बन्ध या प्रत्युपकार की क्षमता।</Explanation>
         <Explanation lang="en" source="ai-draft">The qualities of a pupil fit to be taught: moral virtues, intelligence, and a relationship or ability to give something in return.</Explanation>
+        <Explanation lang="te" source="ai-draft">బోధించదగిన శిష్యుని గుణాలు: నైతిక సద్గుణాలు, బుద్ధి, సంబంధం లేదా ప్రతిఫలం ఇవ్వగల సామర్థ్యం.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="कृतज्ञाद्रोहिमेधाविशुचिकल्यानसूयकाः" type="सुबन्त" base="कृतज्ञाद्रोहिमेधाविशुचिकल्यानसूयक" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -1323,8 +1379,10 @@
         <Padartha lang="hi" source="ai-draft">दण्डाजिनोपवीतानि = दण्ड, मृगचर्म और यज्ञोपवीत; मेखलाम् च एव = और मेखला (कटि-सूत्र) भी; धारयेत् = धारण करे; आत्मवृत्तये = अपने निर्वाह के लिए; अनिन्द्येषु ब्राह्मणेषु = निन्दनीय न होने वाले ब्राह्मणों के यहाँ; भैक्षम् चरेत् = भिक्षा माँगे</Padartha>
         <Meaning lang="hi" source="ai-draft">दण्ड, मृगचर्म, यज्ञोपवीत और मेखला धारण करे; अपने निर्वाह के लिए अनिन्दनीय ब्राह्मणों के यहाँ भिक्षा माँगे।</Meaning>
         <Meaning lang="en" source="ai-draft">He should carry the staff, the deer-skin, the sacred thread and the girdle; and for his livelihood he should beg alms among blameless Brāhmaṇas.</Meaning>
+        <Meaning lang="te" source="ai-draft">దండం, అజినం (జింక చర్మం), యజ్ఞోపవీతం, మేఖల ధరించాలి; జీవనం కోసం నిందారహితులైన బ్రాహ్మణుల ఇళ్లలో భిక్షాటన చేయాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">ब्रह्मचारी के चिह्न और उसकी जीविका — भिक्षा।</Explanation>
         <Explanation lang="en" source="ai-draft">The emblems of the Vedic student and his means of living: alms.</Explanation>
+        <Explanation lang="te" source="ai-draft">బ్రహ్మచారి చిహ్నాలు, అతని జీవనోపాయం — భిక్ష.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="दण्डाजिनोपवीतानि" type="सुबन्त" base="दण्डाजिनोपवीत" linga="नपुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
@@ -1363,8 +1421,10 @@
         <Padartha lang="hi" source="ai-draft">ब्राह्मणक्षत्रियविशाम् = ब्राह्मण, क्षत्रिय और वैश्य (ब्रह्मचारी) की; भैक्षचर्या = भिक्षा-याचना; यथाक्रमम् = क्रमशः; आदिमध्यावसानेषु = (वाक्य के) आरम्भ, मध्य और अन्त में; भवच्छब्दोपलक्षिता = ‘भवत्’ शब्द से युक्त (हो)</Padartha>
         <Meaning lang="hi" source="ai-draft">ब्राह्मण, क्षत्रिय और वैश्य (ब्रह्मचारी) की भिक्षा-याचना क्रमशः (वाक्य के) आरम्भ, मध्य और अन्त में ‘भवत्’ शब्द से युक्त हो।</Meaning>
         <Meaning lang="en" source="ai-draft">When Brāhmaṇa, Kṣatriya and Vaiśya students beg, the word ‘bhavat’ should come at the beginning, in the middle and at the end (of the request) respectively.</Meaning>
+        <Meaning lang="te" source="ai-draft">బ్రాహ్మణ, క్షత్రియ, వైశ్య బ్రహ్మచారులు భిక్ష అడిగేటప్పుడు ‘భవత్’ శబ్దం వరుసగా ఆది, మధ్య, అంతంలో ఉండాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">अर्थात् ब्राह्मण कहे — ‘भवति भिक्षां देहि’, क्षत्रिय — ‘भिक्षां भवति देहि’, वैश्य — ‘भिक्षां देहि भवति’।</Explanation>
         <Explanation lang="en" source="ai-draft">That is, a Brāhmaṇa says ‘bhavati bhikṣāṃ dehi’, a Kṣatriya ‘bhikṣāṃ bhavati dehi’, and a Vaiśya ‘bhikṣāṃ dehi bhavati’ (‘Lady, give alms’).</Explanation>
+        <Explanation lang="te" source="ai-draft">అంటే బ్రాహ్మణుడు ‘భవతి భిక్షాం దేహి’, క్షత్రియుడు ‘భిక్షాం భవతి దేహి’, వైశ్యుడు ‘భిక్షాం దేహి భవతి’ అని అంటాడు (‘అమ్మా, భిక్ష ఇవ్వండి’).</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="आदिमध्यावसानेषु" type="सुबन्त" base="आदिमध्यावसान" linga="नपुं" vibhakti="सप्तमी" vachana="बहु" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
@@ -1402,8 +1462,10 @@
         <Padartha lang="hi" source="ai-draft">कृताग्निकार्यः = अग्निकार्य कर चुकने पर; वाग्यतः = मौन रहकर; गुर्वनुज्ञया = गुरु की अनुमति से; आपोशानक्रियापूर्वम् = आपोशान (आचमन) करके; अन्नम् सत्कृत्य = अन्न का आदर करके; अकुत्सयन् = (उसकी) निन्दा न करते हुए; भुञ्जीत = भोजन करे</Padartha>
         <Meaning lang="hi" source="ai-draft">अग्निकार्य कर चुकने पर, मौन रहकर, गुरु की अनुमति से, आपोशान (आचमन) करके, अन्न का आदर करते हुए और उसकी निन्दा न करते हुए भोजन करे।</Meaning>
         <Meaning lang="en" source="ai-draft">After the fire-offering, silent, with the teacher's permission, he should eat after the āpośāna sip, honouring the food and not finding fault with it.</Meaning>
+        <Meaning lang="te" source="ai-draft">అగ్నికార్యం తరువాత, మౌనంగా, గురువు అనుమతితో, ఆపోశనం చేసి, అన్నాన్ని గౌరవిస్తూ, దానిని నిందించకుండా భుజించాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">ब्रह्मचारी के भोजन के नियम। अन्न का आदर और अनिन्दा भोजन-शिष्टाचार का भाग है।</Explanation>
         <Explanation lang="en" source="ai-draft">Rules for the student's meal. Respect for food and not criticising it are part of eating etiquette.</Explanation>
+        <Explanation lang="te" source="ai-draft">బ్రహ్మచారి భోజన నియమాలు. అన్నాన్ని గౌరవించడం, విమర్శించకపోవడం భోజన మర్యాదలో భాగం.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="कृताग्निकार्यः" type="सुबन्त" base="कृताग्निकार्य" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (कर्ता)" />
@@ -1448,8 +1510,10 @@
         <Padartha lang="hi" source="ai-draft">ब्रह्मचर्ये स्थितः = ब्रह्मचर्य में स्थित (विद्यार्थी); अनापदि = आपत्ति न होने पर; एकम् अन्नम् = एक ही (व्यक्ति का) अन्न; न अद्यात् = न खाए; ब्राह्मणः = ब्राह्मण (ब्रह्मचारी); श्राद्धे = श्राद्ध में; व्रतम् अपीडयन् = अपने व्रत को भंग किए बिना; कामम् अश्नीयात् = इच्छानुसार खा सकता है</Padartha>
         <Meaning lang="hi" source="ai-draft">ब्रह्मचर्य में स्थित (विद्यार्थी) आपत्ति न हो तो एक ही (व्यक्ति के घर का) अन्न न खाए। ब्राह्मण (ब्रह्मचारी) श्राद्ध में अपने व्रत को भंग किए बिना इच्छानुसार भोजन कर सकता है।</Meaning>
         <Meaning lang="en" source="ai-draft">A student keeping his vow should not, except in distress, eat the food of a single person. A Brāhmaṇa student may eat freely at a śrāddha, provided he does not break his vow.</Meaning>
+        <Meaning lang="te" source="ai-draft">వ్రతంలో ఉన్న బ్రహ్మచారి ఆపద సమయంలో తప్ప ఒక్కరి అన్నం తినకూడదు. బ్రాహ్మణ బ్రహ్మచారి వ్రతభంగం కాకుండా శ్రాద్ధంలో ఇష్టానుసారం తినవచ్చు.</Meaning>
         <Explanation lang="hi" source="ai-draft">भिक्षा अनेक घरों से ली जाए — यह नियम। श्राद्ध-भोजन अपवाद है, पर व्रत (जैसे मधु-मांस-त्याग, १.३३) बना रहे।</Explanation>
         <Explanation lang="en" source="ai-draft">Alms should come from several houses. A śrāddha meal is an exception, as long as the student's vows (such as avoiding honey and meat, 1.33) are kept.</Explanation>
+        <Explanation lang="te" source="ai-draft">భిక్ష అనేక ఇళ్ల నుండి రావాలి. శ్రాద్ధ భోజనం మినహాయింపు — వ్రత నియమాలు (తేనె, మాంసం వర్జనం వంటివి, 1.33) పాటిస్తే.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="ब्रह्मचर्ये" type="सुबन्त" base="ब्रह्मचर्य" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
@@ -1487,8 +1551,10 @@
         <Padartha lang="hi" source="ai-draft">मधु = मधु; मांस = मांस; अञ्जन = अंजन (काजल); उच्छिष्ट = जूठा; शुक्त = खट्टा/सड़ा (अन्न); स्त्री = स्त्री (-संग); प्राणिहिंसनम् = प्राणियों की हिंसा; भास्करालोकन = सूर्य को (उगते-डूबते) देखना; अश्लील = अश्लील भाषण; परिवाद = परनिन्दा; आदि = इत्यादि; वर्जयेत् = त्याग दे</Padartha>
         <Meaning lang="hi" source="ai-draft">मधु, मांस, अंजन, जूठा अन्न, खट्टा (सड़ा) अन्न, स्त्री-संग, प्राणियों की हिंसा, सूर्य को देखना, अश्लील भाषण, परनिन्दा आदि का त्याग करे।</Meaning>
         <Meaning lang="en" source="ai-draft">He should avoid honey, meat, collyrium, leftover food, soured food, women, harming living beings, gazing at the sun, obscene talk, slander and the like.</Meaning>
+        <Meaning lang="te" source="ai-draft">తేనె, మాంసం, కాటుక, ఉచ్ఛిష్టం, పులిసిన పదార్థాలు, స్త్రీసాంగత్యం, జీవహింస, సూర్యుని చూడటం, అశ్లీల సంభాషణ, పరనింద మొదలైనవి వర్జించాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">ब्रह्मचारी के व्रत-निषेध: भोग-विलास, अशुद्ध आहार और वाणी के दोषों से दूर रहना।</Explanation>
         <Explanation lang="en" source="ai-draft">The student's prohibitions: indulgence, impure food and faults of speech.</Explanation>
+        <Explanation lang="te" source="ai-draft">బ్రహ్మచారి నిషేధాలు: భోగాలు, అశుద్ధ ఆహారం, వాక్ దోషాలు.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="मधुमांसाञ्जनोच्छिष्टशुक्तस्त्रीप्राणिहिंसनम्" type="सुबन्त" base="मधुमांसाञ्जनोच्छिष्टशुक्तस्त्रीप्राणिहिंसन" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
@@ -1530,8 +1596,10 @@
         <Padartha lang="hi" source="ai-draft">यः = जो; क्रियाः कृत्वा = (गर्भाधान आदि) संस्कार करके; अस्मै = इसे; वेदम् प्रयच्छति = वेद देता है; सः गुरुः = वह गुरु (है); उपनीय = उपनयन करके; वेदम् ददत् = वेद देने वाला; सः आचार्यः उदाहृतः = वह आचार्य कहा गया है</Padartha>
         <Meaning lang="hi" source="ai-draft">जो (गर्भाधान आदि) संस्कार करके इसे वेद देता है, वह गुरु है; जो उपनयन करके वेद देता है, वह आचार्य कहा गया है।</Meaning>
         <Meaning lang="en" source="ai-draft">He who performs the rites and gives him the Veda is the guru; he who initiates him and gives the Veda is called the ācārya.</Meaning>
+        <Meaning lang="te" source="ai-draft">సంస్కారాలు చేసి వేదం ఇచ్చేవాడు గురువు; ఉపనయనం చేసి వేదం ఇచ్చేవాడు ఆచార్యుడు అని చెప్పబడతాడు.</Meaning>
         <Explanation lang="hi" source="ai-draft">गुरु (प्रायः पिता, जो जन्म के संस्कार भी करता है) और आचार्य (जो उपनयन कराकर पढ़ाता है) का भेद। अगला श्लोक उपाध्याय और ऋत्विक् बताता है।</Explanation>
         <Explanation lang="en" source="ai-draft">The guru (usually the father, who also performs the birth rites) is distinguished from the ācārya (who initiates and teaches). The next verse adds the upādhyāya and the ṛtvij.</Explanation>
+        <Explanation lang="te" source="ai-draft">గురువు (సాధారణంగా జన్మ సంస్కారాలు చేసే తండ్రి), ఆచార్యుడు (ఉపనయనం చేసి బోధించేవాడు) మధ్య భేదం. తరువాతి శ్లోకం ఉపాధ్యాయుడు, ఋత్విక్కు గురించి చెబుతుంది.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="सः" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -1575,8 +1643,10 @@
         <Padartha lang="hi" source="ai-draft">एकदेशम् = (वेद का) एक भाग (पढ़ाने वाला); उपाध्यायः = उपाध्याय; यज्ञकृत् = यज्ञ कराने वाला; ऋत्विक् उच्यते = ऋत्विक् कहलाता है; एते = ये; यथापूर्वम् = पूर्व-पूर्व क्रम से; मान्याः = माननीय (हैं); एभ्यः = इन सबसे; माता = माता; गरीयसी = अधिक गौरवशालिनी</Padartha>
         <Meaning lang="hi" source="ai-draft">(वेद का) एक भाग पढ़ाने वाला उपाध्याय और यज्ञ कराने वाला ऋत्विक् कहलाता है। ये (चारों) पूर्व-पूर्व क्रम से अधिक माननीय हैं; इन सबसे माता अधिक गौरवशालिनी है।</Meaning>
         <Meaning lang="en" source="ai-draft">One who teaches part (of the Veda) is the upādhyāya; one who performs sacrifices for him is the ṛtvij. These are to be honoured in the order given; the mother is greater than all of them.</Meaning>
+        <Meaning lang="te" source="ai-draft">వేదంలో ఒక భాగం బోధించేవాడు ఉపాధ్యాయుడు; యజ్ఞం చేయించేవాడు ఋత్విక్కు. వీరు చెప్పిన క్రమంలో పూజ్యులు; తల్లి వీరందరికన్నా గొప్పది.</Meaning>
         <Explanation lang="hi" source="ai-draft">चार श्रद्धेय व्यक्ति — गुरु, आचार्य, उपाध्याय, ऋत्विक् — क्रम से; और माता सबसे ऊपर।</Explanation>
         <Explanation lang="en" source="ai-draft">Four persons to be revered — guru, ācārya, upādhyāya, ṛtvij — in that order, and the mother above them all.</Explanation>
+        <Explanation lang="te" source="ai-draft">పూజించవలసిన నలుగురు — గురువు, ఆచార్యుడు, ఉపాధ్యాయుడు, ఋత్విక్కు — ఆ క్రమంలో; తల్లి అందరికన్నా ఉన్నతురాలు.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="एकदेशम्" type="सुबन्त" base="एकदेश" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म (‘अध्यापयन्’ अध्याहृत)" sutra="कर्मणि द्वितीया (२.३.२)" />
@@ -1623,8 +1693,10 @@
         <Padartha lang="hi" source="ai-draft">प्रतिवेदम् = प्रत्येक वेद के लिए; द्वादशाब्दानि पञ्च वा = बारह वर्ष या पाँच वर्ष; ब्रह्मचर्यम् = ब्रह्मचर्य (है); एके = कुछ (आचार्य कहते हैं); ग्रहणान्तिकम् इति = (वेद के) ग्रहण तक; षोडशे च एव = और सोलहवें (वर्ष) में; केशान्तः = केशान्त (संस्कार)</Padartha>
         <Meaning lang="hi" source="ai-draft">प्रत्येक वेद के लिए बारह या पाँच वर्ष का ब्रह्मचर्य है; कुछ (आचार्य) कहते हैं — (वेद के) ग्रहण तक। और सोलहवें वर्ष में केशान्त संस्कार होता है।</Meaning>
         <Meaning lang="en" source="ai-draft">Studentship lasts twelve years, or five, for each Veda; some say until it is learnt. The keśānta (first shave) is in the sixteenth year.</Meaning>
+        <Meaning lang="te" source="ai-draft">ప్రతి వేదానికి పన్నెండు సంవత్సరాలు లేదా ఐదు సంవత్సరాలు బ్రహ్మచర్యం; కొందరు నేర్చుకొనేవరకు అంటారు. పదహారవ సంవత్సరంలో కేశాంతం.</Meaning>
         <Explanation lang="hi" source="ai-draft">ब्रह्मचर्य की अवधि के तीन मत, और केशान्त (गोदान) संस्कार का समय।</Explanation>
         <Explanation lang="en" source="ai-draft">Three views on how long studentship lasts, and the time of the keśānta rite.</Explanation>
+        <Explanation lang="te" source="ai-draft">బ్రహ్మచర్య కాలంపై మూడు అభిప్రాయాలు, కేశాంత సంస్కారపు కాలం.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="प्रतिवेदम्" type="अव्यय" base="प्रतिवेदम्" karaka="वीप्सा (अव्ययीभाव)" />
@@ -1669,8 +1741,10 @@
         <Padartha lang="hi" source="ai-draft">ब्रह्मक्षत्रविशाम् = ब्राह्मण, क्षत्रिय और वैश्य के लिए; औपनायनिकः = उपनयन का; परः कालः = अन्तिम समय; आषोडशात् = सोलहवें तक; आद्वाविंशात् = बाईसवें तक; चतुर्विंशात् च वत्सरात् = और चौबीसवें वर्ष तक (है)</Padartha>
         <Meaning lang="hi" source="ai-draft">ब्राह्मण, क्षत्रिय और वैश्य के लिए उपनयन का अन्तिम समय क्रमशः सोलहवें, बाईसवें और चौबीसवें वर्ष तक है।</Meaning>
         <Meaning lang="en" source="ai-draft">The latest time for initiation is up to the sixteenth year for a Brāhmaṇa, the twenty-second for a Kṣatriya and the twenty-fourth for a Vaiśya.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఉపనయనానికి చివరి కాలం — బ్రాహ్మణునికి పదహారవ, క్షత్రియునికి ఇరవై రెండవ, వైశ్యునికి ఇరవై నాలుగవ సంవత్సరం వరకు.</Meaning>
         <Explanation lang="hi" source="ai-draft">१.१४ में उपनयन का सामान्य समय बताया था; यहाँ उसकी अन्तिम सीमा है। इसके बाद का परिणाम अगले श्लोक में।</Explanation>
         <Explanation lang="en" source="ai-draft">Verse 1.14 gave the normal age for initiation; this verse gives the upper limit. The next verse says what happens after it.</Explanation>
+        <Explanation lang="te" source="ai-draft">1.14 సాధారణ వయస్సు చెప్పింది; ఈ శ్లోకం గరిష్ఠ పరిమితి చెబుతుంది. తరువాతి శ్లోకం ఆ తరువాత ఏమవుతుందో చెబుతుంది.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="आषोडशात्" type="सुबन्त" base="षोडश" linga="पुं" vibhakti="पञ्चमी" vachana="एक" karaka="मर्यादा" sutra="आङ् मर्यादावचने (१.४.८९); पञ्चम्यपाङ्परिभिः (२.३.१०)" />
@@ -1710,8 +1784,10 @@
         <Padartha lang="hi" source="ai-draft">अतः ऊर्ध्वम् = इसके बाद; एते = ये; सावित्रीपतिताः = सावित्री (उपनयन) से च्युत; व्रात्याः = व्रात्य; सर्वधर्मबहिष्कृताः = सब धर्मों से बहिष्कृत (होकर); पतन्ति = पतित हो जाते हैं; व्रात्यस्तोमात् क्रतोः ऋते = व्रात्यस्तोम यज्ञ के बिना</Padartha>
         <Meaning lang="hi" source="ai-draft">इसके बाद (उपनयन न होने पर) ये सावित्री से च्युत ‘व्रात्य’ सब धर्मों से बहिष्कृत होकर पतित हो जाते हैं — व्रात्यस्तोम यज्ञ के बिना (इनका उद्धार नहीं)।</Meaning>
         <Meaning lang="en" source="ai-draft">After that, these men, fallen from the Sāvitrī, become vrātyas, excluded from all dharma — unless they perform the Vrātyastoma sacrifice.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఆ తరువాత వీరు సావిత్రి నుండి పతితులై, వ్రాత్యస్తోమం చేయనంతవరకు అన్ని ధర్మాల నుండి బహిష్కృతులైన వ్రాత్యులవుతారు.</Meaning>
         <Explanation lang="hi" source="ai-draft">उपनयन की अन्तिम सीमा बीतने का परिणाम, और उसका प्रायश्चित्त — व्रात्यस्तोम।</Explanation>
         <Explanation lang="en" source="ai-draft">The consequence of missing the last age for initiation, and its remedy, the Vrātyastoma rite.</Explanation>
+        <Explanation lang="te" source="ai-draft">ఉపనయనపు చివరి వయస్సు దాటితే కలిగే పరిణామం, దాని పరిహారం — వ్రాత్యస్తోమ యజ్ఞం.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="अतः" type="अव्यय" base="अतः" karaka="हेतु/काल" />
@@ -1756,8 +1832,10 @@
         <Padartha lang="hi" source="ai-draft">यत् = क्योंकि; ब्राह्मणक्षत्रियविशः = ब्राह्मण, क्षत्रिय और वैश्य; अग्रे = पहले; मातुः जायन्ते = माता से जन्म लेते हैं; द्वितीयम् = दूसरी बार; मौञ्जिबन्धनात् = मौञ्जी (मेखला) बाँधने से, अर्थात् उपनयन से; तस्मात् = इसलिए; एते द्विजाः स्मृताः = ये द्विज कहे गए हैं</Padartha>
         <Meaning lang="hi" source="ai-draft">क्योंकि ब्राह्मण, क्षत्रिय और वैश्य पहले माता से जन्म लेते हैं और दूसरी बार मौञ्जी-बन्धन (उपनयन) से, इसलिए ये ‘द्विज’ कहे गए हैं।</Meaning>
         <Meaning lang="en" source="ai-draft">Because Brāhmaṇas, Kṣatriyas and Vaiśyas are born first from the mother and a second time through the tying of the muñja girdle (initiation), they are called twice-born.</Meaning>
+        <Meaning lang="te" source="ai-draft">బ్రాహ్మణ, క్షత్రియ, వైశ్యులు మొదట తల్లి నుండి, రెండవసారి ముంజ మేఖలా బంధనం (ఉపనయనం) ద్వారా జన్మిస్తారు కాబట్టి ద్విజులు అని పిలువబడతారు.</Meaning>
         <Explanation lang="hi" source="ai-draft">‘द्विज’ शब्द की व्युत्पत्ति: दो जन्म — शारीरिक और उपनयन-रूप आध्यात्मिक।</Explanation>
         <Explanation lang="en" source="ai-draft">The meaning of ‘dvija’: two births — the physical one and the spiritual one at initiation.</Explanation>
+        <Explanation lang="te" source="ai-draft">‘ద్విజ’ శబ్దార్థం: రెండు జన్మలు — శారీరక జన్మ, ఉపనయనంలో ఆధ్యాత్మిక జన్మ.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="मातुः" type="सुबन्त" base="मातृ" linga="स्त्री" vibhakti="पञ्चमी" vachana="एक" karaka="अपादान" sutra="अपादाने पञ्चमी (२.३.२८); जनिकर्तुः प्रकृतिः (१.४.३०)" />
@@ -1805,8 +1883,10 @@
         <Padartha lang="hi" source="ai-draft">द्विजातीनाम् = द्विजों के लिए; यज्ञानाम् तपसाम् च एव शुभानाम् कर्मणाम् च एव = यज्ञों, तपों और शुभ कर्मों में; वेदः एव = वेद ही; परः = सर्वश्रेष्ठ; निःश्रेयसकरः = परम कल्याण करने वाला (है)</Padartha>
         <Meaning lang="hi" source="ai-draft">द्विजों के लिए यज्ञों, तपों और शुभ कर्मों में वेद ही सर्वश्रेष्ठ और परम कल्याणकारी है।</Meaning>
         <Meaning lang="en" source="ai-draft">For the twice-born, among sacrifices, austerities and all good works, the Veda alone is the highest means to the supreme good.</Meaning>
+        <Meaning lang="te" source="ai-draft">ద్విజులకు యజ్ఞాలు, తపస్సులు, సమస్త శుభకర్మలలో వేదమే పరమ శ్రేయస్సుకు సాధనం.</Meaning>
         <Explanation lang="hi" source="ai-draft">वेदाध्ययन की महिमा; आगे के श्लोक (१.४१–१.४८) स्वाध्याय के फल बताते हैं।</Explanation>
         <Explanation lang="en" source="ai-draft">Praise of Vedic study; verses 1.41–1.48 describe the rewards of daily recitation.</Explanation>
+        <Explanation lang="te" source="ai-draft">వేదాధ్యయన ప్రశంస; 1.41–1.48 నిత్య స్వాధ్యాయ ఫలాలను వివరిస్తాయి.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="यज्ञानाम्" type="सुबन्त" base="यज्ञ" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="निर्धारण" sutra="यतश्च निर्धारणम् (२.३.४१)" />
@@ -1857,8 +1937,10 @@
         <Padartha lang="hi" source="ai-draft">यः द्विजः = जो द्विज; अन्वहम् = प्रतिदिन; ऋचः अधीते = ऋचाओं (ऋग्वेद) का अध्ययन करता है; सः = वह; मधुना पयसा च एव = मधु और दूध से; देवान् = देवताओं को; मधुघृताभ्याम् च = और मधु तथा घी से; पितॄन् = पितरों को; तर्पयेत् = तृप्त करता है</Padartha>
         <Meaning lang="hi" source="ai-draft">जो द्विज प्रतिदिन ऋग्वेद की ऋचाओं का अध्ययन करता है, वह (मानो) मधु और दूध से देवताओं को और मधु तथा घी से पितरों को तृप्त करता है।</Meaning>
         <Meaning lang="en" source="ai-draft">The twice-born who studies the Ṛg verses every day gratifies the gods with honey and milk and the ancestors with honey and ghee.</Meaning>
+        <Meaning lang="te" source="ai-draft">ప్రతిరోజూ ఋక్కులను అధ్యయనం చేసే ద్విజుడు దేవతలను తేనె, పాలతో, పితరులను తేనె, నెయ్యితో తృప్తిపరుస్తాడు.</Meaning>
         <Explanation lang="hi" source="ai-draft">स्वाध्याय को ‘ब्रह्मयज्ञ’ माना गया है; उसका फल देव-पितर-तर्पण के बराबर बताया गया है। आगे प्रत्येक वेद का अलग फल।</Explanation>
         <Explanation lang="en" source="ai-draft">Vedic recitation counts as the ‘sacrifice to Brahman’; its fruit equals offerings to gods and ancestors. The following verses give the fruit for each Veda.</Explanation>
+        <Explanation lang="te" source="ai-draft">వేదపారాయణం ‘బ్రహ్మయజ్ఞం’; దాని ఫలం దేవపితృ అర్పణలతో సమానం. తరువాతి శ్లోకాలు ప్రతి వేదానికి ఫలం చెబుతాయి.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="मधुना" type="सुबन्त" base="मधु" linga="नपुं" vibhakti="तृतीया" vachana="एक" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
@@ -1911,8 +1993,10 @@
         <Padartha lang="hi" source="ai-draft">यः = जो; अन्वहम् = प्रतिदिन; शक्तितः = यथाशक्ति; यजूंषि अधीते = यजुर्वेद पढ़ता है; सः = वह; घृतामृतैः = घी और अमृत से; देवान् प्रीणाति = देवताओं को प्रसन्न करता है; तथा = वैसे ही; आज्येन मधुना च = घी और मधु से; पितॄन् = पितरों को</Padartha>
         <Meaning lang="hi" source="ai-draft">जो प्रतिदिन यथाशक्ति यजुर्वेद पढ़ता है, वह घी और अमृत से देवताओं को, और वैसे ही घी तथा मधु से पितरों को प्रसन्न करता है।</Meaning>
         <Meaning lang="en" source="ai-draft">He who daily studies the Yajus formulas as far as he can pleases the gods with ghee and nectar, and likewise the ancestors with clarified butter and honey.</Meaning>
+        <Meaning lang="te" source="ai-draft">శక్తి మేరకు ప్రతిరోజూ యజుస్సులను అధ్యయనం చేసేవాడు దేవతలను నెయ్యి, అమృతంతో, పితరులను నెయ్యి, తేనెతో సంతోషపరుస్తాడు.</Meaning>
         <Explanation lang="hi" source="ai-draft">यजुर्वेद के स्वाध्याय का फल।</Explanation>
         <Explanation lang="en" source="ai-draft">The reward for studying the Yajurveda.</Explanation>
+        <Explanation lang="te" source="ai-draft">యజుర్వేదాధ్యయన ఫలం.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="यजूंषि" type="सुबन्त" base="यजुस्" linga="नपुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
@@ -1963,8 +2047,10 @@
         <Padartha lang="hi" source="ai-draft">यः = जो; अन्वहम् = प्रतिदिन; सामानि पठेत् = सामवेद पढ़ता है; सः तु = वह; सोमघृतैः = सोम और घी से; देवान् तर्पयेत् = देवताओं को तृप्त करता है; मधुसर्पिषा = मधु और घी से; पितॄणाम् तृप्तिम् च कुर्यात् = और पितरों की तृप्ति करता है</Padartha>
         <Meaning lang="hi" source="ai-draft">जो प्रतिदिन सामवेद पढ़ता है, वह सोम और घी से देवताओं को तृप्त करता है और मधु-घी से पितरों की तृप्ति करता है।</Meaning>
         <Meaning lang="en" source="ai-draft">He who daily recites the Sāmans gratifies the gods with soma and ghee, and satisfies the ancestors with honey and ghee.</Meaning>
+        <Meaning lang="te" source="ai-draft">ప్రతిరోజూ సామాలను పఠించేవాడు దేవతలను సోమం, నెయ్యితో, పితరులను తేనె, నెయ్యితో తృప్తిపరుస్తాడు.</Meaning>
         <Explanation lang="hi" source="ai-draft">सामवेद के स्वाध्याय का फल।</Explanation>
         <Explanation lang="en" source="ai-draft">The reward for reciting the Sāmaveda.</Explanation>
+        <Explanation lang="te" source="ai-draft">సామవేద పఠన ఫలం.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="सः" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -2012,8 +2098,10 @@
         <Padartha lang="hi" source="ai-draft">द्विजः = द्विज; अन्वहम् = प्रतिदिन; शक्तितः = यथाशक्ति; अथर्वाङ्गिरसः पठन् = अथर्ववेद (अथर्वाङ्गिरस) पढ़ता हुआ; मेदसा = मेदस् (चर्बी) से; देवान् = देवताओं को; मधुसर्पिर्भ्याम् च = और मधु तथा घी से; पितॄन् = पितरों को; तर्पयेत् = तृप्त करता है</Padartha>
         <Meaning lang="hi" source="ai-draft">प्रतिदिन यथाशक्ति अथर्ववेद पढ़ने वाला द्विज मेदस् (चर्बी) से देवताओं को और मधु तथा घी से पितरों को तृप्त करता है।</Meaning>
         <Meaning lang="en" source="ai-draft">The twice-born who daily recites the Atharvāṅgirasa (Atharvaveda) as far as he can gratifies the gods with fat and the ancestors with honey and ghee.</Meaning>
+        <Meaning lang="te" source="ai-draft">శక్తి మేరకు ప్రతిరోజూ అథర్వాంగిరసాన్ని (అథర్వవేదాన్ని) పఠించే ద్విజుడు దేవతలను మేదస్సుతో, పితరులను తేనె, నెయ్యితో తృప్తిపరుస్తాడు.</Meaning>
         <Explanation lang="hi" source="ai-draft">अथर्ववेद के स्वाध्याय का फल। ‘अथर्वाङ्गिरस’ अथर्ववेद का प्राचीन नाम है।</Explanation>
         <Explanation lang="en" source="ai-draft">The reward for reciting the Atharvaveda; ‘Atharvāṅgirasaḥ’ is an old name for that Veda.</Explanation>
+        <Explanation lang="te" source="ai-draft">అథర్వవేద పఠన ఫలం; ‘అథర్వాంగిరసః’ ఆ వేదానికి ప్రాచీన నామం.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="मेदसा" type="सुबन्त" base="मेदस्" linga="नपुं" vibhakti="तृतीया" vachana="एक" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
@@ -2061,8 +2149,10 @@
         <Padartha lang="hi" source="ai-draft">यः हि = जो; अन्वहम् = प्रतिदिन; शक्त्या = यथाशक्ति; वाकोवाक्यम् = वाकोवाक्य (संवाद-ग्रन्थ); पुराणम् च = और पुराण; नाराशंसीः च गाथिकाः = और नाराशंसी गाथाएँ; इतिहासान् = इतिहास; तथा विद्याः = तथा (अन्य) विद्याएँ; अधीते = पढ़ता है — (वाक्य अगले श्लोक में पूरा)</Padartha>
         <Meaning lang="hi" source="ai-draft">जो प्रतिदिन यथाशक्ति वाकोवाक्य, पुराण, नाराशंसी गाथाएँ, इतिहास तथा (अन्य) विद्याएँ पढ़ता है — (उसका फल अगले श्लोक में)।</Meaning>
         <Meaning lang="en" source="ai-draft">He who daily studies, as far as he can, the dialogues, the Purāṇa, the Nārāśaṃsī verses and gāthās, the Itihāsas and the sciences — (the sentence continues in the next verse).</Meaning>
+        <Meaning lang="te" source="ai-draft">శక్తి మేరకు ప్రతిరోజూ వాకోవాక్యం, పురాణం, నారాశంసీ గాథలు, ఇతిహాసాలు, విద్యలను అధ్యయనం చేసేవాడు — (తదుపరి శ్లోకంలో కొనసాగుతుంది).</Meaning>
         <Explanation lang="hi" source="ai-draft">१.४५–१.४६ युग्म है। वेद के अतिरिक्त ग्रन्थों — पुराण, इतिहास आदि — के अध्ययन का भी फल बताया गया है।</Explanation>
         <Explanation lang="en" source="ai-draft">Verses 1.45–1.46 form one sentence. Study beyond the Vedas — Purāṇas, Itihāsas and so on — is also rewarded.</Explanation>
+        <Explanation lang="te" source="ai-draft">1.45–1.46 ఒకే వాక్యం. వేదాలకు అతీతమైన అధ్యయనం — పురాణేతిహాసాదులు — కూడా ఫలప్రదం.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="वाकोवाक्यम्" type="सुबन्त" base="वाकोवाक्य" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
@@ -2105,8 +2195,10 @@
         <Padartha lang="hi" source="ai-draft">सः = वह; दिवौकसाम् = देवताओं का; मांसक्षीरौदनमधुतर्पणम् = मांस, दूध, ओदन (भात) और मधु से तर्पण; करोति = करता है; मधुसर्पिषा = मधु-घी से; पितॄणाम् तृप्तिम् च कुर्यात् = और पितरों की तृप्ति करता है</Padartha>
         <Meaning lang="hi" source="ai-draft">वह देवताओं का मांस, दूध, भात और मधु से तर्पण करता है, और मधु-घी से पितरों की तृप्ति करता है।</Meaning>
         <Meaning lang="en" source="ai-draft">He gratifies the gods with meat, milk, rice and honey, and satisfies the ancestors with honey and ghee.</Meaning>
+        <Meaning lang="te" source="ai-draft">దేవతలను మాంసం, పాలు, అన్నం, తేనెతో, పితరులను తేనె, నెయ్యితో తృప్తిపరుస్తాడు.</Meaning>
         <Explanation lang="hi" source="ai-draft">पिछले श्लोक के वाक्य की पूर्ति: इतिहास-पुराण आदि के स्वाध्याय का फल।</Explanation>
         <Explanation lang="en" source="ai-draft">This completes the previous verse: the reward for studying Itihāsa, Purāṇa and the like.</Explanation>
+        <Explanation lang="te" source="ai-draft">మునుపటి శ్లోకాన్ని పూర్తి చేస్తుంది: ఇతిహాస పురాణాది అధ్యయన ఫలం.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="मांसक्षीरौदनमधुतर्पणम्" type="सुबन्त" base="मांसक्षीरौदनमधुतर्पण" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
@@ -2154,8 +2246,10 @@
         <Padartha lang="hi" source="ai-draft">ते = वे (देव और पितर); तृप्ताः = तृप्त होकर; एनम् = इसे; शुभैः सर्वकामफलैः = सब कामनाओं के शुभ फलों से; तर्पयन्ति = तृप्त करते हैं; यम् यम् क्रतुम् अधीते = जिस-जिस यज्ञ (के प्रकरण) का अध्ययन करता है; तस्य तस्य फलम् च आप्नुयात् = उस-उस (यज्ञ) का फल भी पाता है</Padartha>
         <Meaning lang="hi" source="ai-draft">वे (देव और पितर) तृप्त होकर इसे सब कामनाओं के शुभ फलों से तृप्त करते हैं; और (यह) जिस-जिस यज्ञ (के प्रकरण) का अध्ययन करता है, उस-उस का फल पाता है।</Meaning>
         <Meaning lang="en" source="ai-draft">Gratified, they in turn gratify him with the auspicious fruits of all his desires; and whatever sacrifice he studies, he obtains the fruit of that sacrifice.</Meaning>
+        <Meaning lang="te" source="ai-draft">తృప్తులైన వారు ప్రతిగా అతనిని సమస్త కోరికల శుభఫలాలతో తృప్తిపరుస్తారు; అతడు ఏ యజ్ఞాన్ని అధ్యయనం చేస్తాడో, ఆ యజ్ఞ ఫలాన్ని పొందుతాడు.</Meaning>
         <Explanation lang="hi" source="ai-draft">स्वाध्याय का पारस्परिक फल: जिस यज्ञ का पाठ किया, उसके अनुष्ठान का फल मिलता है।</Explanation>
         <Explanation lang="en" source="ai-draft">Recitation is rewarded in return: studying the text of a sacrifice brings the fruit of performing it.</Explanation>
+        <Explanation lang="te" source="ai-draft">పారాయణానికి ప్రతిఫలం: ఒక యజ్ఞపు పాఠాన్ని అధ్యయనం చేస్తే దానిని ఆచరించిన ఫలం లభిస్తుంది.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="ते" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -2204,8 +2298,10 @@
         <Padartha lang="hi" source="ai-draft">नित्यम् स्वाध्यायवान् द्विजः = नित्य स्वाध्याय करने वाला द्विज; इह = इस लोक में; त्रिः = तीन बार; वित्तपूर्णपृथिवीदानस्य = धन से भरी पृथ्वी के दान का; परस्य तपसः च = और उत्तम तप का; फलम् अश्नुते = फल पाता है</Padartha>
         <Meaning lang="hi" source="ai-draft">नित्य स्वाध्याय करने वाला द्विज इसी लोक में धन से भरी पृथ्वी के तीन बार दान का और उत्तम तप का फल पाता है।</Meaning>
         <Meaning lang="en" source="ai-draft">The twice-born who recites the Veda daily obtains, here on earth, the fruit of giving away the whole earth filled with wealth three times, and the fruit of supreme austerity.</Meaning>
+        <Meaning lang="te" source="ai-draft">ప్రతిరోజూ వేదపారాయణం చేసే ద్విజుడు ఈ లోకంలోనే ధనంతో నిండిన భూమిని మూడుసార్లు దానం చేసిన ఫలాన్ని, పరమ తపస్సు ఫలాన్ని పొందుతాడు.</Meaning>
         <Explanation lang="hi" source="ai-draft">स्वाध्याय-प्रशंसा का समापन। इसके बाद नैष्ठिक (आजीवन) ब्रह्मचारी के नियम।</Explanation>
         <Explanation lang="en" source="ai-draft">The praise of daily recitation ends here. The rules for the lifelong student follow.</Explanation>
+        <Explanation lang="te" source="ai-draft">నిత్య స్వాధ్యాయ ప్రశంస ఇక్కడ ముగుస్తుంది. తరువాత నైష్ఠిక బ్రహ్మచారి నియమాలు.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="त्रिः" type="अव्यय" base="त्रिः" karaka="संख्या-क्रियाविशेषण" sutra="द्वित्रिचतुर्भ्यः सुच् (५.४.१८)" />
@@ -2252,8 +2348,10 @@
         <Padartha lang="hi" source="ai-draft">नैष्ठिकः ब्रह्मचारी तु = आजीवन ब्रह्मचारी तो; आचार्यसंनिधौ = आचार्य के समीप; वसेत् = रहे; तदभावे = उनके न होने पर; अस्य = उनके; तनये = पुत्र के पास; पत्न्याम् = पत्नी के पास; वैश्वानरे अपि वा = अथवा अग्नि के समीप (रहे)</Padartha>
         <Meaning lang="hi" source="ai-draft">नैष्ठिक (आजीवन) ब्रह्मचारी आचार्य के समीप रहे; उनके न होने पर उनके पुत्र, पत्नी अथवा अग्नि के समीप रहे।</Meaning>
         <Meaning lang="en" source="ai-draft">The lifelong (naiṣṭhika) student should live near his teacher; in his absence, near the teacher's son, his wife, or the sacred fire.</Meaning>
+        <Meaning lang="te" source="ai-draft">నైష్ఠిక బ్రహ్మచారి ఆచార్యుని సమీపంలో నివసించాలి; ఆయన లేనప్పుడు ఆయన కుమారుని, భార్య, లేదా అగ్ని సమీపంలో.</Meaning>
         <Explanation lang="hi" source="ai-draft">नैष्ठिक ब्रह्मचारी विवाह नहीं करता और जीवन भर गुरुकुल में रहता है। गुरु के न रहने पर भी वह गुरु-परिवार या अग्नि की सेवा करता है।</Explanation>
         <Explanation lang="en" source="ai-draft">The naiṣṭhika student never marries and stays with the teacher for life; after the teacher's death he serves the teacher's family or the fire.</Explanation>
+        <Explanation lang="te" source="ai-draft">నైష్ఠిక బ్రహ్మచారి వివాహం చేసుకోడు, జీవితాంతం గురువు వద్దే ఉంటాడు; గురువు మరణానంతరం గురువు కుటుంబాన్ని లేదా అగ్నిని సేవిస్తాడు.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="नैष्ठिकः" type="सुबन्त" base="नैष्ठिक" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (ब्रह्मचारी)" note="निष्ठा + ठक् (तद्धित)।" />
@@ -2302,8 +2400,10 @@
         <Padartha lang="hi" source="ai-draft">अनेन विधिना = इस विधि से; विजितेन्द्रियः = इन्द्रियों को जीतकर; देहम् सादयन् = शरीर को क्षीण करता हुआ (तप करते हुए); ब्रह्मलोकम् अवाप्नोति = ब्रह्मलोक प्राप्त करता है; इह पुनः न च आजायते = और यहाँ फिर जन्म नहीं लेता</Padartha>
         <Meaning lang="hi" source="ai-draft">इस विधि से इन्द्रियों को जीतकर, (तप से) शरीर को क्षीण करता हुआ (नैष्ठिक ब्रह्मचारी) ब्रह्मलोक प्राप्त करता है और फिर यहाँ जन्म नहीं लेता।</Meaning>
         <Meaning lang="en" source="ai-draft">Living by this rule, with his senses conquered and wearing down his body, he reaches the world of Brahman and is not born here again.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఈ విధంగా జీవిస్తూ, ఇంద్రియాలను జయించి, శరీరాన్ని తపస్సుతో కృశింపజేసేవాడు బ్రహ్మలోకాన్ని పొందుతాడు, మళ్ళీ ఇక్కడ జన్మించడు.</Meaning>
         <Explanation lang="hi" source="ai-draft">नैष्ठिक ब्रह्मचर्य का फल — ब्रह्मलोक और पुनर्जन्म से मुक्ति। इसी के साथ ब्रह्मचारि-प्रकरण पूरा होता है; अगला प्रकरण विवाह है।</Explanation>
         <Explanation lang="en" source="ai-draft">The reward of lifelong studentship: the world of Brahman and freedom from rebirth. This ends the section on the student; the next section is on marriage.</Explanation>
+        <Explanation lang="te" source="ai-draft">నైష్ఠిక బ్రహ్మచర్య ఫలం: బ్రహ్మలోకం, పునర్జన్మ నుండి విముక్తి. బ్రహ్మచారి ప్రకరణం ఇక్కడ ముగుస్తుంది; తరువాత వివాహ ప్రకరణం.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="अनेन" type="सुबन्त (सर्वनाम)" base="इदम्" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="विशेषण (विधिना)" />

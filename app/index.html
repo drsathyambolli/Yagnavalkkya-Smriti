@@ -1,59 +1,78 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sa">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>याज्ञवल्क्यस्मृतिः — PGDSCL Dharmashastra Project</title>
-<meta name="description" content="Digital Encoding and Computational Analysis of Yajnavalkya Smriti Using XML and Python — PGDSCL project.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%E0%A5%90%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;600&family=Noto+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<title>याज्ञवल्क्यस्मृतिः</title>
+<meta name="description" content="याज्ञवल्क्यस्मृतिः — मूलम्, पदच्छेदः, अन्वयः, हिन्दी-English-తెలుగు व्याख्या, व्याकरण-विश्लेषणम्। PGDSCL Dharmashastra Project.">
+<meta name="theme-color" content="#7a1c1c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%237a1c1c'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle' fill='%23e9c46a'%3E%E0%A5%90%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="fonts/tiro-devanagari-sanskrit-devanagari-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="top">
-  <div class="brand">
-    <button class="icon-btn menu-btn" id="menuBtn" aria-controls="nav" aria-expanded="false" title="Chapters">☰<span class="sr">Chapters</span></button>
-    <a href="#/" class="home-link">
-      <span class="t1" lang="sa">याज्ञवल्क्यस्मृतिः</span>
-      <span class="t2">PGDSCL Dharmashastra Project</span>
+<a class="skip" href="#main">मुख्यविषयं प्रति गच्छतु</a>
+
+<header class="masthead">
+  <div class="mast-inner">
+    <button class="icon-btn only-mobile" id="menuBtn" aria-controls="mainnav" aria-expanded="false" title="सूची"><span aria-hidden="true">☰</span><span class="sr">सूची</span></button>
+    <a href="#/" class="logo" aria-label="याज्ञवल्क्यस्मृतिः — मुखपृष्ठम्">
+      <span class="seal" aria-hidden="true">ॐ</span>
+      <span class="logo-text"><span class="t1">याज्ञवल्क्यस्मृतिः</span><span class="t2">धर्मशास्त्राध्ययनमञ्चः</span></span>
     </a>
+    <nav id="mainnav" class="mainnav" aria-label="मुख्यसूची">
+      <a href="#/" data-tab="home">मुखपृष्ठम्</a>
+      <a href="#/granthah" data-tab="granthah">ग्रन्थः</a>
+      <a href="#/vishayah" data-tab="vishayah">विषयाः</a>
+      <a href="#/koshah" data-tab="koshah">शब्दकोशः</a>
+      <a href="#/prashnah" data-tab="prashnah">प्रश्नोत्तरी</a>
+      <a href="#/sangrahah" data-tab="sangrahah">संग्रहः</a>
+      <a href="#/parichayah" data-tab="parichayah">परिचयः</a>
+    </nav>
+    <form class="topsearch" id="searchForm" role="search">
+      <label for="q" class="sr">अन्वेषणम् — देवनागरी, IAST, Harvard-Kyoto, ITRANS, हिन्दी, English, తెలుగు; श्लोकसंख्या (यथा 1.6)</label>
+      <input id="q" type="search" placeholder="अन्विष्यताम् — धर्म · dharma · 1.6" autocomplete="off" spellcheck="false">
+      <button type="submit" title="अन्वेषणम्"><span aria-hidden="true">⌕</span><span class="sr">अन्वेषणम्</span></button>
+    </form>
+    <button class="icon-btn" id="setBtn" aria-controls="settings" aria-expanded="false" title="विन्यासः"><span aria-hidden="true">⚙</span><span class="sr">विन्यासः</span></button>
   </div>
-  <nav class="tabs" aria-label="Main">
-    <a href="#/" data-tab="home">Project</a>
-    <a href="#/1.1" data-tab="read">Read</a>
-    <a href="#/topics" data-tab="topics">Topics</a>
-    <a href="#/glossary" data-tab="glossary" lang="hi">शब्दावली</a>
-    <a href="#/quiz" data-tab="quiz" lang="hi">प्रश्नोत्तरी</a>
-    <a href="#/references" data-tab="references" lang="hi">संदर्भ</a>
-    <a href="#/saved" data-tab="saved">★ Saved</a>
-  </nav>
-  <form class="search" id="searchForm" role="search">
-    <label for="q" class="sr">Search Sanskrit (Devanagari, IAST, Harvard-Kyoto or ITRANS), English or Hindi</label>
-    <input id="q" type="search" placeholder="खोजें: धर्म · dharma · dharmaH · zAstra · 2.1" autocomplete="off">
-    <button type="submit">Search</button>
-  </form>
-  <fieldset class="seg" aria-label="Sanskrit script">
-    <legend class="sr">Sanskrit script</legend>
-    <label><input type="radio" name="script" value="deva" checked><span>देव</span></label>
-    <label><input type="radio" name="script" value="iast"><span>IAST</span></label>
-    <label><input type="radio" name="script" value="both"><span>Both</span></label>
-  </fieldset>
+  <div class="band" aria-hidden="true"></div>
+  <div id="settings" class="settings" hidden>
+    <div class="set-row">
+      <span class="set-l">व्याख्याभाषा</span>
+      <div class="seg" role="radiogroup" aria-label="व्याख्याभाषा">
+        <button type="button" role="radio" data-lang="hi">हिन्दी</button>
+        <button type="button" role="radio" data-lang="en" lang="en">English</button>
+        <button type="button" role="radio" data-lang="te" lang="te">తెలుగు</button>
+      </div>
+    </div>
+    <div class="set-row">
+      <span class="set-l">अक्षराकारः</span>
+      <div class="seg"><button type="button" id="fMinus" aria-label="लघुतरम्">अ−</button><button type="button" id="fPlus" aria-label="बृहत्तरम्">अ+</button></div>
+    </div>
+    <div class="set-row">
+      <span class="set-l">वर्णविधा</span>
+      <div class="seg" role="radiogroup" aria-label="वर्णविधा">
+        <button type="button" role="radio" data-theme="day">दिवा</button>
+        <button type="button" role="radio" data-theme="night">रात्रिः</button>
+      </div>
+    </div>
+  </div>
 </header>
 
-<div class="layout">
-  <nav id="nav" class="nav" aria-label="Chapters and sections"></nav>
-  <main id="main" tabindex="-1">
-    <div id="status" class="state" role="status" aria-live="polite">Loading text…</div>
-    <div id="view"></div>
-  </main>
-</div>
+<main id="main" tabindex="-1">
+  <div id="status" class="loading" role="status" aria-live="polite"><span class="spin" aria-hidden="true">✺</span> ग्रन्थः आनीयते…</div>
+  <div id="view"></div>
+</main>
 
-<footer class="foot">
-  <p><b><a href="#/team">PGDSCL Project Team</a></b> · Rooma · Tejaswini · Bolli Sathyam · Ravi Sharma · Vishnu Narayana · G. Naveen Chary</p>
-  <p>Digital Encoding and Computational Analysis of Yajnavalkya Smriti Using XML and Python · <a href="https://github.com/drsathyambolli/Yagnavalkkya-Smriti">XML data and source code</a></p>
+<footer class="colophon">
+  <div class="band" aria-hidden="true"></div>
+  <div class="colo-inner">
+    <p class="colo-sa">॥ इति याज्ञवल्क्यस्मृतेः डिजिटल-संस्करणम् ॥</p>
+    <p><a href="#/parichayah">PGDSCL परियोजनादलम्</a> · रूमा · तेजस्विनी · बोल्लि सत्यम् · रवि शर्मा · विष्णु नारायण · जी. नवीन चारी</p>
+    <p><a href="https://github.com/drsathyambolli/Yagnavalkkya-Smriti" lang="en">XML data &amp; source code</a></p>
+  </div>
 </footer>
 
 <script src="app.js"></script>
