@@ -24569,11 +24569,37 @@
         </Padaccheda>
         <Anvaya>(२.१५०–१५१) क्षेत्रस्य सीम्नः विवादे सामन्ताः, स्थविरादयः, गोपाः, ये सीमाकृषाणाः, सर्वे वनगोचराः च —</Anvaya>
         <Chandas name="अनुष्टुप्" type="म-विपुला, पथ्या" source="computed" pattern="ऽऽ।ऽऽऽऽ। | ऽऽऽ।।ऽ।ऽ | ऽऽऽऽ।ऽऽऽ | ऽऽ।।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">क्षेत्रस्य सीम्नः विवादे = खेत की सीमा के विवाद में; सामन्ताः = पड़ोसी (खेतों के स्वामी); स्थविरादयः = वृद्ध (गाँव के बुज़ुर्ग) आदि; गोपाः = ग्वाले; ये सीमाकृषाणाः = जो सीमा पर खेती करने वाले हैं; सर्वे च वनगोचराः = और सभी वनवासी — (वाक्य अगले श्लोक में पूरा)</Padartha>
+        <Meaning lang="hi" source="ai-draft">खेत की सीमा के विवाद में पड़ोसी, गाँव के बुज़ुर्ग आदि, ग्वाले, सीमा पर खेती करने वाले और सभी वनवासी — (अगले श्लोक में जारी)।</Meaning>
+        <Meaning lang="en" source="ai-draft">In a dispute over a field's boundary, the neighbours, the elders and others, the herdsmen, those who cultivate near the boundary, and all who frequent the forest — (continued in the next verse).</Meaning>
+        <Meaning lang="te" source="ai-draft">పొలం సరిహద్దు వివాదంలో పొరుగువారు, గ్రామ పెద్దలు మొదలైనవారు, గొల్లలు, సరిహద్దు దగ్గర సాగుచేసేవారు, వనసంచారులందరూ — (తదుపరి శ్లోకంలో కొనసాగుతుంది).</Meaning>
+        <Explanation lang="hi" source="ai-draft">सीमा-विवाद में साक्षी (२.१५०–२.१५१ एक वाक्य) — स्थानीय जानकारी रखने वाले लोग। सीमाविवाद प्रकरण (२.१५०–२.१५८): खेत, गाँव आदि की सीमा के विवाद — साक्षी, सीमा-चिह्न और दण्ड। मूल पाठ में ‘सींनो/सींनः/निंना’ लिखा है — यह ‘सीम्नो/सीम्नः/निम्न’ का अनुस्वार-युक्त लेखन-रूप है; पदच्छेद में शुद्ध रूप दिया गया है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Witnesses in boundary disputes (2.150–2.151 are one sentence) — people with local knowledge. The section on boundary disputes (2.150–2.158): disputes over the boundaries of fields and villages — witnesses, boundary marks and penalties. The text writes ‘sīṃno / sīṃnaḥ / niṃna’ — a scribal spelling with anusvāra for ‘sīmno / sīmnaḥ / nimna’; the word division gives the standard form.</Explanation>
+        <Explanation lang="te" source="ai-draft">సరిహద్దు వివాదంలో సాక్షులు (2.150–2.151 ఒకే వాక్యం) — స్థానిక జ్ఞానం ఉన్నవారు. సీమావివాద ప్రకరణం (2.150–2.158): పొలాలు, గ్రామాల సరిహద్దు వివాదాలు — సాక్షులు, సరిహద్దు గుర్తులు, శిక్షలు. మూలపాఠంలో ‘సీంనో/సీంనః/నింన’ అని ఉంది — ఇది ‘సీమ్నో/సీమ్నః/నిమ్న’కు అనుస్వారంతో రాసిన లేఖన రూపం; పదవిభాగంలో శుద్ధ రూపం ఇవ్వబడింది.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="सीम्नः" type="सुबन्त" base="सीमन्" linga="स्त्री" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" note="मूल पाठ ‘सींनो’।" />
+          <Pada form="विवादे" type="सुबन्त" base="विवाद" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="विषय" />
+          <Pada form="क्षेत्रस्य" type="सुबन्त" base="क्षेत्र" linga="नपुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="सामन्ताः" type="सुबन्त" base="सामन्त" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="स्थविरादयः" type="सुबन्त" base="स्थविरादि" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="गोपाः" type="सुबन्त" base="गोप" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="कर्ता" sutra="आतोऽनुपसर्गे कः (३.२.३)" />
+          <Pada form="सीमाकृषाणाः" type="सुबन्त" base="सीमाकृषाण" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="ये" type="सुबन्त (सर्वनाम)" base="यद्" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विशेषण" />
+          <Pada form="सर्वे" type="सुबन्त (सर्वनाम)" base="सर्व" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विशेषण" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="वनगोचराः" type="सुबन्त" base="वनगोचर" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="सीम्नो विवादे" split="सीम्नः + विवादे" type="उत्व" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="स्थविरादयः" split="स्थविर + आदयः" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="सीमाकृषाणा ये" split="सीमाकृषाणाः + ये" type="विसर्ग-लोप" sutra="भोभगोअघोअपूर्वस्य योऽशि (८.३.१७); हलि सर्वेषाम् (८.३.२२)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="स्थविरादयः" vigraha="स्थविराः आदयः येषां ते" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+          <Samasta word="सीमाकृषाणाः" vigraha="सीमायां कृषाणाः" type="सप्तमी तत्पुरुष" sutra="सप्तमी शौण्डैः (२.१.४०) — बाहुलक" />
+          <Samasta word="वनगोचराः" vigraha="वनं गोचरः येषां ते" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+        </Samasa>
       </Shloka>
       <Shloka number="151" id="ys-0520">
         <SanskritText>नयेयुरेते सीमानं स्थलाङ्गारतुषद्रुमैः। सेतुवल्मीकनिंनास्थिचैत्याद्यैरुपलक्षिताम्॥</SanskritText>
@@ -24587,11 +24613,32 @@
         </Padaccheda>
         <Anvaya>एते स्थलाङ्गारतुषद्रुमैः सेतुवल्मीकनिम्नास्थिचैत्याद्यैः उपलक्षितां सीमानं नयेयुः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="म-विपुला, पथ्या" source="computed" pattern="।ऽ।ऽऽऽऽऽ | ।ऽऽ।।ऽ।ऽ | ऽ।ऽऽ।ऽऽ। | ऽऽऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">एते = ये (लोग); स्थल-अङ्गार-तुष-द्रुमैः = ऊँचे स्थल, (गाड़े गए) कोयले, भूसी और वृक्षों से; सेतु-वल्मीक-निम्न-अस्थि-चैत्य-आद्यैः = बाँध, बाँबी, गड्ढे, हड्डियों, चैत्य (पवित्र वृक्ष/चबूतरे) आदि से; उपलक्षिताम् सीमानम् नयेयुः = चिह्नित सीमा का निर्धारण करें</Padartha>
+        <Meaning lang="hi" source="ai-draft">— ये (लोग) ऊँचे स्थल, (भूमि में गाड़े) कोयले, भूसी, वृक्ष, बाँध, बाँबी, गड्ढे, हड्डियाँ, चैत्य आदि चिह्नों से पहचानी गई सीमा का निर्धारण करें।</Meaning>
+        <Meaning lang="en" source="ai-draft">— these should determine the boundary, marked by mounds, (buried) charcoal, husks, trees, embankments, anthills, hollows, bones, shrines and the like.</Meaning>
+        <Meaning lang="te" source="ai-draft">— వీరు ఎత్తైన ప్రదేశాలు, (భూమిలో పాతిన) బొగ్గు, ఊక, చెట్లు, కట్టలు, పుట్టలు, గుంటలు, ఎముకలు, చైత్యాలు మొదలైన గుర్తులతో గుర్తించిన సరిహద్దును నిర్ణయించాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">सीमा-चिह्न — प्रत्यक्ष (वृक्ष, बाँध) और गुप्त (भूमि में गाड़े कोयला, भूसी, हड्डी)। सीमाविवाद प्रकरण (२.१५०–२.१५८): खेत, गाँव आदि की सीमा के विवाद — साक्षी, सीमा-चिह्न और दण्ड। मूल पाठ में ‘सींनो/सींनः/निंना’ लिखा है — यह ‘सीम्नो/सीम्नः/निम्न’ का अनुस्वार-युक्त लेखन-रूप है; पदच्छेद में शुद्ध रूप दिया गया है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Boundary marks — visible (trees, embankments) and hidden (charcoal, husks, bones buried in the ground). The section on boundary disputes (2.150–2.158): disputes over the boundaries of fields and villages — witnesses, boundary marks and penalties. The text writes ‘sīṃno / sīṃnaḥ / niṃna’ — a scribal spelling with anusvāra for ‘sīmno / sīmnaḥ / nimna’; the word division gives the standard form.</Explanation>
+        <Explanation lang="te" source="ai-draft">సరిహద్దు గుర్తులు — కనిపించేవి (చెట్లు, కట్టలు), దాచినవి (భూమిలో పాతిన బొగ్గు, ఊక, ఎముకలు). సీమావివాద ప్రకరణం (2.150–2.158): పొలాలు, గ్రామాల సరిహద్దు వివాదాలు — సాక్షులు, సరిహద్దు గుర్తులు, శిక్షలు. మూలపాఠంలో ‘సీంనో/సీంనః/నింన’ అని ఉంది — ఇది ‘సీమ్నో/సీమ్నః/నిమ్న’కు అనుస్వారంతో రాసిన లేఖన రూపం; పదవిభాగంలో శుద్ధ రూపం ఇవ్వబడింది.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="नयेयुः" type="तिङन्त" base="नी" dhatu="णीञ् प्रापणे" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="बहु" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="एते" type="सुबन्त (सर्वनाम)" base="एतद्" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="सीमानम्" type="सुबन्त" base="सीमन्" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="स्थलाङ्गारतुषद्रुमैः" type="सुबन्त" base="स्थलाङ्गारतुषद्रुम" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+          <Pada form="सेतुवल्मीकनिम्नास्थिचैत्याद्यैः" type="सुबन्त" base="सेतुवल्मीकनिम्नास्थिचैत्याद्य" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+          <Pada form="उपलक्षिताम्" type="कृदन्त" base="उप + लक्ष्" dhatu="लक्ष दर्शनाङ्कनयोः" gana="चुरादि" pratyaya="क्त" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (सीमानम्)" sutra="निष्ठा (३.२.१०२)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="नयेयुरेते" split="नयेयुः + एते" type="रुत्व" sutra="ससजुषो रुः (८.२.६६) — र् शेष" />
+          <Sandhiccheda result="स्थलाङ्गार" split="स्थल + अङ्गार" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="निम्नास्थि" split="निम्न + अस्थि" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="चैत्याद्यैरुपलक्षिताम्" split="चैत्य + आद्यैः + उपलक्षिताम्" type="दीर्घ; रुत्व" sutra="अकः सवर्णे दीर्घः (६.१.१०१); ससजुषो रुः (८.२.६६) — र् शेष" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="स्थलाङ्गारतुषद्रुमाः" vigraha="स्थलानि च अङ्गाराः च तुषाः च द्रुमाः च" type="इतरेतर द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+          <Samasta word="सेतु…चैत्याद्याः" vigraha="सेतवः च … चैत्यानि च, ते आद्याः येषां ते" type="बहुव्रीहि (द्वन्द्वगर्भ)" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+        </Samasa>
       </Shloka>
       <Shloka number="152" id="ys-0521">
         <SanskritText>सामन्ता वा समग्रामाश्चत्वारोऽष्टौ दशापि वा। रक्तस्रग्वसनाः सीमां नयेयुः क्षितिधारिणः॥</SanskritText>
@@ -24611,11 +24658,38 @@
         </Padaccheda>
         <Anvaya>सामन्ताः समग्रामाः वा चत्वारः अष्टौ दश अपि वा रक्तस्रग्वसनाः क्षितिधारिणः सीमां नयेयुः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽऽ।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ | ऽऽऽ।।ऽऽऽ | ।ऽऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">सामन्ताः वा समग्रामाः = पड़ोसी या (उसी के) समान (पड़ोसी) गाँवों के लोग; चत्वारः अष्टौ दश अपि वा = चार, आठ या दस; रक्तस्रग्वसनाः = लाल माला और लाल वस्त्र पहने; क्षितिधारिणः = (सिर पर) मिट्टी धारण किए; सीमाम् नयेयुः = सीमा निर्धारित करें</Padartha>
+        <Meaning lang="hi" source="ai-draft">पड़ोसी या पास के गाँवों के चार, आठ या दस लोग लाल माला और लाल वस्त्र पहनकर तथा (सिर पर) मिट्टी रखकर सीमा निर्धारित करें।</Meaning>
+        <Meaning lang="en" source="ai-draft">Neighbours or men of the adjoining villages, four, eight or ten, wearing red garlands and red clothes and carrying earth (on their heads), should fix the boundary.</Meaning>
+        <Meaning lang="te" source="ai-draft">పొరుగువారు గానీ సమీప గ్రామాలవారు గానీ నలుగురు, ఎనిమిది లేదా పది మంది ఎర్రని మాలలు, ఎర్రని వస్త్రాలు ధరించి, (తలపై) మట్టి పెట్టుకొని సరిహద్దును నిర్ణయించాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">सीमा निर्धारण की विधि — सिर पर मिट्टी रखना शपथ का प्रतीक था। सीमाविवाद प्रकरण (२.१५०–२.१५८): खेत, गाँव आदि की सीमा के विवाद — साक्षी, सीमा-चिह्न और दण्ड।</Explanation>
+        <Explanation lang="en" source="ai-draft">The procedure for fixing the boundary — carrying earth on the head was a form of oath. The section on boundary disputes (2.150–2.158): disputes over the boundaries of fields and villages — witnesses, boundary marks and penalties.</Explanation>
+        <Explanation lang="te" source="ai-draft">సరిహద్దు నిర్ణయ విధి — తలపై మట్టి పెట్టుకోవడం ప్రమాణానికి ప్రతీక. సీమావివాద ప్రకరణం (2.150–2.158): పొలాలు, గ్రామాల సరిహద్దు వివాదాలు — సాక్షులు, సరిహద్దు గుర్తులు, శిక్షలు.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="सामन्ताः" type="सुबन्त" base="सामन्त" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="वा" type="अव्यय" base="वा" karaka="विकल्प" />
+          <Pada form="समग्रामाः" type="सुबन्त" base="समग्राम" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="चत्वारः" type="सुबन्त (संख्या)" base="चतुर्" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विशेषण" />
+          <Pada form="अष्टौ" type="सुबन्त (संख्या)" base="अष्टन्" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विशेषण" note="अष्टन आ विभक्तौ (७.२.८४); अष्टाभ्य औश् (७.१.२१)।" />
+          <Pada form="दश" type="सुबन्त (संख्या)" base="दशन्" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विशेषण" />
+          <Pada form="अपि" type="अव्यय" base="अपि" karaka="समुच्चय" />
+          <Pada form="वा" type="अव्यय" base="वा" karaka="विकल्प" />
+          <Pada form="रक्तस्रग्वसनाः" type="सुबन्त" base="रक्तस्रग्वसन" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विशेषण" />
+          <Pada form="सीमाम्" type="सुबन्त" base="सीमा" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="नयेयुः" type="तिङन्त" base="नी" dhatu="णीञ् प्रापणे" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="बहु" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="क्षितिधारिणः" type="सुबन्त" base="क्षितिधारिन्" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विशेषण" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="सामन्ता वा" split="सामन्ताः + वा" type="विसर्ग-लोप" sutra="भोभगोअघोअपूर्वस्य योऽशि (८.३.१७); हलि सर्वेषाम् (८.३.२२)" />
+          <Sandhiccheda result="समग्रामाश्चत्वारोऽष्टौ" split="समग्रामाः + चत्वारः + अष्टौ" type="श्; पूर्वरूप" sutra="विसर्जनीयस्य सः (८.३.३४); स्तोः श्चुना श्चुः (८.४.४०); ससजुषो रुः (८.२.६६); अतो रोरप्लुतादप्लुते (६.१.११३); आद्गुणः (६.१.८७); एङः पदान्तादति (६.१.१०९)" />
+          <Sandhiccheda result="दशापि" split="दश + अपि" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="रक्तस्रग्वसनाः" split="रक्तस्रक् + वसनाः" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="रक्तस्रग्वसनाः" vigraha="रक्ताः स्रजः वसनानि च येषां ते" type="बहुव्रीहि (द्वन्द्वगर्भ)" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+          <Samasta word="क्षितिधारी" vigraha="क्षितिं धारयति इति" type="उपपद तत्पुरुष" sutra="सुप्यजातौ णिनिस्ताच्छील्ये (३.२.७८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="153" id="ys-0522">
         <SanskritText>अनृते तु पृथग्दण्ड्या राज्ञा मध्यमसाहसम्। अभावे ज्ञातृचिह्नानां राजा सींनः प्रवर्तिता॥</SanskritText>
@@ -24634,11 +24708,35 @@
         </Padaccheda>
         <Anvaya>अनृते तु (ते) राज्ञा पृथक् मध्यमसाहसं दण्ड्याः; ज्ञातृचिह्नानाम् अभावे राजा सीम्नः प्रवर्तिता।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।।ऽ।।ऽऽऽ | ऽऽऽ।।ऽ।। | ।ऽऽऽ।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">अनृते तु = (वे) झूठ (कहें) तो; राज्ञा पृथक् मध्यमसाहसम् दण्ड्याः = राजा द्वारा अलग-अलग मध्यम साहस (दण्ड) से दण्डित हों; ज्ञातृचिह्नानाम् अभावे = जानकारों और चिह्नों के अभाव में; राजा सीम्नः प्रवर्तिता = राजा (स्वयं) सीमा निर्धारित करे</Padartha>
+        <Meaning lang="hi" source="ai-draft">यदि वे (सीमा-निर्धारक) झूठ बोलें तो राजा प्रत्येक को अलग-अलग मध्यम साहस का दण्ड दे; और जानकार लोग व चिह्न न हों तो राजा स्वयं सीमा निर्धारित करे।</Meaning>
+        <Meaning lang="en" source="ai-draft">If they speak falsely, the king should fine each of them separately the middle amercement; and where there are no knowledgeable persons or marks, the king himself should fix the boundary.</Meaning>
+        <Meaning lang="te" source="ai-draft">వారు అసత్యం చెబితే రాజు ప్రతి ఒక్కరికీ వేర్వేరుగా మధ్యమ సాహస దండం విధించాలి; తెలిసినవారు, గుర్తులు లేకపోతే రాజే సరిహద్దును నిర్ణయించాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">झूठी गवाही का दण्ड और अन्तिम उपाय के रूप में राजा का निर्णय। सीमाविवाद प्रकरण (२.१५०–२.१५८): खेत, गाँव आदि की सीमा के विवाद — साक्षी, सीमा-चिह्न और दण्ड। मूल पाठ में ‘सींनो/सींनः/निंना’ लिखा है — यह ‘सीम्नो/सीम्नः/निम्न’ का अनुस्वार-युक्त लेखन-रूप है; पदच्छेद में शुद्ध रूप दिया गया है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The penalty for false evidence, and the king's decision as the last resort. The section on boundary disputes (2.150–2.158): disputes over the boundaries of fields and villages — witnesses, boundary marks and penalties. The text writes ‘sīṃno / sīṃnaḥ / niṃna’ — a scribal spelling with anusvāra for ‘sīmno / sīmnaḥ / nimna’; the word division gives the standard form.</Explanation>
+        <Explanation lang="te" source="ai-draft">అసత్య సాక్ష్యానికి శిక్ష, చివరి మార్గంగా రాజు నిర్ణయం. సీమావివాద ప్రకరణం (2.150–2.158): పొలాలు, గ్రామాల సరిహద్దు వివాదాలు — సాక్షులు, సరిహద్దు గుర్తులు, శిక్షలు. మూలపాఠంలో ‘సీంనో/సీంనః/నింన’ అని ఉంది — ఇది ‘సీమ్నో/సీమ్నః/నిమ్న’కు అనుస్వారంతో రాసిన లేఖన రూపం; పదవిభాగంలో శుద్ధ రూపం ఇవ్వబడింది.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="अनृते" type="सुबन्त" base="अनृत" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="विशेष" />
+          <Pada form="पृथक्" type="अव्यय" base="पृथक्" karaka="पार्थक्य" />
+          <Pada form="दण्ड्याः" type="कृदन्त" base="दण्ड्" dhatu="दण्ड दण्डनिपातने" gana="चुरादि" pratyaya="यत्" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="अचो यत् (३.१.९७)" />
+          <Pada form="राज्ञा" type="सुबन्त" base="राजन्" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="कर्ता (अनुक्त)" />
+          <Pada form="मध्यमसाहसम्" type="सुबन्त" base="मध्यमसाहस" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="गौण कर्म" />
+          <Pada form="अभावे" type="सुबन्त" base="अभाव" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="ज्ञातृचिह्नानाम्" type="सुबन्त" base="ज्ञातृचिह्न" linga="नपुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="राजा" type="सुबन्त" base="राजन्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="सीम्नः" type="सुबन्त" base="सीमन्" linga="स्त्री" vibhakti="षष्ठी" vachana="एक" karaka="कर्म (षष्ठी)" sutra="कर्तृकर्मणोः कृति (२.३.६५)" />
+          <Pada form="प्रवर्तिता" type="सुबन्त" base="प्रवर्तितृ" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="ण्वुल्तृचौ (३.१.१३३)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="पृथग्दण्ड्याः" split="पृथक् + दण्ड्याः" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="दण्ड्या राज्ञा" split="दण्ड्याः + राज्ञा" type="विसर्ग-लोप" sutra="भोभगोअघोअपूर्वस्य योऽशि (८.३.१७); हलि सर्वेषाम् (८.३.२२)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="मध्यमसाहसम्" vigraha="मध्यमं साहसम्" type="कर्मधारय" sutra="विशेषणं विशेष्येण बहुलम् (२.१.५७)" />
+          <Samasta word="ज्ञातृचिह्नानि" vigraha="ज्ञातारः च चिह्नानि च" type="इतरेतर द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+        </Samasa>
       </Shloka>
       <Shloka number="154" id="ys-0523">
         <SanskritText>आरामायतनग्रामनिपानोद्यानवेश्मसु। एष एव विधिर्ज्ञेयो वर्षाम्बुप्रवहादिषु॥</SanskritText>
@@ -24652,11 +24750,32 @@
         </Padaccheda>
         <Anvaya>आरामायतनग्रामनिपानोद्यानवेश्मसु वर्षाम्बुप्रवहादिषु (च) एषः एव विधिः ज्ञेयः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽ।।ऽऽ। | ।ऽऽऽ।ऽ।। | ऽ।ऽ।।ऽऽऽ | ऽऽऽ।।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">आराम = बगीचा; आयतन = देवालय/निवास-स्थान; ग्राम = गाँव; निपान = (पशुओं के लिए) जलाशय; उद्यान = उद्यान; वेश्मसु = (और) घरों (के विवादों) में; वर्षाम्बुप्रवहादिषु = वर्षा-जल के बहाव आदि में; एषः एव विधिः ज्ञेयः = यही नियम जानना चाहिए</Padartha>
+        <Meaning lang="hi" source="ai-draft">बगीचे, देवालय, गाँव, जलाशय, उद्यान, घर और वर्षा-जल के बहाव आदि (के विवादों) में भी यही नियम जानना चाहिए।</Meaning>
+        <Meaning lang="en" source="ai-draft">The same rule is to be applied (in disputes over) groves, temples, villages, watering-places, parks and houses, and over the flow of rainwater and the like.</Meaning>
+        <Meaning lang="te" source="ai-draft">తోటలు, దేవాలయాలు, గ్రామాలు, జలాశయాలు, ఉద్యానాలు, ఇళ్ళు, వర్షపు నీటి ప్రవాహం మొదలైన (వివాదాలలో) కూడా ఇదే నియమం.</Meaning>
+        <Explanation lang="hi" source="ai-draft">सीमा-नियम का अन्य सम्पत्तियों और जल-निकासी (easement) तक विस्तार। सीमाविवाद प्रकरण (२.१५०–२.१५८): खेत, गाँव आदि की सीमा के विवाद — साक्षी, सीमा-चिह्न और दण्ड।</Explanation>
+        <Explanation lang="en" source="ai-draft">The boundary rule extended to other property and to drainage (easements). The section on boundary disputes (2.150–2.158): disputes over the boundaries of fields and villages — witnesses, boundary marks and penalties.</Explanation>
+        <Explanation lang="te" source="ai-draft">సరిహద్దు నియమాన్ని ఇతర ఆస్తులకు, నీటి పారుదలకు (easement) విస్తరించడం. సీమావివాద ప్రకరణం (2.150–2.158): పొలాలు, గ్రామాల సరిహద్దు వివాదాలు — సాక్షులు, సరిహద్దు గుర్తులు, శిక్షలు.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="आरामायतनग्रामनिपानोद्यानवेश्मसु" type="सुबन्त" base="आरामायतनग्रामनिपानोद्यानवेश्मन्" linga="नपुं" vibhakti="सप्तमी" vachana="बहु" karaka="विषय" />
+          <Pada form="एषः" type="सुबन्त (सर्वनाम)" base="एतद्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="एव" type="अव्यय" base="एव" karaka="अवधारण" />
+          <Pada form="विधिः" type="सुबन्त" base="विधि" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="ज्ञेयः" type="कृदन्त" base="ज्ञा" dhatu="ज्ञा अवबोधने" gana="क्र्यादि" pratyaya="यत्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="अचो यत् (३.१.९७); ईद्यति (६.४.६५)" />
+          <Pada form="वर्षाम्बुप्रवहादिषु" type="सुबन्त" base="वर्षाम्बुप्रवहादि" linga="पुं" vibhakti="सप्तमी" vachana="बहु" karaka="विषय" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="आरामायतन" split="आराम + आयतन" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="निपानोद्यान" split="निपान + उद्यान" type="गुण" sutra="आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="एष एव" split="एषः + एव" type="सु-लोप" sutra="एतत्तदोः सुलोपोऽकोरनञ्समासे हलि (६.१.१३२)" />
+          <Sandhiccheda result="विधिर्ज्ञेयो वर्षाम्बु" split="विधिः + ज्ञेयः + वर्ष + अम्बु" type="रुत्व; उत्व; दीर्घ" sutra="ससजुषो रुः (८.२.६६) — र् शेष; ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७); अकः सवर्णे दीर्घः (६.१.१०१)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="आराम…वेश्मानि" vigraha="आरामाः च आयतनानि च … वेश्मानि च" type="इतरेतर द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+          <Samasta word="वर्षाम्बुप्रवहः" vigraha="वर्षाम्बुनः प्रवहः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="155" id="ys-0524">
         <SanskritText>मर्यादायाः प्रभेदे च सीमातिक्रमणे तथा। क्षेत्रस्य हरणे दण्डा अधमोत्तममध्यमाः॥</SanskritText>
@@ -24673,11 +24792,33 @@
         </Padaccheda>
         <Anvaya>मर्यादायाः प्रभेदे च, तथा सीमातिक्रमणे, क्षेत्रस्य हरणे (च यथाक्रमम्) अधमोत्तममध्यमाः दण्डाः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽऽ।ऽऽ। | ऽऽऽ।।ऽ।ऽ | ऽऽ।।।ऽऽऽ | ।।ऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">मर्यादायाः प्रभेदे च = सीमा (मेड़) तोड़ने में; तथा सीमातिक्रमणे = तथा सीमा लाँघने (अतिक्रमण) में; क्षेत्रस्य हरणे = खेत हड़पने में; अधमोत्तममध्यमाः दण्डाः = (क्रमशः) अधम, उत्तम और मध्यम (साहस) दण्ड हैं</Padartha>
+        <Meaning lang="hi" source="ai-draft">सीमा (मेड़) तोड़ने पर, सीमा का अतिक्रमण करने पर और खेत हड़पने पर (क्रमशः) अधम, उत्तम और मध्यम साहस दण्ड है।</Meaning>
+        <Meaning lang="en" source="ai-draft">For breaking a boundary bank, for encroaching across a boundary, and for seizing a field, the fines are (respectively) the lowest, the highest and the middle amercement.</Meaning>
+        <Meaning lang="te" source="ai-draft">సరిహద్దు గట్టును తెగగొట్టినందుకు, సరిహద్దును ఆక్రమించినందుకు, పొలాన్ని కాజేసినందుకు (క్రమంగా) అధమ, ఉత్తమ, మధ్యమ సాహస దండాలు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">सीमा-अपराधों के दण्ड। मिताक्षरा ‘सीमातिक्रमण’ में भय दिखाकर हड़पना और ‘हरण’ में अज्ञानवश हड़पना समझाती है, इसी से दण्ड-क्रम। सीमाविवाद प्रकरण (२.१५०–२.१५८): खेत, गाँव आदि की सीमा के विवाद — साक्षी, सीमा-चिह्न और दण्ड।</Explanation>
+        <Explanation lang="en" source="ai-draft">Penalties for boundary offences. The Mitākṣarā explains the order of fines: encroachment by intimidation is graver than seizure through ignorance. The section on boundary disputes (2.150–2.158): disputes over the boundaries of fields and villages — witnesses, boundary marks and penalties.</Explanation>
+        <Explanation lang="te" source="ai-draft">సరిహద్దు నేరాలకు శిక్షలు. మితాక్షరా ప్రకారం బెదిరించి ఆక్రమించడం అజ్ఞానంతో కాజేయడం కంటే తీవ్రం — అందుకే దండ క్రమం. సీమావివాద ప్రకరణం (2.150–2.158): పొలాలు, గ్రామాల సరిహద్దు వివాదాలు — సాక్షులు, సరిహద్దు గుర్తులు, శిక్షలు.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="मर्यादायाः" type="सुबन्त" base="मर्यादा" linga="स्त्री" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="प्रभेदे" type="सुबन्त" base="प्रभेद" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="निमित्त" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="सीमातिक्रमणे" type="सुबन्त" base="सीमातिक्रमण" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="निमित्त" />
+          <Pada form="तथा" type="अव्यय" base="तथा" karaka="समुच्चय" />
+          <Pada form="क्षेत्रस्य" type="सुबन्त" base="क्षेत्र" linga="नपुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="हरणे" type="सुबन्त" base="हरण" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="निमित्त" sutra="निमित्तात्कर्मयोगे (वार्तिक)" />
+          <Pada form="दण्डाः" type="सुबन्त" base="दण्ड" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="अधमोत्तममध्यमाः" type="सुबन्त" base="अधमोत्तममध्यम" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="सीमातिक्रमणे" split="सीमा + अतिक्रमणे" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="दण्डा अधमोत्तम" split="दण्डाः + अधम + उत्तम" type="विसर्ग-लोप; गुण" sutra="भोभगोअघोअपूर्वस्य योऽशि (८.३.१७); हलि सर्वेषाम् (८.३.२२); आद्गुणः (६.१.८७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="सीमातिक्रमणम्" vigraha="सीमायाः अतिक्रमणम्" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="अधमोत्तममध्यमाः" vigraha="अधमः च उत्तमः च मध्यमः च" type="इतरेतर द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+        </Samasa>
       </Shloka>
       <Shloka number="156" id="ys-0525">
         <SanskritText>न निषेध्योऽल्पबाधस्तु सेतुः कल्याणकारकः। परभूमिं हरन्कूपः स्वल्पक्षेत्रोबहूदकः॥</SanskritText>
@@ -24696,11 +24837,37 @@
         </Padaccheda>
         <Anvaya>अल्पबाधः कल्याणकारकः सेतुः तु न निषेध्यः; परभूमिं हरन् स्वल्पक्षेत्रः बहूदकः कूपः (च न निषेध्यः)।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।।ऽऽ।ऽऽ। | ऽऽऽऽ।ऽ।ऽ | ।।ऽऽ।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">अल्पबाधः कल्याणकारकः सेतुः तु = थोड़ी बाधा करने वाला और (सबका) कल्याण करने वाला बाँध/नहर; न निषेध्यः = रोकना नहीं चाहिए; परभूमिम् हरन् = (थोड़ी) दूसरे की भूमि लेने वाला; स्वल्पक्षेत्रः बहूदकः कूपः = कम जगह घेरने वाला, अधिक जल वाला कुआँ (भी न रोका जाए)</Padartha>
+        <Meaning lang="hi" source="ai-draft">जो बाँध या नहर (दूसरे को) थोड़ी बाधा पहुँचाए पर (सबका) कल्याण करे, उसे रोका न जाए; ऐसा ही दूसरे की थोड़ी भूमि लेने वाला, कम जगह घेरने वाला पर अधिक जल देने वाला कुआँ भी।</Meaning>
+        <Meaning lang="en" source="ai-draft">A dam or channel that causes little harm and brings great benefit should not be prevented; nor a well that takes a little of another's land, occupying small space but yielding much water.</Meaning>
+        <Meaning lang="te" source="ai-draft">కొంచెం అడ్డంకి కలిగించి (అందరికీ) మేలు చేసే కట్ట గానీ కాలువ గానీ ఆపకూడదు; ఇతరుల భూమిని కొంచెం తీసుకుంటూ, తక్కువ స్థలం ఆక్రమించి ఎక్కువ నీరు ఇచ్చే బావిని కూడా.</Meaning>
+        <Explanation lang="hi" source="ai-draft">सार्वजनिक हित के लिए निजी सम्पत्ति पर सीमित बोझ — आधुनिक ‘public utility’ सिद्धान्त जैसा। मूल पाठ ‘स्वल्पक्षेत्रोबहूदकः’ में शब्दों के बीच रिक्त स्थान छूटा है। सीमाविवाद प्रकरण (२.१५०–२.१५८): खेत, गाँव आदि की सीमा के विवाद — साक्षी, सीमा-चिह्न और दण्ड।</Explanation>
+        <Explanation lang="en" source="ai-draft">A limited burden on private land for the common good — close to the modern public-utility principle. The text runs ‘svalpakṣetrobahūdakaḥ’ together without a space. The section on boundary disputes (2.150–2.158): disputes over the boundaries of fields and villages — witnesses, boundary marks and penalties.</Explanation>
+        <Explanation lang="te" source="ai-draft">ప్రజాహితం కోసం ప్రైవేట్ భూమిపై పరిమిత భారం — ఆధునిక ‘public utility’ సిద్ధాంతం వంటిది. మూలపాఠం ‘స్వల్పక్షేత్రోబహూదకః’లో పదాల మధ్య ఖాళీ లేదు. సీమావివాద ప్రకరణం (2.150–2.158): పొలాలు, గ్రామాల సరిహద్దు వివాదాలు — సాక్షులు, సరిహద్దు గుర్తులు, శిక్షలు.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="निषेध्यः" type="कृदन्त" base="नि + सिध्" dhatu="षिधु गत्याम्" gana="भ्वादि" pratyaya="ण्यत्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="ऋहलोर्ण्यत् (३.१.१२४); उपसर्गात्सुनोति… (८.३.६५) — षत्व" />
+          <Pada form="अल्पबाधः" type="सुबन्त" base="अल्पबाध" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="विशेष" />
+          <Pada form="सेतुः" type="सुबन्त" base="सेतु" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्म (उक्त)" />
+          <Pada form="कल्याणकारकः" type="सुबन्त" base="कल्याणकारक" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" sutra="ण्वुल्तृचौ (३.१.१३३)" />
+          <Pada form="परभूमिम्" type="सुबन्त" base="परभूमि" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="हरन्" type="कृदन्त" base="हृ" dhatu="हृञ् हरणे" gana="भ्वादि" pratyaya="शतृ" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" sutra="लटः शतृशानचावप्रथमासमानाधिकरणे (३.२.१२४)" />
+          <Pada form="कूपः" type="सुबन्त" base="कूप" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्म (उक्त)" />
+          <Pada form="स्वल्पक्षेत्रः" type="सुबन्त" base="स्वल्पक्षेत्र" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="बहूदकः" type="सुबन्त" base="बहूदक" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="निषेध्योऽल्पबाधस्तु" split="निषेध्यः + अल्पबाधः + तु" type="पूर्वरूप; स्" sutra="ससजुषो रुः (८.२.६६); अतो रोरप्लुतादप्लुते (६.१.११३); आद्गुणः (६.१.८७); एङः पदान्तादति (६.१.१०९); विसर्जनीयस्य सः (८.३.३४)" />
+          <Sandhiccheda result="स्वल्पक्षेत्रो बहूदकः" split="स्वल्पक्षेत्रः + बहु + उदकः" type="उत्व; सवर्ण दीर्घ" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७); अकः सवर्णे दीर्घः (६.१.१०१)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="अल्पबाधः" vigraha="अल्पा बाधा यस्य सः" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+          <Samasta word="कल्याणकारकः" vigraha="कल्याणस्य कारकः" type="षष्ठी तत्पुरुष" sutra="कर्तृकर्मणोः कृति (२.३.६५)" />
+          <Samasta word="स्वल्पक्षेत्रः" vigraha="स्वल्पं क्षेत्रं यस्य सः" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+          <Samasta word="बहूदकः" vigraha="बहु उदकं यस्मिन् सः" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+        </Samasa>
       </Shloka>
       <Shloka number="157" id="ys-0526">
         <SanskritText>स्वामिने योऽनिवेद्यैव क्षेत्रे सेतुं प्रवर्तयेत्। उत्पन्ने स्वामिनो भोगस्तदभावे महीपतेः॥</SanskritText>
@@ -24720,11 +24887,36 @@
         </Padaccheda>
         <Anvaya>यः स्वामिने अनिवेद्य एव क्षेत्रे सेतुं प्रवर्तयेत्, उत्पन्ने (फले) भोगः स्वामिनः; तदभावे महीपतेः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽ।ऽऽ।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ | ऽऽऽऽ।ऽऽऽ | ।।ऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">यः स्वामिने अनिवेद्य एव = जो (खेत के) स्वामी को बताए बिना ही; क्षेत्रे सेतुम् प्रवर्तयेत् = खेत में बाँध/नहर बनाए; उत्पन्ने = (फल) उत्पन्न होने पर; भोगः स्वामिनः = उपभोग स्वामी का; तदभावे महीपतेः = उस (स्वामी) के न होने पर राजा का</Padartha>
+        <Meaning lang="hi" source="ai-draft">जो खेत के स्वामी को बताए बिना ही उसके खेत में बाँध या नहर बनाए, उससे उत्पन्न लाभ का उपभोग स्वामी करे; स्वामी न हो तो राजा।</Meaning>
+        <Meaning lang="en" source="ai-draft">If one builds a dam or channel in another's field without informing the owner, the benefit produced belongs to the owner; in his absence, to the king.</Meaning>
+        <Meaning lang="te" source="ai-draft">పొలం యజమానికి చెప్పకుండానే అతని పొలంలో కట్ట గానీ కాలువ గానీ నిర్మించినవాడు — దాని వల్ల కలిగే లాభం యజమానిది; యజమాని లేకపోతే రాజుది.</Meaning>
+        <Explanation lang="hi" source="ai-draft">अनधिकृत निर्माण — लाभ भूस्वामी का। सीमाविवाद प्रकरण (२.१५०–२.१५८): खेत, गाँव आदि की सीमा के विवाद — साक्षी, सीमा-चिह्न और दण्ड।</Explanation>
+        <Explanation lang="en" source="ai-draft">Unauthorised construction — the benefit goes to the landowner. The section on boundary disputes (2.150–2.158): disputes over the boundaries of fields and villages — witnesses, boundary marks and penalties.</Explanation>
+        <Explanation lang="te" source="ai-draft">అనధికార నిర్మాణం — లాభం భూయజమానిది. సీమావివాద ప్రకరణం (2.150–2.158): పొలాలు, గ్రామాల సరిహద్దు వివాదాలు — సాక్షులు, సరిహద్దు గుర్తులు, శిక్షలు.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="स्वामिने" type="सुबन्त" base="स्वामिन्" linga="पुं" vibhakti="चतुर्थी" vachana="एक" karaka="सम्प्रदान" sutra="चतुर्थी सम्प्रदाने (२.३.१३)" />
+          <Pada form="यः" type="सुबन्त (सर्वनाम)" base="यद्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="अनिवेद्य" type="कृदन्त" base="नञ् + नि + विद् + णिच्" dhatu="विद ज्ञाने" gana="अदादि" pratyaya="ल्यप्" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१); समासेऽनञ्पूर्वे क्त्वो ल्यप् (७.१.३७)" />
+          <Pada form="एव" type="अव्यय" base="एव" karaka="अवधारण" />
+          <Pada form="क्षेत्रे" type="सुबन्त" base="क्षेत्र" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="सेतुम्" type="सुबन्त" base="सेतु" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="प्रवर्तयेत्" type="तिङन्त" base="प्र + वृत् + णिच्" dhatu="वृतु वर्तने" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="उत्पन्ने" type="कृदन्त" base="उत् + पद्" dhatu="पद गतौ" gana="दिवादि" pratyaya="क्त" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="स्वामिनः" type="सुबन्त" base="स्वामिन्" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="भोगः" type="सुबन्त" base="भोग" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तदभावे" type="सुबन्त" base="तदभाव" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="महीपतेः" type="सुबन्त" base="महीपति" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="योऽनिवेद्यैव" split="यः + अनिवेद्य + एव" type="पूर्वरूप; वृद्धि" sutra="ससजुषो रुः (८.२.६६); अतो रोरप्लुतादप्लुते (६.१.११३); आद्गुणः (६.१.८७); एङः पदान्तादति (६.१.१०९); वृद्धिरेचि (६.१.८८)" />
+          <Sandhiccheda result="स्वामिनो भोगस्तदभावे" split="स्वामिनः + भोगः + तत् + अभावे" type="उत्व; स्; जश्त्व" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७); विसर्जनीयस्य सः (८.३.३४); झलां जशोऽन्ते (८.२.३९)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="तदभावः" vigraha="तस्य अभावः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="महीपतिः" vigraha="मह्याः पतिः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="158" id="ys-0527">
         <SanskritText>फालाहतमपि क्षेत्रं न कुर्याद्यो न कारयेत्। स प्रदाप्यः कृष्टफलं क्षेत्रमन्येन कारयेत्॥</SanskritText>
@@ -24746,11 +24938,39 @@
         </Padaccheda>
         <Anvaya>यः फालाहतम् अपि क्षेत्रं न कुर्यात्, न कारयेत्, सः कृष्टफलं प्रदाप्यः; क्षेत्रम् अन्येन कारयेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या, भ-विपुला" source="computed" pattern="ऽऽ।।।ऽऽऽ | ।ऽऽऽ।ऽ।ऽ | ऽ।ऽऽऽ।।ऽ | ऽ।ऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">यः फालाहतम् अपि क्षेत्रम् = जो (जोतने के लिए लिए गए और) हल से जोते गए खेत में भी; न कुर्यात् न कारयेत् = न (स्वयं) खेती करे न कराए; सः कृष्टफलम् प्रदाप्यः = उससे (खेती से) होने वाली उपज (स्वामी को) दिलवाई जाए; क्षेत्रम् अन्येन कारयेत् = और खेत दूसरे से जुतवाए</Padartha>
+        <Meaning lang="hi" source="ai-draft">जो (खेत पट्टे पर लेकर और) हल चलाकर भी उसमें न स्वयं खेती करे न कराए, उससे (स्वामी को) होने वाली उपज का मूल्य दिलवाया जाए; और (स्वामी) खेत दूसरे से जुतवाए।</Meaning>
+        <Meaning lang="en" source="ai-draft">One who, (having taken a field) and even begun ploughing it, neither cultivates it himself nor has it cultivated, should be made to pay (the owner) the expected produce; and (the owner) should have it cultivated by another.</Meaning>
+        <Meaning lang="te" source="ai-draft">(పొలాన్ని కౌలుకు తీసుకొని) నాగలితో దున్నిన తరువాత కూడా స్వయంగా సాగుచేయని, సాగుచేయించని వాని నుండి (యజమానికి) రావలసిన పంట విలువ ఇప్పించాలి; (యజమాని) పొలాన్ని మరొకరితో సాగుచేయించాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">पट्टेदार द्वारा खेती न करने पर क्षतिपूर्ति। सीमाविवाद प्रकरण यहाँ पूरा होता है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Compensation when a tenant fails to cultivate. This ends the section on boundary disputes.</Explanation>
+        <Explanation lang="te" source="ai-draft">కౌలుదారు సాగుచేయనప్పుడు పరిహారం. సీమావివాద ప్రకరణం ఇక్కడ పూర్తవుతుంది.</Explanation>
         <Topic key="vyavahara">Vyavahāra (law and procedure)</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="फालाहतम्" type="सुबन्त" base="फालाहत" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (क्षेत्रम्)" />
+          <Pada form="अपि" type="अव्यय" base="अपि" karaka="अतिशय" />
+          <Pada form="क्षेत्रम्" type="सुबन्त" base="क्षेत्र" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="कुर्यात्" type="तिङन्त" base="कृ" dhatu="डुकृञ् करणे" gana="तनादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="यः" type="सुबन्त (सर्वनाम)" base="यद्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="कारयेत्" type="तिङन्त" base="कृ + णिच्" dhatu="डुकृञ् करणे" gana="तनादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="सः" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्म (उक्त)" />
+          <Pada form="प्रदाप्यः" type="कृदन्त" base="प्र + दा + णिच्" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pratyaya="ण्यत्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="ऋहलोर्ण्यत् (३.१.१२४); अर्तिह्री… पुक् (७.३.३६)" />
+          <Pada form="कृष्टफलम्" type="सुबन्त" base="कृष्टफल" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="गौण कर्म" />
+          <Pada form="क्षेत्रम्" type="सुबन्त" base="क्षेत्र" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="अन्येन" type="सुबन्त (सर्वनाम)" base="अन्य" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="प्रयोज्य कर्ता" />
+          <Pada form="कारयेत्" type="तिङन्त" base="कृ + णिच्" dhatu="डुकृञ् करणे" gana="तनादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="फालाहतमपि" split="फाल + आहतम् + अपि" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="कुर्याद्यो न" split="कुर्यात् + यः + न" type="जश्त्व; उत्व" sutra="झलां जशोऽन्ते (८.२.३९); ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="स प्रदाप्यः" split="सः + प्रदाप्यः" type="सु-लोप" sutra="एतत्तदोः सुलोपोऽकोरनञ्समासे हलि (६.१.१३२)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="फालाहतम्" vigraha="फालेन आहतम्" type="तृतीया तत्पुरुष" sutra="कर्तृकरणे कृता बहुलम् (२.१.३२)" />
+          <Samasta word="कृष्टफलम्" vigraha="कृष्टस्य फलम्" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
     </Section>
     <Section number="10" name="स्वामिपालविवादप्रकरणम्" subject="Disputes between owner and herdsman">
