@@ -74,6 +74,8 @@ def main():
                 en, en_at = text(sh, 'Meaning', 'en')
                 expl, expl_at = text(sh, 'Explanation', 'hi')
                 expl_en, _ = text(sh, 'Explanation', 'en')
+                te, _ = text(sh, 'Meaning', 'te')
+                expl_te, _ = text(sh, 'Explanation', 'te')
                 ch_el = sh.find('Chandas')
                 chandas = dict(ch_el.attrib) if ch_el is not None else None
                 lists = {}
@@ -93,13 +95,13 @@ def main():
                     mulam=mulam, iast=iast(mulam), anvaya=anvaya, anvaya_iast=iast(anvaya) if anvaya else '',
                     padas=[[w, iast(w)] for w in padas], padartha=padartha,
                     hi=hi, hi_src=hi_at.get('source', ''), en=en, en_src=en_at.get('source', ''),
-                    expl=expl, expl_en=expl_en, topic=tkey, chandas=chandas,
+                    expl=expl, expl_en=expl_en, te=te, expl_te=expl_te, topic=tkey, chandas=chandas,
                     vyak=lists['Vyakarana'], sandhi=lists['Sandhi'], samasa=lists['Samasa'],
                     draft='ai-draft' in srcs, padartha_src=text(sh, 'Padartha')[1].get('source', ''),
                     xref=[x.get('ref') for x in sh.findall('CrossRef') if x.get('ref')],
                     k_deva=deva_key(' '.join([mulam, anvaya, ' '.join(padas), ' '.join(w for w, _ in padartha)])),
                     k_rom=fold(' '.join([iast(mulam), iast(anvaya) if anvaya else '', ' '.join(iast(w) for w in padas)])),
-                    k_mean=' '.join([hi, en, expl, expl_en, ' '.join(m for _, m in padartha)]).lower(),
+                    k_mean=' '.join([hi, en, te, expl, expl_en, expl_te, ' '.join(m for _, m in padartha)]).lower(),
                     k_gram=' '.join(' '.join([g.get('base', ''), g.get('dhatu', ''), g.get('lakara', ''), g.get('vibhakti', '')])
                                     for g in lists['Vyakarana'])))
 
@@ -112,6 +114,11 @@ def main():
             r['count'] = sum(1 for v in verses if key in v['k_deva'])
             r['iast'] = iast(r['term'])
             glossary.append(r)
+    tpath = os.path.join(src_dir, 'topics.csv')
+    if os.path.exists(tpath):
+        sa_names = {r['topic_key']: r['topic_sa'] for r in csv.DictReader(open(tpath, encoding='utf-8'))}
+        for t in topics.values():
+            t['sa'] = sa_names.get(t['key'], '')
     rpath = os.path.join(src_dir, 'references.json')
     refs = json.load(open(rpath, encoding='utf-8')) if os.path.exists(rpath) else {}
     doc = dict(title=root.findtext('TextName'), title_iast=iast(root.findtext('TextName')),
