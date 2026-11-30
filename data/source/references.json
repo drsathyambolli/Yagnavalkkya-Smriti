@@ -1,0 +1,19 @@
+{
+  "_about": "संदर्भ ग्रन्थ एवं स्रोत. Bibliographic details checked against library catalogues and the University of Texas Sanskrit e-text pages. Modern editions and translations are under copyright: the app lists them only and does not reproduce their text.",
+  "commentaries": [
+    {"name": "बालक्रीडा", "author": "विश्वरूप (विश्वरूपाचार्य)", "note": "Earliest surviving commentary on the Yājñavalkya Smṛti; cited by the Mitākṣarā.", "edition": "The Yājñavalkyasmṛti with the Commentary Bālakrīḍā of Viśvarūpācārya, ed. T. Ganapati Sastri, 2 parts. Trivandrum: Government Press, 1922–1924; reprint New Delhi: Munshiram Manoharlal, 1982."},
+    {"name": "मिताक्षरा", "author": "विज्ञानेश्वर", "note": "The most influential commentary; its rules on inheritance became the basis of Hindu law in most of India.", "edition": "Yājñavalkyasmṛti with the Commentary Mitākṣarā of Vijñāneśvara, ed. Wāsudev Laxman Śāstrī Panśikār, 4th ed. Bombay: Nirnaya Sagar Press, 1936."},
+    {"name": "अपरार्क-टीका", "author": "अपरार्क (अपरादित्य)", "note": "Large commentary; published in the Ānandāśrama Sanskrit Series.", "edition": "Ānandāśrama Sanskrit Series edition."},
+    {"name": "दीपकलिका", "author": "शूलपाणि", "note": "Short commentary; one of the five most important commentaries.", "edition": ""},
+    {"name": "वीरमित्रोदय", "author": "मित्रमिश्र", "note": "Digest and commentary; one of the five most important commentaries.", "edition": ""}
+  ],
+  "editions_translations": [
+    {"title": "Yajnavalkya Smriti, with the Commentary of Vijñāneśvara called the Mitākṣarā and Notes from the Gloss of Bālambhaṭṭa. Book I: The Ācāra Adhyāya", "by": "Śrīśa Chandra Vidyārṇava (tr.)", "pub": "Allahabad: Pāṇini Office, 1918 (Sacred Books of the Hindus, vol. 21)", "note": "English translation of the first adhyāya with the Mitākṣarā; published before 1929."},
+    {"title": "Yajnavalkya: A Treatise on Dharma", "by": "Patrick Olivelle (ed. and tr.)", "pub": "Cambridge, MA: Harvard University Press, 2019 (Murty Classical Library of India, 20)", "note": "New critical edition with English translation. Its verse numbering differs from the vulgate used here. Copyrighted: cite, do not copy."},
+    {"title": "The Mitākṣarā (complete English translation)", "by": "J. R. Gharpure (tr.)", "pub": "", "note": "Complete translation of the Mitākṣarā."}
+  ],
+  "digital": [
+    {"title": "Yājñavalkyasmṛti, plain-text digital edition (IAST)", "note": "Source of the verse text in this project (data/source/yajnavalkyasmrti_iast.txt), converted to Devanagari."},
+    {"title": "University of Texas at Austin, Sanskrit e-texts: Mitākṣarā, Bālakrīḍā and Aparārka", "url": "https://sites.utexas.edu/sanskrit/resources/dharmasastra/", "note": "Roman-script e-texts of the main commentaries."}
+  ]
+}

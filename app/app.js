@@ -127,6 +127,10 @@
     else if (h === 'team') { tab = 'team'; renderTeam(); }
     else if (h === 'topics') { tab = 'topics'; renderTopics(); }
     else if (h.startsWith('topic/')) { tab = 'topics'; renderTopic(h.slice(6)); }
+    else if (h === 'glossary') { tab = 'glossary'; renderGlossary(); }
+    else if (h === 'references') { tab = 'references'; renderReferences(); }
+    else if (h.startsWith('quiz')) { tab = 'quiz'; renderQuizStart(); }
+    else if (h === 'saved') { tab = 'saved'; renderSaved(); }
     else if (h.startsWith('search/')) {
       const [q, qs] = h.slice(7).split('?'); const p = new URLSearchParams(qs || '');
       $('#q').value = q; tab = ''; renderResults(q, p.get('a') || '', p.get('t') || '', p.get('in') || 'all');
@@ -150,9 +154,18 @@
   }
   function supplied(s) { return esc(s).replace(/\(([^)]*)\)/g, '(<span class="supplied" title="supplied word — not in the verse">$1<span class="sr"> (supplied)</span></span>)'); }
   const pending = (what, who) => `<p class="pending">${what} will be added by the project team${who ? ` (${who})` : ''}.</p>`;
-  function sec(num, hi, en, body) {
-    return `<section class="sec" aria-labelledby="s${num}"><h3 id="s${num}"><span class="num">${num}</span> <span lang="sa">${hi}</span> <span class="en">${en}</span></h3><div class="body">${body}</div></section>`;
+  function sec(num, hi, en, body, open = true) {
+    return `<details class="sec" ${open ? 'open' : ''}><summary><h3 id="s${num}"><span class="num">${num}</span> <span lang="sa">${hi}</span> <span class="en">${en}</span></h3></summary><div class="body">${body}</div></details>`;
   }
+  const draftNote = '<p class="prov draftnote">AI-assisted draft · awaiting review by the project team</p>';
+
+  /* ---------- bookmarks & notes (stored in this browser only) ---------- */
+  const BM = {
+    all() { try { return JSON.parse(localStorage.getItem('ys.bm') || '{}'); } catch (e) { return {}; } },
+    save(o) { try { localStorage.setItem('ys.bm', JSON.stringify(o)); return true; } catch (e) { return false; } },
+    get(id) { return this.all()[id]; },
+    set(id, rec) { const o = this.all(); if (rec) o[id] = rec; else delete o[id]; return this.save(o); }
+  };
   const topicName = k => (topicByKey.get(k) || {}).name || k;
 
   /* ---------- home ---------- */
@@ -201,11 +214,14 @@
              ['Padartha (word meanings)', filled(v => v.padartha.length), 'Ravi Sharma'],
              ['Hindi meaning', filled(v => v.hi), 'Ravi Sharma'],
              ['English meaning', filled(v => v.en), 'Ravi Sharma'],
-             ['Explanation', filled(v => v.expl), 'Ravi Sharma'],
+             ['Explanation (Hindi / English)', filled(v => v.expl || v.expl_en), 'Ravi Sharma'],
+             ['Chandas (metre, computed)', filled(v => v.chandas), 'scripts/chandas.py'],
+             ['Dhāturūpa / śabdarūpa, kāraka, sūtra', filled(v => v.vyak.length), 'Bolli Sathyam'],
+             ['Sandhi and samāsa', filled(v => v.sandhi.length || v.samasa.length), 'Bolli Sathyam'],
              ['Validation & documentation', '', 'G. Naveen Chary']]
             .map(r => `<tr><td>${r[0]}</td><td>${r[1] === '' ? '—' : `<span class="bar" style="--p:${(100 * r[1] / n).toFixed(1)}%"></span> ${r[1]} / ${n}`}</td><td>${r[2]}</td></tr>`).join('')}
         </tbody></table></div>
-        <p class="prov">The topic of each shloka is first assigned from its prakaraṇa and is refined verse by verse during Subject Classification.</p>
+        <p class="prov">The topic of each shloka is first assigned from its prakaraṇa and is refined verse by verse during Subject Classification. Content marked “AI-assisted draft” is awaiting review by the team.</p>
       </section>
 
       <section class="block"><h2>Topics</h2>${topicTiles()}</section>
@@ -288,6 +304,11 @@
         <a href="#/${next ? next.label : ''}" ${next ? '' : 'aria-disabled="true" tabindex="-1"'}>${next ? esc(next.label) : ''} →<span class="sr"> next shloka</span></a>
       </div></div>`;
 
+    const bm = BM.get(v.id);
+    h = h.replace('<h1>', `<h1><button type="button" class="star" id="star" aria-pressed="${bm ? 'true' : 'false'}" title="Bookmark this shloka">${bm ? '★' : '☆'}<span class="sr"> bookmark</span></button> `);
+    if (v.draft) h += `<p class="banner">This shloka has AI-assisted meanings and analysis that are <b>awaiting review</b> by the project team.</p>`;
+
+    // 1-3 text
     h += sec(1, 'मूलश्लोकः', 'Sanskrit text', sa(lines(v.mulam), lines(v.iast), 'mula'));
     h += sec(2, 'पदच्छेदः', 'Word split', `<div class="split">${v.padas.map(p =>
       state.script === 'deva' ? `<span lang="sa">${esc(p[0])}</span>` : state.script === 'iast' ? `<span lang="sa-Latn"><i>${esc(p[1])}</i></span>`
@@ -295,18 +316,32 @@
     h += sec(3, 'अन्वयः', 'Prose order', v.anvaya
       ? sa(supplied(v.anvaya), supplied(v.anvaya_iast), 'anv') + `<p class="prov">Words in ( ) are supplied to complete the sense; they are not in the shloka.</p>`
       : pending('The anvaya'));
+    // 4-7 meaning
     h += sec(4, 'पदार्थः', 'Word-by-word meaning', v.padartha.length
-      ? `<div class="tablewrap"><table><thead><tr><th scope="col">पदम्</th><th scope="col">अर्थः</th></tr></thead><tbody>${v.padartha.map(p => `<tr><td class="w" lang="sa">${esc(p[0])}</td><td lang="hi">${esc(p[1])}</td></tr>`).join('')}</tbody></table></div>`
-      : pending('Word-by-word meanings (padārtha)', 'Meaning & Translation'));
-    h += sec(5, 'हिन्दी अर्थः', 'Hindi meaning', v.hi ? `<p lang="hi" class="hi">${esc(v.hi)}</p>` : pending('The Hindi meaning', 'Meaning & Translation'));
-    h += sec(6, 'आङ्ग्लार्थः', 'English meaning', v.en ? `<p>${esc(v.en)}</p>` : pending('The English meaning', 'Meaning & Translation'));
-    h += sec(7, 'विषयः व्याख्या च', 'Topic and explanation',
-      `<p><a class="chip" href="#/topic/${esc(v.topic)}">${esc(topicName(v.topic))}</a> <span class="en">${esc(v.subject)}</span></p>` +
-      (v.expl ? `<p>${esc(v.expl)}</p>` : pending('A short explanation')) +
-      (v.xref.length ? `<p>See also: ${v.xref.map(r => `<a href="#/${esc(r)}">${esc(r)}</a>`).join(', ')}</p>` : ''));
+      ? `<div class="tablewrap"><table><thead><tr><th scope="col">पदम्</th><th scope="col">अर्थः</th></tr></thead><tbody>${v.padartha.map(p => `<tr><td class="w" lang="sa">${esc(p[0])}</td><td lang="hi">${esc(p[1])}</td></tr>`).join('')}</tbody></table></div>${v.padartha_src === 'ai-draft' ? draftNote : ''}`
+      : pending('Word-by-word meanings (padārtha)', 'Meaning & Translation'), !!v.padartha.length);
+    h += sec(5, 'हिन्दी अर्थः', 'Hindi meaning', v.hi ? `<p lang="hi" class="hi">${esc(v.hi)}</p>${v.hi_src === 'ai-draft' ? draftNote : ''}` : pending('The Hindi meaning', 'Meaning & Translation'), !!v.hi);
+    h += sec(6, 'आङ्ग्लार्थः', 'English meaning', v.en ? `<p>${esc(v.en)}</p><p class="prov">${v.en_src === 'team-draft' ? 'Project team draft' : v.en_src === 'ai-draft' ? 'AI-assisted draft · awaiting review' : ''}</p>` : pending('The English meaning', 'Meaning & Translation'), !!v.en);
+    h += sec(7, 'व्याख्या', 'Explanation', (v.expl || v.expl_en)
+      ? (v.expl ? `<p lang="hi" class="hi">${esc(v.expl)}</p>` : '') + (v.expl_en ? `<p>${esc(v.expl_en)}</p>` : '') + draftNote
+      : pending('A short explanation'), !!(v.expl || v.expl_en));
+    // 8-11 grammar
+    h += sec(8, 'धातुरूप एवं शब्दरूप', 'Verb and noun forms', formsTable(v), !!v.vyak.length);
+    h += sec(9, 'कारक विश्लेषण', 'Kāraka (syntactic roles)', karakaTable(v), !!v.vyak.length);
+    h += sec(10, 'सन्धि एवं समास', 'Sandhi and compounds', sandhiSamasa(v), !!(v.sandhi.length || v.samasa.length));
+    h += sec(11, 'पाणिनीय सूत्र संदर्भ', 'Pāṇinian sūtras used', sutraList(v), !!v.vyak.length);
+    // 12-13 verse study
+    h += sec(12, 'छन्द एवं श्लोक-विचार', 'Metre and verse notes', chandasBlock(v));
+    h += sec(13, 'टीका एवं भाष्य', 'Commentaries', tikaBlock(v), false);
+    // notes
+    h += `<details class="sec" open><summary><h3><span class="num">✎</span> <span lang="hi">मेरी टिप्पणी</span> <span class="en">My notes (saved in this browser)</span></h3></summary><div class="body">
+      <label for="note" class="sr">Note for shloka ${esc(v.label)}</label>
+      <textarea id="note" rows="3" placeholder="अपनी टिप्पणी लिखें… / Write a note…">${esc(bm ? bm.note : '')}</textarea>
+      <p class="prov" id="noteStatus" aria-live="polite"></p></div></details>`;
 
-    const issue = `${REPO}/issues/new?title=${encodeURIComponent(`Shloka ${v.label} (${v.id})`)}&body=${encodeURIComponent(`Shloka: ${v.label} (${v.id})\nWhich part (मूलश्लोकः, पदच्छेदः, अन्वयः, पदार्थः, meaning, topic):\n\nWhat should be corrected:\n`)}`;
+    const issue = `${REPO}/issues/new?title=${encodeURIComponent(`Shloka ${v.label} (${v.id})`)}&body=${encodeURIComponent(`Shloka: ${v.label} (${v.id})\nWhich part (मूलश्लोकः, पदच्छेदः, अन्वयः, पदार्थः, meaning, grammar, sandhi/samāsa, sūtra, chandas):\n\nWhat should be corrected:\n`)}`;
     h += `<div class="actions"><button type="button" id="copyCite">Copy reference &amp; link</button>
+      <a href="#/quiz?scope=pk:${v.a}.${v.pk}">Quiz on this prakaraṇa</a>
       <a href="${issue}" target="_blank" rel="noopener">Suggest a correction</a></div>`;
     view.innerHTML = h;
     $('#copyCite').addEventListener('click', ev => {
@@ -314,8 +349,89 @@
       (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject())
         .then(() => { ev.target.textContent = 'Copied ✓'; }).catch(() => window.prompt('Copy this reference:', text));
     });
+    const star = $('#star');
+    star.addEventListener('click', () => {
+      const on = !BM.get(v.id);
+      const ok = BM.set(v.id, on ? { label: v.label, note: $('#note').value, t: Date.now() } : null);
+      star.textContent = on ? '★' : '☆'; star.setAttribute('aria-pressed', on);
+      $('#noteStatus').textContent = ok ? (on ? 'Bookmarked.' : 'Bookmark removed.') : 'This browser does not allow saving.';
+    });
+    let tmr;
+    $('#note').addEventListener('input', e => {
+      clearTimeout(tmr);
+      tmr = setTimeout(() => {
+        const note = e.target.value, cur = BM.get(v.id);
+        const ok = (note || cur) ? BM.set(v.id, { label: v.label, note, t: Date.now() }) : true;
+        if (note && !cur) { star.textContent = '★'; star.setAttribute('aria-pressed', 'true'); }
+        $('#noteStatus').textContent = ok ? 'Saved in this browser.' : 'This browser does not allow saving.';
+      }, 400);
+    });
     syncNav(v);
   }
+
+  /* ---------- grammar layers ---------- */
+  const dash = x => x ? esc(x) : '<span class="na">—</span>';
+  function formsTable(v) {
+    if (!v.vyak.length) return pending('Verb and noun forms (dhāturūpa and śabdarūpa)', 'XML Tagging');
+    const verbs = v.vyak.filter(g => /तिङन्त|कृदन्त/.test(g.type || ''));
+    const nouns = v.vyak.filter(g => !/तिङन्त|कृदन्त/.test(g.type || ''));
+    let h = '';
+    if (verbs.length) h += `<h4 lang="hi">धातुरूप (क्रियापद)</h4><div class="tablewrap"><table><thead><tr><th>पदम्</th><th>धातु</th><th>गण</th><th>पद</th><th>लकार / प्रत्यय</th><th>पुरुष</th><th>वचन</th></tr></thead><tbody>${verbs.map(g =>
+      `<tr><td class="w" lang="sa">${esc(g.form)}</td><td lang="sa">${dash(g.dhatu || g.base)}</td><td lang="sa">${dash(g.gana)}</td><td lang="sa">${dash(g.pada)}</td><td lang="sa">${dash(g.lakara || g.pratyaya)}</td><td lang="sa">${dash(g.purusha)}</td><td lang="sa">${dash(g.vachana)}</td></tr>`).join('')}</tbody></table></div>`;
+    if (nouns.length) h += `<h4 lang="hi">शब्दरूप (सुबन्त एवं अव्यय)</h4><div class="tablewrap"><table><thead><tr><th>पदम्</th><th>प्रकार</th><th>प्रातिपदिक</th><th>लिङ्ग</th><th>विभक्ति</th><th>वचन</th></tr></thead><tbody>${nouns.map(g =>
+      `<tr><td class="w" lang="sa">${esc(g.form)}</td><td lang="sa">${dash(g.type)}</td><td lang="sa">${dash(g.base)}</td><td lang="sa">${dash(g.linga)}</td><td lang="sa">${dash(g.vibhakti)}</td><td lang="sa">${dash(g.vachana)}</td></tr>`).join('')}</tbody></table></div>`;
+    const notes = v.vyak.filter(g => g.note);
+    if (notes.length) h += `<ul class="notes">${notes.map(g => `<li><b lang="sa">${esc(g.form)}:</b> <span lang="hi">${esc(g.note)}</span></li>`).join('')}</ul>`;
+    return h + draftNote;
+  }
+  function karakaTable(v) {
+    if (!v.vyak.length) return pending('Kāraka analysis', 'XML Tagging');
+    return `<div class="tablewrap"><table><thead><tr><th>पदम्</th><th>कारक / भूमिका</th><th>विभक्ति</th></tr></thead><tbody>${v.vyak.map(g =>
+      `<tr><td class="w" lang="sa">${esc(g.form)}</td><td lang="sa">${dash(g.karaka)}</td><td lang="sa">${dash(g.vibhakti)}</td></tr>`).join('')}</tbody></table></div>` + draftNote;
+  }
+  function sandhiSamasa(v) {
+    let h = '';
+    h += v.sandhi.length ? `<h4 lang="hi">सन्धि</h4><div class="tablewrap"><table><thead><tr><th>सन्धि-रूप</th><th>विच्छेद</th><th>प्रकार</th><th>सूत्र</th></tr></thead><tbody>${v.sandhi.map(s =>
+      `<tr><td class="w" lang="sa">${esc(s.result)}</td><td lang="sa">${esc(s.split)}</td><td lang="sa">${dash(s.type)}</td><td lang="sa">${dash(s.sutra)}</td></tr>`).join('')}</tbody></table></div>` : pending('Sandhi analysis', 'XML Tagging');
+    h += v.samasa.length ? `<h4 lang="hi">समास</h4><div class="tablewrap"><table><thead><tr><th>समस्त पद</th><th>विग्रह</th><th>समास</th><th>सूत्र</th></tr></thead><tbody>${v.samasa.map(s =>
+      `<tr><td class="w" lang="sa">${esc(s.word)}</td><td lang="sa">${esc(s.vigraha)}</td><td lang="sa">${dash(s.type)}</td><td lang="sa">${dash(s.sutra)}</td></tr>`).join('')}</tbody></table></div>` : (v.sandhi.length ? '<p>No compounds noted.</p>' : '');
+    return h + (v.sandhi.length || v.samasa.length ? draftNote : '');
+  }
+  function sutraList(v) {
+    const m = new Map();
+    const add = (txt, where) => (txt || '').split(/;\s*/).filter(Boolean).forEach(t => {
+      const k = t.trim(); if (!m.has(k)) m.set(k, new Set()); m.get(k).add(where);
+    });
+    v.vyak.forEach(g => add(g.sutra, g.form));
+    v.sandhi.forEach(s => add(s.sutra, s.result));
+    v.samasa.forEach(s => add(s.sutra, s.word));
+    if (!m.size) return pending('Pāṇinian sūtra references', 'XML Tagging');
+    const num = k => { const x = /\(([०-९0-9.]+)\)/.exec(k); return x ? x[1] : ''; };
+    const rows = [...m.entries()].sort((a, b) => num(a[0]).localeCompare(num(b[0]), 'hi', { numeric: true }));
+    return `<div class="tablewrap"><table><thead><tr><th>सूत्र (अष्टाध्यायी)</th><th>प्रयोग</th></tr></thead><tbody>${rows.map(([k, w]) =>
+      `<tr><td lang="sa">${esc(k)}</td><td lang="sa">${[...w].map(esc).join(', ')}</td></tr>`).join('')}</tbody></table></div>` + draftNote;
+  }
+  function chandasBlock(v) {
+    const c = v.chandas;
+    let h = '';
+    if (c) {
+      const pads = (c.pattern || '').split(' | ');
+      h += `<p><b lang="sa">${esc(c.name)}</b> <span lang="sa">${c.type ? '· ' + esc(c.type) : ''}</span></p>
+        <div class="tablewrap"><table class="scan"><thead><tr><th>पाद</th><th>लघु (।) / गुरु (ऽ)</th><th>अक्षर</th></tr></thead><tbody>${pads.map((p, k) =>
+          `<tr><td>${k + 1}</td><td class="pat" lang="sa">${esc(p)}</td><td>${[...p].length}</td></tr>`).join('')}</tbody></table></div>
+        <p class="prov">Computed from the text: a syllable is guru (ऽ) if its vowel is long, or it is followed by anusvāra, visarga or two consonants. Anuṣṭubh: in every pāda syllables 5–6–7; even pādas need । ऽ ।. Odd pādas with । ऽ ऽ are पथ्या, other patterns are विपुला.</p>`;
+    }
+    h += `<p><b>विषयः:</b> <a class="chip" href="#/topic/${esc(v.topic)}">${esc(topicName(v.topic))}</a> · <span lang="sa">${esc(v.pk_nama)}</span> <span class="en">(${esc(v.subject)})</span></p>`;
+    if (v.xref.length) h += `<p>See also: ${v.xref.map(r => `<a href="#/${esc(r)}">${esc(r)}</a>`).join(', ')}</p>`;
+    return h;
+  }
+  function tikaBlock(v) {
+    const c = (DATA.references.commentaries || []);
+    return `<p>Classical commentaries on this shloka (${esc(v.label)}). Their text is not reproduced here; read the verse in these works:</p>
+      <ul class="refs">${c.map(x => `<li><b lang="sa">${esc(x.name)}</b> — <span lang="sa">${esc(x.author)}</span>${x.edition ? `<br><small>${esc(x.edition)}</small>` : ''}</li>`).join('')}</ul>
+      <p class="prov">Verse numbers differ slightly between commentaries. See <a href="#/references">संदर्भ ग्रन्थ</a> for details. A summary of the Mitākṣarā on each verse can be added to the XML once the team has prepared it.</p>`;
+  }
+
   document.addEventListener('keydown', e => {
     if (current < 0 || e.target.matches('input, textarea, select') || e.altKey || e.ctrlKey || e.metaKey) return;
     if (e.key === 'ArrowLeft' && current > 0) location.hash = '#/' + DATA.verses[current - 1].label;
@@ -323,7 +439,16 @@
   });
 
   /* ---------- search ---------- */
-  const foldRom = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9 ]/g, '');
+  const foldRom = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9 ]/g, '');
+  // Harvard-Kyoto / ITRANS / plain-ASCII input -> IAST, so all roman schemes search the same text
+  function toIAST(q) {
+    if (!/[A-Z~^]|z|aa|ii|uu|RRi|sh/.test(q)) return q;            // already IAST or plain
+    const itrans = [['RRi', 'ṛ'], ['R^i', 'ṛ'], ['~N', 'ṅ'], ['~n', 'ñ'], ['Sh', 'ṣ'], ['sh', 'ś'], ['aa', 'ā'], ['ii', 'ī'], ['uu', 'ū'], ['.N', 'ṃ'], ['.h', '']];
+    const hk = [['RR', 'ṝ'], ['lR', 'ḷ'], ['A', 'ā'], ['I', 'ī'], ['U', 'ū'], ['R', 'ṛ'], ['M', 'ṃ'], ['H', 'ḥ'], ['G', 'ṅ'], ['J', 'ñ'], ['T', 'ṭ'], ['D', 'ḍ'], ['N', 'ṇ'], ['z', 'ś'], ['S', 'ṣ']];
+    let t = q.replace(/(^|\s)([GJ])/g, (m, a, b) => a + b.toLowerCase());   // “Gita”, “Janaka” are title case, not HK
+    itrans.concat(hk).forEach(([a, b]) => { t = t.split(a).join(b); });
+    return t;
+  }
   const devaKey = s => s.normalize('NFC').replace(/[।॥|\-—–“”‘’"()[\],;:.!?=]/g, ' ').replace(/[ंँ]/g, 'म्').replace(/\s+/g, ' ').trim();
   $('#searchForm').addEventListener('submit', e => {
     e.preventDefault();
@@ -332,7 +457,7 @@
   });
   function renderResults(q, aF, tF, scope) {
     document.title = `Search: ${q} · याज्ञवल्क्यस्मृतिः`;
-    const deva = isDeva(q), key = deva ? devaKey(q) : foldRom(q), low = q.toLowerCase();
+    const deva = isDeva(q), key = deva ? devaKey(q) : foldRom(toIAST(q)), low = q.toLowerCase();
     // an English word that names a topic also matches that topic
     const topicHit = !deva && DATA.topics.find(t => t.name.toLowerCase().includes(low) || t.key === low);
     const hits = DATA.verses.filter(v => {
@@ -341,6 +466,7 @@
       if (scope === 'mulam') return (deva ? devaKey(v.mulam) : foldRom(v.iast)).includes(key);
       if (scope === 'words') return v.padas.some(p => (deva ? devaKey(p[0]) : foldRom(p[1])) === key);
       if (scope === 'meaning') return v.k_mean.includes(low);
+      if (scope === 'gram') return v.k_gram.includes(deva ? q.trim() : '\u0000');
       return (deva ? v.k_deva : v.k_rom).includes(key) || v.k_mean.includes(low) || (topicHit && v.topic === topicHit.key);
     });
     const opt = (val, label, cur) => `<option value="${val}" ${val === cur ? 'selected' : ''}>${esc(label)}</option>`;
@@ -349,7 +475,7 @@
       <form class="filters" id="filt">
         <label>Chapter <select name="a">${opt('', 'All', aF)}${chs.map(([a, n]) => opt(a, a + '. ' + n, aF)).join('')}</select></label>
         <label>Topic <select name="t">${opt('', 'All', tF)}${DATA.topics.map(t => opt(t.key, t.name, tF)).join('')}</select></label>
-        <label>Search in <select name="in">${opt('all', 'Everything', scope)}${opt('mulam', 'Sanskrit text', scope)}${opt('words', 'Exact word (padaccheda)', scope)}${opt('meaning', 'Meanings and explanations', scope)}</select></label>
+        <label>Search in <select name="in">${opt('all', 'Everything', scope)}${opt('mulam', 'Sanskrit text', scope)}${opt('words', 'Exact word (padaccheda)', scope)}${opt('meaning', 'Meanings and explanations', scope)}${opt('gram', 'Root / stem / lakāra (analysed shlokas)', scope)}</select></label>
       </form>`;
     if (topicHit && scope === 'all') h += `<p>Includes every shloka under the topic <a href="#/topic/${topicHit.key}">${esc(topicHit.name)}</a>.</p>`;
     if (!hits.length) h += `<p class="state">No shlokas match. Try part of the word, the other script (Devanagari ↔ roman), or “Everything”. Roman search ignores diacritics: <i>dharma</i>, <i>yajnavalkya</i>, <i>sraddha</i> all work.</p>`;
@@ -369,11 +495,166 @@
       const i = text.indexOf(q.trim());
       return i < 0 ? esc(text) : esc(text.slice(0, i)) + '<mark>' + esc(q.trim()) + '</mark>' + esc(text.slice(i + q.trim().length));
     }
-    const key = foldRom(q), chars = [...text]; let folded = '', map = [];
+    const key = foldRom(toIAST(q)), chars = [...text]; let folded = '', map = [];
     chars.forEach((ch, idx) => { for (const c of foldRom(ch)) { folded += c; map.push(idx); } });
     const at = key ? folded.indexOf(key) : -1;
     if (at < 0) return esc(text);
     const s = map[at], e = map[at + key.length - 1] + 1;
     return esc(chars.slice(0, s).join('')) + '<mark>' + esc(chars.slice(s, e).join('')) + '</mark>' + esc(chars.slice(e).join(''));
+  }
+  /* ---------- glossary ---------- */
+  function renderGlossary() {
+    document.title = 'शब्दावली · याज्ञवल्क्यस्मृतिः';
+    const g = DATA.glossary || [];
+    view.innerHTML = `<section class="block"><h1><span lang="hi">महत्वपूर्ण शब्दावली</span> <span class="en">Key terms</span></h1>
+      <p>${g.length} important Dharmaśāstra terms. “Shlokas” counts the shlokas whose text contains the term; click it to see them.</p>
+      <label class="filterbox">Filter <input id="gf" type="search" placeholder="धर्म / duty"></label>
+      <div class="tablewrap"><table id="gt"><thead><tr><th>शब्द</th><th>IAST</th><th lang="hi">अर्थ</th><th>Meaning</th><th>Shlokas</th></tr></thead><tbody>
+      ${g.map(t => `<tr data-k="${esc((t.term + ' ' + t.iast + ' ' + t.meaning_hi + ' ' + t.meaning_en).toLowerCase())}"><td class="w" lang="sa">${esc(t.term)}</td><td lang="sa-Latn"><i>${esc(t.iast)}</i></td><td lang="hi">${esc(t.meaning_hi)}</td><td>${esc(t.meaning_en)}</td><td>${t.count ? `<a href="#/search/${encodeURIComponent(t.search)}">${t.count}</a>` : '—'}</td></tr>`).join('')}
+      </tbody></table></div><p class="prov">Glossary drafted with AI assistance; to be reviewed by the project team. Add terms in <code>data/source/glossary.csv</code>.</p></section>`;
+    $('#gf').addEventListener('input', e => {
+      const k = e.target.value.toLowerCase().trim();
+      document.querySelectorAll('#gt tbody tr').forEach(r => { r.hidden = k && !r.dataset.k.includes(k); });
+    });
+  }
+
+  /* ---------- references ---------- */
+  function renderReferences() {
+    document.title = 'संदर्भ · याज्ञवल्क्यस्मृतिः';
+    const R = DATA.references || {};
+    const li = (arr, f) => `<ul class="refs">${(arr || []).map(f).join('')}</ul>`;
+    view.innerHTML = `<section class="block"><h1><span lang="hi">संदर्भ ग्रन्थ एवं स्रोत</span> <span class="en">References and sources</span></h1>
+      <h2><span lang="hi">टीका एवं भाष्य</span> <span class="en">Classical commentaries</span></h2>
+      ${li(R.commentaries, c => `<li><b lang="sa">${esc(c.name)}</b> — <span lang="sa">${esc(c.author)}</span><br>${esc(c.note)}${c.edition ? `<br><small>${esc(c.edition)}</small>` : ''}</li>`)}
+      <h2>Editions and translations</h2>
+      ${li(R.editions_translations, c => `<li><i>${esc(c.title)}</i>${c.by ? '. ' + esc(c.by) : ''}${c.pub ? '. ' + esc(c.pub) : ''}.<br><small>${esc(c.note)}</small></li>`)}
+      <h2>Digital sources</h2>
+      ${li(R.digital, c => `<li>${c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a>` : esc(c.title)}<br><small>${esc(c.note)}</small></li>`)}
+      <p class="prov">Modern editions and translations are under copyright and are cited, not reproduced. Verse numbering differs between editions; this app follows its source e-text.</p></section>`;
+  }
+
+  /* ---------- quiz (questions are generated from the data, so the answers are always the text's own) ---------- */
+  const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const pick = a => a[Math.floor(Math.random() * a.length)];
+  function scopeVerses(sc) {
+    if (sc.startsWith('pk:')) { const [a, pk] = sc.slice(3).split('.').map(Number); return DATA.verses.filter(v => v.a === a && v.pk === pk); }
+    if (sc.startsWith('a:')) { const a = Number(sc.slice(2)); return DATA.verses.filter(v => v.a === a); }
+    return DATA.verses;
+  }
+  function makeQuestion(v, pool, sc) {
+    const kinds = [];
+    const blanks = v.padas.filter(p => [...p[0]].length >= 4 && v.mulam.includes(p[0]));
+    if (blanks.length) kinds.push('blank');
+    if (!sc.startsWith('pk:')) kinds.push('prakarana');
+    kinds.push('topic');
+    const withMeaning = DATA.verses.filter(x => x.hi || x.en);
+    if ((v.hi || v.en) && withMeaning.length >= 4) kinds.push('meaning', 'meaning');
+    if (v.vyak.some(g => g.lakara || g.vibhakti)) kinds.push('gram', 'gram');
+    const k = pick(kinds);
+    if (k === 'blank') {
+      const w = pick(blanks)[0];
+      const others = shuffle(DATA.verses.flatMap(x => x === v ? [] : x.padas.map(p => p[0])).filter(x => x !== w && Math.abs([...x].length - [...w].length) <= 2)).slice(0, 40);
+      const opts = shuffle([w, ...[...new Set(others)].slice(0, 3)]);
+      return { v, q: 'रिक्त स्थान में सही पद चुनें:', text: v.mulam.replace(w, ' ______ '), opts, ans: w, sa: true };
+    }
+    if (k === 'prakarana') {
+      const names = [...new Set(DATA.verses.filter(x => x.a === v.a).map(x => x.pk_nama))].filter(n => n !== v.pk_nama);
+      return { v, q: 'यह श्लोक किस प्रकरण का है?', text: v.mulam, opts: shuffle([v.pk_nama, ...shuffle(names).slice(0, 3)]), ans: v.pk_nama, sa: true };
+    }
+    if (k === 'meaning') {
+      const own = v.hi || v.en, field = v.hi ? 'hi' : 'en';
+      const others = shuffle(withMeaning.filter(x => x !== v && x[field]).map(x => x[field])).slice(0, 3);
+      if (others.length === 3) return { v, q: 'इस श्लोक का सही अर्थ चुनें:', text: v.mulam, opts: shuffle([own, ...others]), ans: own, sa: false };
+    }
+    if (k === 'gram') {
+      const g = pick(v.vyak.filter(x => x.lakara || x.vibhakti));
+      const isL = !!g.lakara;
+      const all = isL ? ['लट्', 'लङ्', 'लिट्', 'लुङ्', 'लृट्', 'लोट्', 'विधिलिङ्'] : ['प्रथमा', 'द्वितीया', 'तृतीया', 'चतुर्थी', 'पञ्चमी', 'षष्ठी', 'सप्तमी'];
+      const ans = isL ? g.lakara : g.vibhakti;
+      return { v, q: `श्लोक में ‘${g.form}’ पद ${isL ? 'किस लकार में है' : 'किस विभक्ति में है'}?`, text: v.mulam, opts: shuffle([ans, ...shuffle(all.filter(x => x !== ans)).slice(0, 3)]), ans, sa: true };
+    }
+    const tn = DATA.topics.map(t => t.name).filter(n => n !== topicName(v.topic));
+    return { v, q: 'इस श्लोक का विषय क्या है?', text: v.mulam, opts: shuffle([topicName(v.topic), ...shuffle(tn).slice(0, 3)]), ans: topicName(v.topic), sa: false };
+  }
+  function renderQuizStart() {
+    document.title = 'प्रश्नोत्तरी · याज्ञवल्क्यस्मृतिः';
+    const qs = new URLSearchParams(location.hash.split('?')[1] || '');
+    const sc = qs.get('scope') || 'a:1';
+    const pks = [...new Map(DATA.verses.map(v => [`pk:${v.a}.${v.pk}`, `${v.a}.${v.pk} ${v.pk_nama}`])).entries()];
+    const opt = (val, label) => `<option value="${val}" ${val === sc ? 'selected' : ''}>${esc(label)}</option>`;
+    view.innerHTML = `<section class="block"><h1><span lang="hi">श्लोक आधारित प्रश्नोत्तरी</span> <span class="en">Shloka quiz</span></h1>
+      <p>Questions are made from the text itself: fill in the missing word, name the prakaraṇa or the topic, and — where meanings and grammar have been added — choose the meaning or the lakāra / vibhakti.</p>
+      <form id="qform" class="filters">
+        <label>Section <select name="scope">${opt('all', 'Whole text')}${[1, 2, 3].map(a => opt('a:' + a, `Adhyāya ${a} — ${DATA.verses.find(v => v.a === a).adh_nama}`)).join('')}${pks.map(([k, l]) => opt(k, l)).join('')}</select></label>
+        <label>Questions <select name="n"><option>5</option><option selected>10</option><option>20</option></select></label>
+        <button type="submit" class="btn solid">Start quiz</button>
+      </form><div id="quiz"></div></section>`;
+    $('#qform').addEventListener('submit', e => {
+      e.preventDefault();
+      const f = new FormData(e.currentTarget);
+      runQuiz(f.get('scope'), Number(f.get('n')));
+    });
+  }
+  function runQuiz(sc, n) {
+    const pool = scopeVerses(sc);
+    const qs = shuffle(pool.slice()).slice(0, Math.min(n, pool.length)).map(v => makeQuestion(v, pool, sc));
+    let i = 0, score = 0;
+    const box = $('#quiz');
+    const show = () => {
+      if (i >= qs.length) {
+        box.innerHTML = `<div class="quizcard"><h2>${score} / ${qs.length}</h2><p>${score === qs.length ? 'उत्तम! All correct.' : 'Review the shlokas below and try again.'}</p>
+          <ul class="refs">${qs.map(x => `<li>${x.ok ? '✔' : '✘'} <a href="#/${x.v.label}">Shloka ${esc(x.v.label)}</a> — ${esc(x.q)} <b lang="${x.sa ? 'sa' : 'hi'}">${esc(x.ans)}</b></li>`).join('')}</ul>
+          <button type="button" class="btn solid" id="again">New quiz</button></div>`;
+        $('#again').addEventListener('click', () => runQuiz(sc, n));
+        return;
+      }
+      const x = qs[i];
+      box.innerHTML = `<div class="quizcard"><p class="prov">Question ${i + 1} of ${qs.length} · Shloka ${esc(x.v.label)}</p>
+        <p class="qtext mula" lang="sa">${lines(x.text)}</p><h2 lang="hi">${esc(x.q)}</h2>
+        <div class="opts" role="group" aria-label="Answers">${x.opts.map((o, k) => `<button type="button" class="opt" data-k="${k}" ${x.sa ? 'lang="sa"' : ''}>${esc(o)}</button>`).join('')}</div>
+        <p id="fb" class="fb" aria-live="assertive"></p></div>`;
+      box.querySelectorAll('.opt').forEach(b => b.addEventListener('click', () => {
+        const chosen = x.opts[b.dataset.k];
+        x.ok = chosen === x.ans; if (x.ok) score++;
+        box.querySelectorAll('.opt').forEach(o => { o.disabled = true; if (x.opts[o.dataset.k] === x.ans) o.classList.add('right'); });
+        if (!x.ok) b.classList.add('wrong');
+        $('#fb').innerHTML = (x.ok ? '✔ सही! Correct.' : `✘ सही उत्तर: <b ${x.sa ? 'lang="sa"' : ''}>${esc(x.ans)}</b>`) +
+          ` <a href="#/${x.v.label}" target="_blank">Open shloka</a> <button type="button" class="btn solid" id="nextq">${i + 1 < qs.length ? 'Next →' : 'See score'}</button>`;
+        $('#nextq').addEventListener('click', () => { i++; show(); });
+        $('#nextq').focus();
+      }));
+    };
+    show();
+  }
+
+  /* ---------- saved: bookmarks and notes ---------- */
+  function renderSaved() {
+    document.title = 'Saved · याज्ञवल्क्यस्मृतिः';
+    const all = BM.all();
+    const items = Object.entries(all).map(([id, r]) => ({ id, r, i: byId.get(id) })).filter(x => x.i !== undefined).sort((a, b) => a.i - b.i);
+    view.innerHTML = `<section class="block"><h1>★ <span lang="hi">बुकमार्क एवं टिप्पणियाँ</span> <span class="en">Bookmarks and notes</span></h1>
+      <p>Saved only in this browser on this device. Use Export to keep a copy or move it to another device.</p>
+      <div class="actions"><button type="button" id="exp">Export (.json)</button>
+        <label class="filebtn">Import (.json) <input type="file" id="imp" accept="application/json,.json"></label>
+        <span id="impStatus" class="prov" aria-live="polite"></span></div>
+      ${items.length ? items.map(({ id, r, i }) => { const v = DATA.verses[i]; return `<div class="hit saved"><a href="#/${v.label}"><span class="ref">${esc(v.label)}</span> · <span lang="sa">${esc(v.pk_nama)}</span>
+        <div class="txt" lang="sa">${esc(v.mulam)}</div></a>${r.note ? `<p class="note">✎ ${esc(r.note)}</p>` : ''}
+        <button type="button" class="rm" data-id="${esc(id)}">Remove</button></div>`; }).join('')
+        : '<p class="state">No bookmarks yet. Open a shloka and press ☆ next to its number, or write a note at the bottom of the page.</p>'}</section>`;
+    view.querySelectorAll('.rm').forEach(b => b.addEventListener('click', () => { BM.set(b.dataset.id, null); renderSaved(); }));
+    $('#exp').addEventListener('click', () => {
+      const blob = new Blob([JSON.stringify({ app: 'yajnavalkya-smriti', exported: new Date().toISOString(), bookmarks: BM.all() }, null, 1)], { type: 'application/json' });
+      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'yajnavalkya-bookmarks.json'; a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    });
+    $('#imp').addEventListener('change', e => {
+      const f = e.target.files[0]; if (!f) return;
+      f.text().then(t => {
+        const d = JSON.parse(t), inc = d.bookmarks || {};
+        const merged = Object.assign(BM.all(), Object.fromEntries(Object.entries(inc).filter(([k]) => byId.has(k))));
+        $('#impStatus').textContent = BM.save(merged) ? `Imported ${Object.keys(inc).length} bookmarks.` : 'This browser does not allow saving.';
+        setTimeout(renderSaved, 600);
+      }).catch(() => { $('#impStatus').textContent = 'That file could not be read.'; });
+    });
   }
 })();
