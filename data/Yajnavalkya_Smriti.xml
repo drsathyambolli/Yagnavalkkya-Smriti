@@ -32077,11 +32077,37 @@
         </Padaccheda>
         <Anvaya>ऊनद्विवर्षं निखनेत्, ततः उदकं न कुर्यात्; इतरः ज्ञातिभिः वृतः आश्मशानात् अनुव्रज्य —</Anvaya>
         <Chandas name="अनुष्टुप्" type="भ-विपुला, पथ्या" source="computed" pattern="ऽऽ।ऽऽ।।ऽ | ।ऽऽ।।ऽ।ऽ | ऽ।ऽऽ।ऽऽ। | ।।ऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">ऊनद्विवर्षम् निखनेत् = दो वर्ष से कम (आयु के बालक) को (भूमि में) गाड़े; ततः उदकम् न कुर्यात् = और उसके लिए जलदान न करे; इतरः = दूसरे (दो वर्ष से अधिक आयु वाले) को; ज्ञातिभिः वृतः आश्मशानात् अनुव्रज्य = बन्धुओं से घिरकर श्मशान तक पीछे-पीछे ले जाकर — (वाक्य आगे)</Padartha>
+        <Meaning lang="hi" source="ai-draft">दो वर्ष से कम आयु के (मृत) बालक को भूमि में गाड़ा जाए और उसके लिए जलदान न किया जाए; अन्य (बड़े व्यक्ति) को बन्धु-बान्धव श्मशान तक ले जाकर — (अगले श्लोक में जारी)।</Meaning>
+        <Meaning lang="en" source="ai-draft">A child under two years should be buried, and no water-offering made for him; any other (deceased), accompanied to the cremation ground by kinsmen — (continued).</Meaning>
+        <Meaning lang="te" source="ai-draft">రెండేళ్ళ లోపు (మరణించిన) బాలుని భూమిలో పాతిపెట్టాలి, అతనికి జలదానం చేయరాదు; ఇతరులను (పెద్దవారిని) బంధువులు శ్మశానం వరకు తీసుకువెళ్ళి — (తదుపరి శ్లోకంలో కొనసాగుతుంది).</Meaning>
+        <Explanation lang="hi" source="ai-draft">अन्त्येष्टि-विधि (३.१–३.२)। आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Funeral procedure (3.1–3.2). The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">అంత్యక్రియా విధి (3.1–3.2). ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="ऊनद्विवर्षम्" type="सुबन्त" base="ऊनद्विवर्ष" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="निखनेत्" type="तिङन्त" base="नि + खन्" dhatu="खनु अवदारणे" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="कुर्यात्" type="तिङन्त" base="कृ" dhatu="डुकृञ् करणे" gana="तनादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="उदकम्" type="सुबन्त" base="उदक" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="ततः" type="अव्यय" base="ततः" karaka="अनन्तर" />
+          <Pada form="आश्मशानात्" type="अव्यय" base="आश्मशानात्" karaka="मर्यादा (अव्ययीभाव)" sutra="आङ्मर्यादाभिविध्योः (२.१.१३)" />
+          <Pada form="अनुव्रज्य" type="कृदन्त" base="अनु + व्रज्" dhatu="व्रज गतौ" gana="भ्वादि" pratyaya="ल्यप्" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१); समासेऽनञ्पूर्वे क्त्वो ल्यप् (७.१.३७)" />
+          <Pada form="इतरः" type="सुबन्त (सर्वनाम)" base="इतर" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्म (उक्त)" />
+          <Pada form="ज्ञातिभिः" type="सुबन्त" base="ज्ञाति" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+          <Pada form="वृतः" type="कृदन्त" base="वृ" dhatu="वृञ् वरणे" gana="स्वादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" sutra="निष्ठा (३.२.१०२)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="निखनेन्न" split="निखनेत् + न" type="अनुनासिक" sutra="यरोऽनुनासिकेऽनुनासिको वा (८.४.४५)" />
+          <Sandhiccheda result="कुर्यादुदकम्" split="कुर्यात् + उदकम्" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="आश्मशानादनुव्रज्य" split="आश्मशानात् + अनुव्रज्य" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="इतरो ज्ञातिभिर्वृतः" split="इतरः + ज्ञातिभिः + वृतः" type="उत्व; रुत्व" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७); ससजुषो रुः (८.२.६६) — र् शेष" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="ऊनद्विवर्षः" vigraha="ऊनं द्विवर्षं यस्य सः" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+          <Samasta word="आश्मशानम्" vigraha="श्मशानं मर्यादीकृत्य" type="अव्ययीभाव" sutra="आङ्मर्यादाभिविध्योः (२.१.१३)" />
+        </Samasa>
       </Shloka>
       <Shloka number="2" id="ys-0678">
         <SanskritText>यमसूक्तं तथा गाथा जपद्भिर्लौकिकाग्निना। स दग्धव्य उपेतश्चेदाहिताग्न्यावृतार्थवत्॥</SanskritText>
@@ -32099,11 +32125,35 @@
         </Padaccheda>
         <Anvaya>यमसूक्तं तथा गाथाः जपद्भिः (ज्ञातिभिः) सः लौकिकाग्निना दग्धव्यः; उपेतः चेत् आहिताग्न्यावृतार्थवत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।।ऽऽ।ऽऽऽ | ।ऽऽऽ।ऽ।ऽ | ।ऽऽ।।ऽऽऽ | ऽ।ऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">यमसूक्तम् तथा गाथाः जपद्भिः = यम-सूक्त और (यम-)गाथाओं का जप करते हुए (बन्धुओं) द्वारा; सः लौकिकाग्निना दग्धव्यः = वह लौकिक अग्नि से दाह किया जाए; उपेतः चेत् = यदि (उसका) उपनयन हुआ हो; आहिताग्न्यावृतार्थवत् = (तो) आहिताग्नि (की अन्त्येष्टि) की विधि के अनुसार</Padartha>
+        <Meaning lang="hi" source="ai-draft">— यम-सूक्त और (यम-)गाथाओं का जप करते हुए बन्धु उसका लौकिक अग्नि से दाह करें; और यदि उसका उपनयन हुआ हो तो आहिताग्नि (की अन्त्येष्टि) की विधि के अनुसार (कुछ प्रयोजन वाले अंश) करें।</Meaning>
+        <Meaning lang="en" source="ai-draft">— reciting the Yama hymn and the (Yama) verses, they should cremate him with ordinary fire; if he had been initiated, (certain parts are done) as for one who maintained the sacred fires.</Meaning>
+        <Meaning lang="te" source="ai-draft">— యమసూక్తం, (యమ) గాథలు జపిస్తూ బంధువులు అతనిని లౌకికాగ్నితో దహనం చేయాలి; అతనికి ఉపనయనం అయి ఉంటే ఆహితాగ్ని (అంత్యక్రియ) విధి ప్రకారం (కొన్ని భాగాలు) చేయాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">‘यमसूक्त’ — ऋग्वेद १०.१४ आदि। आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">‘Yama hymn’ — Ṛgveda 10.14 and related hymns. The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">‘యమసూక్తం’ — ఋగ్వేదం 10.14 మొదలైనవి. ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="यमसूक्तम्" type="सुबन्त" base="यमसूक्त" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="तथा" type="अव्यय" base="तथा" karaka="समुच्चय" />
+          <Pada form="गाथाः" type="सुबन्त" base="गाथा" linga="स्त्री" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="जपद्भिः" type="कृदन्त" base="जप्" dhatu="जप व्यक्तायां वाचि" gana="भ्वादि" pratyaya="शतृ" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="कर्ता (अनुक्त)" sutra="लटः शतृशानचावप्रथमासमानाधिकरणे (३.२.१२४)" />
+          <Pada form="लौकिकाग्निना" type="सुबन्त" base="लौकिकाग्नि" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+          <Pada form="सः" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्म (उक्त)" />
+          <Pada form="दग्धव्यः" type="कृदन्त" base="दह्" dhatu="दह भस्मीकरणे" gana="भ्वादि" pratyaya="तव्यत्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="दादेर्धातोर्घः (८.२.३२)" />
+          <Pada form="उपेतः" type="कृदन्त" base="उप + इ" dhatu="इण् गतौ" gana="अदादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="चेत्" type="अव्यय" base="चेत्" karaka="शर्त" />
+          <Pada form="आहिताग्न्यावृतार्थवत्" type="अव्यय" base="आहिताग्न्यावृतार्थवत्" karaka="उपमा" sutra="तेन तुल्यं क्रिया चेद्वतिः (५.१.११५)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="जपद्भिर्लौकिकाग्निना" split="जपद्भिः + लौकिक + अग्निना" type="रुत्व; दीर्घ" sutra="ससजुषो रुः (८.२.६६) — र् शेष; अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="स दग्धव्य उपेतश्चेदाहिताग्न्यावृतार्थवत्" split="सः + दग्धव्यः + उपेतः + चेत् + आहिताग्नि + आवृत् + अर्थवत्" type="सु-लोप; विसर्ग-लोप; श्; जश्त्व; यण्; दीर्घ" sutra="एतत्तदोः सुलोपोऽकोरनञ्समासे हलि (६.१.१३२); भोभगोअघोअपूर्वस्य योऽशि (८.३.१७); हलि सर्वेषाम् (८.३.२२); विसर्जनीयस्य सः (८.३.३४); स्तोः श्चुना श्चुः (८.४.४०); झलां जशोऽन्ते (८.२.३९); इको यणचि (६.१.७७); अकः सवर्णे दीर्घः (६.१.१०१)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="यमसूक्तम्" vigraha="यमस्य सूक्तम्" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="लौकिकाग्निः" vigraha="लौकिकः अग्निः" type="कर्मधारय" sutra="विशेषणं विशेष्येण बहुलम् (२.१.५७)" />
+          <Samasta word="आहिताग्निः" vigraha="आहितः अग्निः येन सः" type="बहुव्रीहि" sutra="वाऽऽहिताग्न्यादिषु (२.२.३७)" />
+        </Samasa>
       </Shloka>
       <Shloka number="3" id="ys-0679">
         <SanskritText>सप्तमाद्दशमाद्वापि ज्ञातयोऽभ्युपयन्त्यपः। अप नः शोशुचदघमनेन पितृदिङ्मुखाः॥</SanskritText>
@@ -32124,11 +32174,39 @@
         </Padaccheda>
         <Anvaya>सप्तमात् दशमात् वा अपि ज्ञातयः पितृदिङ्मुखाः ‘अप नः शोशुचदघम्’ अनेन (मन्त्रेण) अपः अभ्युपयन्ति।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या, न-विपुला" source="computed" pattern="ऽ।ऽ।।ऽऽऽ | ऽ।ऽ।।ऽ।ऽ | ।।ऽऽ।।।। | ।ऽ।।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">सप्तमात् दशमात् वा अपि = सातवीं या दसवीं (पीढ़ी) तक के; ज्ञातयः = बन्धु; पितृदिङ्मुखाः = पितरों की दिशा (दक्षिण) की ओर मुँह करके; अप नः शोशुचत् अघम् अनेन = ‘अप नः शोशुचदघम्’ इस (मन्त्र) से; अपः अभ्युपयन्ति = जल में प्रवेश करते हैं (स्नान करते हैं)</Padartha>
+        <Meaning lang="hi" source="ai-draft">सातवीं या दसवीं पीढ़ी तक के बन्धु दक्षिण दिशा की ओर मुँह करके ‘अप नः शोशुचदघम्’ (हमारा पाप दूर हो) इस मन्त्र के साथ जल में (स्नान के लिए) प्रवेश करते हैं।</Meaning>
+        <Meaning lang="en" source="ai-draft">Kinsmen up to the seventh or tenth (generation), facing the south (the direction of the ancestors), enter the water with the mantra ‘apa naḥ śośucad agham’ (may our sin be burnt away).</Meaning>
+        <Meaning lang="te" source="ai-draft">ఏడవ లేదా పదవ తరం వరకు బంధువులు దక్షిణ దిశ వైపు ముఖం పెట్టి ‘అప నః శోశుచదఘమ్’ (మా పాపం తొలగిపోవుగాక) అనే మంత్రంతో నీటిలో (స్నానానికి) ప్రవేశిస్తారు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">‘अप नः शोशुचदघम्’ — ऋग्वेद १.९७.१ का मन्त्र; ‘शोशुचत्’ वैदिक यङ्लुगन्त/लेट् रूप है। आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">‘Apa naḥ śośucad agham’ — Ṛgveda 1.97.1; ‘śośucat’ is a Vedic intensive/subjunctive form. The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">‘అప నః శోశుచదఘమ్’ — ఋగ్వేదం 1.97.1 మంత్రం; ‘శోశుచత్’ వైదిక యఙ్లుగంత/లేట్ రూపం. ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="सप्तमात्" type="सुबन्त" base="सप्तम" linga="पुं" vibhakti="पञ्चमी" vachana="एक" karaka="मर्यादा" sutra="आङ् मर्यादावचने (१.४.८९); पञ्चम्यपाङ्परिभिः (२.३.१०)" />
+          <Pada form="दशमात्" type="सुबन्त" base="दशम" linga="पुं" vibhakti="पञ्चमी" vachana="एक" karaka="मर्यादा" sutra="आङ् मर्यादावचने (१.४.८९); पञ्चम्यपाङ्परिभिः (२.३.१०)" />
+          <Pada form="वा" type="अव्यय" base="वा" karaka="विकल्प" />
+          <Pada form="अपि" type="अव्यय" base="अपि" karaka="समुच्चय" />
+          <Pada form="ज्ञातयः" type="सुबन्त" base="ज्ञाति" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="अभ्युपयन्ति" type="तिङन्त" base="अभि + उप + इ" dhatu="इण् गतौ" gana="अदादि" pada="परस्मैपद" lakara="लट्" purusha="प्रथम" vachana="बहु" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३); इणो यण् (६.४.८१)" />
+          <Pada form="अपः" type="सुबन्त" base="अप्" linga="स्त्री" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="अप" type="अव्यय" base="अप" karaka="उपसर्ग (वैदिक व्यवहित)" sutra="व्यवहिताश्च (१.४.८२)" />
+          <Pada form="नः" type="सुबन्त (सर्वनाम)" base="अस्मद्" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" note="बहुवचनस्य वस्नसौ (८.१.२१)।" />
+          <Pada form="शोशुचत्" type="तिङन्त" base="शुच्" dhatu="शुच शोके" gana="भ्वादि" pada="परस्मैपद" lakara="लेट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="लेटोऽडाटौ (३.४.९४) — वैदिक; यङ्लुक् (वैदिक)" />
+          <Pada form="अघम्" type="सुबन्त" base="अघ" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="अनेन" type="सुबन्त (सर्वनाम)" base="इदम्" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+          <Pada form="पितृदिङ्मुखाः" type="सुबन्त" base="पितृदिङ्मुख" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विशेषण" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="सप्तमाद्दशमाद्वापि" split="सप्तमात् + दशमात् + वा + अपि" type="जश्त्व; दीर्घ" sutra="झलां जशोऽन्ते (८.२.३९); अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="ज्ञातयोऽभ्युपयन्त्यपः" split="ज्ञातयः + अभ्युपयन्ति + अपः" type="पूर्वरूप; यण्" sutra="ससजुषो रुः (८.२.६६); अतो रोरप्लुतादप्लुते (६.१.११३); आद्गुणः (६.१.८७); एङः पदान्तादति (६.१.१०९); इको यणचि (६.१.७७)" />
+          <Sandhiccheda result="शोशुचदघमनेन" split="शोशुचत् + अघम् + अनेन" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="पितृदिङ्मुखाः" split="पितृदिक् + मुखाः" type="अनुनासिक" sutra="यरोऽनुनासिकेऽनुनासिको वा (८.४.४५)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="पितृदिङ्मुखाः" vigraha="पितृदिशि मुखं येषां ते" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+          <Samasta word="पितृदिक्" vigraha="पितॄणां दिक्" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="4" id="ys-0680">
         <SanskritText>एवं मातामहाचार्यप्रेतानामुदकक्रिया। कामोदकं सखिप्रत्तास्वस्रीयश्वशुरर्त्विजाम्॥</SanskritText>
@@ -32141,11 +32219,31 @@
         </Padaccheda>
         <Anvaya>एवं मातामहाचार्यप्रेतानाम् उदकक्रिया; सखिप्रत्तास्वस्रीयश्वशुरर्त्विजां कामोदकम्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽऽ।ऽऽऽ | ऽऽऽ।।ऽ।ऽ | ऽऽ।ऽ।ऽऽऽ | ऽऽऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">एवम् = इसी प्रकार; मातामह-आचार्य-प्रेतानाम् उदकक्रिया = (मृत) नाना और आचार्य के लिए जलदान (अनिवार्य); सखि-प्रत्ता-स्वस्रीय-श्वशुर-ऋत्विजाम् = मित्र, विवाहित पुत्री, भाँजे, ससुर और ऋत्विज के लिए; कामोदकम् = इच्छानुसार जलदान</Padartha>
+        <Meaning lang="hi" source="ai-draft">इसी प्रकार नाना और आचार्य की मृत्यु पर (उन्हें) जलदान किया जाए; और मित्र, विवाहित पुत्री, भाँजे, ससुर तथा ऋत्विज के लिए जलदान इच्छानुसार (ऐच्छिक) है।</Meaning>
+        <Meaning lang="en" source="ai-draft">In the same way water is offered for a deceased maternal grandfather and teacher; for a friend, a married daughter, a sister's son, a father-in-law and an officiating priest, the offering is optional.</Meaning>
+        <Meaning lang="te" source="ai-draft">అదే విధంగా మరణించిన మాతామహునికి, ఆచార్యునికి జలదానం చేయాలి; మిత్రుడు, వివాహిత కుమార్తె, మేనల్లుడు, మామ, ఋత్విజునికి జలదానం ఐచ్ఛికం.</Meaning>
+        <Explanation lang="hi" source="ai-draft">आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="एवम्" type="अव्यय" base="एवम्" karaka="प्रकार" />
+          <Pada form="मातामहाचार्यप्रेतानाम्" type="सुबन्त" base="मातामहाचार्यप्रेत" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="उदकक्रिया" type="सुबन्त" base="उदकक्रिया" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="कामोदकम्" type="सुबन्त" base="कामोदक" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="सखिप्रत्तास्वस्रीयश्वशुरर्त्विजाम्" type="सुबन्त" base="सखिप्रत्तास्वस्रीयश्वशुरर्त्विज्" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="मातामहाचार्य" split="मातामह + आचार्य" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="कामोदकम्" split="काम + उदकम्" type="गुण" sutra="आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="श्वशुरर्त्विजाम्" split="श्वशुर + ऋत्विजाम्" type="गुण (अर्)" sutra="आद्गुणः (६.१.८७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="मातामहाचार्यप्रेताः" vigraha="मातामहाः आचार्याः च प्रेताः" type="कर्मधारय (द्वन्द्वगर्भ)" sutra="विशेषणं विशेष्येण बहुलम् (२.१.५७)" />
+          <Samasta word="कामोदकम्" vigraha="कामतः उदकम्" type="मध्यमपदलोपी तत्पुरुष" sutra="शाकपार्थिवादीनां… (वार्तिक)" />
+          <Samasta word="सखि…ऋत्विजः" vigraha="सखा च प्रत्ता च स्वस्रीयः च श्वशुरः च ऋत्विक् च" type="इतरेतर द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+        </Samasa>
       </Shloka>
       <Shloka number="5" id="ys-0681">
         <SanskritText>सकृत्प्रसिञ्चन्त्युदकं नामगोत्रेण वाग्यताः। न ब्रह्मचारिणः कुर्युरुदकं पतितास्तथा॥</SanskritText>
@@ -32164,11 +32262,37 @@
         </Padaccheda>
         <Anvaya>वाग्यताः नामगोत्रेण सकृत् उदकं प्रसिञ्चन्ति; ब्रह्मचारिणः तथा पतिताः उदकं न कुर्युः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="भ-विपुला, पथ्या" source="computed" pattern="।ऽ।ऽऽ।।ऽ | ऽ।ऽऽ।ऽ।ऽ | ऽऽ।ऽ।ऽऽ। | ।।ऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">वाग्यताः = मौन रहकर; नामगोत्रेण = (मृतक के) नाम और गोत्र (का उच्चारण करके); सकृत् उदकम् प्रसिञ्चन्ति = एक बार जल छोड़ते हैं; ब्रह्मचारिणः तथा पतिताः = ब्रह्मचारी और पतित; उदकम् न कुर्युः = जलदान न करें</Padartha>
+        <Meaning lang="hi" source="ai-draft">(बन्धु) मौन रहकर (मृतक का) नाम और गोत्र बोलते हुए एक बार जल अर्पित करते हैं; ब्रह्मचारी और पतित (व्यक्ति) जलदान न करें।</Meaning>
+        <Meaning lang="en" source="ai-draft">Silent, they pour out water once, uttering (the deceased's) name and gotra; celibate students and outcastes should not offer water.</Meaning>
+        <Meaning lang="te" source="ai-draft">(బంధువులు) మౌనంగా (మృతుని) పేరు, గోత్రం చెబుతూ ఒకసారి నీరు విడుస్తారు; బ్రహ్మచారులు, పతితులు జలదానం చేయరాదు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="सकृत्" type="अव्यय" base="सकृत्" karaka="काल" />
+          <Pada form="प्रसिञ्चन्ति" type="तिङन्त" base="प्र + सिच्" dhatu="षिच क्षरणे" gana="तुदादि" pada="परस्मैपद" lakara="लट्" purusha="प्रथम" vachana="बहु" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३); शे मुचादीनाम् (७.१.५९)" />
+          <Pada form="उदकम्" type="सुबन्त" base="उदक" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="नामगोत्रेण" type="सुबन्त" base="नामगोत्र" linga="नपुं" vibhakti="तृतीया" vachana="एक" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+          <Pada form="वाग्यताः" type="सुबन्त" base="वाग्यत" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विशेषण" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="ब्रह्मचारिणः" type="सुबन्त" base="ब्रह्मचारिन्" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="कुर्युः" type="तिङन्त" base="कृ" dhatu="डुकृञ् करणे" gana="तनादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="बहु" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="उदकम्" type="सुबन्त" base="उदक" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="पतिताः" type="सुबन्त" base="पतित" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तथा" type="अव्यय" base="तथा" karaka="समुच्चय" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="सकृत्प्रसिञ्चन्त्युदकम्" split="सकृत् + प्रसिञ्चन्ति + उदकम्" type="यण्" sutra="इको यणचि (६.१.७७)" />
+          <Sandhiccheda result="वाग्यताः" split="वाक् + यताः" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="कुर्युरुदकम्" split="कुर्युः + उदकम्" type="रुत्व" sutra="ससजुषो रुः (८.२.६६) — र् शेष" />
+          <Sandhiccheda result="पतितास्तथा" split="पतिताः + तथा" type="स्" sutra="विसर्जनीयस्य सः (८.३.३४)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="नामगोत्रम्" vigraha="नाम च गोत्रं च" type="समाहार द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+          <Samasta word="वाग्यताः" vigraha="यता वाक् यैः ते" type="बहुव्रीहि" sutra="वाऽऽहिताग्न्यादिषु (२.२.३७)" />
+        </Samasa>
       </Shloka>
       <Shloka number="6" id="ys-0682">
         <SanskritText>पाखण्ड्यनाश्रिताः स्तेना भर्तृघ्न्यः कामगादिकाः। सुराप्य आत्मत्यागिन्यो नाशौचोदकभाजनाः॥</SanskritText>
@@ -32185,11 +32309,35 @@
         </Padaccheda>
         <Anvaya>पाखण्डी अनाश्रिताः स्तेनाः भर्तृघ्न्यः कामगादिकाः सुराप्यः आत्मत्यागिन्यः (च) आशौचोदकभाजनाः न।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या, म-विपुला" source="computed" pattern="ऽऽ।ऽ।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ | ।ऽ।ऽऽऽऽऽ | ऽऽऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">पाखण्डी = (वेद-विरोधी) पाखण्डी; अनाश्रिताः = (किसी) आश्रम में न रहने वाले; स्तेनाः = चोर; भर्तृघ्न्यः = पति की हत्या करने वाली स्त्रियाँ; कामगादिकाः = स्वेच्छाचारिणी आदि; सुराप्यः = मद्य पीने वाली; आत्मत्यागिन्यः = आत्महत्या करने वाले; आशौचोदकभाजनाः न = आशौच और जलदान के पात्र नहीं</Padartha>
+        <Meaning lang="hi" source="ai-draft">(ग्रन्थ के अनुसार) पाखण्डी, किसी आश्रम में न रहने वाले, चोर, पति की हत्या करने वाली, स्वेच्छाचारिणी, मद्य पीने वाली स्त्रियाँ और आत्महत्या करने वाले — इनके लिए आशौच और जलदान नहीं होता।</Meaning>
+        <Meaning lang="en" source="ai-draft">(According to the text) heretics, those outside any āśrama, thieves, women who killed their husbands, wanton women and the like, women who drink liquor, and those who took their own lives receive no observance of impurity or water-offering.</Meaning>
+        <Meaning lang="te" source="ai-draft">(గ్రంథం ప్రకారం) పాఖండులు, ఏ ఆశ్రమంలోనూ లేనివారు, దొంగలు, భర్తను చంపిన స్త్రీలు, స్వేచ్ఛాచారిణులు, మద్యం తాగే స్త్రీలు, ఆత్మహత్య చేసుకున్నవారు — వీరికి ఆశౌచం, జలదానం లేవు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">किन मृतकों के लिए अन्त्येष्टि-कर्म नहीं — ग्रन्थ-काल की धारणा। आत्महत्या से मृत व्यक्ति के प्रति यह कठोरता आज स्वीकार्य नहीं मानी जाती; आधुनिक दृष्टि में यह करुणा और मानसिक स्वास्थ्य-सहायता का विषय है। आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">For whom funeral rites are withheld — a view of the text's time. Such severity towards those who die by suicide is not accepted today; it is now seen as a matter calling for compassion and mental-health support. The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">ఎవరికి అంత్యక్రియా కర్మలు లేవు — గ్రంథకాలపు దృష్టి. ఆత్మహత్యతో మరణించినవారి పట్ల ఈ కఠినత్వం నేడు ఆమోదయోగ్యం కాదు; ఆధునిక దృష్టిలో ఇది కరుణ, మానసిక ఆరోగ్య సహాయానికి సంబంధించిన విషయం. ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="पाखण्डी" type="सुबन्त" base="पाखण्डिन्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" note="पदच्छेद में पृथक्; मूल में ‘पाखण्ड्यनाश्रिताः’।" />
+          <Pada form="अनाश्रिताः" type="सुबन्त" base="अनाश्रित" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="स्तेनाः" type="सुबन्त" base="स्तेन" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="भर्तृघ्न्यः" type="सुबन्त" base="भर्तृघ्नी" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="कामगादिकाः" type="सुबन्त" base="कामगादिका" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="सुराप्यः" type="सुबन्त" base="सुरापी" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="आत्मत्यागिन्यः" type="सुबन्त" base="आत्मत्यागिनी" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="आशौचोदकभाजनाः" type="सुबन्त" base="आशौचोदकभाजन" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="पाखण्ड्यनाश्रिताः" split="पाखण्डी + अनाश्रिताः" type="यण्" sutra="इको यणचि (६.१.७७)" />
+          <Sandhiccheda result="स्तेना भर्तृघ्न्यः" split="स्तेनाः + भर्तृघ्न्यः" type="विसर्ग-लोप" sutra="भोभगोअघोअपूर्वस्य योऽशि (८.३.१७); हलि सर्वेषाम् (८.३.२२)" />
+          <Sandhiccheda result="सुराप्य आत्मत्यागिन्यो नाशौचोदक" split="सुराप्यः + आत्म… + आत्मत्यागिन्यः + न + आशौच + उदक" type="विसर्ग-लोप; उत्व; दीर्घ; गुण" sutra="भोभगोअघोअपूर्वस्य योऽशि (८.३.१७); हलि सर्वेषाम् (८.३.२२); ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७); अकः सवर्णे दीर्घः (६.१.१०१); आद्गुणः (६.१.८७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="भर्तृघ्नी" vigraha="भर्तारं हन्ति इति" type="उपपद तत्पुरुष" sutra="अमनुष्यकर्तृके च (३.२.५३) — बाहुलक" />
+          <Samasta word="सुरापी" vigraha="सुरां पिबति इति" type="उपपद तत्पुरुष" sutra="सुपि स्थः (३.२.४) — बाहुलक, आतोऽनुपसर्गे कः (३.२.३)" />
+          <Samasta word="आशौचोदकभाजनाः" vigraha="आशौचस्य उदकस्य च भाजनानि" type="षष्ठी तत्पुरुष (द्वन्द्वगर्भ)" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="7" id="ys-0683">
         <SanskritText>कृतोदकान्समुत्तीर्णान्मृदुशाद्वलसंस्थितान्। स्नातानपवदेयुस्तानितिहासैः पुरातनैः॥</SanskritText>
@@ -32205,11 +32353,32 @@
         </Padaccheda>
         <Anvaya>कृतोदकान् समुत्तीर्णान् स्नातान् मृदुशाद्वलसंस्थितान् तान् पुरातनैः इतिहासैः अपवदेयुः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽ।ऽ।ऽऽऽ | ।।ऽ।।ऽ।ऽ | ऽऽ।।।ऽऽऽ | ।।ऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">कृतोदकान् = जलदान कर चुके; समुत्तीर्णान् = (जल से) बाहर निकले; स्नातान् = स्नान किए हुए; मृदुशाद्वलसंस्थितान् = कोमल घास पर बैठे; तान् = उन (शोकाकुल बन्धुओं) को; पुरातनैः इतिहासैः अपवदेयुः = (वृद्ध जन) प्राचीन कथाओं द्वारा (शोक से) विरत करें</Padartha>
+        <Meaning lang="hi" source="ai-draft">जलदान और स्नान करके जल से निकले और कोमल घास पर बैठे उन (शोकाकुल) बन्धुओं को (वृद्ध जन) प्राचीन कथाओं से सान्त्वना देकर शोक से विरत करें।</Meaning>
+        <Meaning lang="en" source="ai-draft">When they have offered water, bathed and come out, and are seated on soft grass, (the elders) should console them with ancient stories, turning them from grief.</Meaning>
+        <Meaning lang="te" source="ai-draft">జలదానం, స్నానం చేసి నీటి నుండి బయటకు వచ్చి మెత్తని గడ్డిపై కూర్చున్న ఆ (శోకార్తులైన) బంధువులను (పెద్దలు) ప్రాచీన కథలతో ఓదార్చి శోకం నుండి మళ్ళించాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">शोकाकुल बन्धुओं को सान्त्वना (३.७–३.११) — जीवन की नश्वरता पर विचार। आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Consoling the mourners (3.7–3.11) — reflections on the transience of life. The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">శోకార్తులైన బంధువులకు సాంత్వనం (3.7–3.11) — జీవిత అశాశ్వతతపై చింతన. ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="कृतोदकान्" type="सुबन्त" base="कृतोदक" linga="पुं" vibhakti="द्वितीया" vachana="बहु" karaka="विशेषण" />
+          <Pada form="समुत्तीर्णान्" type="सुबन्त" base="समुत्तीर्ण" linga="पुं" vibhakti="द्वितीया" vachana="बहु" karaka="विशेषण" />
+          <Pada form="मृदुशाद्वलसंस्थितान्" type="सुबन्त" base="मृदुशाद्वलसंस्थित" linga="पुं" vibhakti="द्वितीया" vachana="बहु" karaka="विशेषण" />
+          <Pada form="स्नातान्" type="सुबन्त" base="स्नात" linga="पुं" vibhakti="द्वितीया" vachana="बहु" karaka="विशेषण" />
+          <Pada form="अपवदेयुः" type="तिङन्त" base="अप + वद्" dhatu="वद व्यक्तायां वाचि" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="बहु" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="तान्" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="इतिहासैः" type="सुबन्त" base="इतिहास" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+          <Pada form="पुरातनैः" type="सुबन्त" base="पुरातन" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="विशेषण" sutra="सायंचिरंप्राह्णेप्रगेऽव्ययेभ्यष्ट्युट्युलौ तुट् च (४.३.२३)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="कृतोदकान्" split="कृत + उदकान्" type="गुण" sutra="आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="स्नातानपवदेयुस्तानितिहासैः" split="स्नातान् + अपवदेयुः + तान् + इतिहासैः" type="स्" sutra="विसर्जनीयस्य सः (८.३.३४)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="कृतोदकाः" vigraha="कृतम् उदकं यैः ते" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+          <Samasta word="मृदुशाद्वलसंस्थिताः" vigraha="मृदुशाद्वले संस्थिताः" type="सप्तमी तत्पुरुष" sutra="सप्तमी शौण्डैः (२.१.४०) — बाहुलक" />
+        </Samasa>
       </Shloka>
       <Shloka number="8" id="ys-0684">
         <SanskritText>मानुष्ये कदलीस्तम्भनिःसारे सारमार्गणम्। करोति यः स सम्मूढो जलबुद्बुदसंनिभे॥</SanskritText>
@@ -32225,11 +32394,32 @@
         </Padaccheda>
         <Anvaya>कदलीस्तम्भनिःसारे जलबुद्बुदसंनिभे मानुष्ये यः सारमार्गणं करोति, सः सम्मूढः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽ।।ऽऽ। | ऽऽऽऽ।ऽ।। | ।ऽ।ऽ।ऽऽऽ | ।।ऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">कदलीस्तम्भनिःसारे = केले के तने के समान सारहीन; जलबुद्बुदसंनिभे = जल के बुलबुले के समान (क्षणिक); मानुष्ये = मनुष्य-जीवन में; यः सारमार्गणम् करोति = जो सार (स्थायित्व) खोजता है; सः सम्मूढः = वह मूर्ख है</Padartha>
+        <Meaning lang="hi" source="ai-draft">केले के तने के समान सारहीन और जल के बुलबुले के समान क्षणिक इस मनुष्य-जीवन में जो सार (स्थायित्व) खोजता है, वह मोहग्रस्त है।</Meaning>
+        <Meaning lang="en" source="ai-draft">He who seeks substance in human life — hollow like a plantain stem and fleeting like a bubble on water — is deluded.</Meaning>
+        <Meaning lang="te" source="ai-draft">అరటి కాండంలా సారహీనమైన, నీటి బుడగలా క్షణికమైన ఈ మానవ జీవితంలో సారం (శాశ్వతత్వం) వెతికేవాడు మోహగ్రస్తుడు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">शोकाकुल बन्धुओं को सान्त्वना (३.७–३.११) — जीवन की नश्वरता पर विचार। आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Consoling the mourners (3.7–3.11) — reflections on the transience of life. The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">శోకార్తులైన బంధువులకు సాంత్వనం (3.7–3.11) — జీవిత అశాశ్వతతపై చింతన. ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="मानुष्ये" type="सुबन्त" base="मानुष्य" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="विषय" />
+          <Pada form="कदलीस्तम्भनिःसारे" type="सुबन्त" base="कदलीस्तम्भनिःसार" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="विशेषण" />
+          <Pada form="सारमार्गणम्" type="सुबन्त" base="सारमार्गण" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="करोति" type="तिङन्त" base="कृ" dhatu="डुकृञ् करणे" gana="तनादि" pada="परस्मैपद" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३)" />
+          <Pada form="यः" type="सुबन्त (सर्वनाम)" base="यद्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="सः" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="सम्मूढः" type="सुबन्त" base="सम्मूढ" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="जलबुद्बुदसंनिभे" type="सुबन्त" base="जलबुद्बुदसंनिभ" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="विशेषण" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="स सम्मूढो जल" split="सः + सम्मूढः + जल" type="सु-लोप; उत्व" sutra="एतत्तदोः सुलोपोऽकोरनञ्समासे हलि (६.१.१३२); ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="कदलीस्तम्भनिःसारम्" vigraha="कदलीस्तम्भवत् निःसारम्" type="उपमान कर्मधारय" sutra="उपमानानि सामान्यवचनैः (२.१.५५)" />
+          <Samasta word="सारमार्गणम्" vigraha="सारस्य मार्गणम्" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="जलबुद्बुदसंनिभम्" vigraha="जलबुद्बुदेन संनिभम्" type="तृतीया तत्पुरुष" sutra="कर्तृकरणे कृता बहुलम् (२.१.३२)" />
+        </Samasa>
       </Shloka>
       <Shloka number="9" id="ys-0685">
         <SanskritText>पञ्चधा संभृतः कायो यदि पञ्चत्वमागतः। कर्मभिः स्वशरीरोत्थैस्तत्र का परिदेवना॥</SanskritText>
@@ -32248,11 +32438,34 @@
         </Padaccheda>
         <Anvaya>पञ्चधा संभृतः कायः स्वशरीरोत्थैः कर्मभिः यदि पञ्चत्वम् आगतः, तत्र का परिदेवना।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽ।ऽऽ।ऽऽऽ | ।।ऽऽ।ऽ।ऽ | ऽ।ऽ।।ऽऽऽ | ऽ।ऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">पञ्चधा संभृतः कायः = पाँच (महाभूतों) से बना शरीर; स्वशरीरोत्थैः कर्मभिः = अपने शरीर से किए कर्मों के कारण; यदि पञ्चत्वम् आगतः = यदि पंचत्व (पाँच भूतों में विलय, मृत्यु) को प्राप्त हुआ; तत्र का परिदेवना = तो उसमें शोक कैसा</Padartha>
+        <Meaning lang="hi" source="ai-draft">पाँच महाभूतों से बना शरीर अपने ही कर्मों के कारण यदि फिर पाँच भूतों में मिल गया (मृत्यु हुई), तो उसमें शोक कैसा?</Meaning>
+        <Meaning lang="en" source="ai-draft">If the body, made of the five elements, has returned to the five (died) through the deeds done in it, why lament?</Meaning>
+        <Meaning lang="te" source="ai-draft">పంచభూతాలతో ఏర్పడిన శరీరం తన కర్మల వల్లనే మళ్ళీ పంచభూతాలలో కలిస్తే (మరణిస్తే), దానికి శోకమెందుకు?</Meaning>
+        <Explanation lang="hi" source="ai-draft">शोकाकुल बन्धुओं को सान्त्वना (३.७–३.११) — जीवन की नश्वरता पर विचार। आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Consoling the mourners (3.7–3.11) — reflections on the transience of life. The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">శోకార్తులైన బంధువులకు సాంత్వనం (3.7–3.11) — జీవిత అశాశ్వతతపై చింతన. ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="पञ्चधा" type="अव्यय" base="पञ्चधा" karaka="प्रकार" sutra="संख्याया विधार्थे धा (५.३.४२)" />
+          <Pada form="संभृतः" type="कृदन्त" base="सम् + भृ" dhatu="डुभृञ् धारणपोषणयोः" gana="जुहोत्यादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="कायः" type="सुबन्त" base="काय" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="यदि" type="अव्यय" base="यदि" karaka="शर्त" />
+          <Pada form="पञ्चत्वम्" type="सुबन्त" base="पञ्चत्व" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="तस्य भावस्त्वतलौ (५.१.११९)" />
+          <Pada form="आगतः" type="कृदन्त" base="आ + गम्" dhatu="गम्लृ गतौ" gana="भ्वादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="कर्मभिः" type="सुबन्त" base="कर्मन्" linga="नपुं" vibhakti="तृतीया" vachana="बहु" karaka="हेतु" />
+          <Pada form="स्वशरीरोत्थैः" type="सुबन्त" base="स्वशरीरोत्थ" linga="नपुं" vibhakti="तृतीया" vachana="बहु" karaka="विशेषण" />
+          <Pada form="तत्र" type="अव्यय" base="तत्र" karaka="विषय" />
+          <Pada form="का" type="सुबन्त (सर्वनाम)" base="किम्" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="परिदेवना" type="सुबन्त" base="परिदेवना" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="कायो यदि" split="कायः + यदि" type="उत्व" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="स्वशरीरोत्थैस्तत्र" split="स्वशरीर + उत्थैः + तत्र" type="गुण; स्" sutra="आद्गुणः (६.१.८७); विसर्जनीयस्य सः (८.३.३४)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="स्वशरीरोत्थानि" vigraha="स्वशरीरात् उत्थितानि" type="पञ्चमी तत्पुरुष" sutra="पञ्चमी भयेन (२.१.३७) — बाहुलक" />
+        </Samasa>
       </Shloka>
       <Shloka number="10" id="ys-0686">
         <SanskritText>गन्त्री वसुमती नाशमुदधिर्दैवतानि च। फेनप्रख्यः कथं नाशं मर्त्यलोको न यास्यति॥</SanskritText>
@@ -32272,11 +32485,36 @@
         </Padaccheda>
         <Anvaya>वसुमती उदधिः दैवतानि च नाशं गन्त्री; फेनप्रख्यः मर्त्यलोकः कथं नाशं न यास्यति।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽ।।।ऽऽ। | ।।ऽऽ।ऽ।। | ऽऽऽऽ।ऽऽऽ | ऽ।ऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">वसुमती = पृथ्वी; उदधिः = समुद्र; दैवतानि च = और देवता (भी); नाशम् गन्त्री = नाश को प्राप्त होने वाले हैं; फेनप्रख्यः मर्त्यलोकः = फेन के समान (नश्वर) मनुष्य-लोक; कथम् नाशम् न यास्यति = कैसे नष्ट नहीं होगा</Padartha>
+        <Meaning lang="hi" source="ai-draft">जब पृथ्वी, समुद्र और देवता भी नष्ट होने वाले हैं, तो फेन के समान (क्षणभंगुर) यह मर्त्यलोक कैसे नष्ट नहीं होगा?</Meaning>
+        <Meaning lang="en" source="ai-draft">The earth, the ocean and even the gods will perish; how then shall the mortal world, like foam, not perish?</Meaning>
+        <Meaning lang="te" source="ai-draft">భూమి, సముద్రం, దేవతలు కూడా నశించేవారే అయినప్పుడు, నురుగులా (క్షణభంగురమైన) ఈ మర్త్యలోకం ఎలా నశించకుండా ఉంటుంది?</Meaning>
+        <Explanation lang="hi" source="ai-draft">शोकाकुल बन्धुओं को सान्त्वना (३.७–३.११) — जीवन की नश्वरता पर विचार। आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Consoling the mourners (3.7–3.11) — reflections on the transience of life. The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">శోకార్తులైన బంధువులకు సాంత్వనం (3.7–3.11) — జీవిత అశాశ్వతతపై చింతన. ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="गन्त्री" type="सुबन्त" base="गन्त्री" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="ऋन्नेभ्यो ङीप् (४.१.५); लुटः प्रथमस्य डारौरसः (२.४.८५)" note="तृच्-प्रत्ययान्त, भविष्यदर्थ।" />
+          <Pada form="वसुमती" type="सुबन्त" base="वसुमती" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="नाशम्" type="सुबन्त" base="नाश" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="उदधिः" type="सुबन्त" base="उदधि" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="दैवतानि" type="सुबन्त" base="दैवत" linga="नपुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="फेनप्रख्यः" type="सुबन्त" base="फेनप्रख्य" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="कथम्" type="अव्यय" base="कथम्" karaka="प्रश्न" />
+          <Pada form="नाशम्" type="सुबन्त" base="नाश" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="मर्त्यलोकः" type="सुबन्त" base="मर्त्यलोक" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="यास्यति" type="तिङन्त" base="या" dhatu="या प्रापणे" gana="अदादि" pada="परस्मैपद" lakara="लृट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="लृट् शेषे च (३.३.१३)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="नाशमुदधिर्दैवतानि" split="नाशम् + उदधिः + दैवतानि" type="रुत्व" sutra="ससजुषो रुः (८.२.६६) — र् शेष" />
+          <Sandhiccheda result="मर्त्यलोको न" split="मर्त्यलोकः + न" type="उत्व" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="फेनप्रख्यः" vigraha="फेनेन प्रख्यः (सदृशः)" type="तृतीया तत्पुरुष" sutra="कर्तृकरणे कृता बहुलम् (२.१.३२)" />
+          <Samasta word="मर्त्यलोकः" vigraha="मर्त्यानां लोकः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="11" id="ys-0687">
         <SanskritText>श्लेष्माश्रु बान्धवैर्मुक्तं प्रेतो भुङ्क्ते यतोऽवशः। अतो न रोदितव्यं हि क्रियाः कार्याः स्वशक्तितः॥</SanskritText>
@@ -32298,11 +32536,40 @@
         </Padaccheda>
         <Anvaya>यतः बान्धवैः मुक्तं श्लेष्माश्रु प्रेतः अवशः भुङ्क्ते, अतः न रोदितव्यं हि; स्वशक्तितः क्रियाः कार्याः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽ।ऽ।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ | ।ऽ।ऽ।ऽऽऽ | ।ऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">यतः = क्योंकि; बान्धवैः मुक्तम् श्लेष्माश्रु = बन्धुओं द्वारा बहाए कफ और आँसू; प्रेतः अवशः भुङ्क्ते = मृतात्मा विवश होकर भोगता है; अतः न रोदितव्यम् हि = इसलिए रोना नहीं चाहिए; स्वशक्तितः क्रियाः कार्याः = अपनी शक्ति के अनुसार (अन्त्येष्टि की) क्रियाएँ करनी चाहिए</Padartha>
+        <Meaning lang="hi" source="ai-draft">क्योंकि बन्धुओं द्वारा बहाए गए आँसू और कफ मृतात्मा को विवश होकर भोगने पड़ते हैं (ऐसी मान्यता है), इसलिए रोना नहीं चाहिए; अपनी शक्ति के अनुसार (अन्त्येष्टि की) क्रियाएँ करनी चाहिए।</Meaning>
+        <Meaning lang="en" source="ai-draft">Since the departed is helplessly made to partake of the tears and phlegm shed by relatives (as is believed), one should not weep; rites should be performed according to one's means.</Meaning>
+        <Meaning lang="te" source="ai-draft">బంధువులు కార్చే కన్నీళ్ళు, కఫాన్ని మృతాత్మ నిస్సహాయంగా అనుభవించవలసి వస్తుంది (అనే నమ్మకం), కాబట్టి ఏడవరాదు; తమ శక్తి మేరకు (అంత్యక్రియా) కర్మలు చేయాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">शोक के स्थान पर कर्तव्य पर ध्यान — सान्त्वना का समापन। आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Turning from grief to duty — the consolation ends. The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">శోకానికి బదులు కర్తవ్యంపై దృష్టి — సాంత్వన ముగింపు. ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="श्लेष्माश्रु" type="सुबन्त" base="श्लेष्माश्रु" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्म (प्रथमा-रूप)" note="समाहार द्वन्द्व; अर्थतः कर्म।" />
+          <Pada form="बान्धवैः" type="सुबन्त" base="बान्धव" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="कर्ता (अनुक्त)" />
+          <Pada form="मुक्तम्" type="सुबन्त" base="मुक्त" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="प्रेतः" type="सुबन्त" base="प्रेत" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="भुङ्क्ते" type="तिङन्त" base="भुज्" dhatu="भुज पालनाभ्यवहारयोः" gana="रुधादि" pada="आत्मनेपद" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३); भुजोऽनवने (१.३.६६)" />
+          <Pada form="यतः" type="अव्यय" base="यतः" karaka="हेतु" />
+          <Pada form="अवशः" type="सुबन्त" base="अवश" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="अतः" type="अव्यय" base="अतः" karaka="हेतु" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="रोदितव्यम्" type="कृदन्त" base="रुद्" dhatu="रुदिर् अश्रुविमोचने" gana="अदादि" pratyaya="तव्यत्" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय (भाववाच्य)" />
+          <Pada form="हि" type="अव्यय" base="हि" karaka="अवधारण" />
+          <Pada form="क्रियाः" type="सुबन्त" base="क्रिया" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="कर्म (उक्त)" />
+          <Pada form="कार्याः" type="कृदन्त" base="कृ" dhatu="डुकृञ् करणे" gana="तनादि" pratyaya="ण्यत्" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="ऋहलोर्ण्यत् (३.१.१२४)" />
+          <Pada form="स्वशक्तितः" type="अव्यय" base="स्वशक्तितः" karaka="प्रकार (तसि)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="श्लेष्माश्रु" split="श्लेष्म + अश्रु" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="बान्धवैर्मुक्तम्" split="बान्धवैः + मुक्तम्" type="रुत्व" sutra="ससजुषो रुः (८.२.६६) — र् शेष" />
+          <Sandhiccheda result="प्रेतो भुङ्क्ते यतोऽवशः" split="प्रेतः + भुङ्क्ते + यतः + अवशः" type="उत्व; पूर्वरूप" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७); ससजुषो रुः (८.२.६६); अतो रोरप्लुतादप्लुते (६.१.११३); आद्गुणः (६.१.८७); एङः पदान्तादति (६.१.१०९)" />
+          <Sandhiccheda result="अतो न" split="अतः + न" type="उत्व" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="श्लेष्माश्रु" vigraha="श्लेष्म च अश्रु च" type="समाहार द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+          <Samasta word="अवशः" vigraha="न वशः" type="नञ् तत्पुरुष" sutra="नञ् (२.२.६)" />
+        </Samasa>
       </Shloka>
       <Shloka number="12" id="ys-0688">
         <SanskritText>इति संश्रुत्य गच्छेयुर्गृहं बालपुरःसराः। विदश्य निम्बपत्राणि नियता द्वारि वेश्मनः॥</SanskritText>
@@ -32320,11 +32587,34 @@
         </Padaccheda>
         <Anvaya>इति संश्रुत्य बालपुरःसराः गृहं गच्छेयुः; वेश्मनः द्वारि नियताः निम्बपत्राणि विदश्य —</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।।ऽऽ।ऽऽऽ | ।ऽऽ।।ऽ।ऽ | ।ऽ।ऽ।ऽऽ। | ।।ऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">इति संश्रुत्य = ऐसा (उपदेश) सुनकर; बालपुरःसराः = बालकों को आगे करके; गृहम् गच्छेयुः = घर जाएँ; वेश्मनः द्वारि = घर के द्वार पर; नियताः = संयमित होकर; निम्बपत्राणि विदश्य = नीम के पत्ते चबाकर — (वाक्य आगे)</Padartha>
+        <Meaning lang="hi" source="ai-draft">यह (उपदेश) सुनकर वे बालकों को आगे करके घर जाएँ; और घर के द्वार पर संयम से नीम के पत्ते चबाकर — (अगले श्लोक में जारी)।</Meaning>
+        <Meaning lang="en" source="ai-draft">Having heard this, they should go home with the children in front; at the door of the house, self-restrained, they chew nimba leaves and — (continued).</Meaning>
+        <Meaning lang="te" source="ai-draft">ఈ (ఉపదేశం) విని వారు పిల్లలను ముందుంచుకొని ఇంటికి వెళ్ళాలి; ఇంటి గుమ్మం వద్ద నియమంగా వేపాకులు నమిలి — (కొనసాగుతుంది).</Meaning>
+        <Explanation lang="hi" source="ai-draft">शोक के बाद गृह-प्रवेश की विधि (३.१२–३.१३)। आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The procedure for re-entering the house after the funeral (3.12–3.13). The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">అంత్యక్రియల తరువాత గృహప్రవేశ విధి (3.12–3.13). ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="इति" type="अव्यय" base="इति" karaka="उद्धरण" />
+          <Pada form="संश्रुत्य" type="कृदन्त" base="सम् + श्रु" dhatu="श्रु श्रवणे" gana="भ्वादि" pratyaya="ल्यप्" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१); समासेऽनञ्पूर्वे क्त्वो ल्यप् (७.१.३७); ह्रस्वस्य पिति कृति तुक् (६.१.७१)" />
+          <Pada form="गच्छेयुः" type="तिङन्त" base="गम्" dhatu="गम्लृ गतौ" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="बहु" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१); इषुगमियमां छः (७.३.७७)" />
+          <Pada form="गृहम्" type="सुबन्त" base="गृह" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म (गति)" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="बालपुरःसराः" type="सुबन्त" base="बालपुरःसर" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विशेषण" />
+          <Pada form="विदश्य" type="कृदन्त" base="वि + दंश्" dhatu="दंश दशने" gana="भ्वादि" pratyaya="ल्यप्" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१); समासेऽनञ्पूर्वे क्त्वो ल्यप् (७.१.३७); अनिदितां हल उपधायाः क्ङिति (६.४.२४)" />
+          <Pada form="निम्बपत्राणि" type="सुबन्त" base="निम्बपत्र" linga="नपुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="नियताः" type="सुबन्त" base="नियत" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विशेषण" />
+          <Pada form="द्वारि" type="सुबन्त" base="द्वार्" linga="स्त्री" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="वेश्मनः" type="सुबन्त" base="वेश्मन्" linga="नपुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="गच्छेयुर्गृहम्" split="गच्छेयुः + गृहम्" type="रुत्व" sutra="ससजुषो रुः (८.२.६६) — र् शेष" />
+          <Sandhiccheda result="नियता द्वारि" split="नियताः + द्वारि" type="विसर्ग-लोप" sutra="भोभगोअघोअपूर्वस्य योऽशि (८.३.१७); हलि सर्वेषाम् (८.३.२२)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="बालपुरःसराः" vigraha="बालाः पुरःसराः येषां ते" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+          <Samasta word="निम्बपत्राणि" vigraha="निम्बस्य पत्राणि" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="13" id="ys-0689">
         <SanskritText>आचम्याग्न्यादि सलिलं गोमयं गौरसर्षपान्। प्रविशेयुः समालभ्य कृत्वाश्मनि पदं शनैः॥</SanskritText>
@@ -32343,11 +32633,35 @@
         </Padaccheda>
         <Anvaya>आचम्य, अग्न्यादि सलिलं गोमयं गौरसर्षपान् समालभ्य, अश्मनि पदं कृत्वा शनैः प्रविशेयुः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="न-विपुला, पथ्या" source="computed" pattern="ऽऽऽऽ।।।ऽ | ऽ।ऽऽ।ऽ।ऽ | ।।ऽऽ।ऽऽ। | ऽऽ।।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">आचम्य = आचमन करके; अग्न्यादि = अग्नि आदि; सलिलम् गोमयम् गौरसर्षपान् = जल, गोबर और सफ़ेद सरसों को; समालभ्य = छूकर; अश्मनि पदम् कृत्वा = पत्थर पर पैर रखकर; शनैः प्रविशेयुः = धीरे-धीरे (घर में) प्रवेश करें</Padartha>
+        <Meaning lang="hi" source="ai-draft">— आचमन करके, अग्नि, जल, गोबर और सफ़ेद सरसों को छूकर, और पत्थर पर पैर रखकर धीरे-धीरे घर में प्रवेश करें।</Meaning>
+        <Meaning lang="en" source="ai-draft">— having sipped water, touched fire, water, cow-dung and white mustard seeds, and set foot on a stone, they should slowly enter.</Meaning>
+        <Meaning lang="te" source="ai-draft">— ఆచమనం చేసి, అగ్ని, నీరు, ఆవుపేడ, తెల్ల ఆవాలను తాకి, రాయిపై అడుగుపెట్టి నెమ్మదిగా ఇంట్లోకి ప్రవేశించాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">गृह-प्रवेश की शुद्धि-विधि। आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The purificatory procedure for entering the house. The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">గృహప్రవేశ శుద్ధి విధి. ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="आचम्य" type="कृदन्त" base="आ + चम्" dhatu="चमु अदने" gana="भ्वादि" pratyaya="ल्यप्" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१); समासेऽनञ्पूर्वे क्त्वो ल्यप् (७.१.३७)" />
+          <Pada form="अग्न्यादि" type="सुबन्त" base="अग्न्यादि" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="सलिलम्" type="सुबन्त" base="सलिल" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="गोमयम्" type="सुबन्त" base="गोमय" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="गोश्च पुरीषे (४.३.१४५) — मयट्" />
+          <Pada form="गौरसर्षपान्" type="सुबन्त" base="गौरसर्षप" linga="पुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="प्रविशेयुः" type="तिङन्त" base="प्र + विश्" dhatu="विश प्रवेशने" gana="तुदादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="बहु" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="समालभ्य" type="कृदन्त" base="सम् + आ + लभ्" dhatu="डुलभष् प्राप्तौ" gana="भ्वादि" pratyaya="ल्यप्" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१); समासेऽनञ्पूर्वे क्त्वो ल्यप् (७.१.३७)" />
+          <Pada form="कृत्वा" type="कृदन्त" base="कृ" dhatu="डुकृञ् करणे" gana="तनादि" pratyaya="क्त्वा" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१)" />
+          <Pada form="अश्मनि" type="सुबन्त" base="अश्मन्" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="पदम्" type="सुबन्त" base="पद" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="शनैः" type="अव्यय" base="शनैः" karaka="प्रकार" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="आचम्याग्न्यादि" split="आचम्य + अग्नि + आदि" type="दीर्घ; यण्" sutra="अकः सवर्णे दीर्घः (६.१.१०१); इको यणचि (६.१.७७)" />
+          <Sandhiccheda result="कृत्वाश्मनि" split="कृत्वा + अश्मनि" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="अग्न्यादि" vigraha="अग्निः आदिः यस्य तत्" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+          <Samasta word="गौरसर्षपाः" vigraha="गौराः सर्षपाः" type="कर्मधारय" sutra="विशेषणं विशेष्येण बहुलम् (२.१.५७)" />
+        </Samasa>
       </Shloka>
       <Shloka number="14" id="ys-0690">
         <SanskritText>प्रवेशनादिकं कर्म प्रेतसंस्पर्शिनामपि। इच्छतां तत्क्षणाच्छुद्धिः परेषां स्नानसंयमान्॥</SanskritText>
@@ -32364,11 +32678,33 @@
         </Padaccheda>
         <Anvaya>प्रेतसंस्पर्शिनाम् अपि प्रवेशनादिकं कर्म; इच्छतां परेषां स्नानसंयमात् तत्क्षणात् शुद्धिः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽ।ऽ।ऽऽऽ | ऽ।ऽऽ।ऽ।। | ऽ।ऽऽ।ऽऽऽ | ।ऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">प्रेतसंस्पर्शिनाम् अपि = शव को छूने वालों के लिए भी; प्रवेशनादिकम् कर्म = (घर में) प्रवेश आदि की (यही) विधि है; इच्छताम् परेषाम् = (स्वेच्छा से साथ गए) अन्य (असम्बन्धी) लोगों की; स्नानसंयमात् तत्क्षणात् शुद्धिः = स्नान और (प्राणायाम) संयम से उसी क्षण शुद्धि</Padartha>
+        <Meaning lang="hi" source="ai-draft">शव को छूने वालों के लिए भी (घर में) प्रवेश आदि की यही विधि है; और स्वेच्छा से (शवयात्रा में) गए अन्य (असम्बन्धी) लोग स्नान और (प्राणायाम) संयम से उसी क्षण शुद्ध हो जाते हैं।</Meaning>
+        <Meaning lang="en" source="ai-draft">The same entry rites apply to those who touched the corpse; other (unrelated) persons who went of their own accord are purified at once by bathing and breath-control.</Meaning>
+        <Meaning lang="te" source="ai-draft">శవాన్ని తాకినవారికి కూడా (గృహ) ప్రవేశాది కర్మ ఇదే; స్వచ్ఛందంగా (శవయాత్రకు) వెళ్ళిన ఇతర (సంబంధం లేని) వారు స్నానం, (ప్రాణాయామ) సంయమంతో అదే క్షణం శుద్ధులవుతారు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">मूल पाठ ‘स्नानसंयमान्’ पदच्छेद में ‘स्नानसंयमात्’ है। आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The text reads ‘snānasaṃyamān’; the word division gives ‘snānasaṃyamāt’. The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">మూలపాఠం ‘స్నానసంయమాన్’ను పదవిభాగంలో ‘స్నానసంయమాత్’గా ఇచ్చారు. ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="प्रवेशनादिकम्" type="सुबन्त" base="प्रवेशनादिक" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="कर्म" type="सुबन्त" base="कर्मन्" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="प्रेतसंस्पर्शिनाम्" type="सुबन्त" base="प्रेतसंस्पर्शिन्" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="अपि" type="अव्यय" base="अपि" karaka="समुच्चय" />
+          <Pada form="इच्छताम्" type="कृदन्त" base="इष्" dhatu="इषु इच्छायाम्" gana="तुदादि" pratyaya="शतृ" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="विशेषण" sutra="लटः शतृशानचावप्रथमासमानाधिकरणे (३.२.१२४); इषुगमियमां छः (७.३.७७)" />
+          <Pada form="तत्क्षणात्" type="सुबन्त" base="तत्क्षण" linga="पुं" vibhakti="पञ्चमी" vachana="एक" karaka="काल" />
+          <Pada form="शुद्धिः" type="सुबन्त" base="शुद्धि" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="परेषाम्" type="सुबन्त (सर्वनाम)" base="पर" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="स्नानसंयमात्" type="सुबन्त" base="स्नानसंयम" linga="पुं" vibhakti="पञ्चमी" vachana="एक" karaka="हेतु" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="तत्क्षणाच्छुद्धिः" split="तत्क्षणात् + शुद्धिः" type="श्चुत्व; छत्व" sutra="स्तोः श्चुना श्चुः (८.४.४०); शश्छोऽटि (८.४.६३)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="प्रवेशनादिकम्" vigraha="प्रवेशनम् आदिः यस्य तत्" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+          <Samasta word="प्रेतसंस्पर्शी" vigraha="प्रेतं संस्पृशति इति" type="उपपद तत्पुरुष" sutra="सुप्यजातौ णिनिस्ताच्छील्ये (३.२.७८)" />
+          <Samasta word="स्नानसंयमः" vigraha="स्नानं च संयमः च" type="समाहार द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+        </Samasa>
       </Shloka>
       <Shloka number="15" id="ys-0691">
         <SanskritText>आचार्यपितृउपाध्यायान्निर्हृत्यापि व्रती व्रती। संकटान्नं च नाश्नीयान्न च तैः सह संवसेत्॥</SanskritText>
@@ -32390,11 +32726,39 @@
         </Padaccheda>
         <Anvaya>व्रती आचार्यपित्रुपाध्यायान् निर्हृत्य अपि व्रती (एव); संकटान्नं च न अश्नीयात्, तैः सह च न संवसेत्।</Anvaya>
         <Chandas name="अनिर्धारित" type="अक्षर 17+16" source="computed" pattern="ऽऽ।।।।ऽऽऽऽऽऽऽ।ऽ।ऽ | ऽ।ऽऽ।ऽऽऽ।।ऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">व्रती = व्रतधारी (ब्रह्मचारी); आचार्य-पितृ-उपाध्यायान् निर्हृत्य अपि = आचार्य, पिता या उपाध्याय (के शव) को ले जाकर भी; व्रती (एव) = व्रती ही रहता है (व्रत भंग नहीं होता); संकटान्नम् च न अश्नीयात् = पर (आशौच वालों का) अन्न न खाए; तैः सह च न संवसेत् = और उनके साथ न रहे</Padartha>
+        <Meaning lang="hi" source="ai-draft">ब्रह्मचारी आचार्य, पिता या उपाध्याय के शव को (श्मशान) ले जाकर भी व्रती ही रहता है (उसका व्रत भंग नहीं होता); पर वह (आशौच वालों का) अन्न न खाए और उनके साथ न रहे।</Meaning>
+        <Meaning lang="en" source="ai-draft">A celibate student remains under his vow even after carrying out (the corpse of) his teacher, father or preceptor; but he should not eat the food (of those in impurity) nor live with them.</Meaning>
+        <Meaning lang="te" source="ai-draft">బ్రహ్మచారి ఆచార్యుని, తండ్రి లేదా ఉపాధ్యాయుని శవాన్ని (శ్మశానానికి) మోసినా వ్రతధారిగానే ఉంటాడు (అతని వ్రతం భంగం కాదు); కానీ (ఆశౌచంలో ఉన్నవారి) అన్నం తినరాదు, వారితో కలిసి ఉండరాదు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">मूल पाठ ‘पितृउपाध्यायान्’ पदच्छेद में ‘पित्रुपाध्यायान्’ (यण् सन्धि) है। आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The text reads ‘pitṛ-upādhyāyān’; the word division gives ‘pitrupādhyāyān’ (yaṇ sandhi). The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">మూలపాఠం ‘పితృఉపాధ్యాయాన్’ను పదవిభాగంలో ‘పిత్రుపాధ్యాయాన్’ (యణ్ సంధి)గా ఇచ్చారు. ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="आचार्यपित्रुपाध्यायान्" type="सुबन्त" base="आचार्यपित्रुपाध्याय" linga="पुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="निर्हृत्य" type="कृदन्त" base="निर् + हृ" dhatu="हृञ् हरणे" gana="भ्वादि" pratyaya="ल्यप्" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१); समासेऽनञ्पूर्वे क्त्वो ल्यप् (७.१.३७); ह्रस्वस्य पिति कृति तुक् (६.१.७१)" />
+          <Pada form="अपि" type="अव्यय" base="अपि" karaka="विरोध" />
+          <Pada form="व्रती" type="सुबन्त" base="व्रतिन्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="व्रती" type="सुबन्त" base="व्रतिन्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="संकटान्नम्" type="सुबन्त" base="संकटान्न" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="अश्नीयात्" type="तिङन्त" base="अश्" dhatu="अश भोजने" gana="क्र्यादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="तैः" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="सहयोग" />
+          <Pada form="सह" type="अव्यय" base="सह" karaka="सहयोग" />
+          <Pada form="संवसेत्" type="तिङन्त" base="सम् + वस्" dhatu="वस निवासे" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="आचार्यपित्रुपाध्यायान्" split="आचार्य + पितृ + उपाध्यायान्" type="यण्" sutra="इको यणचि (६.१.७७)" />
+          <Sandhiccheda result="निर्हृत्यापि" split="निर्हृत्य + अपि" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="नाश्नीयान्न" split="न + अश्नीयात् + न" type="दीर्घ; अनुनासिक" sutra="अकः सवर्णे दीर्घः (६.१.१०१); यरोऽनुनासिकेऽनुनासिको वा (८.४.४५)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="आचार्यपित्रुपाध्यायाः" vigraha="आचार्यः च पिता च उपाध्यायः च" type="इतरेतर द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+          <Samasta word="संकटान्नम्" vigraha="संकटस्य (आशौचिनः) अन्नम्" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="16" id="ys-0692">
         <SanskritText>क्रीतलब्धाशना भूमौ स्वपेयुस्ते पृथक्क्षितौ। पिण्डयज्ञावृता देयं प्रेतायान्नं दिनत्रयम्॥</SanskritText>
@@ -32413,11 +32777,36 @@
         </Padaccheda>
         <Anvaya>ते क्रीतलब्धाशनाः पृथक् क्षितौ भूमौ स्वपेयुः; पिण्डयज्ञावृता प्रेताय दिनत्रयम् अन्नं देयम्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽ।ऽऽ।ऽऽऽ | ।ऽऽऽ।ऽ।ऽ | ऽ।ऽऽ।ऽऽऽ | ऽऽऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">ते = वे (आशौच वाले); क्रीतलब्धाशनाः = ख़रीदा या (दान में) मिला भोजन करने वाले; पृथक् क्षितौ भूमौ स्वपेयुः = अलग-अलग भूमि पर सोएँ; पिण्डयज्ञावृता = पिण्डपितृयज्ञ की विधि से; प्रेताय दिनत्रयम् अन्नम् देयम् = मृतात्मा को तीन दिन अन्न (पिण्ड) देना चाहिए</Padartha>
+        <Meaning lang="hi" source="ai-draft">आशौच वाले (उन दिनों) ख़रीदा या (दूसरों से) मिला भोजन करें और अलग-अलग भूमि पर सोएँ; और पिण्डपितृयज्ञ की विधि से तीन दिन मृतात्मा को अन्न (पिण्ड) दें।</Meaning>
+        <Meaning lang="en" source="ai-draft">They (the mourners) should eat food bought or received, and sleep apart on the ground; and for three days food should be offered to the departed in the manner of the piṇḍa sacrifice.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఆశౌచంలో ఉన్నవారు (ఆ రోజుల్లో) కొన్న లేదా (ఇతరుల నుండి) పొందిన భోజనం చేయాలి, వేర్వేరుగా నేలపై పడుకోవాలి; పిండపితృయజ్ఞ విధితో మూడు రోజులు మృతాత్మకు అన్నం (పిండం) ఇవ్వాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">आशौच-काल में बन्धुओं के नियम। आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Rules for mourners during the period of impurity. The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">ఆశౌచ కాలంలో బంధువుల నియమాలు. ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="क्रीतलब्धाशनाः" type="सुबन्त" base="क्रीतलब्धाशन" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विशेषण" />
+          <Pada form="भूमौ" type="सुबन्त" base="भूमि" linga="स्त्री" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="स्वपेयुः" type="तिङन्त" base="स्वप्" dhatu="ञिष्वप् शये" gana="अदादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="बहु" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="ते" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="पृथक्" type="अव्यय" base="पृथक्" karaka="पार्थक्य" />
+          <Pada form="क्षितौ" type="सुबन्त" base="क्षिति" linga="स्त्री" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="पिण्डयज्ञावृता" type="अव्यय" base="पिण्डयज्ञावृता" karaka="प्रकार (तृतीया-रूप)" note="‘पिण्डयज्ञावृत्’ = पिण्डयज्ञ की आवृत्ति (विधि) से।" />
+          <Pada form="देयम्" type="कृदन्त" base="दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pratyaya="यत्" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="अचो यत् (३.१.९७); ईद्यति (६.४.६५)" />
+          <Pada form="प्रेताय" type="सुबन्त" base="प्रेत" linga="पुं" vibhakti="चतुर्थी" vachana="एक" karaka="सम्प्रदान" sutra="चतुर्थी सम्प्रदाने (२.३.१३)" />
+          <Pada form="अन्नम्" type="सुबन्त" base="अन्न" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्म (उक्त)" />
+          <Pada form="दिनत्रयम्" type="अव्यय" base="दिनत्रयम्" karaka="काल (अत्यन्तसंयोग)" sutra="कालाध्वनोरत्यन्तसंयोगे (२.३.५)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="क्रीतलब्धाशनाः" split="क्रीतलब्ध + अशनाः" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="स्वपेयुस्ते" split="स्वपेयुः + ते" type="स्" sutra="विसर्जनीयस्य सः (८.३.३४)" />
+          <Sandhiccheda result="प्रेतायान्नम्" split="प्रेताय + अन्नम्" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="क्रीतलब्धाशनाः" vigraha="क्रीतं लब्धं च अशनं येषां ते" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+          <Samasta word="दिनत्रयम्" vigraha="दिनानां त्रयम्" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="17" id="ys-0693">
         <SanskritText>जलमेकाहमाकाशे स्थाप्यं क्षीरं च मृन्मये। वैतानाउपासनाः कार्याः क्रियाश्च श्रुतिचोदनात्॥</SanskritText>
@@ -32437,11 +32826,38 @@
         </Padaccheda>
         <Anvaya>मृन्मये (पात्रे) जलं क्षीरं च एकाहम् आकाशे स्थाप्यम्; श्रुतिचोदनात् वैतानौपासनाः क्रियाः च कार्याः।</Anvaya>
         <Chandas name="अनिर्धारित" type="अक्षर 16+17" source="computed" pattern="।।ऽऽ।ऽऽऽऽऽऽऽ।ऽ।ऽ | ऽऽऽ।ऽ।ऽऽऽ।ऽऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">मृन्मये = मिट्टी के (पात्र) में; जलम् क्षीरम् च = जल और दूध; एकाहम् आकाशे स्थाप्यम् = एक दिन खुले आकाश में रखना चाहिए; श्रुतिचोदनात् = वेद के आदेश से; वैतानौपासनाः क्रियाः च कार्याः = (आशौच में भी) श्रौत और गृह्य अग्निहोत्र आदि कर्म करने चाहिए</Padartha>
+        <Meaning lang="hi" source="ai-draft">मिट्टी के पात्र में जल और दूध (मृतात्मा के लिए) एक दिन खुले आकाश में रखा जाए; और वेद के आदेश के कारण (आशौच में भी) श्रौत और गृह्य अग्नि-कर्म किए जाएँ।</Meaning>
+        <Meaning lang="en" source="ai-draft">Water and milk in an earthen vessel should be placed in the open for one day; and by Vedic injunction the śrauta and domestic fire rites must still be performed.</Meaning>
+        <Meaning lang="te" source="ai-draft">మట్టి పాత్రలో నీరు, పాలు (మృతాత్మ కోసం) ఒక రోజు బహిరంగ ఆకాశంలో ఉంచాలి; వేద ఆదేశం వల్ల (ఆశౌచంలో కూడా) శ్రౌత, గృహ్య అగ్ని కర్మలు చేయాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">मूल पाठ ‘वैतानाउपासनाः’ पदच्छेद में ‘वैतानौपासनाः’ (वृद्धि सन्धि) है। आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The text reads ‘vaitāna-aupāsanāḥ’; the word division gives ‘vaitānaupāsanāḥ’ (vṛddhi sandhi). The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">మూలపాఠం ‘వైతానాఉపాసనాః’ను పదవిభాగంలో ‘వైతానౌపాసనాః’ (వృద్ధి సంధి)గా ఇచ్చారు. ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="जलम्" type="सुबन्त" base="जल" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्म (उक्त)" />
+          <Pada form="एकाहम्" type="अव्यय" base="एकाहम्" karaka="काल (अत्यन्तसंयोग)" />
+          <Pada form="आकाशे" type="सुबन्त" base="आकाश" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="स्थाप्यम्" type="कृदन्त" base="स्था + णिच्" dhatu="ष्ठा गतिनिवृत्तौ" gana="भ्वादि" pratyaya="ण्यत्" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="ऋहलोर्ण्यत् (३.१.१२४); अर्तिह्री… पुक् (७.३.३६)" />
+          <Pada form="क्षीरम्" type="सुबन्त" base="क्षीर" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्म (उक्त)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="मृन्मये" type="सुबन्त" base="मृन्मय" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="मयड्वैतयोर्भाषायाम्… (४.३.१४३)" />
+          <Pada form="वैतानौपासनाः" type="सुबन्त" base="वैतानौपासन" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विशेषण" />
+          <Pada form="कार्याः" type="कृदन्त" base="कृ" dhatu="डुकृञ् करणे" gana="तनादि" pratyaya="ण्यत्" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="ऋहलोर्ण्यत् (३.१.१२४)" />
+          <Pada form="क्रियाः" type="सुबन्त" base="क्रिया" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="कर्म (उक्त)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="श्रुतिचोदनात्" type="सुबन्त" base="श्रुतिचोदन" linga="नपुं" vibhakti="पञ्चमी" vachana="एक" karaka="हेतु" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="मृन्मये" split="मृत् + मये" type="अनुनासिक" sutra="यरोऽनुनासिकेऽनुनासिको वा (८.४.४५)" />
+          <Sandhiccheda result="वैतानौपासनाः" split="वैतान + औपासनाः" type="वृद्धि" sutra="वृद्धिरेचि (६.१.८८)" />
+          <Sandhiccheda result="क्रियाश्च" split="क्रियाः + च" type="श्" sutra="विसर्जनीयस्य सः (८.३.३४); स्तोः श्चुना श्चुः (८.४.४०)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="एकाहम्" vigraha="एकम् अहः" type="द्विगु (टच्)" sutra="राजाहःसखिभ्यष्टच् (५.४.९१)" />
+          <Samasta word="वैतानौपासनाः" vigraha="वैतानाः च औपासनाः च" type="इतरेतर द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+          <Samasta word="श्रुतिचोदनम्" vigraha="श्रुत्याः चोदनम्" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="18" id="ys-0694">
         <SanskritText>त्रिरात्रं दशरात्रं वा शावमाशौचमिष्यते। ऊनद्विवर्ष उभयोः सूतकं मातुरेव हि॥</SanskritText>
@@ -32461,11 +32877,36 @@
         </Padaccheda>
         <Anvaya>शावम् आशौचं त्रिरात्रं दशरात्रं वा इष्यते; ऊनद्विवर्षे उभयोः (पित्रोः); सूतकं मातुः एव हि।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या, न-विपुला" source="computed" pattern="।ऽऽ।।ऽऽऽ | ऽ।ऽऽ।ऽ।ऽ | ऽऽ।ऽ।।।ऽ | ऽ।ऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">शावम् आशौचम् = मृत्यु से (होने वाला) आशौच; त्रिरात्रम् दशरात्रम् वा इष्यते = तीन या दस रात्रि का माना गया है; ऊनद्विवर्षे = दो वर्ष से कम (बालक की मृत्यु) में; उभयोः = माता-पिता दोनों को; सूतकम् = जन्म का आशौच; मातुः एव हि = माता को ही</Padartha>
+        <Meaning lang="hi" source="ai-draft">मृत्यु का आशौच (सम्बन्ध और परिस्थिति के अनुसार) तीन या दस रात्रि का होता है; दो वर्ष से कम आयु के बालक की मृत्यु पर (केवल) माता-पिता को (आशौच); और जन्म का आशौच (मुख्यतः) माता को ही।</Meaning>
+        <Meaning lang="en" source="ai-draft">Impurity from a death lasts three or ten nights; on the death of a child under two, (only) for both parents; and birth-impurity is the mother's alone.</Meaning>
+        <Meaning lang="te" source="ai-draft">మరణ ఆశౌచం (సంబంధం, పరిస్థితిని బట్టి) మూడు లేదా పది రాత్రులు; రెండేళ్ళ లోపు బాలుని మరణంలో (కేవలం) తల్లిదండ్రులకు; జనన ఆశౌచం (ప్రధానంగా) తల్లికే.</Meaning>
+        <Explanation lang="hi" source="ai-draft">आशौच की अवधि (३.१८–३.२५)। आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Periods of impurity (3.18–3.25). The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">ఆశౌచ కాలవ్యవధి (3.18–3.25). ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="त्रिरात्रम्" type="अव्यय" base="त्रिरात्रम्" karaka="काल (अत्यन्तसंयोग)" />
+          <Pada form="दशरात्रम्" type="अव्यय" base="दशरात्रम्" karaka="काल (अत्यन्तसंयोग)" />
+          <Pada form="वा" type="अव्यय" base="वा" karaka="विकल्प" />
+          <Pada form="शावम्" type="सुबन्त" base="शाव" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" sutra="तस्येदम् (४.३.१२०)" />
+          <Pada form="आशौचम्" type="सुबन्त" base="आशौच" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्म (उक्त)" />
+          <Pada form="इष्यते" type="तिङन्त" base="इष्" dhatu="इषु इच्छायाम्" gana="तुदादि" pada="आत्मनेपद (कर्मवाच्य)" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३)" />
+          <Pada form="ऊनद्विवर्षे" type="सुबन्त" base="ऊनद्विवर्ष" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="उभयोः" type="सुबन्त" base="उभ" linga="पुं" vibhakti="षष्ठी" vachana="द्वि" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="सूतकम्" type="सुबन्त" base="सूतक" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="मातुः" type="सुबन्त" base="मातृ" linga="स्त्री" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="एव" type="अव्यय" base="एव" karaka="अवधारण" />
+          <Pada form="हि" type="अव्यय" base="हि" karaka="अवधारण" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="ऊनद्विवर्ष उभयोः" split="ऊनद्विवर्षे + उभयोः" type="अयादि; य-लोप" sutra="एचोऽयवायावः (६.१.७८); लोपः शाकल्यस्य (८.३.१९)" />
+          <Sandhiccheda result="मातुरेव" split="मातुः + एव" type="रुत्व" sutra="ससजुषो रुः (८.२.६६) — र् शेष" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="त्रिरात्रम्" vigraha="तिसृणां रात्रीणां समाहारः" type="द्विगु (अच्)" sutra="अहःसर्वैकदेश… रात्रेः (५.४.८७)" />
+          <Samasta word="दशरात्रम्" vigraha="दशानां रात्रीणां समाहारः" type="द्विगु (अच्)" sutra="अहःसर्वैकदेश… रात्रेः (५.४.८७)" />
+        </Samasa>
       </Shloka>
       <Shloka number="19" id="ys-0695">
         <SanskritText>पित्रोस्तु सूतकं मातुस्तदसृग्दर्शनाद्ध्रुवम्। तदहर्न प्रदुष्येत पूर्वेषां जन्मकारणात्॥</SanskritText>
@@ -32484,11 +32925,36 @@
         </Padaccheda>
         <Anvaya>पित्रोः तु सूतकं, मातुः तदसृग्दर्शनात् ध्रुवम्; पूर्वेषां जन्मकारणात् तदहः न प्रदुष्येत।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽ।ऽ।ऽऽऽ | ।।ऽऽ।ऽ।। | ।।ऽऽ।ऽऽ। | ऽऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">पित्रोः तु सूतकम् = (जन्म का) आशौच माता-पिता दोनों का होता है; मातुः तदसृग्दर्शनात् ध्रुवम् = माता का (प्रसव में) रक्त देखने के कारण निश्चित (दस दिन); तदहः न प्रदुष्येत = (पर) उस दिन (कोई) दूषित नहीं होता; पूर्वेषाम् जन्मकारणात् = पितरों के (पुत्र-रूप में) जन्म के कारण</Padartha>
+        <Meaning lang="hi" source="ai-draft">जन्म का आशौच माता-पिता दोनों का होता है; माता का (प्रसव में) रक्तस्राव के कारण निश्चित रूप से; पर जन्म के दिन (दान आदि लेने से) कोई दूषित नहीं होता, क्योंकि वह पितरों के (पुत्र-रूप में) जन्म का दिन है।</Meaning>
+        <Meaning lang="en" source="ai-draft">Birth-impurity belongs to both parents; to the mother certainly, because of the bleeding (of childbirth); but on that day itself no one is defiled (by accepting gifts), since it is the day of the ancestors' (re)birth.</Meaning>
+        <Meaning lang="te" source="ai-draft">జనన ఆశౌచం తల్లిదండ్రులు ఇద్దరిదీ; తల్లికి (ప్రసవ) రక్తస్రావం వల్ల నిశ్చితంగా; కానీ పుట్టిన రోజున (దానాలు స్వీకరించడం వల్ల) ఎవరూ దూషితులు కారు, ఎందుకంటే అది పితరుల (పుత్రరూప) జన్మ దినం.</Meaning>
+        <Explanation lang="hi" source="ai-draft">जन्म का आशौच — जन्म-दिवस को शुभ माना गया। आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Birth impurity — the day of birth itself is held auspicious. The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">జనన ఆశౌచం — పుట్టిన రోజు శుభంగా పరిగణించబడింది. ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="पित्रोः" type="सुबन्त" base="पितृ" linga="पुं" vibhakti="षष्ठी" vachana="द्वि" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="विशेष" />
+          <Pada form="सूतकम्" type="सुबन्त" base="सूतक" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="मातुः" type="सुबन्त" base="मातृ" linga="स्त्री" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="तदसृग्दर्शनात्" type="सुबन्त" base="तदसृग्दर्शन" linga="नपुं" vibhakti="पञ्चमी" vachana="एक" karaka="हेतु" />
+          <Pada form="ध्रुवम्" type="अव्यय" base="ध्रुवम्" karaka="निश्चय" />
+          <Pada form="तदहः" type="अव्यय" base="तदहः" karaka="काल" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="प्रदुष्येत" type="तिङन्त" base="प्र + दुष्" dhatu="दुष वैकृत्ये" gana="दिवादि" pada="आत्मनेपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="पूर्वेषाम्" type="सुबन्त (सर्वनाम)" base="पूर्व" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="जन्मकारणात्" type="सुबन्त" base="जन्मकारण" linga="नपुं" vibhakti="पञ्चमी" vachana="एक" karaka="हेतु" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="पित्रोस्तु" split="पित्रोः + तु" type="स्" sutra="विसर्जनीयस्य सः (८.३.३४)" />
+          <Sandhiccheda result="मातुस्तदसृग्दर्शनाद्ध्रुवम्" split="मातुः + तत् + असृक् + दर्शनात् + ध्रुवम्" type="स्; जश्त्व" sutra="विसर्जनीयस्य सः (८.३.३४); झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="तदहर्न" split="तदहः + न" type="रुत्व" sutra="ससजुषो रुः (८.२.६६) — र् शेष" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="तदसृग्दर्शनम्" vigraha="तस्याः असृजः दर्शनम्" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="जन्मकारणम्" vigraha="जन्म एव कारणम्" type="कर्मधारय" sutra="विशेषणं विशेष्येण बहुलम् (२.१.५७)" />
+        </Samasa>
       </Shloka>
       <Shloka number="20" id="ys-0696">
         <SanskritText>अन्तरा जन्ममरणे शेषाहोभिर्विशुध्यति। गर्भस्रावे मासतुल्या निशाः शुद्धेस्तु कारणम्॥</SanskritText>
@@ -32506,11 +32972,35 @@
         </Padaccheda>
         <Anvaya>अन्तरा जन्ममरणे (जाते) शेषाहोभिः विशुध्यति; गर्भस्रावे मासतुल्याः निशाः तु शुद्धेः कारणम्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="न-विपुला, र-विपुला" source="computed" pattern="ऽ।ऽऽ।।।ऽ | ऽऽऽऽ।ऽ।। | ऽऽऽऽऽ।ऽऽ | ।ऽऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">अन्तरा जन्ममरणे = (आशौच के) बीच में (दूसरा) जन्म या मृत्यु हो तो; शेषाहोभिः विशुध्यति = (पहले आशौच के) शेष दिनों से ही शुद्ध हो जाता है; गर्भस्रावे = गर्भपात (गर्भस्राव) होने पर; मासतुल्याः निशाः = (गर्भ के) मासों के बराबर रात्रियाँ; शुद्धेः तु कारणम् = शुद्धि का कारण (अवधि)</Padartha>
+        <Meaning lang="hi" source="ai-draft">एक आशौच के बीच में दूसरा जन्म या मृत्यु हो जाए, तो (पहले आशौच के) शेष दिनों में ही शुद्धि हो जाती है; और गर्भस्राव होने पर (गर्भ के) जितने मास हों, उतनी रात्रियों का आशौच।</Meaning>
+        <Meaning lang="en" source="ai-draft">If another birth or death occurs within (a period of impurity), purity comes with the remaining days (of the first); on a miscarriage, as many nights as the months (of pregnancy) are the period of purification.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఒక ఆశౌచం మధ్యలో మరో జననం లేదా మరణం సంభవిస్తే (మొదటి ఆశౌచపు) మిగిలిన రోజులతోనే శుద్ధి; గర్భస్రావం జరిగితే (గర్భపు) నెలలకు సమానమైన రాత్రుల ఆశౌచం.</Meaning>
+        <Explanation lang="hi" source="ai-draft">आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="अन्तरा" type="अव्यय" base="अन्तरा" karaka="मध्य" />
+          <Pada form="जन्ममरणे" type="सुबन्त" base="जन्ममरण" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="शेषाहोभिः" type="सुबन्त" base="शेषाहन्" linga="नपुं" vibhakti="तृतीया" vachana="बहु" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+          <Pada form="विशुध्यति" type="तिङन्त" base="वि + शुध्" dhatu="शुध शौचे" gana="दिवादि" pada="परस्मैपद" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३)" />
+          <Pada form="गर्भस्रावे" type="सुबन्त" base="गर्भस्राव" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="मासतुल्याः" type="सुबन्त" base="मासतुल्य" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="विशेषण" />
+          <Pada form="निशाः" type="सुबन्त" base="निशा" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="शुद्धेः" type="सुबन्त" base="शुद्धि" linga="स्त्री" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="पादपूरण" />
+          <Pada form="कारणम्" type="सुबन्त" base="कारण" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="शेषाहोभिर्विशुध्यति" split="शेष + अहोभिः + विशुध्यति" type="दीर्घ; रुत्व" sutra="अकः सवर्णे दीर्घः (६.१.१०१); ससजुषो रुः (८.२.६६) — र् शेष" />
+          <Sandhiccheda result="शुद्धेस्तु" split="शुद्धेः + तु" type="स्" sutra="विसर्जनीयस्य सः (८.३.३४)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="जन्ममरणम्" vigraha="जन्म च मरणं च" type="समाहार द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+          <Samasta word="शेषाहानि" vigraha="शेषाणि अहानि" type="कर्मधारय" sutra="विशेषणं विशेष्येण बहुलम् (२.१.५७)" />
+          <Samasta word="मासतुल्याः" vigraha="मासैः तुल्याः" type="तृतीया तत्पुरुष" sutra="कर्तृकरणे कृता बहुलम् (२.१.३२)" />
+        </Samasa>
       </Shloka>
       <Shloka number="21" id="ys-0697">
         <SanskritText>हतानां नृपगोविप्रैरन्वक्षं चात्मघातिनाम्। प्रोषिते कालशेषः स्यात्पूर्णे दत्त्वोदकं शुचिः॥</SanskritText>
@@ -32530,11 +33020,38 @@
         </Padaccheda>
         <Anvaya>नृपगोविप्रैः हतानाम् आत्मघातिनां च अन्वक्षम् (शुद्धिः); प्रोषिते कालशेषः स्यात्; पूर्णे उदकं दत्त्वा शुचिः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽऽ।।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ | ऽ।ऽऽ।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">नृप-गो-विप्रैः हतानाम् = राजा (के दण्ड), गाय या ब्राह्मण (के कारण) मारे गए लोगों का; आत्मघातिनाम् च = और आत्मघात करने वालों का; अन्वक्षम् = तुरन्त (शुद्धि); प्रोषिते = परदेश में (मृत्यु हो और समाचार देर से आए) तो; कालशेषः स्यात् = (आशौच की अवधि का) शेष काल; पूर्णे दत्त्वा उदकम् शुचिः = (अवधि) पूरी हो गई हो तो जलदान करके शुद्ध</Padartha>
+        <Meaning lang="hi" source="ai-draft">राजदण्ड से, गाय (के प्रहार) से या ब्राह्मण के कारण मारे गए लोगों और आत्मघात करने वालों के लिए (बन्धुओं की) शुद्धि तुरन्त होती है; परदेश में मृत्यु (का समाचार देर से मिले) तो (आशौच का) शेष समय; और अवधि बीत चुकी हो तो जलदान करके शुद्धि।</Meaning>
+        <Meaning lang="en" source="ai-draft">For those killed by the king (as punishment), by a cow or on account of a Brāhmaṇa, and for those who took their own lives, (kinsmen are) purified at once; when (news of) a death abroad arrives (late), for the remaining period; if the period is already over, one is pure after offering water.</Meaning>
+        <Meaning lang="te" source="ai-draft">రాజదండనతో, ఆవు (దాడి)తో, బ్రాహ్మణుని కారణంగా మరణించినవారికి, ఆత్మహత్య చేసుకున్నవారికి (బంధువుల) శుద్ధి వెంటనే; విదేశంలో మరణం (వార్త ఆలస్యంగా అందితే) మిగిలిన కాలం; కాలం గడిచిపోయి ఉంటే జలదానం చేసి శుద్ధి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">आत्महत्या के प्रति ग्रन्थ-काल का दृष्टिकोण आज स्वीकार्य नहीं; अब इसे करुणा और मानसिक स्वास्थ्य-सहायता का विषय माना जाता है। आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The text's attitude towards suicide is not accepted today; it is now seen as a matter calling for compassion and mental-health support. The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">ఆత్మహత్య పట్ల గ్రంథకాలపు దృక్పథం నేడు ఆమోదయోగ్యం కాదు; ఇప్పుడు దీనిని కరుణ, మానసిక ఆరోగ్య సహాయానికి సంబంధించిన విషయంగా పరిగణిస్తారు. ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="हतानाम्" type="सुबन्त" base="हत" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="नृपगोविप्रैः" type="सुबन्त" base="नृपगोविप्र" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="हेतु" />
+          <Pada form="अन्वक्षम्" type="अव्यय" base="अन्वक्षम्" karaka="काल (अव्ययीभाव)" sutra="अव्ययं विभक्ति… (२.१.६)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="आत्मघातिनाम्" type="सुबन्त" base="आत्मघातिन्" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="प्रोषिते" type="सुबन्त" base="प्रोषित" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="वसतिक्षुधोरिट् (७.२.५२)" />
+          <Pada form="कालशेषः" type="सुबन्त" base="कालशेष" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="स्यात्" type="तिङन्त" base="अस्" dhatu="अस भुवि" gana="अदादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="पूर्णे" type="सुबन्त" base="पूर्ण" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="दत्त्वा" type="कृदन्त" base="दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pratyaya="क्त्वा" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१)" />
+          <Pada form="उदकम्" type="सुबन्त" base="उदक" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="शुचिः" type="सुबन्त" base="शुचि" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="नृपगोविप्रैरन्वक्षम्" split="नृपगोविप्रैः + अन्वक्षम्" type="रुत्व" sutra="ससजुषो रुः (८.२.६६) — र् शेष" />
+          <Sandhiccheda result="चात्मघातिनाम्" split="च + आत्मघातिनाम्" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="दत्त्वोदकम्" split="दत्त्वा + उदकम्" type="गुण" sutra="आद्गुणः (६.१.८७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="नृपगोविप्राः" vigraha="नृपाः च गावः च विप्राः च" type="इतरेतर द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+          <Samasta word="आत्मघाती" vigraha="आत्मानं हन्ति इति" type="उपपद तत्पुरुष" sutra="सुप्यजातौ णिनिस्ताच्छील्ये (३.२.७८)" />
+          <Samasta word="कालशेषः" vigraha="कालस्य शेषः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="22" id="ys-0698">
         <SanskritText>क्षत्रस्य द्वादशाहानि विशः पञ्चदशैव तु। त्रिंशद्दिनानि शूद्रस्य तदर्धं न्यायवर्तिनः॥</SanskritText>
@@ -32554,11 +33071,37 @@
         </Padaccheda>
         <Anvaya>क्षत्रस्य द्वादश अहानि, विशः पञ्चदश एव तु, शूद्रस्य त्रिंशत् दिनानि; न्यायवर्तिनः तदर्धम्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽऽ।ऽऽ। | ।ऽऽ।।ऽ।। | ऽऽ।ऽ।ऽऽ। | ।ऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">क्षत्रस्य द्वादश अहानि = क्षत्रिय के लिए बारह दिन; विशः पञ्चदश एव तु = वैश्य के लिए पन्द्रह; शूद्रस्य त्रिंशत् दिनानि = शूद्र के लिए तीस दिन; न्यायवर्तिनः तदर्धम् = (पर) न्यायपूर्वक आचरण करने वाले (शूद्र) के लिए उसका आधा</Padartha>
+        <Meaning lang="hi" source="ai-draft">(मृत्यु का आशौच) क्षत्रिय के लिए बारह दिन, वैश्य के लिए पन्द्रह और शूद्र के लिए तीस दिन है; सदाचारी (शूद्र) के लिए उसका आधा (पन्द्रह दिन)।</Meaning>
+        <Meaning lang="en" source="ai-draft">(Death-impurity lasts) twelve days for a Kṣatriya, fifteen for a Vaiśya and thirty for a Śūdra; for a (Śūdra) of righteous conduct, half of that.</Meaning>
+        <Meaning lang="te" source="ai-draft">(మరణ ఆశౌచం) క్షత్రియునికి పన్నెండు రోజులు, వైశ్యునికి పదిహేను, శూద్రునికి ముప్పై రోజులు; సదాచారి (శూద్రుని)కి దానిలో సగం.</Meaning>
+        <Explanation lang="hi" source="ai-draft">(ब्राह्मण के लिए दस दिन — ३.१८।) वर्ण के आधार पर भिन्न दण्ड ग्रन्थ-काल की व्यवस्था है; आधुनिक भारत में संविधान (अनुच्छेद १४) के अनुसार विधि के समक्ष सब समान हैं। आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">(For a Brāhmaṇa, ten days — 3.18.) Penalties that vary by varṇa reflect the order of the text's time; under the Indian Constitution (Article 14) all are equal before the law. The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">(బ్రాహ్మణునికి పది రోజులు — 3.18.) వర్ణాన్ని బట్టి వేర్వేరు శిక్షలు గ్రంథకాలపు వ్యవస్థ; భారత రాజ్యాంగం (అధికరణం 14) ప్రకారం చట్టం ముందు అందరూ సమానులు. ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="क्षत्रस्य" type="सुबन्त" base="क्षत्र" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="द्वादश" type="सुबन्त (संख्या)" base="द्वादशन्" linga="नपुं" vibhakti="प्रथमा" vachana="बहु" karaka="विशेषण" />
+          <Pada form="अहानि" type="सुबन्त" base="अहन्" linga="नपुं" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="विशः" type="सुबन्त" base="विश्" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="पञ्चदश" type="सुबन्त (संख्या)" base="पञ्चदशन्" linga="नपुं" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="एव" type="अव्यय" base="एव" karaka="अवधारण" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="पादपूरण" />
+          <Pada form="त्रिंशत्" type="सुबन्त" base="त्रिंशत्" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="दिनानि" type="सुबन्त" base="दिन" linga="नपुं" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="शूद्रस्य" type="सुबन्त" base="शूद्र" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="तदर्धम्" type="सुबन्त" base="तदर्ध" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="न्यायवर्तिनः" type="सुबन्त" base="न्यायवर्तिन्" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="द्वादशाहानि" split="द्वादश + अहानि" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="पञ्चदशैव" split="पञ्चदश + एव" type="वृद्धि" sutra="वृद्धिरेचि (६.१.८८)" />
+          <Sandhiccheda result="त्रिंशद्दिनानि" split="त्रिंशत् + दिनानि" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="तदर्धम्" vigraha="तस्य अर्धम्" type="षष्ठी तत्पुरुष (एकदेशि)" sutra="अर्धं नपुंसकम् (२.२.२)" />
+          <Samasta word="न्यायवर्ती" vigraha="न्यायेन वर्तते इति" type="उपपद तत्पुरुष" sutra="सुप्यजातौ णिनिस्ताच्छील्ये (३.२.७८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="23" id="ys-0699">
         <SanskritText>आदन्तजन्मनः सद्या अचूडान्नैशिकी स्मृता। त्रिरात्रमाव्रतादेशाद्दशरात्रमतः परम्॥</SanskritText>
@@ -32576,11 +33119,35 @@
         </Padaccheda>
         <Anvaya>आदन्तजन्मनः सद्यः, आचूडात् नैशिकी स्मृता, आव्रतादेशात् त्रिरात्रम्, अतः परं दशरात्रम्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽ।ऽ।ऽऽऽ | ।ऽऽऽ।ऽ।ऽ | ।ऽ।ऽ।ऽऽऽ | ।।ऽ।।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">आदन्तजन्मनः = दाँत निकलने तक (मृत बालक के लिए); सद्यः = तुरन्त (शुद्धि); आचूडात् नैशिकी स्मृता = चूडाकर्म (मुण्डन) तक एक रात्रि; आव्रतादेशात् त्रिरात्रम् = उपनयन तक तीन रात्रि; अतः परम् दशरात्रम् = उसके बाद दस रात्रि</Padartha>
+        <Meaning lang="hi" source="ai-draft">(मृत बालक के लिए आशौच) दाँत निकलने से पहले — तुरन्त शुद्धि; चूडाकर्म तक — एक रात्रि; उपनयन तक — तीन रात्रि; और उसके बाद — दस रात्रि।</Meaning>
+        <Meaning lang="en" source="ai-draft">(For a child who dies) before teething, purity is immediate; up to the tonsure ceremony, one night; up to initiation, three nights; and after that, ten nights.</Meaning>
+        <Meaning lang="te" source="ai-draft">(మరణించిన బాలునికి ఆశౌచం) పళ్ళు రాకముందు — వెంటనే శుద్ధి; చూడాకర్మ వరకు — ఒక రాత్రి; ఉపనయనం వరకు — మూడు రాత్రులు; ఆ తరువాత — పది రాత్రులు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">मूल पाठ ‘अचूडान्नैशिकी’ में ‘अचूडात्’ पदच्छेद में ‘आचूडात्’ है। आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The text reads ‘acūḍāt’; the word division gives ‘ācūḍāt’. The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">మూలపాఠం ‘అచూడాత్’ను పదవిభాగంలో ‘ఆచూడాత్’గా ఇచ్చారు. ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="आदन्तजन्मनः" type="सुबन्त" base="आदन्तजन्मन्" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" note="आ + दन्तजन्मन् — मर्यादा।" />
+          <Pada form="सद्यः" type="अव्यय" base="सद्यः" karaka="काल" />
+          <Pada form="आचूडात्" type="अव्यय" base="आचूडात्" karaka="मर्यादा (अव्ययीभाव)" sutra="आङ्मर्यादाभिविध्योः (२.१.१३)" />
+          <Pada form="नैशिकी" type="सुबन्त" base="नैशिकी" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="स्मृता" type="कृदन्त" base="स्मृ" dhatu="स्मृ आध्याने" gana="भ्वादि" pratyaya="क्त" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="त्रिरात्रम्" type="अव्यय" base="त्रिरात्रम्" karaka="काल" />
+          <Pada form="आव्रतादेशात्" type="अव्यय" base="आव्रतादेशात्" karaka="मर्यादा (अव्ययीभाव)" sutra="आङ्मर्यादाभिविध्योः (२.१.१३)" />
+          <Pada form="दशरात्रम्" type="अव्यय" base="दशरात्रम्" karaka="काल" />
+          <Pada form="अतः" type="अव्यय" base="अतः" karaka="अपादान (तसि)" />
+          <Pada form="परम्" type="अव्यय" base="परम्" karaka="काल" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="सद्य आचूडात्" split="सद्यः + आचूडात्" type="विसर्ग-लोप" sutra="भोभगोअघोअपूर्वस्य योऽशि (८.३.१७); हलि सर्वेषाम् (८.३.२२)" />
+          <Sandhiccheda result="आचूडान्नैशिकी" split="आचूडात् + नैशिकी" type="अनुनासिक" sutra="यरोऽनुनासिकेऽनुनासिको वा (८.४.४५)" />
+          <Sandhiccheda result="त्रिरात्रमाव्रतादेशाद्दशरात्रमतः" split="…आव्रतादेशात् + दशरात्रम् + अतः" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="आदन्तजन्म" vigraha="दन्तजन्म मर्यादीकृत्य" type="अव्ययीभाव (गर्भ)" sutra="आङ्मर्यादाभिविध्योः (२.१.१३)" />
+          <Samasta word="व्रतादेशः" vigraha="व्रतस्य आदेशः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="24" id="ys-0700">
         <SanskritText>अहस्त्वदत्तकन्यासु बालेषु च विशोधनम्। गुर्वन्तेवास्यनूचानमातुलश्रोत्रियेषु च॥</SanskritText>
@@ -32596,11 +33163,32 @@
         </Padaccheda>
         <Anvaya>(३.२४–२५) अदत्तकन्यासु बालेषु च, गुर्वन्तेवास्यनूचानमातुलश्रोत्रियेषु च अहः तु विशोधनम् —</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽ।ऽ।ऽऽ। | ऽऽ।।।ऽ।। | ऽऽऽऽ।ऽऽ। | ऽ।ऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">अदत्तकन्यासु बालेषु च = अविवाहित कन्याओं और (बहन आदि के) बालकों (की मृत्यु) में; गुरु-अन्तेवासी-अनूचान-मातुल-श्रोत्रियेषु च = और गुरु, शिष्य, वेदज्ञ, मामा तथा श्रोत्रिय (की मृत्यु) में; अहः तु विशोधनम् = एक दिन में शुद्धि — (वाक्य आगे)</Padartha>
+        <Meaning lang="hi" source="ai-draft">(सपिण्ड से बाहर की) अविवाहित कन्याओं और बालकों, तथा गुरु, शिष्य, वेदज्ञ, मामा और श्रोत्रिय की मृत्यु पर एक दिन में शुद्धि — (अगले श्लोक में जारी)।</Meaning>
+        <Meaning lang="en" source="ai-draft">For (the death of) unmarried girls and children (outside the family line), and of a teacher, pupil, Vedic scholar, maternal uncle or learned Brāhmaṇa, purity comes in one day — (continued).</Meaning>
+        <Meaning lang="te" source="ai-draft">(సపిండులు కాని) అవివాహిత కన్యలు, బాలలు, గురువు, శిష్యుడు, వేదపండితుడు, మేనమామ, శ్రోత్రియుల మరణంలో ఒక రోజులో శుద్ధి — (తదుపరి శ్లోకంలో కొనసాగుతుంది).</Meaning>
+        <Explanation lang="hi" source="ai-draft">एक दिन के आशौच वाले मामले (३.२४–३.२५ एक वाक्य)। आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Cases with one day's impurity (3.24–3.25 are one sentence). The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">ఒక రోజు ఆశౌచం గల సందర్భాలు (3.24–3.25 ఒకే వాక్యం). ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="अहः" type="सुबन्त" base="अहन्" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तु" type="अव्यय" base="तु" karaka="पादपूरण" />
+          <Pada form="अदत्तकन्यासु" type="सुबन्त" base="अदत्तकन्या" linga="स्त्री" vibhakti="सप्तमी" vachana="बहु" karaka="विषय" />
+          <Pada form="बालेषु" type="सुबन्त" base="बाल" linga="पुं" vibhakti="सप्तमी" vachana="बहु" karaka="विषय" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="विशोधनम्" type="सुबन्त" base="विशोधन" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="गुर्वन्तेवास्यनूचानमातुलश्रोत्रियेषु" type="सुबन्त" base="गुर्वन्तेवास्यनूचानमातुलश्रोत्रिय" linga="पुं" vibhakti="सप्तमी" vachana="बहु" karaka="विषय" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="अहस्त्वदत्तकन्यासु" split="अहः + तु + अदत्तकन्यासु" type="स्; यण्" sutra="विसर्जनीयस्य सः (८.३.३४); इको यणचि (६.१.७७)" />
+          <Sandhiccheda result="गुर्वन्तेवास्यनूचान" split="गुरु + अन्तेवासी + अनूचान" type="यण्" sutra="इको यणचि (६.१.७७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="अदत्तकन्याः" vigraha="अदत्ताः कन्याः" type="कर्मधारय" sutra="विशेषणं विशेष्येण बहुलम् (२.१.५७)" />
+          <Samasta word="गुरु…श्रोत्रियाः" vigraha="गुरुः च अन्तेवासी च अनूचानः च मातुलः च श्रोत्रियः च" type="इतरेतर द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+        </Samasa>
       </Shloka>
       <Shloka number="25" id="ys-0701">
         <SanskritText>अनौरसेषु पुत्रेषु भार्यास्वन्यगतासु च। निवासराजनि प्रेते तदहः शुद्धिकारणम्॥</SanskritText>
@@ -32617,11 +33205,33 @@
         </Padaccheda>
         <Anvaya>अनौरसेषु पुत्रेषु, अन्यगतासु भार्यासु च, निवासराजनि प्रेते (च) तदहः शुद्धिकारणम्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽ।ऽ।ऽऽ। | ऽऽऽ।।ऽ।। | ।ऽ।ऽ।ऽऽऽ | ।।ऽऽ।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">अनौरसेषु पुत्रेषु = औरस से भिन्न (दत्तक आदि) पुत्रों (की मृत्यु) में; अन्यगतासु भार्यासु च = और दूसरे के साथ चली गई पत्नियों में; निवासराजनि प्रेते = जहाँ रहता है उस राज्य के राजा की मृत्यु पर; तदहः शुद्धिकारणम् = उसी दिन शुद्धि</Padartha>
+        <Meaning lang="hi" source="ai-draft">— औरस से भिन्न (दत्तक आदि) पुत्रों, दूसरे पुरुष के साथ चली गई पत्नियों, और जिस राज्य में रहता है उसके राजा की मृत्यु पर — उसी दिन शुद्धि हो जाती है।</Meaning>
+        <Meaning lang="en" source="ai-draft">— for sons other than natural ones, for wives who have gone to another man, and on the death of the king of the land where one lives, purity comes the same day.</Meaning>
+        <Meaning lang="te" source="ai-draft">— ఔరసులు కాని (దత్తక మొ.) పుత్రులు, ఇతర పురుషునితో వెళ్ళిపోయిన భార్యలు, నివసించే రాజ్యపు రాజు మరణంలో — అదే రోజు శుద్ధి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">एक दिन के आशौच वाले मामले (३.२४–३.२५ एक वाक्य)। आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Cases with one day's impurity (3.24–3.25 are one sentence). The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">ఒక రోజు ఆశౌచం గల సందర్భాలు (3.24–3.25 ఒకే వాక్యం). ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="अनौरसेषु" type="सुबन्त" base="अनौरस" linga="पुं" vibhakti="सप्तमी" vachana="बहु" karaka="विशेषण" />
+          <Pada form="पुत्रेषु" type="सुबन्त" base="पुत्र" linga="पुं" vibhakti="सप्तमी" vachana="बहु" karaka="विषय" />
+          <Pada form="भार्यासु" type="सुबन्त" base="भार्या" linga="स्त्री" vibhakti="सप्तमी" vachana="बहु" karaka="विषय" />
+          <Pada form="अन्यगतासु" type="सुबन्त" base="अन्यगता" linga="स्त्री" vibhakti="सप्तमी" vachana="बहु" karaka="विशेषण" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="निवासराजनि" type="सुबन्त" base="निवासराजन्" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="प्रेते" type="कृदन्त" base="प्र + इ" dhatu="इण् गतौ" gana="अदादि" pratyaya="क्त" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="निष्ठा (३.२.१०२)" />
+          <Pada form="तदहः" type="अव्यय" base="तदहः" karaka="काल" />
+          <Pada form="शुद्धिकारणम्" type="सुबन्त" base="शुद्धिकारण" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="भार्यास्वन्यगतासु" split="भार्यासु + अन्यगतासु" type="यण्" sutra="इको यणचि (६.१.७७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="अनौरसाः" vigraha="न औरसाः" type="नञ् तत्पुरुष" sutra="नञ् (२.२.६)" />
+          <Samasta word="अन्यगता" vigraha="अन्यं गता" type="द्वितीया तत्पुरुष" sutra="द्वितीया श्रितातीत… गत… (२.१.२४)" />
+          <Samasta word="निवासराजा" vigraha="निवासस्य राजा" type="षष्ठी तत्पुरुष (टच्)" sutra="राजाहःसखिभ्यष्टच् (५.४.९१)" />
+        </Samasa>
       </Shloka>
       <Shloka number="26" id="ys-0702">
         <SanskritText>ब्राह्मणेनानुगन्तव्यो न शूद्रो न द्विजः क्वचित्। अनुगम्याम्भसि स्नात्वा स्पृष्ट्वाग्निं घृतभुक्शुचिः॥</SanskritText>
@@ -32643,11 +33253,39 @@
         </Padaccheda>
         <Anvaya>ब्राह्मणेन शूद्रः क्वचित् न अनुगन्तव्यः, न द्विजः; अनुगम्य अम्भसि स्नात्वा अग्निं स्पृष्ट्वा घृतभुक् शुचिः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽ।ऽऽ।ऽऽऽ | ।ऽऽऽ।ऽ।। | ।।ऽऽ।ऽऽऽ | ऽऽऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">ब्राह्मणेन = ब्राह्मण द्वारा; शूद्रः क्वचित् न अनुगन्तव्यः = शूद्र (के शव) का कभी अनुगमन नहीं करना चाहिए; न द्विजः = (असम्बन्धी) द्विज का भी नहीं; अनुगम्य = अनुगमन करने पर; अम्भसि स्नात्वा = जल में स्नान करके; अग्निम् स्पृष्ट्वा = अग्नि छूकर; घृतभुक् शुचिः = घी खाकर शुद्ध होता है</Padartha>
+        <Meaning lang="hi" source="ai-draft">(ग्रन्थ के अनुसार) ब्राह्मण शूद्र की, और (बिना सम्बन्ध के) द्विज की भी, शवयात्रा में न जाए; जाए तो जल में स्नान करके, अग्नि छूकर और घी खाकर शुद्ध होता है।</Meaning>
+        <Meaning lang="en" source="ai-draft">(According to the text) a Brāhmaṇa should not follow the funeral procession of a Śūdra, nor (of an unrelated) twice-born; having followed, he becomes pure by bathing in water, touching fire and eating ghee.</Meaning>
+        <Meaning lang="te" source="ai-draft">(గ్రంథం ప్రకారం) బ్రాహ్మణుడు శూద్రుని, (సంబంధం లేని) ద్విజుని శవయాత్రకు వెళ్ళరాదు; వెళ్తే నీటిలో స్నానం చేసి, అగ్నిని తాకి, నెయ్యి తిని శుద్ధుడవుతాడు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">वर्ण के आधार पर भिन्न दण्ड ग्रन्थ-काल की व्यवस्था है; आधुनिक भारत में संविधान (अनुच्छेद १४) के अनुसार विधि के समक्ष सब समान हैं। अन्त्येष्टि में सम्मिलित होना आज सार्वभौमिक मानवीय कर्तव्य माना जाता है। आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Penalties that vary by varṇa reflect the order of the text's time; under the Indian Constitution (Article 14) all are equal before the law. Attending a funeral is today regarded as a universal human courtesy. The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">వర్ణాన్ని బట్టి వేర్వేరు శిక్షలు గ్రంథకాలపు వ్యవస్థ; భారత రాజ్యాంగం (అధికరణం 14) ప్రకారం చట్టం ముందు అందరూ సమానులు. అంత్యక్రియలకు హాజరు కావడం నేడు సార్వత్రిక మానవీయ కర్తవ్యంగా పరిగణించబడుతుంది. ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="ब्राह्मणेन" type="सुबन्त" base="ब्राह्मण" linga="पुं" vibhakti="तृतीया" vachana="एक" karaka="कर्ता (अनुक्त)" />
+          <Pada form="अनुगन्तव्यः" type="कृदन्त" base="अनु + गम्" dhatu="गम्लृ गतौ" gana="भ्वादि" pratyaya="तव्यत्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="शूद्रः" type="सुबन्त" base="शूद्र" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्म (उक्त)" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="द्विजः" type="सुबन्त" base="द्विज" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्म (उक्त)" />
+          <Pada form="क्वचित्" type="अव्यय" base="क्वचित्" karaka="काल" />
+          <Pada form="अनुगम्य" type="कृदन्त" base="अनु + गम्" dhatu="गम्लृ गतौ" gana="भ्वादि" pratyaya="ल्यप्" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१); समासेऽनञ्पूर्वे क्त्वो ल्यप् (७.१.३७); वा ल्यपि (६.४.३८)" />
+          <Pada form="अम्भसि" type="सुबन्त" base="अम्भस्" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="स्नात्वा" type="कृदन्त" base="स्ना" dhatu="ष्णा शौचे" gana="अदादि" pratyaya="क्त्वा" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१)" />
+          <Pada form="स्पृष्ट्वा" type="कृदन्त" base="स्पृश्" dhatu="स्पृश संस्पर्शने" gana="तुदादि" pratyaya="क्त्वा" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१)" />
+          <Pada form="अग्निम्" type="सुबन्त" base="अग्नि" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="घृतभुक्" type="सुबन्त" base="घृतभुज्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" sutra="क्विप् च (३.२.७६)" />
+          <Pada form="शुचिः" type="सुबन्त" base="शुचि" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="ब्राह्मणेनानुगन्तव्यो न" split="ब्राह्मणेन + अनुगन्तव्यः + न" type="दीर्घ; उत्व" sutra="अकः सवर्णे दीर्घः (६.१.१०१); ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="शूद्रो न द्विजः" split="शूद्रः + न" type="उत्व" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="अनुगम्याम्भसि" split="अनुगम्य + अम्भसि" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="स्पृष्ट्वाग्निम्" split="स्पृष्ट्वा + अग्निम्" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="घृतभुक्" vigraha="घृतं भुङ्क्ते इति" type="उपपद तत्पुरुष" sutra="क्विप् च (३.२.७६)" />
+        </Samasa>
       </Shloka>
       <Shloka number="27" id="ys-0703">
         <SanskritText>महीपतीनां नाशौचं हतानां विद्युता तथा। गोब्राह्मणार्थं संग्रामे यस्य चेच्छति भूमिपः॥</SanskritText>
@@ -32667,11 +33305,37 @@
         </Padaccheda>
         <Anvaya>महीपतीनां, तथा विद्युता हतानां, गोब्राह्मणार्थं संग्रामे (हतानां), यस्य च भूमिपः इच्छति (तस्य) आशौचं न।</Anvaya>
         <Chandas name="अनुष्टुप्" type="म-विपुला" source="computed" pattern="।ऽ।ऽऽऽऽऽ | ।ऽऽऽ।ऽ।ऽ | ऽऽ।ऽऽऽऽऽ | ऽ।ऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">महीपतीनाम् आशौचम् न = राजाओं को आशौच नहीं; तथा विद्युता हतानाम् = तथा बिजली से मरे लोगों का; गोब्राह्मणार्थम् संग्रामे = गाय और ब्राह्मण की रक्षा के लिए युद्ध में (मरे लोगों का); यस्य च भूमिपः इच्छति = और जिसके लिए राजा चाहे (उसका भी आशौच नहीं)</Padartha>
+        <Meaning lang="hi" source="ai-draft">राजाओं को (राजकार्य के कारण) आशौच नहीं होता; और बिजली गिरने से मरे लोगों, गाय और ब्राह्मण की रक्षा के लिए युद्ध में मरे लोगों, तथा जिनके लिए राजा चाहे — उनका भी आशौच नहीं।</Meaning>
+        <Meaning lang="en" source="ai-draft">Kings incur no impurity; nor is there impurity for those killed by lightning, for those who die in battle defending cows and Brāhmaṇas, or for those whom the king exempts.</Meaning>
+        <Meaning lang="te" source="ai-draft">రాజులకు (రాజకార్యాల కారణంగా) ఆశౌచం లేదు; పిడుగుపాటుతో మరణించినవారికి, గోబ్రాహ్మణ రక్షణ కోసం యుద్ధంలో మరణించినవారికి, రాజు కోరుకున్నవారికి — ఆశౌచం లేదు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">आशौच से छूट — सार्वजनिक कर्तव्य को प्राथमिकता (३.२७–३.२९)। आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Exemptions from impurity — priority to public duty (3.27–3.29). The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">ఆశౌచం నుండి మినహాయింపులు — ప్రజా కర్తవ్యానికి ప్రాధాన్యం (3.27–3.29). ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="महीपतीनाम्" type="सुबन्त" base="महीपति" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
+          <Pada form="आशौचम्" type="सुबन्त" base="आशौच" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="हतानाम्" type="सुबन्त" base="हत" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="विद्युता" type="सुबन्त" base="विद्युत्" linga="स्त्री" vibhakti="तृतीया" vachana="एक" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+          <Pada form="तथा" type="अव्यय" base="तथा" karaka="समुच्चय" />
+          <Pada form="गोब्राह्मणार्थम्" type="अव्यय" base="गोब्राह्मणार्थम्" karaka="तादर्थ्य (क्रियाविशेषण)" />
+          <Pada form="संग्रामे" type="सुबन्त" base="संग्राम" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
+          <Pada form="यस्य" type="सुबन्त (सर्वनाम)" base="यद्" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="इच्छति" type="तिङन्त" base="इष्" dhatu="इषु इच्छायाम्" gana="तुदादि" pada="परस्मैपद" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३); इषुगमियमां छः (७.३.७७)" />
+          <Pada form="भूमिपः" type="सुबन्त" base="भूमिप" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="आतोऽनुपसर्गे कः (३.२.३)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="नाशौचम्" split="न + आशौचम्" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="चेच्छति" split="च + इच्छति" type="गुण; तुक्" sutra="आद्गुणः (६.१.८७); छे च (६.१.७३)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="महीपतिः" vigraha="मह्याः पतिः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="गोब्राह्मणार्थम्" vigraha="गोब्राह्मणेभ्यः इदम्" type="चतुर्थी तत्पुरुष" sutra="अर्थेन नित्यसमासो… (वार्तिक)" />
+          <Samasta word="भूमिपः" vigraha="भूमिं पाति इति" type="उपपद तत्पुरुष" sutra="उपपदमतिङ् (२.२.१९)" />
+        </Samasa>
       </Shloka>
       <Shloka number="28" id="ys-0704">
         <SanskritText>ऋत्विजां दीक्षितानां च यज्ञियं कर्म कुर्वताम्। सत्रिव्रतिब्रह्मचारिदातृब्रह्मविदां तथा॥</SanskritText>
@@ -32687,11 +33351,31 @@
         </Padaccheda>
         <Anvaya>(३.२८–२९) यज्ञियं कर्म कुर्वताम् ऋत्विजां दीक्षितानां च, तथा सत्रिव्रतिब्रह्मचारिदातृब्रह्मविदाम् —</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या, र-विपुला" source="computed" pattern="ऽ।ऽऽ।ऽऽ। | ऽ।ऽऽ।ऽ।ऽ | ऽऽ।ऽऽ।ऽ। | ऽऽऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">यज्ञियम् कर्म कुर्वताम् ऋत्विजाम् दीक्षितानाम् च = यज्ञ-कर्म करते हुए ऋत्विजों और दीक्षित (यजमानों) का; तथा सत्रि-व्रति-ब्रह्मचारि-दातृ-ब्रह्मविदाम् = तथा सत्र करने वाले, व्रतधारी, ब्रह्मचारी, दाता और ब्रह्मज्ञानी का — (वाक्य आगे)</Padartha>
+        <Meaning lang="hi" source="ai-draft">यज्ञ-कर्म में लगे ऋत्विजों और दीक्षित यजमानों, तथा सत्र करने वालों, व्रतधारियों, ब्रह्मचारियों, (दान में लगे) दाताओं और ब्रह्मज्ञानियों के लिए — (अगले श्लोक में जारी)।</Meaning>
+        <Meaning lang="en" source="ai-draft">For officiating priests and consecrated sacrificers engaged in a sacrifice, and for those performing a sattra, those under a vow, celibate students, donors and knowers of Brahman — (continued).</Meaning>
+        <Meaning lang="te" source="ai-draft">యజ్ఞకర్మలో ఉన్న ఋత్విజులు, దీక్షిత యజమానులు, సత్రం చేసేవారు, వ్రతధారులు, బ్రహ్మచారులు, (దానంలో ఉన్న) దాతలు, బ్రహ్మజ్ఞానులకు — (తదుపరి శ్లోకంలో కొనసాగుతుంది).</Meaning>
+        <Explanation lang="hi" source="ai-draft">तत्काल शुद्धि वाले व्यक्ति (३.२८–३.२९ एक वाक्य)। आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Persons purified at once (3.28–3.29 are one sentence). The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">తక్షణ శుద్ధి గలవారు (3.28–3.29 ఒకే వాక్యం). ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="ऋत्विजाम्" type="सुबन्त" base="ऋत्विज्" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="दीक्षितानाम्" type="सुबन्त" base="दीक्षित" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="यज्ञियम्" type="सुबन्त" base="यज्ञिय" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण" sutra="यज्ञर्त्विग्भ्यां घखञौ (५.१.७१)" />
+          <Pada form="कर्म" type="सुबन्त" base="कर्मन्" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="कुर्वताम्" type="कृदन्त" base="कृ" dhatu="डुकृञ् करणे" gana="तनादि" pratyaya="शतृ" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="विशेषण" sutra="लटः शतृशानचावप्रथमासमानाधिकरणे (३.२.१२४)" />
+          <Pada form="सत्रिव्रतिब्रह्मचारिदातृब्रह्मविदाम्" type="सुबन्त" base="सत्रिव्रतिब्रह्मचारिदातृब्रह्मविद्" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="तथा" type="अव्यय" base="तथा" karaka="समुच्चय" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="दीक्षितानां च" split="दीक्षितानाम् + च" type="अनुस्वार" sutra="मोऽनुस्वारः (८.३.२३)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="सत्रि…ब्रह्मविदः" vigraha="सत्रिणः च व्रतिनः च ब्रह्मचारिणः च दातारः च ब्रह्मविदः च" type="इतरेतर द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+          <Samasta word="ब्रह्मवित्" vigraha="ब्रह्म वेत्ति इति" type="उपपद तत्पुरुष" sutra="क्विप् च (३.२.७६)" />
+        </Samasa>
       </Shloka>
       <Shloka number="29" id="ys-0705">
         <SanskritText>दाने विवाहे यज्ञे च संग्रामे देशविप्लवे। आपद्यपि हि कष्टायां सद्यः शौचं विधीयते॥</SanskritText>
@@ -32712,11 +33396,35 @@
         </Padaccheda>
         <Anvaya>दाने विवाहे यज्ञे संग्रामे देशविप्लवे कष्टायाम् आपदि अपि च हि सद्यः शौचं विधीयते।</Anvaya>
         <Chandas name="अनुष्टुप्" type="म-विपुला, पथ्या" source="computed" pattern="ऽऽ।ऽऽऽऽ। | ऽऽऽऽ।ऽ।ऽ | ऽऽ।।।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">दाने विवाहे यज्ञे च = दान, विवाह और यज्ञ में; संग्रामे देशविप्लवे = युद्ध और देश पर संकट (विद्रोह, आक्रमण) में; कष्टायाम् आपदि अपि च हि = और कठिन आपत्ति में भी; सद्यः शौचम् विधीयते = तुरन्त शुद्धि विहित है</Padartha>
+        <Meaning lang="hi" source="ai-draft">— (तथा) दान, विवाह, यज्ञ, युद्ध, देश पर संकट और कठिन आपत्ति के समय भी तुरन्त शुद्धि विहित है।</Meaning>
+        <Meaning lang="en" source="ai-draft">— (and) at a gift, a wedding, a sacrifice, in battle, in a national calamity and in grave distress, purity is ordained to be immediate.</Meaning>
+        <Meaning lang="te" source="ai-draft">— (అలాగే) దానం, వివాహం, యజ్ఞం, యుద్ధం, దేశ విపత్తు, తీవ్రమైన ఆపద సమయంలో కూడా తక్షణ శుద్ధి విధించబడింది.</Meaning>
+        <Explanation lang="hi" source="ai-draft">आपत्ति और सार्वजनिक कर्तव्य में नियमों में शिथिलता। आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Rules are relaxed in emergencies and for public duties. The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">ఆపదలో, ప్రజా కర్తవ్యాలలో నియమాల సడలింపు. ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="दाने" type="सुबन्त" base="दान" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="विवाहे" type="सुबन्त" base="विवाह" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="यज्ञे" type="सुबन्त" base="यज्ञ" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="संग्रामे" type="सुबन्त" base="संग्राम" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="देशविप्लवे" type="सुबन्त" base="देशविप्लव" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="आपदि" type="सुबन्त" base="आपद्" linga="स्त्री" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
+          <Pada form="अपि" type="अव्यय" base="अपि" karaka="समुच्चय" />
+          <Pada form="हि" type="अव्यय" base="हि" karaka="अवधारण" />
+          <Pada form="कष्टायाम्" type="सुबन्त" base="कष्टा" linga="स्त्री" vibhakti="सप्तमी" vachana="एक" karaka="विशेषण" />
+          <Pada form="सद्यः" type="अव्यय" base="सद्यः" karaka="काल" />
+          <Pada form="शौचम्" type="सुबन्त" base="शौच" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्म (उक्त)" />
+          <Pada form="विधीयते" type="तिङन्त" base="वि + धा" dhatu="डुधाञ् धारणपोषणयोः" gana="जुहोत्यादि" pada="आत्मनेपद (कर्मवाच्य)" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३); घुमास्थागापा… ईत् (६.४.६६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="आपद्यपि" split="आपदि + अपि" type="यण्" sutra="इको यणचि (६.१.७७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="देशविप्लवः" vigraha="देशस्य विप्लवः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="30" id="ys-0706">
         <SanskritText>उदक्याशुचिभिः स्नायात्संस्पृष्टस्तैरुपस्पृशेत्। अब्लिङ्गानि जपेच्चैव गायत्रीं मनसा सकृत्॥</SanskritText>
@@ -32736,11 +33444,38 @@
         </Padaccheda>
         <Anvaya>उदक्याशुचिभिः संस्पृष्टः स्नायात्; तैः (संस्पृष्टः) उपस्पृशेत्; अब्लिङ्गानि गायत्रीं च एव मनसा सकृत् जपेत्।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽऽ।।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ | ऽऽऽ।।ऽऽ। | ऽऽऽ।।ऽ।।" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">उदक्या-अशुचिभिः संस्पृष्टः = रजस्वला या अशुद्ध (शवस्पर्शी आदि) से छुआ गया; स्नायात् = स्नान करे; तैः (संस्पृष्टः) उपस्पृशेत् = उनसे छुए गए (व्यक्ति) से छुआ गया आचमन करे; अब्लिङ्गानि गायत्रीम् च एव मनसा सकृत् जपेत् = और ‘आपो हि ष्ठा’ आदि जल-मन्त्रों और गायत्री का मन में एक बार जप करे</Padartha>
+        <Meaning lang="hi" source="ai-draft">(ग्रन्थ के अनुसार) रजस्वला स्त्री या (शव छूने वाले जैसे) अशुद्ध व्यक्ति से छुआ गया व्यक्ति स्नान करे; उनसे छुए गए (व्यक्ति) से छुआ गया आचमन करे; और जल-देवता के मन्त्रों तथा गायत्री का मन में एक बार जप करे।</Meaning>
+        <Meaning lang="en" source="ai-draft">(According to the text) one touched by a menstruating woman or by an impure person (such as one who touched a corpse) should bathe; one touched by such (a person) should sip water; and he should mentally recite the water-mantras and the Gāyatrī once.</Meaning>
+        <Meaning lang="te" source="ai-draft">(గ్రంథం ప్రకారం) రజస్వల స్త్రీ లేదా (శవాన్ని తాకినవాని వంటి) అశుద్ధ వ్యక్తి తాకినవాడు స్నానం చేయాలి; వారు తాకినవాని చేత తాకబడినవాడు ఆచమనం చేయాలి; జలదేవతా మంత్రాలను, గాయత్రిని మనసులో ఒకసారి జపించాలి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">रजस्वला स्त्री को अशुद्ध मानना ग्रन्थ-काल की धारणा है; आधुनिक दृष्टि में मासिक धर्म एक स्वाभाविक शारीरिक प्रक्रिया है, और इसके आधार पर भेदभाव का कोई आधार नहीं। आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">Treating a menstruating woman as impure is a belief of the text's time; today menstruation is understood as a natural bodily process that gives no ground for discrimination. The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">రజస్వల స్త్రీని అశుద్ధంగా భావించడం గ్రంథకాలపు నమ్మకం; ఆధునిక దృష్టిలో ఋతుస్రావం సహజ శారీరక ప్రక్రియ, దాని ఆధారంగా వివక్షకు ఆధారం లేదు. ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="उदक्याशुचिभिः" type="सुबन्त" base="उदक्याशुचि" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="कर्ता (अनुक्त)" />
+          <Pada form="स्नायात्" type="तिङन्त" base="स्ना" dhatu="ष्णा शौचे" gana="अदादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="संस्पृष्टः" type="सुबन्त" base="संस्पृष्ट" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तैः" type="सुबन्त (सर्वनाम)" base="तद्" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="कर्ता (अनुक्त)" />
+          <Pada form="उपस्पृशेत्" type="तिङन्त" base="उप + स्पृश्" dhatu="स्पृश संस्पर्शने" gana="तुदादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="अब्लिङ्गानि" type="सुबन्त" base="अब्लिङ्ग" linga="नपुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="जपेत्" type="तिङन्त" base="जप्" dhatu="जप व्यक्तायां वाचि" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="एव" type="अव्यय" base="एव" karaka="अवधारण" />
+          <Pada form="गायत्रीम्" type="सुबन्त" base="गायत्री" linga="स्त्री" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
+          <Pada form="मनसा" type="सुबन्त" base="मनस्" linga="नपुं" vibhakti="तृतीया" vachana="एक" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
+          <Pada form="सकृत्" type="अव्यय" base="सकृत्" karaka="काल" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="उदक्याशुचिभिः" split="उदक्या + अशुचिभिः" type="सवर्ण दीर्घ" sutra="अकः सवर्णे दीर्घः (६.१.१०१)" />
+          <Sandhiccheda result="स्नायात्संस्पृष्टस्तैरुपस्पृशेत्" split="स्नायात् + संस्पृष्टः + तैः + उपस्पृशेत्" type="स्; रुत्व" sutra="विसर्जनीयस्य सः (८.३.३४); ससजुषो रुः (८.२.६६) — र् शेष" />
+          <Sandhiccheda result="अब्लिङ्गानि" split="अप् + लिङ्गानि" type="जश्त्व" sutra="झलां जशोऽन्ते (८.२.३९)" />
+          <Sandhiccheda result="जपेच्चैव" split="जपेत् + च + एव" type="श्चुत्व; वृद्धि" sutra="स्तोः श्चुना श्चुः (८.४.४०); वृद्धिरेचि (६.१.८८)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="उदक्याशुचयः" vigraha="उदक्याः च अशुचयः च" type="इतरेतर द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+          <Samasta word="अब्लिङ्गानि" vigraha="अपां लिङ्गानि येषु तानि (मन्त्राः)" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+        </Samasa>
       </Shloka>
       <Shloka number="31" id="ys-0707">
         <SanskritText>कालोऽग्निः कर्म मृद्वायुर्मनो ज्ञानं तपो जलम्। पश्चात्तापो निराहारः सर्वेऽमी शुद्धिहेतवः॥</SanskritText>
@@ -32762,11 +33497,41 @@
         </Padaccheda>
         <Anvaya>कालः, अग्निः, कर्म, मृत्, वायुः, मनः, ज्ञानं, तपः, जलं, पश्चात्तापः, निराहारः — अमी सर्वे शुद्धिहेतवः।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽऽऽ।ऽऽऽ | ।ऽऽऽ।ऽ।। | ऽऽऽऽ।ऽऽऽ | ऽऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">कालः = समय; अग्निः = अग्नि; कर्म = (धार्मिक) कर्म; मृत् = मिट्टी; वायुः = वायु; मनः = मन; ज्ञानम् = ज्ञान; तपः = तप; जलम् = जल; पश्चात्तापः = पश्चात्ताप; निराहारः = उपवास; अमी सर्वे शुद्धिहेतवः = ये सब शुद्धि के साधन हैं</Padartha>
+        <Meaning lang="hi" source="ai-draft">समय, अग्नि, (धार्मिक) कर्म, मिट्टी, वायु, मन, ज्ञान, तप, जल, पश्चात्ताप और उपवास — ये सब शुद्धि के साधन हैं।</Meaning>
+        <Meaning lang="en" source="ai-draft">Time, fire, (ritual) action, earth, air, the mind, knowledge, austerity, water, repentance and fasting — all these are means of purification.</Meaning>
+        <Meaning lang="te" source="ai-draft">కాలం, అగ్ని, (ధార్మిక) కర్మ, మట్టి, వాయువు, మనస్సు, జ్ఞానం, తపస్సు, నీరు, పశ్చాత్తాపం, ఉపవాసం — ఇవన్నీ శుద్ధి సాధనాలు.</Meaning>
+        <Explanation lang="hi" source="ai-draft">शुद्धि के साधन (३.३१–३.३४) — बाह्य से आन्तरिक, और अन्त में ईश्वर-ज्ञान से परम शुद्धि। आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The means of purification (3.31–3.34) — from outer to inner, culminating in knowledge of the Lord as the highest purity. The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">శుద్ధి సాధనాలు (3.31–3.34) — బాహ్యం నుండి ఆంతరికం వరకు, చివరకు ఈశ్వర జ్ఞానంతో పరమ శుద్ధి. ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="कालः" type="सुबन्त" base="काल" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="अग्निः" type="सुबन्त" base="अग्नि" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="कर्म" type="सुबन्त" base="कर्मन्" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="मृत्" type="सुबन्त" base="मृद्" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="वायुः" type="सुबन्त" base="वायु" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="मनः" type="सुबन्त" base="मनस्" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="ज्ञानम्" type="सुबन्त" base="ज्ञान" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="तपः" type="सुबन्त" base="तपस्" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="जलम्" type="सुबन्त" base="जल" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="पश्चात्तापः" type="सुबन्त" base="पश्चात्ताप" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="निराहारः" type="सुबन्त" base="निराहार" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="सर्वे" type="सुबन्त (सर्वनाम)" base="सर्व" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विशेषण" />
+          <Pada form="अमी" type="सुबन्त (सर्वनाम)" base="अदस्" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" note="अदसो मात् (१.१.१२) — प्रगृह्य।" />
+          <Pada form="शुद्धिहेतवः" type="सुबन्त" base="शुद्धिहेतु" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="कालोऽग्निः" split="कालः + अग्निः" type="पूर्वरूप" sutra="ससजुषो रुः (८.२.६६); अतो रोरप्लुतादप्लुते (६.१.११३); आद्गुणः (६.१.८७); एङः पदान्तादति (६.१.१०९)" />
+          <Sandhiccheda result="कर्म मृद्वायुर्मनो" split="मृत् + वायुः + मनः" type="जश्त्व; रुत्व; उत्व" sutra="झलां जशोऽन्ते (८.२.३९); ससजुषो रुः (८.२.६६) — र् शेष; ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="तपो जलम्" split="तपः + जलम्" type="उत्व" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="सर्वेऽमी" split="सर्वे + अमी" type="पूर्वरूप" sutra="एङः पदान्तादति (६.१.१०९)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="पश्चात्तापः" vigraha="पश्चात् तापः" type="सुप्सुपा" sutra="सह सुपा (२.१.४)" />
+          <Samasta word="निराहारः" vigraha="निर्गतः आहारः यस्मात्" type="प्रादि बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+          <Samasta word="शुद्धिहेतवः" vigraha="शुद्धेः हेतवः" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
       <Shloka number="32" id="ys-0708">
         <SanskritText>अकार्यकारिणां दानं वेगो नद्याश्च शुद्धिकृत्। शोध्यस्य मृच्च तोयं च संन्यासो वै द्विजन्मनाम्॥</SanskritText>
@@ -32788,11 +33553,40 @@
         </Padaccheda>
         <Anvaya>अकार्यकारिणां दानं, नद्याः च वेगः शुद्धिकृत्; शोध्यस्य मृत् तोयं च; द्विजन्मनां संन्यासः वै।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽ।ऽ।ऽऽऽ | ऽऽऽऽ।ऽ।। | ऽऽ।ऽ।ऽऽ। | ऽऽऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">अकार्यकारिणाम् दानम् = अनुचित कर्म करने वालों का (शोधक) दान; नद्याः च वेगः शुद्धिकृत् = और नदी का (शोधक) वेग (प्रवाह); शोध्यस्य मृत् तोयम् च = शोधनीय (मलिन वस्तु) का मिट्टी और जल; द्विजन्मनाम् संन्यासः वै = द्विजों का (शोधक) संन्यास</Padartha>
+        <Meaning lang="hi" source="ai-draft">अनुचित कर्म करने वालों को दान शुद्ध करता है; नदी को उसका वेग; मलिन वस्तु को मिट्टी और जल; और द्विजों को संन्यास (शुद्ध करता है)।</Meaning>
+        <Meaning lang="en" source="ai-draft">Giving purifies those who have done wrong; its current purifies a river; earth and water purify what is soiled; and renunciation purifies the twice-born.</Meaning>
+        <Meaning lang="te" source="ai-draft">అనుచిత కర్మలు చేసినవారిని దానం శుద్ధి చేస్తుంది; నదిని దాని వేగం; మలిన వస్తువును మట్టి, నీరు; ద్విజులను సన్యాసం (శుద్ధి చేస్తుంది).</Meaning>
+        <Explanation lang="hi" source="ai-draft">शुद्धि के साधन (३.३१–३.३४) — बाह्य से आन्तरिक, और अन्त में ईश्वर-ज्ञान से परम शुद्धि। आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The means of purification (3.31–3.34) — from outer to inner, culminating in knowledge of the Lord as the highest purity. The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">శుద్ధి సాధనాలు (3.31–3.34) — బాహ్యం నుండి ఆంతరికం వరకు, చివరకు ఈశ్వర జ్ఞానంతో పరమ శుద్ధి. ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="अकार्यकारिणाम्" type="सुबन्त" base="अकार्यकारिन्" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="दानम्" type="सुबन्त" base="दान" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="वेगः" type="सुबन्त" base="वेग" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="नद्याः" type="सुबन्त" base="नदी" linga="स्त्री" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="शुद्धिकृत्" type="सुबन्त" base="शुद्धिकृत्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="शोध्यस्य" type="सुबन्त" base="शोध्य" linga="नपुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="मृत्" type="सुबन्त" base="मृद्" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="तोयम्" type="सुबन्त" base="तोय" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="च" type="अव्यय" base="च" karaka="समुच्चय" />
+          <Pada form="संन्यासः" type="सुबन्त" base="संन्यास" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="वै" type="अव्यय" base="वै" karaka="अवधारण" />
+          <Pada form="द्विजन्मनाम्" type="सुबन्त" base="द्विजन्मन्" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="वेगो नद्याश्च" split="वेगः + नद्याः + च" type="उत्व; श्" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७); विसर्जनीयस्य सः (८.३.३४); स्तोः श्चुना श्चुः (८.४.४०)" />
+          <Sandhiccheda result="मृच्च" split="मृत् + च" type="श्चुत्व" sutra="स्तोः श्चुना श्चुः (८.४.४०)" />
+          <Sandhiccheda result="संन्यासो वै" split="संन्यासः + वै" type="उत्व" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="अकार्यकारी" vigraha="अकार्यं करोति इति" type="उपपद तत्पुरुष" sutra="सुप्यजातौ णिनिस्ताच्छील्ये (३.२.७८)" />
+          <Samasta word="शुद्धिकृत्" vigraha="शुद्धिं करोति इति" type="उपपद तत्पुरुष" sutra="क्विप् च (३.२.७६)" />
+          <Samasta word="द्विजन्मा" vigraha="द्वे जन्मनी यस्य सः" type="बहुव्रीहि" sutra="अनेकमन्यपदार्थे (२.२.२४)" />
+        </Samasa>
       </Shloka>
       <Shloka number="33" id="ys-0709">
         <SanskritText>तपो वेदविदां क्षान्तिर्विदुषां वर्ष्मणो जलम्। जपः प्रच्छन्नपानानां मनसः सत्यमुच्यते॥</SanskritText>
@@ -32811,11 +33605,35 @@
         </Padaccheda>
         <Anvaya>वेदविदां तपः, विदुषां क्षान्तिः, वर्ष्मणः जलं, प्रच्छन्नपापानां जपः, मनसः सत्यं (शोधनम्) उच्यते।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="।ऽऽ।।ऽऽऽ | ।।ऽऽ।ऽ।। | ।ऽऽऽ।ऽऽऽ | ।।ऽऽ।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">वेदविदाम् तपः = वेदज्ञों का (शोधक) तप; विदुषाम् क्षान्तिः = विद्वानों का क्षमा; वर्ष्मणः जलम् = शरीर का जल; प्रच्छन्नपापानाम् जपः = छिपे पापों का (शोधक) जप; मनसः सत्यम् उच्यते = मन का (शोधक) सत्य कहा गया है</Padartha>
+        <Meaning lang="hi" source="ai-draft">वेदज्ञों को तप, विद्वानों को क्षमा, शरीर को जल, छिपे पापों को जप, और मन को सत्य शुद्ध करता है।</Meaning>
+        <Meaning lang="en" source="ai-draft">Austerity purifies the knowers of the Veda; forbearance, the learned; water, the body; prayer, secret sins; and truth, the mind.</Meaning>
+        <Meaning lang="te" source="ai-draft">వేదవేత్తలను తపస్సు, విద్వాంసులను క్షమ, శరీరాన్ని నీరు, రహస్య పాపాలను జపం, మనస్సును సత్యం శుద్ధి చేస్తాయి.</Meaning>
+        <Explanation lang="hi" source="ai-draft">मूल पाठ ‘प्रच्छन्नपानानां’ पदच्छेद में ‘प्रच्छन्नपापानाम्’ (छिपे पाप) है। शुद्धि के साधन (३.३१–३.३४) — बाह्य से आन्तरिक, और अन्त में ईश्वर-ज्ञान से परम शुद्धि। आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">The text reads ‘pracchannapānānāṃ’; the word division gives ‘pracchannapāpānām’ (secret sins). The means of purification (3.31–3.34) — from outer to inner, culminating in knowledge of the Lord as the highest purity. The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">మూలపాఠం ‘ప్రచ్ఛన్నపానానాం’ను పదవిభాగంలో ‘ప్రచ్ఛన్నపాపానామ్’ (రహస్య పాపాలు)గా ఇచ్చారు. శుద్ధి సాధనాలు (3.31–3.34) — బాహ్యం నుండి ఆంతరికం వరకు, చివరకు ఈశ్వర జ్ఞానంతో పరమ శుద్ధి. ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="तपः" type="सुबन्त" base="तपस्" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="वेदविदाम्" type="सुबन्त" base="वेदविद्" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="क्षान्तिः" type="सुबन्त" base="क्षान्ति" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="विदुषाम्" type="सुबन्त" base="विद्वस्" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="वर्ष्मणः" type="सुबन्त" base="वर्ष्मन्" linga="नपुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="जलम्" type="सुबन्त" base="जल" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="जपः" type="सुबन्त" base="जप" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="प्रच्छन्नपापानाम्" type="सुबन्त" base="प्रच्छन्नपाप" linga="नपुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="मनसः" type="सुबन्त" base="मनस्" linga="नपुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="सत्यम्" type="सुबन्त" base="सत्य" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="उच्यते" type="तिङन्त" base="वच्" dhatu="वच परिभाषणे" gana="अदादि" pada="आत्मनेपद (कर्मवाच्य)" lakara="लट्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="वर्तमाने लट् (३.२.१२३); वचिस्वपियजादीनां किति (६.१.१५)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="तपो वेदविदाम्" split="तपः + वेदविदाम्" type="उत्व" sutra="ससजुषो रुः (८.२.६६); हशि च (६.१.११४); आद्गुणः (६.१.८७)" />
+          <Sandhiccheda result="क्षान्तिर्विदुषाम्" split="क्षान्तिः + विदुषाम्" type="रुत्व" sutra="ससजुषो रुः (८.२.६६) — र् शेष" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="वेदवित्" vigraha="वेदं वेत्ति इति" type="उपपद तत्पुरुष" sutra="क्विप् च (३.२.७६)" />
+          <Samasta word="प्रच्छन्नपापानि" vigraha="प्रच्छन्नानि पापानि" type="कर्मधारय" sutra="विशेषणं विशेष्येण बहुलम् (२.१.५७)" />
+        </Samasa>
       </Shloka>
       <Shloka number="34" id="ys-0710">
         <SanskritText>भूतात्मनस्तपोविद्ये बुद्धेर्ज्ञानं विशोधनम्। क्षेत्रज्ञस्येश्वरज्ञानाद्विशुद्धिः परमा मता॥</SanskritText>
@@ -32833,11 +33651,36 @@
         </Padaccheda>
         <Anvaya>भूतात्मनः तपोविद्ये, बुद्धेः ज्ञानं विशोधनम्; क्षेत्रज्ञस्य ईश्वरज्ञानात् परमा विशुद्धिः मता।</Anvaya>
         <Chandas name="अनुष्टुप्" type="पथ्या" source="computed" pattern="ऽऽ।ऽ।ऽऽऽ | ऽऽऽऽ।ऽ।। | ऽऽऽऽ।ऽऽऽ | ।ऽऽ।।ऽ।ऽ" />
-        <Padartha lang="hi" />
-        <Meaning lang="hi" />
-        <Meaning lang="en" />
-        <Explanation lang="en" />
+        <Padartha lang="hi" source="ai-draft">भूतात्मनः तपोविद्ये = जीवात्मा (भूतात्मा) के (शोधक) तप और विद्या; बुद्धेः ज्ञानम् विशोधनम् = बुद्धि का शोधक ज्ञान; क्षेत्रज्ञस्य = क्षेत्रज्ञ (आत्मा) की; ईश्वरज्ञानात् परमा विशुद्धिः मता = ईश्वर-ज्ञान से परम शुद्धि मानी गई है</Padartha>
+        <Meaning lang="hi" source="ai-draft">जीवात्मा को तप और विद्या, बुद्धि को ज्ञान शुद्ध करता है; और क्षेत्रज्ञ (शरीर को जानने वाली आत्मा) की परम शुद्धि ईश्वर-ज्ञान से मानी गई है।</Meaning>
+        <Meaning lang="en" source="ai-draft">Austerity and learning purify the embodied self; knowledge purifies the intellect; and the highest purification of the knower of the field (the self) is held to come from knowledge of the Lord.</Meaning>
+        <Meaning lang="te" source="ai-draft">జీవాత్మను తపస్సు, విద్య; బుద్ధిని జ్ఞానం శుద్ధి చేస్తాయి; క్షేత్రజ్ఞుని (శరీరాన్ని ఎరిగిన ఆత్మ) పరమ శుద్ధి ఈశ్వర జ్ఞానం వల్ల అని భావించబడింది.</Meaning>
+        <Explanation lang="hi" source="ai-draft">‘क्षेत्रज्ञ’ — भगवद्गीता (अध्याय १३) की शब्दावली। आशौच प्रकरण यहाँ पूरा होता है। शुद्धि के साधन (३.३१–३.३४) — बाह्य से आन्तरिक, और अन्त में ईश्वर-ज्ञान से परम शुद्धि। आशौच प्रकरण (३.१–३.३४): मृत्यु और जन्म के बाद अशुद्धि (आशौच), अन्त्येष्टि, जलदान, शोक-सान्त्वना और शुद्धि के साधन। यह प्रायश्चित्ताध्याय (अध्याय ३) का आरम्भ है।</Explanation>
+        <Explanation lang="en" source="ai-draft">‘Kṣetrajña’ — terminology shared with the Bhagavad-gītā (chapter 13). This ends the section on impurity. The means of purification (3.31–3.34) — from outer to inner, culminating in knowledge of the Lord as the highest purity. The section on impurity (3.1–3.34): ritual impurity after death and birth, funeral rites, water offerings, consolation of mourners and the means of purification. It opens the Prāyaścitta chapter (chapter 3).</Explanation>
+        <Explanation lang="te" source="ai-draft">‘క్షేత్రజ్ఞుడు’ — భగవద్గీత (అధ్యాయం 13) పరిభాష. ఆశౌచ ప్రకరణం ఇక్కడ పూర్తవుతుంది. శుద్ధి సాధనాలు (3.31–3.34) — బాహ్యం నుండి ఆంతరికం వరకు, చివరకు ఈశ్వర జ్ఞానంతో పరమ శుద్ధి. ఆశౌచ ప్రకరణం (3.1–3.34): మరణం, జననం తరువాత అశుద్ధి (ఆశౌచం), అంత్యక్రియలు, జలదానం, శోకసాంత్వనం, శుద్ధి సాధనాలు. ఇది ప్రాయశ్చిత్తాధ్యాయం (అధ్యాయం 3) ప్రారంభం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
+        <Vyakarana source="ai-draft">
+          <Pada form="भूतात्मनः" type="सुबन्त" base="भूतात्मन्" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="तपोविद्ये" type="सुबन्त" base="तपोविद्या" linga="स्त्री" vibhakti="प्रथमा" vachana="द्वि" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="बुद्धेः" type="सुबन्त" base="बुद्धि" linga="स्त्री" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
+          <Pada form="ज्ञानम्" type="सुबन्त" base="ज्ञान" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="विशोधनम्" type="सुबन्त" base="विशोधन" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="क्षेत्रज्ञस्य" type="सुबन्त" base="क्षेत्रज्ञ" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="आतोऽनुपसर्गे कः (३.२.३)" />
+          <Pada form="ईश्वरज्ञानात्" type="सुबन्त" base="ईश्वरज्ञान" linga="नपुं" vibhakti="पञ्चमी" vachana="एक" karaka="हेतु" />
+          <Pada form="विशुद्धिः" type="सुबन्त" base="विशुद्धि" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
+          <Pada form="परमा" type="सुबन्त" base="परमा" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण" />
+          <Pada form="मता" type="कृदन्त" base="मन्" dhatu="मन ज्ञाने" gana="दिवादि" pratyaya="क्त" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="निष्ठा (३.२.१०२)" />
+        </Vyakarana>
+        <Sandhi source="ai-draft">
+          <Sandhiccheda result="भूतात्मनस्तपोविद्ये" split="भूतात्मनः + तपोविद्ये" type="स्" sutra="विसर्जनीयस्य सः (८.३.३४)" />
+          <Sandhiccheda result="बुद्धेर्ज्ञानम्" split="बुद्धेः + ज्ञानम्" type="रुत्व" sutra="ससजुषो रुः (८.२.६६) — र् शेष" />
+          <Sandhiccheda result="क्षेत्रज्ञस्येश्वरज्ञानाद्विशुद्धिः" split="क्षेत्रज्ञस्य + ईश्वरज्ञानात् + विशुद्धिः" type="गुण; जश्त्व" sutra="आद्गुणः (६.१.८७); झलां जशोऽन्ते (८.२.३९)" />
+        </Sandhi>
+        <Samasa source="ai-draft">
+          <Samasta word="भूतात्मा" vigraha="भूतानाम् आत्मा" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+          <Samasta word="तपोविद्ये" vigraha="तपः च विद्या च" type="इतरेतर द्वन्द्व" sutra="चार्थे द्वन्द्वः (२.२.२९)" />
+          <Samasta word="ईश्वरज्ञानम्" vigraha="ईश्वरस्य ज्ञानम्" type="षष्ठी तत्पुरुष" sutra="षष्ठी (२.२.८)" />
+        </Samasa>
       </Shloka>
     </Section>
     <Section number="2" name="आपद्धर्मप्रकरणम्" subject="Conduct in times of distress">
