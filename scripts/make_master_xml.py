@@ -21,7 +21,7 @@ import xml.etree.ElementTree as ET
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'data', 'source')
 OUT = os.path.join(ROOT, 'data', 'Yajnavalkya_Smriti.xml')
-TEAM_FIELDS = ('Padartha', 'Meaning', 'Topic', 'Explanation')
+TEAM_FIELDS = ('Chandas', 'Padartha', 'Meaning', 'Explanation', 'Topic', 'Vyakarana', 'Sandhi', 'Samasa', 'CrossRef')
 
 
 def t(el, tag):
@@ -70,6 +70,7 @@ def main():
                     en.text = model[(v.get('adhyaya'), v.get('sankhya'))]
                     en.set('source', 'team-draft')
                 ET.SubElement(sh, 'Topic', key=tp['topic_key']).text = tp['topic_en']
+                ET.SubElement(sh, 'Explanation', lang='hi')
                 ET.SubElement(sh, 'Explanation', lang='en')
 
     ET.indent(root, '  ')

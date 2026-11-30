@@ -19,12 +19,19 @@ import xml.etree.ElementTree as ET
 from collections import Counter, OrderedDict
 
 REQUIRED = ('SanskritText', 'Padaccheda', 'Anvaya', 'Topic')
+KNOWN = ('SanskritText', 'Padaccheda', 'Anvaya', 'Chandas', 'Padartha', 'Meaning', 'Explanation', 'Topic',
+         'Vyakarana', 'Sandhi', 'Samasa', 'CrossRef')
 FILL = OrderedDict([
     ('Padartha', ('Padartha', None, 'Meaning & Translation')),
     ('Hindi meaning', ('Meaning', 'hi', 'Meaning & Translation')),
     ('English meaning', ('Meaning', 'en', 'Meaning & Translation')),
     ('Topic', ('Topic', None, 'Subject Classification')),
-    ('Explanation', ('Explanation', None, 'Meaning & Translation')),
+    ('Explanation (hi)', ('Explanation', 'hi', 'Meaning & Translation')),
+    ('Explanation (en)', ('Explanation', 'en', 'Meaning & Translation')),
+    ('Chandas', ('Chandas', None, 'computed: scripts/chandas.py')),
+    ('Vyakarana', ('Vyakarana', None, 'XML Tagging')),
+    ('Sandhi', ('Sandhi', None, 'XML Tagging')),
+    ('Samasa', ('Samasa', None, 'XML Tagging')),
 ])
 
 
@@ -33,6 +40,10 @@ def val(sh, tag, lang=None):
         if lang is None or el.get('lang') == lang:
             if tag == 'Padaccheda':
                 return ' '.join((p.text or '').strip() for p in el.findall('Pada'))
+            if tag == 'Chandas':
+                return el.get('name', '')
+            if tag in ('Vyakarana', 'Sandhi', 'Samasa'):
+                return str(len(el)) if len(el) else ''
             return (el.text or '').strip()
     return ''
 
@@ -72,7 +83,7 @@ def cmd_validate(root, a):
             if not val(sh, tag):
                 problems.append(f"{r}: <{tag}> is empty or missing")
         for el in sh:
-            if el.tag not in ('SanskritText', 'Padaccheda', 'Anvaya', 'Padartha', 'Meaning', 'Topic', 'Explanation', 'CrossRef'):
+            if el.tag not in KNOWN:
                 problems.append(f"{r}: unknown tag <{el.tag}>")
     problems += [f"id {i} is used {c} times" for i, c in ids.items() if c > 1]
     print(f"Shlokas: {n}")
@@ -82,7 +93,9 @@ def cmd_validate(root, a):
     print("\nStill to fill in:")
     for label, (tag, lang, role) in FILL.items():
         done = sum(1 for _, _, sh in shlokas(root) if val(sh, tag, lang))
-        print(f"  {label:<16} {done:>5} of {n} done   ({role})")
+        print(f"  {label:<17} {done:>5} of {n} done   ({role})")
+    drafts = sum(1 for _, _, sh in shlokas(root) if any(e.get('source') == 'ai-draft' for e in sh))
+    print(f"\nShlokas with AI-drafted content awaiting review: {drafts}")
     return 1 if problems else 0
 
 
