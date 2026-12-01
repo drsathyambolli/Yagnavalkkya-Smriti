@@ -16,14 +16,6 @@
   const LANGS = { hi: 'हिन्दी', en: 'English', te: 'తెలుగు' };
 
   /* ---------- project content (from the project proposal) ---------- */
-  const TEAM = [
-    { name: 'रूमा', en: 'Rooma', role: 'पाठसंग्रहः · Text Collection', work: 'Selection, verification and collection of authentic Dharmashastra source texts.' },
-    { name: 'तेजस्विनी', en: 'Tejaswini', role: 'पाठवर्गीकरणम् · Text Classification', work: 'Segmenting the texts into chapters (adhyāyas), sections and verses.' },
-    { name: 'बोल्लि सत्यम्', en: 'Bolli Sathyam', role: 'XML-अङ्कनम् · XML Tagging', work: 'Designing the XML schema, creating tags and structuring the Sanskrit corpus.' },
-    { name: 'रवि शर्मा', en: 'Ravi Sharma', role: 'अर्थानुवादः · Meaning & Translation', work: 'Word-by-word meanings (padārtha) and Hindi, English and Telugu translations.' },
-    { name: 'विष्णु नारायण', en: 'Vishnu Narayana', role: 'विषयवर्गीकरणम् · Subject Classification', work: 'Tagging verses by theme — dharma, vyavahāra, rājadharma and more.' },
-    { name: 'जी. नवीन चारी', en: 'G. Naveen Chary', role: 'परीक्षणम् · Testing & Documentation', work: 'Validating the XML, organising the datasets and writing documentation.' }
-  ];
   const ANUBANDHA = [
     ['अधिकारी', 'संस्कृतच्छात्राः, शोधार्थिनः, अध्यापकाः, धर्मशास्त्रजिज्ञासवः च सामान्यपाठकाः ।', 'Sanskrit students, researchers, teachers and general readers.'],
     ['विषयः', 'एक्स.एम्.एल्. तन्त्रज्ञानेन धर्मशास्त्रग्रन्थानां सुव्यवस्थितं वर्गीकरणं, पदच्छेदः, अर्थप्रकाशनं च ।', 'XML encoding, word segmentation and thematic classification of the text.'],
@@ -607,23 +599,22 @@
   function renderAbout() {
     document.title = 'परिचयः · याज्ञवल्क्यस्मृतिः';
     const R = DATA.references || {}, V = DATA.verses, n = V.length;
-    const row = (label, k, who) => { const d = V.filter(k).length; return `<tr><td>${label}</td><td><div class="prog" style="max-width:12rem"><i style="width:${(100 * d / n).toFixed(1)}%"></i></div><span class="muted">${dn(d)} / ${dn(n)}</span></td><td lang="en">${who}</td></tr>`; };
+    const row = (label, k) => { const d = V.filter(k).length; return `<tr><td>${label}</td><td><div class="prog" style="max-width:12rem"><i style="width:${(100 * d / n).toFixed(1)}%"></i></div><span class="muted">${dn(d)} / ${dn(n)}</span></td></tr>`; };
     view.innerHTML = `${ornH('परियोजनापरिचयः')}
       <div class="card"><h2 lang="en" style="font-family:var(--lat)">Digital Encoding and Computational Analysis of Yajnavalkya Smriti Using XML and Python</h2>
         <p lang="en">A PGDSCL project that encodes the Yājñavalkya Smṛti in standard XML and analyses it with Python, giving students, teachers and researchers a searchable text with word-by-word meanings, translations in Hindi, English and Telugu, and full grammatical analysis.</p></div>
       <div class="card">${blockT('१', 'अनुबन्धचतुष्टयम्')}<div class="tablewrap"><table class="anub"><tbody>${ANUBANDHA.map(r => `<tr><th scope="row">${r[0]}</th><td lang="sa">${r[1]}</td><td lang="en">${r[2]}</td></tr>`).join('')}</tbody></table></div></div>
-      <div class="card">${blockT('२', 'परियोजनादलम्')}<div class="team">${TEAM.map(m => `<div class="member"><h3>${m.name} <span class="muted" lang="en">${m.en}</span></h3><p class="role">${m.role}</p><p lang="en">${m.work}</p></div>`).join('')}</div></div>
-      <div class="card">${blockT('३', 'कार्यप्रगतिः')}<div class="tablewrap"><table><thead><tr><th>अंशः</th><th>सम्पन्नम्</th><th>दायित्वम्</th></tr></thead><tbody>
-        ${row('मूलपाठः', v => v.mulam, 'Rooma · Tejaswini')}${row('पदच्छेदः, अन्वयः', v => v.padas.length && v.anvaya, 'Bolli Sathyam')}
-        ${row('पदार्थः', v => v.padartha.length, 'Ravi Sharma')}${row('हिन्दी अर्थः', v => v.hi, 'Ravi Sharma')}${row('English', v => v.en, 'Ravi Sharma')}
-        ${row('తెలుగు', v => v.te, 'Ravi Sharma')}${row('व्याकरणम्, सन्धिः, समासः', v => v.vyak.length, 'Bolli Sathyam')}
-        ${row('विषयः', v => v.topic, 'Vishnu Narayana')}${row('छन्दः (गणितम्)', v => v.chandas, 'scripts/chandas.py')}
+      <div class="card">${blockT('२', 'कार्यप्रगतिः')}<div class="tablewrap"><table><thead><tr><th>अंशः</th><th>सम्पन्नम्</th></tr></thead><tbody>
+        ${row('मूलपाठः', v => v.mulam)}${row('पदच्छेदः, अन्वयः', v => v.padas.length && v.anvaya)}
+        ${row('पदार्थः', v => v.padartha.length)}${row('हिन्दी अर्थः', v => v.hi)}${row('English', v => v.en)}
+        ${row('తెలుగు', v => v.te)}${row('व्याकरणम्, सन्धिः, समासः', v => v.vyak.length)}
+        ${row('विषयः', v => v.topic)}${row('छन्दः (गणितम्)', v => v.chandas)}
       </tbody></table></div></div>
-      <div class="card" id="sandarbhah">${blockT('४', 'सन्दर्भग्रन्थाः स्रोतांसि च')}
+      <div class="card" id="sandarbhah">${blockT('३', 'सन्दर्भग्रन्थाः स्रोतांसि च')}
         <h3>टीकाः भाष्याणि च</h3><ul class="refs">${(R.commentaries || []).map(c => `<li><b lang="sa">${esc(c.name)}</b> — <span lang="sa">${esc(c.author)}</span><br><span lang="en">${esc(c.note)}</span></li>`).join('')}</ul>
         <h3>संस्करणानि अनुवादाः च</h3><ul class="refs" lang="en">${(R.editions_translations || []).map(c => `<li><i>${esc(c.title)}</i>${c.by ? '. ' + esc(c.by) : ''}${c.pub ? '. ' + esc(c.pub) : ''}.<br><small>${esc(c.note)}</small></li>`).join('')}</ul>
         <h3>डिजिटल-स्रोतांसि</h3><ul class="refs" lang="en">${(R.digital || []).map(c => `<li>${c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a>` : esc(c.title)}<br><small>${esc(c.note)}</small></li>`).join('')}</ul></div>
-      <div class="card">${blockT('५', 'XML-संरचना')}<pre class="xml" lang="en">${esc(sampleXml())}</pre>
+      <div class="card">${blockT('४', 'XML-संरचना')}<pre class="xml" lang="en">${esc(sampleXml())}</pre>
         <p><a class="btn" href="${REPO}" target="_blank" rel="noopener">GitHub — XML data &amp; source</a> <a class="btn" href="${REPO}/blob/main/docs/Dharmshastra_Project_Proposal.pdf" target="_blank" rel="noopener">परियोजनाप्रस्तावः (PDF)</a></p></div>`;
     if (location.hash.includes('sandarbhah')) $('#sandarbhah').scrollIntoView();
   }
