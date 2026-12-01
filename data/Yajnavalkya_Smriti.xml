@@ -5308,8 +5308,10 @@
         <Padartha lang="hi" source="ai-draft">स्नातकाचार्यपार्थिवाः = स्नातक, आचार्य और राजा; प्रियः = मित्र; विवाह्यः च = और जामाता; तथा = तथा; प्रतिसंवत्सरम् = प्रतिवर्ष; अर्घ्याः = अर्घ्य (सम्मान) के योग्य (हैं); ऋत्विजः पुनः = ऋत्विक् तो; यज्ञम् प्रति = प्रत्येक यज्ञ में</Padartha>
         <Meaning lang="hi" source="ai-draft">स्नातक, आचार्य, राजा, मित्र और जामाता प्रतिवर्ष (आने पर) अर्घ्य से सम्मानित किए जाएँ; और ऋत्विक् प्रत्येक यज्ञ में।</Meaning>
         <Meaning lang="en" source="ai-draft">A snātaka, a teacher, a king, a friend and a son-in-law should be honoured with the arghya once a year; the officiating priests at every sacrifice.</Meaning>
+        <Meaning lang="te" source="ai-draft">స్నాతకుడు, ఆచార్యుడు, రాజు, మిత్రుడు, అల్లుడు — వీరిని సంవత్సరానికి ఒకసారి అర్ఘ్యంతో సత్కరించాలి; ఋత్విజులను ప్రతి యజ్ఞంలో.</Meaning>
         <Explanation lang="hi" source="ai-draft">अर्घ्य (मधुपर्क आदि से विशेष सम्मान) के अधिकारी और उसकी आवृत्ति।</Explanation>
         <Explanation lang="en" source="ai-draft">Who is entitled to the arghya (a formal welcome, e.g. with madhuparka) and how often.</Explanation>
+        <Explanation lang="te" source="ai-draft">అర్ఘ్యం (మధుపర్కం వంటి లాంఛనప్రాయ స్వాగతం) ఎవరికి, ఎంత తరచుగా.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="प्रतिसंवत्सरम्" type="अव्यय" base="प्रतिसंवत्सरम्" karaka="वीप्सा (अव्ययीभाव)" />
@@ -5355,8 +5357,10 @@
         <Padartha lang="hi" source="ai-draft">अध्वनीनः = यात्री; अतिथिः ज्ञेयः = अतिथि जानना चाहिए; वेदपारगः श्रोत्रियः = वेद में पारंगत श्रोत्रिय (भी); ब्रह्मलोकम् अभीप्सतः = ब्रह्मलोक चाहने वाले; गृहस्थस्य = गृहस्थ के लिए; एतौ मान्यौ = ये दोनों माननीय (हैं)</Padartha>
         <Meaning lang="hi" source="ai-draft">यात्री को अतिथि जानना चाहिए, और वेद में पारंगत श्रोत्रिय को भी; ब्रह्मलोक चाहने वाले गृहस्थ के लिए ये दोनों माननीय हैं।</Meaning>
         <Meaning lang="en" source="ai-draft">A traveller is to be regarded as a guest, and so is a śrotriya who has mastered the Veda; a householder who seeks the world of Brahman should honour both.</Meaning>
+        <Meaning lang="te" source="ai-draft">ప్రయాణికుడిని అతిథిగా పరిగణించాలి, వేదపారంగతుడైన శ్రోత్రియుడిని కూడా; బ్రహ్మలోకాన్ని కోరే గృహస్థుడు ఇద్దరినీ గౌరవించాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">‘अतिथि’ की परिभाषा: मार्ग का यात्री; और वेदविद् श्रोत्रिय।</Explanation>
         <Explanation lang="en" source="ai-draft">Who counts as a guest: a traveller on the road, and a learned śrotriya.</Explanation>
+        <Explanation lang="te" source="ai-draft">అతిథి ఎవరు: దారిలో ప్రయాణికుడు, విద్వాంసుడైన శ్రోత్రియుడు.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="अध्वनीनः" type="सुबन्त" base="अध्वनीन" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="अध्वनो यत्खौ (५.२.१६)" />
@@ -5398,8 +5402,10 @@
         <Padartha lang="hi" source="ai-draft">अनिन्द्यामन्त्रणात् ऋते = अनिन्दित निमन्त्रण के बिना; परपाकरुचिः = दूसरे के पकाए (भोजन) में रुचि रखने वाला; न स्यात् = न हो; वाक्पाणिपादचापल्यम् = वाणी, हाथ और पैर की चपलता; अतिभोजनम् च = और अधिक भोजन; वर्जयेत् = त्याग दे</Padartha>
         <Meaning lang="hi" source="ai-draft">अनिन्दित निमन्त्रण के बिना दूसरे के भोजन का लोभी न हो; और वाणी, हाथ-पैर की चपलता तथा अधिक भोजन का त्याग करे।</Meaning>
         <Meaning lang="en" source="ai-draft">Except at a proper invitation, he should not hanker after food cooked by others; he should avoid restlessness of speech, hands and feet, and overeating.</Meaning>
+        <Meaning lang="te" source="ai-draft">తగిన ఆహ్వానం లేకుండా ఇతరులు వండిన ఆహారం కోసం ఆశపడకూడదు; మాట, చేతులు, కాళ్ళ చాపల్యాన్ని, అతిభోజనాన్ని మానాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">गृहस्थ के लिए आत्मसंयम के नियम।</Explanation>
         <Explanation lang="en" source="ai-draft">Rules of self-restraint for the householder.</Explanation>
+        <Explanation lang="te" source="ai-draft">గృహస్థునికి సంయమ నియమాలు.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="परपाकरुचिः" type="सुबन्त" base="परपाकरुचि" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -5442,8 +5448,10 @@
         <Padartha lang="hi" source="ai-draft">तृप्तम् श्रोत्रियम् अतिथिम् = तृप्त हुए श्रोत्रिय अतिथि के; आसीमन्तम् = (गाँव की) सीमा तक; अनुव्रजेत् = पीछे-पीछे जाए (विदा करे); अहःशेषम् = दिन का शेष भाग; शिष्टैः इष्टैः च बन्धुभिः सह = शिष्ट, प्रिय और बन्धुजनों के साथ; आसीत = बिताए</Padartha>
         <Meaning lang="hi" source="ai-draft">तृप्त हुए श्रोत्रिय अतिथि को (गाँव की) सीमा तक विदा करने जाए; और दिन का शेष भाग शिष्ट, प्रिय और बन्धुजनों के साथ बिताए।</Meaning>
         <Meaning lang="en" source="ai-draft">He should accompany a satisfied learned guest as far as the boundary, and spend the rest of the day with cultured people, friends and relatives.</Meaning>
+        <Meaning lang="te" source="ai-draft">సంతృప్తుడైన విద్వాంస అతిథిని పొలిమేర వరకు సాగనంపాలి, మిగిలిన రోజును సంస్కారవంతులు, మిత్రులు, బంధువులతో గడపాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">अतिथि की विदाई का शिष्टाचार, और दिन के अन्तिम भाग का सदुपयोग।</Explanation>
         <Explanation lang="en" source="ai-draft">The etiquette of seeing off a guest, and how to spend the end of the day.</Explanation>
+        <Explanation lang="te" source="ai-draft">అతిథిని సాగనంపే మర్యాద, రోజు చివరి భాగాన్ని గడిపే విధానం.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="अतिथिम्" type="सुबन्त" base="अतिथि" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
@@ -5492,8 +5500,10 @@
         <Padartha lang="hi" source="ai-draft">पश्चिमाम् संध्याम् उपास्य = सायंसन्ध्या करके; अग्नीन् हुत्वा = अग्नियों में होम करके; तान् उपास्य च = और उनकी उपासना करके; भृत्यैः परिवृतः = सेवकों (आश्रितों) से घिरा हुआ; न अतितृप्त्या भुक्त्वा = अधिक तृप्ति तक नहीं (परिमित) भोजन करके; अथ संविशेत् = फिर शयन करे</Padartha>
         <Meaning lang="hi" source="ai-draft">सायंसन्ध्या करके, अग्नियों में होम करके और उनकी उपासना करके, आश्रितों के साथ परिमित भोजन करके फिर शयन करे।</Meaning>
         <Meaning lang="en" source="ai-draft">Having performed the evening twilight worship, offered oblations in the fires and worshipped them, and eaten in moderation with his dependants around him, he should then go to bed.</Meaning>
+        <Meaning lang="te" source="ai-draft">సాయంసంధ్యోపాసన చేసి, అగ్నులలో ఆహుతులు ఇచ్చి పూజించి, ఆశ్రితులతో కలిసి మితంగా భోజనం చేసి, తరువాత నిద్రించాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">गृहस्थ की दिनचर्या का समापन: सायं-कृत्य, भोजन और शयन।</Explanation>
         <Explanation lang="en" source="ai-draft">The end of the householder's day: evening rites, the meal and sleep.</Explanation>
+        <Explanation lang="te" source="ai-draft">గృహస్థుని రోజు ముగింపు: సాయంకాల కర్మలు, భోజనం, నిద్ర.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="उपास्य" type="कृदन्त" base="उप + आस्" dhatu="आस उपवेशने" gana="अदादि" pratyaya="ल्यप्" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१); समासेऽनञ्पूर्वे क्त्वो ल्यप् (७.१.३७)" />
@@ -5544,8 +5554,10 @@
         <Padartha lang="hi" source="ai-draft">ब्राह्मे मुहूर्ते च उत्थाय = और ब्राह्म मुहूर्त में उठकर; आत्मनः हितम् चिन्तयेत् = अपने हित का विचार करे; धर्मार्थकामान् = धर्म, अर्थ और काम को; स्वे काले = अपने-अपने समय पर; यथाशक्ति = यथाशक्ति; न हापयेत् = न छोड़े</Padartha>
         <Meaning lang="hi" source="ai-draft">ब्राह्म मुहूर्त में उठकर अपने हित का विचार करे; और धर्म, अर्थ तथा काम को उनके अपने-अपने समय पर यथाशक्ति न छोड़े।</Meaning>
         <Meaning lang="en" source="ai-draft">Rising at the Brāhma hour (before dawn), he should reflect on his own welfare; and as far as he can he should not neglect dharma, artha and kāma, each at its proper time.</Meaning>
+        <Meaning lang="te" source="ai-draft">బ్రాహ్మ ముహూర్తంలో (తెల్లవారుజామున) లేచి తన హితాన్ని ఆలోచించాలి; శక్తి మేరకు ధర్మార్థకామాలను వాటి వాటి సమయంలో నిర్లక్ష్యం చేయకూడదు.</Meaning>
         <Explanation lang="hi" source="ai-draft">त्रिवर्ग (धर्म, अर्थ, काम) का सन्तुलित सेवन — गृहस्थ-जीवन का आदर्श।</Explanation>
         <Explanation lang="en" source="ai-draft">A balanced pursuit of the three aims (dharma, artha, kāma) — the householder's ideal.</Explanation>
+        <Explanation lang="te" source="ai-draft">మూడు పురుషార్థాల (ధర్మం, అర్థం, కామం) సమతుల్య సాధన — గృహస్థుని ఆదర్శం.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="ब्राह्मे" type="सुबन्त" base="ब्राह्म" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="विशेषण (मुहूर्ते)" />
@@ -5591,8 +5603,10 @@
         <Padartha lang="hi" source="ai-draft">विद्याकर्मवयोबन्धुवित्तैः = विद्या, कर्म, आयु, सम्बन्ध और धन से; यथाक्रमम् = क्रमशः (पहले वाला अधिक); मान्याः = (लोग) माननीय (होते हैं); एतैः प्रभूतैः = इनसे सम्पन्न; शूद्रः अपि = शूद्र भी; वार्धके = वृद्धावस्था में; मानम् अर्हति = सम्मान का अधिकारी है</Padartha>
         <Meaning lang="hi" source="ai-draft">विद्या, कर्म, आयु, सम्बन्ध और धन से (लोग) क्रमशः माननीय होते हैं (पहले वाला अधिक); इनसे भरपूर सम्पन्न शूद्र भी वृद्धावस्था में सम्मान का अधिकारी है।</Meaning>
         <Meaning lang="en" source="ai-draft">People are to be respected for learning, ritual practice, age, kinship and wealth, in that order; even a Śūdra rich in these deserves respect in old age.</Meaning>
+        <Meaning lang="te" source="ai-draft">విద్య, కర్మ, వయస్సు, బంధుత్వం, ధనం — ఈ క్రమంలో వ్యక్తులు గౌరవనీయులు; వీటితో సంపన్నుడైన శూద్రుడు కూడా వృద్ధాప్యంలో గౌరవానికి అర్హుడు.</Meaning>
         <Explanation lang="hi" source="ai-draft">सम्मान का आधार गुण — विद्या सबसे पहले, धन सबसे अन्त में; गुणवान् वृद्ध शूद्र भी सम्मान्य। यह श्लोक ग्रन्थ-काल की वर्ण-व्यवस्था का वर्णन करता है; आधुनिक भारतीय संविधान जाति के आधार पर भेदभाव का निषेध करता है।</Explanation>
         <Explanation lang="en" source="ai-draft">Respect rests on merit — learning first, wealth last; even an accomplished elderly Śūdra deserves respect. The verse describes the varṇa system of its own time; the modern Indian Constitution prohibits discrimination on grounds of caste.</Explanation>
+        <Explanation lang="te" source="ai-draft">గౌరవం యోగ్యతపై ఆధారపడుతుంది — విద్య మొదట, ధనం చివర; సాధకుడైన వృద్ధ శూద్రుడు కూడా గౌరవార్హుడు. ఈ శ్లోకం దాని కాలపు వర్ణవ్యవస్థను వివరిస్తుంది; ఆధునిక భారత రాజ్యాంగం కులం ఆధారంగా వివక్షను నిషేధిస్తుంది.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="विद्याकर्मवयोबन्धुवित्तैः" type="सुबन्त" base="विद्याकर्मवयोबन्धुवित्त" linga="नपुं" vibhakti="तृतीया" vachana="बहु" karaka="हेतु" sutra="हेतौ (२.३.२३)" />
@@ -5633,8 +5647,10 @@
         <Padartha lang="hi" source="ai-draft">वृद्ध = वृद्ध; भारी = बोझ उठाने वाला; नृप = राजा; स्नात = स्नातक; स्त्री = स्त्री; रोगी = रोगी; वर = दूल्हा; चक्रिणाम् = और गाड़ी वाले — इन्हें; पन्थाः देयः = मार्ग देना चाहिए; तेषाम् = इनमें; नृपः मान्यः = राजा माननीय (है); भूपतेः च = और राजा से भी; स्नातः = स्नातक</Padartha>
         <Meaning lang="hi" source="ai-draft">वृद्ध, बोझ उठाने वाले, राजा, स्नातक, स्त्री, रोगी, दूल्हे और गाड़ी वाले को मार्ग देना चाहिए; इनमें राजा अधिक माननीय है, और राजा से भी (अधिक) स्नातक।</Meaning>
         <Meaning lang="en" source="ai-draft">Way should be given to an old man, a porter, a king, a snātaka, a woman, a sick man, a bridegroom and one in a vehicle; among them the king is to be honoured, and a snātaka even above the king.</Meaning>
+        <Meaning lang="te" source="ai-draft">వృద్ధుడు, బరువు మోసేవాడు, రాజు, స్నాతకుడు, స్త్రీ, రోగి, పెండ్లికొడుకు, వాహనంలో ఉన్నవాడు — వీరికి దారి ఇవ్వాలి; వీరిలో రాజు గౌరవనీయుడు, స్నాతకుడు రాజు కంటే కూడా.</Meaning>
         <Explanation lang="hi" source="ai-draft">मार्ग में शिष्टाचार — आज के यातायात-शिष्टाचार से तुलनीय। विद्वान् स्नातक को राजा से भी ऊपर रखा गया है।</Explanation>
         <Explanation lang="en" source="ai-draft">Etiquette on the road, comparable to modern traffic courtesy. The learned snātaka is ranked even above the king.</Explanation>
+        <Explanation lang="te" source="ai-draft">దారిలో మర్యాద, నేటి ట్రాఫిక్ మర్యాదతో పోల్చదగినది. విద్వాంసుడైన స్నాతకుడు రాజు కంటే కూడా ఉన్నతంగా పరిగణించబడ్డాడు.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="वृद्धभारिनृपस्नातस्त्रीरोगिवरचक्रिणाम्" type="सुबन्त" base="वृद्धभारिनृपस्नातस्त्रीरोगिवरचक्रिन्" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध (सम्प्रदान-अर्थ)" sutra="षष्ठी शेषे (२.३.५०)" />
@@ -5674,8 +5690,10 @@
         <Padartha lang="hi" source="ai-draft">इज्याध्ययनदानानि = यज्ञ, अध्ययन और दान; वैश्यस्य क्षत्रियस्य च = वैश्य और क्षत्रिय के (कर्म हैं); विप्रे = ब्राह्मण में; प्रतिग्रहः = दान लेना; तथा याजनाध्यापने = तथा यज्ञ कराना और पढ़ाना; अधिकः = अधिक (हैं)</Padartha>
         <Meaning lang="hi" source="ai-draft">यज्ञ करना, अध्ययन और दान — ये वैश्य और क्षत्रिय के कर्म हैं; ब्राह्मण के लिए इनके अतिरिक्त दान लेना, यज्ञ कराना और पढ़ाना भी हैं।</Meaning>
         <Meaning lang="en" source="ai-draft">Sacrificing, studying and giving are the duties of the Vaiśya and the Kṣatriya; for the Brāhmaṇa there are in addition accepting gifts, officiating at sacrifices and teaching.</Meaning>
+        <Meaning lang="te" source="ai-draft">యజ్ఞం చేయడం, అధ్యయనం, దానం — ఇవి వైశ్య, క్షత్రియుల కర్తవ్యాలు; బ్రాహ్మణునికి అదనంగా దానం స్వీకరించడం, యజ్ఞం చేయించడం, అధ్యాపనం.</Meaning>
         <Explanation lang="hi" source="ai-draft">द्विजों के सामान्य कर्म और ब्राह्मण के विशेष कर्म (जो उसकी जीविका के साधन भी हैं)। यह श्लोक ग्रन्थ-काल की वर्ण-व्यवस्था का वर्णन करता है; आधुनिक भारतीय संविधान जाति के आधार पर भेदभाव का निषेध करता है।</Explanation>
         <Explanation lang="en" source="ai-draft">The common duties of the twice-born and the Brāhmaṇa's extra duties, which are also his means of livelihood. The verse describes the varṇa system of its own time; the modern Indian Constitution prohibits discrimination on grounds of caste.</Explanation>
+        <Explanation lang="te" source="ai-draft">ద్విజుల సాధారణ కర్తవ్యాలు, బ్రాహ్మణుని అదనపు కర్తవ్యాలు — ఇవి అతని జీవనోపాధి కూడా. ఈ శ్లోకం దాని కాలపు వర్ణవ్యవస్థను వివరిస్తుంది; ఆధునిక భారత రాజ్యాంగం కులం ఆధారంగా వివక్షను నిషేధిస్తుంది.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="इज्याध्ययनदानानि" type="सुबन्त" base="इज्याध्ययनदान" linga="नपुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -5715,8 +5733,10 @@
         <Padartha lang="hi" source="ai-draft">क्षत्रिये = क्षत्रिय का; प्रधानम् कर्म = मुख्य कर्म; प्रजानाम् परिपालनम् = प्रजा का पालन (है); विशः = वैश्य का; कुसीदकृषिवाणिज्यपाशुपाल्यम् = ब्याज पर धन देना, खेती, व्यापार और पशुपालन; स्मृतम् = कहा गया है</Padartha>
         <Meaning lang="hi" source="ai-draft">क्षत्रिय का मुख्य कर्म प्रजा का पालन है; वैश्य का (कर्म) ब्याज पर धन देना, खेती, व्यापार और पशुपालन कहा गया है।</Meaning>
         <Meaning lang="en" source="ai-draft">The chief duty of a Kṣatriya is protecting the people; that of a Vaiśya is said to be money-lending, agriculture, trade and cattle-rearing.</Meaning>
+        <Meaning lang="te" source="ai-draft">క్షత్రియుని ప్రధాన కర్తవ్యం ప్రజారక్షణ; వైశ్యునిది వడ్డీ వ్యాపారం, వ్యవసాయం, వాణిజ్యం, పశుపోషణ అని చెప్పబడింది.</Meaning>
         <Explanation lang="hi" source="ai-draft">क्षत्रिय और वैश्य की जीविका। यह श्लोक ग्रन्थ-काल की वर्ण-व्यवस्था का वर्णन करता है; आधुनिक भारतीय संविधान जाति के आधार पर भेदभाव का निषेध करता है।</Explanation>
         <Explanation lang="en" source="ai-draft">The occupations of the Kṣatriya and the Vaiśya. The verse describes the varṇa system of its own time; the modern Indian Constitution prohibits discrimination on grounds of caste.</Explanation>
+        <Explanation lang="te" source="ai-draft">క్షత్రియ, వైశ్యుల వృత్తులు. ఈ శ్లోకం దాని కాలపు వర్ణవ్యవస్థను వివరిస్తుంది; ఆధునిక భారత రాజ్యాంగం కులం ఆధారంగా వివక్షను నిషేధిస్తుంది.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="प्रधानम्" type="सुबन्त" base="प्रधान" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (कर्म)" />
@@ -5758,8 +5778,10 @@
         <Padartha lang="hi" source="ai-draft">शूद्रस्य = शूद्र का (कर्म); द्विजशुश्रूषा = द्विजों की सेवा (है); तया अजीवन् = उससे जीविका न चले तो; वणिक् भवेत् = व्यापारी बने; वा = अथवा; द्विजातिहितम् आचरन् = द्विजों का हित करता हुआ; विविधैः शिल्पैः = विविध शिल्पों से; जीवेत् = जीविका चलाए</Padartha>
         <Meaning lang="hi" source="ai-draft">शूद्र का कर्म द्विजों की सेवा है; उससे जीविका न चले तो वह व्यापारी बन सकता है, अथवा द्विजों का हित करते हुए विविध शिल्पों से जीविका चला सकता है।</Meaning>
         <Meaning lang="en" source="ai-draft">Service to the twice-born is the duty of a Śūdra; if he cannot live by it he may become a trader, or live by various crafts while doing good to the twice-born.</Meaning>
+        <Meaning lang="te" source="ai-draft">ద్విజుల సేవ శూద్రుని కర్తవ్యం; దానితో జీవించలేకపోతే వర్తకుడు కావచ్చు, లేదా ద్విజులకు హితం చేస్తూ వివిధ శిల్పాలతో (చేతివృత్తులతో) జీవించవచ్చు.</Meaning>
         <Explanation lang="hi" source="ai-draft">शूद्र की जीविका के विकल्प — सेवा, व्यापार और शिल्प। यह श्लोक ग्रन्थ-काल की वर्ण-व्यवस्था का वर्णन करता है; आधुनिक भारतीय संविधान जाति के आधार पर भेदभाव का निषेध करता है।</Explanation>
         <Explanation lang="en" source="ai-draft">The Śūdra's means of livelihood: service, trade and crafts. The verse describes the varṇa system of its own time; the modern Indian Constitution prohibits discrimination on grounds of caste.</Explanation>
+        <Explanation lang="te" source="ai-draft">శూద్రుని జీవనోపాధి సాధనాలు: సేవ, వర్తకం, చేతివృత్తులు. ఈ శ్లోకం దాని కాలపు వర్ణవ్యవస్థను వివరిస్తుంది; ఆధునిక భారత రాజ్యాంగం కులం ఆధారంగా వివక్షను నిషేధిస్తుంది.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="शूद्रस्य" type="सुबन्त" base="शूद्र" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
@@ -5802,8 +5824,10 @@
         <Padartha lang="hi" source="ai-draft">भार्यारतिः = अपनी पत्नी में अनुरक्त; शुचिः = पवित्र; भृत्यभर्ता = आश्रितों का भरण करने वाला; श्राद्धक्रियारतः = श्राद्ध-कर्म में तत्पर (शूद्र); नमस्कारेण मन्त्रेण = ‘नमः’ रूप मन्त्र से; पञ्चयज्ञान् = पाँच महायज्ञों को; न हापयेत् = न छोड़े</Padartha>
         <Meaning lang="hi" source="ai-draft">अपनी पत्नी में अनुरक्त, पवित्र, आश्रितों का भरण करने वाला और श्राद्ध-कर्म में तत्पर (शूद्र) ‘नमः’ रूप मन्त्र से पाँच महायज्ञों को न छोड़े।</Meaning>
         <Meaning lang="en" source="ai-draft">Devoted to his wife, pure, supporting his dependants and diligent in śrāddha rites, (a Śūdra) should not neglect the five great sacrifices, using ‘namaḥ’ as his mantra.</Meaning>
+        <Meaning lang="te" source="ai-draft">భార్యకు అంకితుడు, శుచి, ఆశ్రితులను పోషించేవాడు, శ్రాద్ధ కర్మలలో శ్రద్ధ గలవాడు అయిన (శూద్రుడు) ‘నమః’ను మంత్రంగా వాడుతూ పంచ మహాయజ్ఞాలను నిర్లక్ష్యం చేయకూడదు.</Meaning>
         <Explanation lang="hi" source="ai-draft">शूद्र के लिए भी पञ्च महायज्ञ विहित हैं — वैदिक मन्त्र के स्थान पर ‘नमः’ (नमस्कार) से।</Explanation>
         <Explanation lang="en" source="ai-draft">The five great sacrifices are prescribed for the Śūdra too, using ‘namaḥ’ (salutation) in place of Vedic mantras.</Explanation>
+        <Explanation lang="te" source="ai-draft">పంచ మహాయజ్ఞాలు శూద్రునికి కూడా విధించబడ్డాయి, వైదిక మంత్రాల స్థానంలో ‘నమః’ (నమస్కారం)తో.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="भार्यारतिः" type="सुबन्त" base="भार्यारति" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (कर्ता)" />
@@ -5846,8 +5870,10 @@
         <Padartha lang="hi" source="ai-draft">अहिंसा = अहिंसा; सत्यम् = सत्य; अस्तेयम् = चोरी न करना; शौचम् = पवित्रता; इन्द्रियनिग्रहः = इन्द्रिय-निग्रह; दानम् = दान; दमः = मन का संयम; दया = दया; क्षान्तिः = क्षमा — (ये) सर्वेषाम् = सबके लिए; धर्मसाधनम् = धर्म के साधन (हैं)</Padartha>
         <Meaning lang="hi" source="ai-draft">अहिंसा, सत्य, चोरी न करना, पवित्रता, इन्द्रिय-निग्रह, दान, मन का संयम, दया और क्षमा — ये सबके लिए (सभी वर्णों के) धर्म के साधन हैं।</Meaning>
         <Meaning lang="en" source="ai-draft">Non-violence, truthfulness, not stealing, purity, control of the senses, generosity, self-restraint, compassion and forbearance are the means of dharma for everyone.</Meaning>
+        <Meaning lang="te" source="ai-draft">అహింస, సత్యం, అస్తేయం (దొంగిలించకపోవడం), శౌచం, ఇంద్రియ నిగ్రహం, దానం, దమం, దయ, క్షమ — ఇవి అందరికీ ధర్మ సాధనాలు.</Meaning>
         <Explanation lang="hi" source="ai-draft">साधारण धर्म — वर्ण-आश्रम से निरपेक्ष, सबके लिए समान नैतिक गुण। धर्मशास्त्र के सबसे अधिक उद्धृत श्लोकों में से एक।</Explanation>
         <Explanation lang="en" source="ai-draft">The common dharma — moral virtues binding on everyone regardless of varṇa or āśrama. One of the most frequently quoted verses of Dharmaśāstra.</Explanation>
+        <Explanation lang="te" source="ai-draft">సామాన్య ధర్మం — వర్ణం, ఆశ్రమంతో సంబంధం లేకుండా అందరికీ వర్తించే నైతిక సద్గుణాలు. ధర్మశాస్త్రంలో అత్యధికంగా ఉదహరించబడే శ్లోకాలలో ఒకటి.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="अहिंसा" type="सुबन्त" base="अहिंसा" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -5888,8 +5914,10 @@
         <Padartha lang="hi" source="ai-draft">वयोबुद्ध्यर्थवाग्वेषश्रुताभिजनकर्मणाम् = आयु, बुद्धि, धन, वाणी, वेश, विद्या, कुल और कर्म के; सदृशीम् = अनुरूप; अजिह्माम् = सीधी (कुटिलता-रहित); तथा अशठाम् = और छल-रहित; वृत्तिम् = वृत्ति (आचरण/जीविका); आचरेत् = अपनाए</Padartha>
         <Meaning lang="hi" source="ai-draft">आयु, बुद्धि, धन, वाणी, वेश, विद्या, कुल और कर्म के अनुरूप, कुटिलता और छल से रहित आचरण अपनाए।</Meaning>
         <Meaning lang="en" source="ai-draft">He should follow a way of life befitting his age, intelligence, wealth, speech, dress, learning, family and occupation — straightforward and free of deceit.</Meaning>
+        <Meaning lang="te" source="ai-draft">వయస్సు, బుద్ధి, ధనం, వాక్కు, వేషం, విద్య, కులం, వృత్తికి తగిన జీవన విధానాన్ని — ఋజువుగా, కపటం లేకుండా — అనుసరించాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">औचित्य का सिद्धान्त: अपनी स्थिति के अनुरूप, ईमानदार जीवन-शैली।</Explanation>
         <Explanation lang="en" source="ai-draft">The principle of propriety: an honest way of life suited to one's circumstances.</Explanation>
+        <Explanation lang="te" source="ai-draft">ఔచిత్య సూత్రం: తన పరిస్థితికి తగిన నిజాయితీ గల జీవన విధానం.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="वयोबुद्ध्यर्थवाग्वेषश्रुताभिजनकर्मणाम्" type="सुबन्त" base="वयोबुद्ध्यर्थवाग्वेषश्रुताभिजनकर्मन्" linga="नपुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध (सदृश के योग में)" sutra="तुल्यार्थैरतुलोपमाभ्यां तृतीयाऽन्यतरस्याम् (२.३.७२)" />
@@ -5934,8 +5962,10 @@
         <Padartha lang="hi" source="ai-draft">यः द्विजः = जो द्विज; त्रैवार्षिकाधिकान्नः = तीन वर्ष से अधिक (परिवार के) अन्न वाला (है); सः हि = वही; सोमम् पिबेत् = सोमयाग करे; यस्य अन्नम् वार्षिकम् भवेत् = जिसका अन्न एक वर्ष का हो; प्राक्सौमिकीः क्रियाः कुर्यात् = (वह) सोमयाग से पहले की क्रियाएँ करे</Padartha>
         <Meaning lang="hi" source="ai-draft">जिस द्विज के पास (परिवार के लिए) तीन वर्ष से अधिक का अन्न हो, वही सोमयाग करे; जिसके पास एक वर्ष का अन्न हो, वह सोमयाग से पहले की (हविर्यज्ञ आदि) क्रियाएँ करे।</Meaning>
         <Meaning lang="en" source="ai-draft">A twice-born man who has provisions for more than three years may perform the soma sacrifice; one whose provisions last a year should perform the rites that precede the soma sacrifice.</Meaning>
+        <Meaning lang="te" source="ai-draft">మూడు సంవత్సరాలకు మించిన ఆహార నిల్వ గల ద్విజుడు సోమయాగం చేయవచ్చు; ఒక సంవత్సరం నిల్వ గలవాడు సోమయాగానికి ముందు చేసే కర్మలు చేయాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">यज्ञ का अधिकार आर्थिक सामर्थ्य से जुड़ा — परिवार के भरण-पोषण से पहले यज्ञ नहीं।</Explanation>
         <Explanation lang="en" source="ai-draft">Eligibility for sacrifice depends on means: the family's maintenance comes before sacrifice.</Explanation>
+        <Explanation lang="te" source="ai-draft">యజ్ఞార్హత సంపదపై ఆధారపడుతుంది: కుటుంబ పోషణ యజ్ఞం కంటే ముందు.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="त्रैवार्षिकाधिकान्नः" type="सुबन्त" base="त्रैवार्षिकाधिकान्न" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -5985,8 +6015,10 @@
         <Padartha lang="hi" source="ai-draft">प्रतिसंवत्सरम् = प्रतिवर्ष; सोमः = सोमयाग; प्रत्ययनम् = प्रत्येक अयन (उत्तरायण-दक्षिणायन) में; पशुः = पशुयाग; तथा = तथा; आग्रयणेष्टिः च = और आग्रयण इष्टि (नए अन्न का यज्ञ); चातुर्मास्यानि च एव हि = और चातुर्मास्य यज्ञ भी; कर्तव्या = करने चाहिए</Padartha>
         <Meaning lang="hi" source="ai-draft">प्रतिवर्ष सोमयाग, प्रत्येक अयन में पशुयाग, तथा आग्रयण-इष्टि और चातुर्मास्य यज्ञ करने चाहिए।</Meaning>
         <Meaning lang="en" source="ai-draft">Every year a soma sacrifice, at each solstice an animal sacrifice, as well as the āgrayaṇa offering (of first fruits) and the four-monthly sacrifices should be performed.</Meaning>
+        <Meaning lang="te" source="ai-draft">ప్రతి సంవత్సరం సోమయాగం, ప్రతి అయనంలో పశుయాగం, ఆగ్రయణ (నవధాన్య) ఇష్టి, చాతుర్మాస్య యాగాలు చేయాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">सम्पन्न गृहस्थ के नियमित श्रौत यज्ञों की सूची।</Explanation>
         <Explanation lang="en" source="ai-draft">The regular Vedic sacrifices of a well-to-do householder.</Explanation>
+        <Explanation lang="te" source="ai-draft">సంపన్న గృహస్థుని క్రమబద్ధ వైదిక యజ్ఞాలు.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="प्रतिसंवत्सरम्" type="अव्यय" base="प्रतिसंवत्सरम्" karaka="वीप्सा (अव्ययीभाव)" />
@@ -6033,8 +6065,10 @@
         <Padartha lang="hi" source="ai-draft">एषाम् असंभवे = इनके सम्भव न होने पर; द्विजः = द्विज; वैश्वानरीम् इष्टिम् कुर्यात् = वैश्वानरी इष्टि करे; द्रव्ये सति = धन होने पर; हीनकल्पम् = हीन (सस्ता) विकल्प; न कुर्वीत = न करे; फलप्रदम् = (वह) फल देने वाला (नहीं होता)</Padartha>
         <Meaning lang="hi" source="ai-draft">इन (यज्ञों) के सम्भव न होने पर द्विज वैश्वानरी इष्टि करे; पर धन होते हुए (यह सोचकर कि यह भी फल देगा) हीन विकल्प न अपनाए।</Meaning>
         <Meaning lang="en" source="ai-draft">If these are not possible, the twice-born should perform the Vaiśvānarī offering; but when he has the means, he should not adopt the inferior substitute, thinking it will bring the reward.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఇవి సాధ్యం కాకపోతే ద్విజుడు వైశ్వానరీ ఇష్టి చేయాలి; కానీ సామర్థ్యం ఉన్నప్పుడు ఫలం వస్తుందని భావించి హీనకల్పాన్ని (తక్కువ ప్రత్యామ్నాయాన్ని) అనుసరించకూడదు.</Meaning>
         <Explanation lang="hi" source="ai-draft">‘हीनकल्प’ (सस्ता विकल्प) केवल असमर्थ के लिए है; सामर्थ्य होते हुए उसे अपनाने से फल नहीं मिलता।</Explanation>
         <Explanation lang="en" source="ai-draft">The inferior substitute (hīnakalpa) is only for those without means; one who can afford the full rite gains nothing by the substitute.</Explanation>
+        <Explanation lang="te" source="ai-draft">హీనకల్పం సామర్థ్యం లేనివారికి మాత్రమే; పూర్తి కర్మ చేయగలవాడు ప్రత్యామ్నాయంతో ఏమీ పొందడు.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="एषाम्" type="सुबन्त (सर्वनाम)" base="इदम्" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
@@ -6080,8 +6114,10 @@
         <Padartha lang="hi" source="ai-draft">शूद्रभिक्षितात् = शूद्र से माँगे (धन) से; यज्ञकरणात् = यज्ञ करने से; चाण्डालः जायते = चाण्डाल (योनि में) जन्म होता है; यज्ञार्थम् लब्धम् = यज्ञ के लिए प्राप्त (धन) को; अददत् = (यज्ञ में) न देने वाला; भासः काकः अपि वा = भास (गिद्ध) या कौआ; भवेत् = होता है</Padartha>
         <Meaning lang="hi" source="ai-draft">शूद्र से माँगे धन से यज्ञ करने वाला (अगले जन्म में) चाण्डाल होता है; और यज्ञ के लिए प्राप्त धन को (यज्ञ में) न लगाने वाला गिद्ध या कौआ होता है।</Meaning>
         <Meaning lang="en" source="ai-draft">One who performs a sacrifice with what he has begged from a Śūdra is reborn a Caṇḍāla; one who does not spend on the sacrifice what he obtained for it becomes a vulture or a crow.</Meaning>
+        <Meaning lang="te" source="ai-draft">శూద్రుని నుండి యాచించిన దానితో యజ్ఞం చేసేవాడు చండాలుడిగా పుడతాడు; యజ్ఞం కోసం పొందినదాన్ని యజ్ఞానికి ఖర్చు చేయనివాడు గ్రద్ద లేదా కాకి అవుతాడు.</Meaning>
         <Explanation lang="hi" source="ai-draft">यज्ञ के लिए धन-संग्रह के नियम और उनके उल्लंघन का फल (कर्मविपाक)। यह श्लोक ग्रन्थ-काल की वर्ण-व्यवस्था का वर्णन करता है; आधुनिक भारतीय संविधान जाति के आधार पर भेदभाव का निषेध करता है।</Explanation>
         <Explanation lang="en" source="ai-draft">Rules on collecting wealth for sacrifice and the consequence of breaking them (karma-vipāka). The verse describes the varṇa system of its own time; the modern Indian Constitution prohibits discrimination on grounds of caste.</Explanation>
+        <Explanation lang="te" source="ai-draft">యజ్ఞం కోసం ధనం సేకరించే నియమాలు, వాటిని ఉల్లంఘిస్తే ఫలితం (కర్మవిపాకం). ఈ శ్లోకం దాని కాలపు వర్ణవ్యవస్థను వివరిస్తుంది; ఆధునిక భారత రాజ్యాంగం కులం ఆధారంగా వివక్షను నిషేధిస్తుంది.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="चाण्डालः" type="सुबन्त" base="चाण्डाल" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -6131,8 +6167,10 @@
         <Padartha lang="hi" source="ai-draft">कुशूलकुम्भीधान्यः वा = कोठार भर या घड़ा भर अन्न रखने वाला; त्र्याहिकः = तीन दिन का (अन्न रखने वाला); अश्वस्तनः अपि वा = या कल के लिए भी (संचय) न रखने वाला; शिलोञ्छेन वा अपि = या शिल-उञ्छ (खेत में गिरे दाने बीनने) से; जीवेत् = जीविका चलाए; एषाम् = इनमें; परः परः = बाद वाला-बाद वाला; श्रेयान् = श्रेष्ठ (है)</Padartha>
         <Meaning lang="hi" source="ai-draft">(गृहस्थ) कोठार भर या घड़ा भर अन्न रखने वाला, तीन दिन का अन्न रखने वाला, या कल के लिए भी न रखने वाला हो, अथवा शिल-उञ्छ (खेत में गिरे दाने बीनकर) से जीविका चलाए; इनमें बाद वाला-बाद वाला श्रेष्ठ है।</Meaning>
         <Meaning lang="en" source="ai-draft">He may keep a granary of grain or a jar of it, or provisions for three days, or none for tomorrow, or live by gleaning; of these, each later one is better.</Meaning>
+        <Meaning lang="te" source="ai-draft">ధాన్యపు కొట్టు గానీ, కుండ గానీ, మూడు రోజుల నిల్వ గానీ ఉంచుకోవచ్చు, లేదా రేపటికి ఏమీ లేకుండా, లేదా ఉంఛవృత్తి (పరిగె ఏరడం)తో జీవించవచ్చు; వీటిలో తరువాతిది మెరుగైనది.</Meaning>
         <Explanation lang="hi" source="ai-draft">संचय की मात्रा के अनुसार गृहस्थों के प्रकार — कम संचय (अपरिग्रह) को श्रेष्ठ माना गया। इसी से गृहस्थ-धर्म प्रकरण पूरा होता है।</Explanation>
         <Explanation lang="en" source="ai-draft">Householders ranked by how much they store — the less one hoards, the better. This ends the section on the householder.</Explanation>
+        <Explanation lang="te" source="ai-draft">నిల్వను బట్టి గృహస్థుల ర్యాంకింగ్ — ఎంత తక్కువ కూడబెడితే అంత మంచిది. దీనితో గృహస్థ ప్రకరణం ముగుస్తుంది.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="कुशूलकुम्भीधान्यः" type="सुबन्त" base="कुशूलकुम्भीधान्य" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -6185,8 +6223,10 @@
         <Padartha lang="hi" source="ai-draft">स्वाध्यायविरोधि = स्वाध्याय में बाधा डालने वाला; अर्थम् न ईहेत = धन (कमाने) की चेष्टा न करे; न यतः ततः = न जहाँ-तहाँ से; न विरुद्धप्रसङ्गेन = न (शास्त्र-)विरुद्ध साधन से; सदा संतोषी च भवेत् = और सदा सन्तोषी रहे</Padartha>
         <Meaning lang="hi" source="ai-draft">ऐसे धन की चेष्टा न करे जो स्वाध्याय में बाधक हो, न जहाँ-तहाँ से, न शास्त्र-विरुद्ध साधनों से; और सदा सन्तोषी रहे।</Meaning>
         <Meaning lang="en" source="ai-draft">He should not seek wealth that hinders his Vedic study, nor from just anywhere, nor by improper means; and he should always be content.</Meaning>
+        <Meaning lang="te" source="ai-draft">వేదాధ్యయనానికి ఆటంకం కలిగించే ధనాన్ని, ఎక్కడ పడితే అక్కడ నుండి, అనుచిత మార్గాలలో కోరకూడదు; ఎల్లప్పుడూ సంతుష్టుడై ఉండాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">स्नातक (विद्या पूरी कर गृहस्थ बने द्विज) के आचार-नियमों का आरम्भ — पहला नियम: धनार्जन में संयम और सन्तोष।</Explanation>
         <Explanation lang="en" source="ai-draft">The rules of conduct for the snātaka (a graduate householder) begin with restraint and contentment in earning wealth.</Explanation>
+        <Explanation lang="te" source="ai-draft">స్నాతకుని (విద్య ముగించిన గృహస్థుని) ఆచార నియమాలు ధనార్జనలో సంయమం, సంతృప్తితో ప్రారంభమవుతాయి.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
@@ -6229,8 +6269,10 @@
         <Padartha lang="hi" source="ai-draft">क्षुधा सीदन् = भूख से पीड़ित होने पर; राजान्तेवासियाज्येभ्यः = राजा, शिष्य और यजमान से; धनम् इच्छेत् = धन माँगे; दम्भिहैतुकपाखण्डिबकवृत्तीन् च = और दम्भी, कुतर्की, पाखण्डी और बगुला-वृत्ति (ढोंगी) लोगों को; वर्जयेत् = त्याग दे</Padartha>
         <Meaning lang="hi" source="ai-draft">भूख से पीड़ित होने पर राजा, शिष्य या यजमान से धन माँगे; और दम्भी, कुतर्की, पाखण्डी तथा बगुला-वृत्ति वाले (ढोंगी) लोगों से दूर रहे।</Meaning>
         <Meaning lang="en" source="ai-draft">When suffering from hunger he may ask for wealth from the king, a pupil or one for whom he sacrifices; and he should shun hypocrites, sophists, heretics and those who behave like herons (feigning piety).</Meaning>
+        <Meaning lang="te" source="ai-draft">ఆకలితో బాధపడుతున్నప్పుడు రాజు, శిష్యుడు లేదా తాను యజ్ఞం చేయించే వ్యక్తి నుండి ధనం అడగవచ్చు; కపటులు, హేతువాదులు (కుతర్కులు), పాషండులు, బకవృత్తులను (కొంగలా నటించేవారిని) దూరంగా ఉంచాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">संकट में किनसे सहायता लें और किनकी संगति न करें। ‘बकवृत्ति’ — बगुले की तरह ध्यान का ढोंग करने वाला।</Explanation>
         <Explanation lang="en" source="ai-draft">Whom to ask for help in need and whose company to avoid. ‘Heron-like’ describes one who fakes meditation as a heron does.</Explanation>
+        <Explanation lang="te" source="ai-draft">అవసరంలో ఎవరిని సహాయం అడగాలి, ఎవరి సాంగత్యం మానాలి. ‘బకవృత్తి’ — కొంగలా ధ్యానం నటించేవాడు.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="राजान्तेवासियाज्येभ्यः" type="सुबन्त" base="राजान्तेवासियाज्य" linga="पुं" vibhakti="पञ्चमी" vachana="बहु" karaka="अपादान" sutra="अपादाने पञ्चमी (२.३.२८)" />
@@ -6272,8 +6314,10 @@
         <Padartha lang="hi" source="ai-draft">शुक्लाम्बरधरः = श्वेत वस्त्र धारण करने वाला; नीचकेशश्मश्रुनखः = बाल, दाढ़ी-मूँछ और नख कटे हुए; शुचिः = पवित्र (रहे); भार्यादर्शने = पत्नी के देखते हुए; न अश्नीयात् = भोजन न करे; न एकवासाः = न एक वस्त्र में; न संस्थितः = न खड़े होकर</Padartha>
         <Meaning lang="hi" source="ai-draft">श्वेत वस्त्र पहने, बाल, दाढ़ी और नख कटे रखे, पवित्र रहे; पत्नी के सामने भोजन न करे, न एक ही वस्त्र पहनकर, न खड़े होकर।</Meaning>
         <Meaning lang="en" source="ai-draft">He should wear white clothes, keep his hair, beard and nails trimmed and be clean; he should not eat in his wife's sight, nor wearing a single garment, nor standing.</Meaning>
+        <Meaning lang="te" source="ai-draft">తెల్లని వస్త్రాలు ధరించాలి, జుట్టు, గడ్డం, గోళ్ళు కత్తిరించుకుని శుచిగా ఉండాలి; భార్య చూస్తుండగా, ఒకే వస్త్రంతో, నిలబడి భోజనం చేయకూడదు.</Meaning>
         <Explanation lang="hi" source="ai-draft">स्नातक का वेश और भोजन-शिष्टाचार।</Explanation>
         <Explanation lang="en" source="ai-draft">The snātaka's dress and eating etiquette.</Explanation>
+        <Explanation lang="te" source="ai-draft">స్నాతకుని వేషం, భోజన మర్యాద.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="शुक्लाम्बरधरः" type="सुबन्त" base="शुक्लाम्बरधर" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (कर्ता)" />
@@ -6325,8 +6369,10 @@
         <Padartha lang="hi" source="ai-draft">संशयम् न प्रपद्येत = (प्राण के) संकट में न पड़े; अकस्मात् अप्रियम् न वदेत् = अकारण अप्रिय न बोले; न अहितम् = न अहितकर; न अनृतम् च एव = और न असत्य; स्तेनः न स्यात् = चोर न हो; न वार्धुषी = न सूदखोर</Padartha>
         <Meaning lang="hi" source="ai-draft">(प्राण के) संकट में न पड़े; अकारण अप्रिय, अहितकर या असत्य न बोले; न चोर बने, न सूदखोर।</Meaning>
         <Meaning lang="en" source="ai-draft">He should not put himself in danger; he should not speak unpleasant, harmful or untrue words without reason; he should not be a thief or a usurer.</Meaning>
+        <Meaning lang="te" source="ai-draft">తనను ప్రమాదంలో పెట్టుకోకూడదు; కారణం లేకుండా అప్రియమైన, హానికరమైన, అసత్యమైన మాటలు మాట్లాడకూడదు; దొంగ గానీ వడ్డీ వ్యాపారి గానీ కాకూడదు.</Meaning>
         <Explanation lang="hi" source="ai-draft">वाणी और आचरण के नैतिक नियम।</Explanation>
         <Explanation lang="en" source="ai-draft">Ethical rules for speech and conduct.</Explanation>
+        <Explanation lang="te" source="ai-draft">వాక్కు, ప్రవర్తనకు నైతిక నియమాలు.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
@@ -6374,8 +6420,10 @@
         <Padartha lang="hi" source="ai-draft">दाक्षायणी = सोने (के आभूषण) धारण करने वाला; ब्रह्मसूत्री = यज्ञोपवीतधारी; वेणुमान् = बाँस का दण्ड लिए; सकमण्डलुः = कमण्डलु सहित (रहे); देवमृद्गोविप्रवनस्पतीन् = देव (मूर्ति), मिट्टी (की वेदी), गाय, ब्राह्मण और वृक्ष की; प्रदक्षिणम् कुर्यात् = प्रदक्षिणा करे</Padartha>
         <Meaning lang="hi" source="ai-draft">(स्नातक) सोने के आभूषण, यज्ञोपवीत, बाँस का दण्ड और कमण्डलु धारण करे; और देव-मूर्ति, (पवित्र) मिट्टी, गाय, ब्राह्मण और (पूज्य) वृक्षों की प्रदक्षिणा करे (उन्हें दाहिनी ओर रखकर चले)।</Meaning>
         <Meaning lang="en" source="ai-draft">He should wear gold, the sacred thread, carry a bamboo staff and a water-pot, and keep a god (image), (sacred) earth, a cow, a Brāhmaṇa and (venerable) trees on his right as he passes.</Meaning>
+        <Meaning lang="te" source="ai-draft">బంగారం, యజ్ఞోపవీతం ధరించాలి, వెదురు దండం, కమండలం పట్టుకోవాలి; దేవతా (విగ్రహం), (పవిత్ర) మట్టి, ఆవు, బ్రాహ్మణుడు, (పూజ్య) వృక్షాలను దాటేటప్పుడు కుడివైపు ఉంచాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">स्नातक के चिह्न। ‘दाक्षायण’ — सुवर्ण; टीका के अनुसार कुण्डल आदि। ‘प्रदक्षिण’ — आदरणीय को दाहिनी ओर रखकर चलना।</Explanation>
         <Explanation lang="en" source="ai-draft">The emblems of the snātaka. ‘Dākṣāyaṇa’ means gold, which the commentary takes as earrings and the like. ‘Pradakṣiṇa’ means passing a venerable object while keeping it on one's right.</Explanation>
+        <Explanation lang="te" source="ai-draft">స్నాతకుని చిహ్నాలు. ‘దాక్షాయణం’ అంటే బంగారం, వ్యాఖ్యానం దీనిని కుండలాలు మొదలైనవిగా తీసుకుంటుంది. ‘ప్రదక్షిణ’ — పూజ్య వస్తువును కుడివైపు ఉంచుతూ దాటడం.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="दाक्षायणी" type="सुबन्त" base="दाक्षायणिन्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="अत इनिठनौ (५.२.११५)" />
@@ -6409,8 +6457,10 @@
         <Padartha lang="hi" source="ai-draft">नदीछायावर्त्मगोष्ठाम्बुभस्मसु = नदी, छाया, मार्ग, गोशाला, जल और राख में; न तु मेहेत् = मूत्र-त्याग न करे; प्रत्यग्न्यर्कगोसोमसंध्याम्बुस्त्रीद्विजन्मनः = अग्नि, सूर्य, गाय, चन्द्रमा, सन्ध्या, जल, स्त्री और द्विज की ओर (मुख करके); न = नहीं</Padartha>
         <Meaning lang="hi" source="ai-draft">नदी, छाया, मार्ग, गोशाला, जल और राख में मूत्र-त्याग न करे; न अग्नि, सूर्य, गाय, चन्द्रमा, सन्ध्या, जल, स्त्री या द्विज की ओर मुख करके।</Meaning>
         <Meaning lang="en" source="ai-draft">He should not urinate in a river, in shade, on a road, in a cowpen, in water or on ashes; nor facing fire, the sun, a cow, the moon, the twilight, water, a woman or a twice-born man.</Meaning>
+        <Meaning lang="te" source="ai-draft">నదిలో, నీడలో, దారిలో, గోశాలలో, నీటిలో, బూడిదపై మూత్రవిసర్జన చేయకూడదు; అగ్ని, సూర్యుడు, ఆవు, చంద్రుడు, సంధ్య, నీరు, స్త్రీ, ద్విజునికి ఎదురుగా కూడా.</Meaning>
         <Explanation lang="hi" source="ai-draft">स्वच्छता और सार्वजनिक स्थानों की पवित्रता के नियम।</Explanation>
         <Explanation lang="en" source="ai-draft">Rules of hygiene and respect for public and sacred places.</Explanation>
+        <Explanation lang="te" source="ai-draft">పరిశుభ్రత, బహిరంగ, పవిత్ర స్థలాల పట్ల గౌరవ నియమాలు.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
@@ -6456,8 +6506,10 @@
         <Padartha lang="hi" source="ai-draft">अर्कम् न ईक्षेत = सूर्य को (उगते-डूबते) न देखे; न नग्नाम् स्त्रीम् = न नग्न स्त्री को; न च संसृष्टमैथुनाम् = न सहवास-रत (स्त्री) को; न च मूत्रम् पुरीषम् वा = न मूत्र या मल को; अशुचिः = अशुद्ध अवस्था में; राहुतारकाः न = राहु (ग्रहण) और तारों को न (देखे)</Padartha>
         <Meaning lang="hi" source="ai-draft">सूर्य को (उदय-अस्त के समय) न देखे, न नग्न स्त्री को, न सहवास-रत (स्त्री) को, न मूत्र या मल को; और अशुद्ध अवस्था में राहु (ग्रहण) तथा तारों को न देखे।</Meaning>
         <Meaning lang="en" source="ai-draft">He should not look at the sun, at a naked woman, at a woman engaged in intercourse, or at urine or excrement; nor, while impure, at Rāhu (an eclipse) or the stars.</Meaning>
+        <Meaning lang="te" source="ai-draft">సూర్యుని, నగ్న స్త్రీని, సంభోగంలో ఉన్న స్త్రీని, మూత్రాన్ని, మలాన్ని చూడకూడదు; అశుచిగా ఉన్నప్పుడు రాహువును (గ్రహణాన్ని), నక్షత్రాలను కూడా.</Meaning>
         <Explanation lang="hi" source="ai-draft">दृष्टि-संयम के नियम।</Explanation>
         <Explanation lang="en" source="ai-draft">Rules of restraint in looking.</Explanation>
+        <Explanation lang="te" source="ai-draft">చూపులో సంయమ నియమాలు.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
@@ -6512,8 +6564,10 @@
         <Padartha lang="hi" source="ai-draft">‘अयम् मे वज्रः’ इति एवम् = ‘यह मेरा वज्र है’ इस प्रकार (आरम्भ होने वाला); सर्वम् मन्त्रम् उदीरयेत् = पूरा मन्त्र बोले; वर्षति = वर्षा होने पर; अप्रावृतः न गच्छेत् = बिना ढके न जाए; प्रत्यक्शिराः च न स्वपेत् = और पश्चिम की ओर सिर करके न सोए</Padartha>
         <Meaning lang="hi" source="ai-draft">‘अयं मे वज्रः’ से आरम्भ होने वाला पूरा मन्त्र बोले; वर्षा में बिना (सिर) ढके न जाए; और पश्चिम की ओर सिर करके न सोए।</Meaning>
         <Meaning lang="en" source="ai-draft">He should recite in full the mantra beginning ‘This is my thunderbolt’; he should not go out in the rain uncovered; and he should not sleep with his head to the west.</Meaning>
+        <Meaning lang="te" source="ai-draft">‘అయం మే వజ్రః’ (ఇది నా వజ్రం) అనే మంత్రాన్ని పూర్తిగా జపించాలి; వర్షంలో ఆచ్ఛాదన లేకుండా బయటికి వెళ్ళకూడదు; పశ్చిమానికి తల పెట్టి నిద్రించకూడదు.</Meaning>
         <Explanation lang="hi" source="ai-draft">‘अयं मे वज्रः…’ — रक्षा-मन्त्र (टीका के अनुसार दण्ड धारण करते समय)। सोने की दिशा का नियम।</Explanation>
         <Explanation lang="en" source="ai-draft">‘Ayaṃ me vajraḥ…’ is a protective mantra (according to the commentary, said when taking up the staff). A rule on the direction for sleeping.</Explanation>
+        <Explanation lang="te" source="ai-draft">‘అయం మే వజ్రః…’ రక్షణ మంత్రం (వ్యాఖ్యానం ప్రకారం దండం పట్టుకునేటప్పుడు చెప్పేది). నిద్రించే దిశపై నియమం.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="अयम्" type="सुबन्त (सर्वनाम)" base="इदम्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य (उद्धरण में)" />
@@ -6563,8 +6617,10 @@
         <Padartha lang="hi" source="ai-draft">ष्ठीवनासृक्शकृन्मूत्ररेतांसि = थूक, रक्त, मल, मूत्र और वीर्य; अप्सु न निक्षिपेत् = जल में न डाले; अग्नौ पादौ न प्रतापयेत् = आग पर पैर न सेंके; एनम् च न अभिलङ्घयेत् = और इसे (अग्नि को) न लाँघे</Padartha>
         <Meaning lang="hi" source="ai-draft">थूक, रक्त, मल, मूत्र और वीर्य जल में न डाले; आग पर पैर न सेंके और न उसे लाँघे।</Meaning>
         <Meaning lang="en" source="ai-draft">He should not throw spittle, blood, excrement, urine or semen into water; he should not warm his feet at the fire, nor step over it.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఉమ్మి, రక్తం, మలం, మూత్రం, వీర్యాన్ని నీటిలో వేయకూడదు; అగ్ని వద్ద పాదాలను వేడి చేసుకోకూడదు, అగ్నిని దాటకూడదు.</Meaning>
         <Explanation lang="hi" source="ai-draft">जल और अग्नि — दोनों पवित्र माने गए — की शुचिता की रक्षा।</Explanation>
         <Explanation lang="en" source="ai-draft">Protecting the purity of water and fire, both regarded as sacred.</Explanation>
+        <Explanation lang="te" source="ai-draft">పవిత్రమైనవిగా భావించే నీరు, అగ్నుల శుచిత్వాన్ని కాపాడటం.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="ष्ठीवनासृक्शकृन्मूत्ररेतांसि" type="सुबन्त" base="ष्ठीवनासृक्शकृन्मूत्ररेतस्" linga="नपुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
@@ -6615,8 +6671,10 @@
         <Padartha lang="hi" source="ai-draft">अञ्जलिना जलम् न पिबेत् = अंजलि (जुड़ी हथेलियों) से जल न पिए; शयानम् न प्रबोधयेत् = सोए हुए को न जगाए; अक्षैः न क्रीडेत् = पासों से न खेले; धर्मघ्नैः व्याधितैः वा = अधर्मी या रोगी (लोगों) के साथ; न संविशेत् = न सोए</Padartha>
         <Meaning lang="hi" source="ai-draft">अंजलि से जल न पिए; सोए हुए को न जगाए; पासों (जुए) से न खेले; और अधर्मी या रोगी लोगों के साथ न सोए।</Meaning>
         <Meaning lang="en" source="ai-draft">He should not drink water from his cupped hands, wake someone who is asleep, play at dice, or lie down with the unrighteous or the sick.</Meaning>
+        <Meaning lang="te" source="ai-draft">దోసిలితో నీరు తాగకూడదు, నిద్రిస్తున్నవారిని లేపకూడదు, జూదం ఆడకూడదు, అధర్మపరులతో గానీ రోగులతో గానీ పడుకోకూడదు.</Meaning>
         <Explanation lang="hi" source="ai-draft">दैनिक व्यवहार के नियम; जुए का निषेध।</Explanation>
         <Explanation lang="en" source="ai-draft">Rules of daily behaviour, including a ban on gambling.</Explanation>
+        <Explanation lang="te" source="ai-draft">దైనందిన ప్రవర్తనా నియమాలు, జూద నిషేధంతో సహా.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="जलम्" type="सुबन्त" base="जल" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
@@ -6662,8 +6720,10 @@
         <Padartha lang="hi" source="ai-draft">विरुद्धम् कर्म = (शास्त्र-)विरुद्ध कर्म; प्रेतधूमम् = चिता का धुआँ; नदीतरम् = (भुजाओं से) नदी पार करना; केशभस्मतुषाङ्गारकपालेषु संस्थितिम् च = और बाल, राख, भूसी, अंगार और खोपड़ी पर खड़ा होना; वर्जयेत् = त्याग दे</Padartha>
         <Meaning lang="hi" source="ai-draft">शास्त्र-विरुद्ध कर्म, चिता का धुआँ, (तैरकर) नदी पार करना, और बाल, राख, भूसी, अंगार तथा खोपड़ी पर खड़ा होना — इन्हें त्याग दे।</Meaning>
         <Meaning lang="en" source="ai-draft">He should avoid forbidden acts, the smoke of a funeral pyre, crossing a river (by swimming), and standing on hair, ashes, husks, coals or skulls.</Meaning>
+        <Meaning lang="te" source="ai-draft">నిషిద్ధ కర్మలను, చితి పొగను, (ఈదుతూ) నదిని దాటడాన్ని, వెంట్రుకలు, బూడిద, పొట్టు, బొగ్గులు, కపాలాలపై నిలబడటాన్ని మానాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">अशुभ और अशुद्ध माने गए कार्यों और स्थानों से बचना।</Explanation>
         <Explanation lang="en" source="ai-draft">Avoiding acts and places regarded as inauspicious or impure.</Explanation>
+        <Explanation lang="te" source="ai-draft">అశుభంగా లేదా అశుచిగా భావించే కర్మలు, స్థలాలను వర్జించడం.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="विरुद्धम्" type="सुबन्त" base="विरुद्ध" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (कर्म)" />
@@ -6707,8 +6767,10 @@
         <Padartha lang="hi" source="ai-draft">धयन्तीम् गाम् = (बछड़े को) दूध पिलाती गाय के विषय में; न आचक्षीत = (दूसरों से) न कहे; क्वचित् अद्वारेण न विशेत् = कहीं भी द्वार के अतिरिक्त (मार्ग) से प्रवेश न करे; लुब्धस्य उच्छास्त्रवर्तिनः राज्ञः = लोभी और शास्त्र-विरुद्ध आचरण करने वाले राजा से; न प्रतिगृह्णीयात् = दान न ले</Padartha>
         <Meaning lang="hi" source="ai-draft">(बछड़े को) दूध पिलाती गाय के विषय में (दूसरों को) न बताए (ताकि उसमें बाधा न पड़े); कहीं भी द्वार के अतिरिक्त मार्ग से प्रवेश न करे; और लोभी तथा शास्त्र-विरुद्ध चलने वाले राजा से दान न ले।</Meaning>
         <Meaning lang="en" source="ai-draft">He should not point out a cow suckling her calf; he should never enter (a place) except by the door; and he should not accept gifts from a greedy king who acts against the śāstras.</Meaning>
+        <Meaning lang="te" source="ai-draft">దూడకు పాలిస్తున్న ఆవును (ఇతరులకు) చూపకూడదు; ఎన్నడూ ద్వారం ద్వారా తప్ప (ఎక్కడా) ప్రవేశించకూడదు; శాస్త్ర విరుద్ధంగా ప్రవర్తించే లోభి రాజు నుండి దానాలు స్వీకరించకూడదు.</Meaning>
         <Explanation lang="hi" source="ai-draft">पशु के प्रति करुणा, शिष्टाचार, और अधर्मी राजा से दान-ग्रहण का निषेध।</Explanation>
         <Explanation lang="en" source="ai-draft">Kindness to animals, courtesy, and a ban on accepting gifts from an unrighteous king.</Explanation>
+        <Explanation lang="te" source="ai-draft">జంతువుల పట్ల దయ, మర్యాద, అధర్మ రాజు నుండి దానం స్వీకరించడంపై నిషేధం.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
@@ -6752,8 +6814,10 @@
         <Padartha lang="hi" source="ai-draft">प्रतिग्रहे = दान लेने के विषय में; एते सूनिचक्रिध्वजिवेश्यानराधिपाः = ये — कसाई, तेली, मद्य-विक्रेता, वेश्या और (अधर्मी) राजा; यथाक्रमम् = क्रमशः; पूर्वात् पूर्वात् = पहले-पहले वाले से; दशगुणम् दुष्टाः = दस गुना दूषित (हैं)</Padartha>
         <Meaning lang="hi" source="ai-draft">दान लेने के विषय में कसाई, तेली, मद्य-विक्रेता, वेश्या और (अधर्मी) राजा — ये क्रमशः पहले-पहले वाले से दस गुना अधिक दूषित हैं।</Meaning>
         <Meaning lang="en" source="ai-draft">In accepting gifts, a butcher, an oil-presser, a tavern-keeper, a prostitute and a king are, in that order, each ten times worse than the one before.</Meaning>
+        <Meaning lang="te" source="ai-draft">దానం స్వీకరించడంలో కసాయి, నూనెవాడు, మద్యం దుకాణదారు, వేశ్య, రాజు — ఈ క్రమంలో ప్రతి ఒక్కరు ముందువాని కంటే పది రెట్లు హీనులు.</Meaning>
         <Explanation lang="hi" source="ai-draft">दान लेने में किनसे बचें — यह तत्कालीन शुद्धि-धारणा पर आधारित क्रम है। ध्यान दें कि (अधर्मी) राजा को सबसे दूषित दाता माना गया।</Explanation>
         <Explanation lang="en" source="ai-draft">Whose gifts to avoid, ranked by the purity notions of the time. Note that the (unrighteous) king is rated the worst donor of all.</Explanation>
+        <Explanation lang="te" source="ai-draft">ఎవరి దానాలను మానాలి — ఆ కాలపు శౌచ భావనల ప్రకారం ర్యాంకింగ్. (అధర్మ) రాజును అత్యంత హీన దాతగా పేర్కొనడం గమనార్హం.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="प्रतिग्रहे" type="सुबन्त" base="प्रतिग्रह" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण (विषय)" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
@@ -6795,8 +6859,10 @@
         <Padartha lang="hi" source="ai-draft">अध्यायानाम् उपाकर्म = (वेद-)अध्ययन का उपाकर्म (आरम्भ-संस्कार); श्रावण्याम् = श्रावण पूर्णिमा को; श्रवणेन वा = या श्रवण नक्षत्र में; औषधिभावे हस्तेन वा = या औषधियों (फसलों) के उगने पर हस्त नक्षत्र में; श्रावणस्य पञ्चम्याम् तु = या श्रावण की पञ्चमी को (करे)</Padartha>
         <Meaning lang="hi" source="ai-draft">वेदाध्ययन का उपाकर्म (वार्षिक आरम्भ) श्रावण पूर्णिमा को, या श्रवण नक्षत्र में, या औषधियों के उगने पर हस्त नक्षत्र में, या श्रावण (शुक्ल) पञ्चमी को करे।</Meaning>
         <Meaning lang="en" source="ai-draft">The upākarman (annual opening) of Vedic study should be held on the full moon of Śrāvaṇa, or under the asterism Śravaṇa, or under Hasta when the plants have sprung up, or on the fifth day of Śrāvaṇa.</Meaning>
+        <Meaning lang="te" source="ai-draft">వేదాధ్యయన ఉపాకర్మ (వార్షిక ప్రారంభం) శ్రావణ పౌర్ణమి నాడు, లేదా శ్రవణ నక్షత్రంలో, లేదా ఓషధులు మొలకెత్తినప్పుడు హస్త నక్షత్రంలో, లేదా శ్రావణ పంచమి నాడు చేయాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">वेदाध्ययन का वार्षिक सत्र वर्षा-ऋतु में आरम्भ (उपाकर्म) और शीत में समाप्त (उत्सर्ग, अगला श्लोक) होता था — आज का ‘श्रावणी’ या ‘उपाकर्म’ इसी परम्परा का अवशेष है।</Explanation>
         <Explanation lang="en" source="ai-draft">The annual term of Vedic study opened in the rains (upākarman) and closed in winter (utsarga, next verse); today's ‘Śrāvaṇī’ or ‘Upākarma’ ceremony continues this tradition.</Explanation>
+        <Explanation lang="te" source="ai-draft">వేదాధ్యయన వార్షిక సత్రం వర్షాకాలంలో ప్రారంభమై (ఉపాకర్మ) శీతాకాలంలో ముగుస్తుంది (ఉత్సర్గం, తదుపరి శ్లోకం); నేటి ‘శ్రావణి’ లేదా ‘ఉపాకర్మ’ వేడుక ఈ సంప్రదాయాన్ని కొనసాగిస్తుంది.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="अध्यायानाम्" type="सुबन्त" base="अध्याय" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
@@ -6840,8 +6906,10 @@
         <Padartha lang="hi" source="ai-draft">पौषमासस्य रोहिण्याम् = पौष मास में रोहिणी नक्षत्र को; अथ अपि वा अष्टकायाम् = या अष्टका (तिथि) को; बहिः जलान्ते = (गाँव के) बाहर जल के किनारे; विधिवत् = विधिपूर्वक; छन्दसाम् उत्सर्गम् कुर्यात् = वेदों का उत्सर्ग (सत्र-समापन) करे</Padartha>
         <Meaning lang="hi" source="ai-draft">पौष मास में रोहिणी नक्षत्र को या अष्टका को, (गाँव के) बाहर जल के किनारे विधिपूर्वक वेदाध्ययन का उत्सर्ग (सत्र-समापन) करे।</Meaning>
         <Meaning lang="en" source="ai-draft">In the month of Pauṣa, under the asterism Rohiṇī or on the Aṣṭakā day, he should perform the utsarga (closing) of Vedic study according to rule, outside (the village) at the water's edge.</Meaning>
+        <Meaning lang="te" source="ai-draft">పుష్య మాసంలో రోహిణి నక్షత్రంలో గానీ అష్టకా దినాన గానీ (గ్రామం) వెలుపల నీటి ఒడ్డున విధిగా వేదాధ్యయన ఉత్సర్గం (ముగింపు) చేయాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">वेदाध्ययन-सत्र का समापन (उत्सर्ग)।</Explanation>
         <Explanation lang="en" source="ai-draft">The closing ceremony (utsarga) of the term of Vedic study.</Explanation>
+        <Explanation lang="te" source="ai-draft">వేదాధ్యయన సత్రపు ముగింపు వేడుక (ఉత్సర్గం).</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="पौषमासस्य" type="सुबन्त" base="पौषमास" linga="पुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
@@ -6885,8 +6953,10 @@
         <Padartha lang="hi" source="ai-draft">शिष्यर्त्विग्गुरुबन्धुषु प्रेतेषु = शिष्य, ऋत्विक्, गुरु या बन्धु के मरने पर; उपाकर्मणि उत्सर्गे च = उपाकर्म और उत्सर्ग पर; तथा स्वशाखाश्रोत्रिये = और अपनी शाखा के श्रोत्रिय (के मरने) पर; त्र्यहम् अनध्यायः = तीन दिन अनध्याय (अध्ययन बन्द)</Padartha>
         <Meaning lang="hi" source="ai-draft">शिष्य, ऋत्विक्, गुरु या बन्धु की मृत्यु पर, उपाकर्म और उत्सर्ग पर, तथा अपनी शाखा के श्रोत्रिय की मृत्यु पर तीन दिन अनध्याय (वेदाध्ययन बन्द) रहता है।</Meaning>
         <Meaning lang="en" source="ai-draft">Study is suspended for three days on the death of a pupil, an officiating priest, the teacher or a relative, at the upākarman and the utsarga, and on the death of a Vedic scholar of one's own branch.</Meaning>
+        <Meaning lang="te" source="ai-draft">శిష్యుడు, ఋత్విజుడు, గురువు లేదా బంధువు మరణిస్తే, ఉపాకర్మ, ఉత్సర్గ సమయాలలో, తన శాఖకు చెందిన వేదపండితుడు మరణిస్తే మూడు రోజులు అధ్యయనం నిలిపివేయాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">अनध्याय — वे अवसर जब वेद का अध्ययन रोक दिया जाता है। यहाँ से (१.१४४–१.१५१) अनध्यायों की लम्बी सूची है।</Explanation>
         <Explanation lang="en" source="ai-draft">Anadhyāya: occasions when Vedic study is suspended. A long list of them follows (1.144–1.151).</Explanation>
+        <Explanation lang="te" source="ai-draft">అనధ్యాయం: వేదాధ్యయనం నిలిపివేసే సందర్భాలు. తరువాత వాటి పెద్ద జాబితా వస్తుంది (1.144–1.151).</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="त्र्यहम्" type="अव्यय" base="त्र्यह" karaka="काल (अत्यन्तसंयोग)" sutra="कालाध्वनोरत्यन्तसंयोगे (२.३.५)" />
@@ -6926,8 +6996,10 @@
         <Padartha lang="hi" source="ai-draft">संध्यागर्जितनिर्घातभूकंपोल्कानिपातने = सन्ध्या में मेघ-गर्जन, वज्रपात की ध्वनि, भूकम्प और उल्कापात होने पर; वेदम् समाप्य = वेद (का पाठ) पूरा करके; आरण्यकम् अधीत्य च = और आरण्यक पढ़कर; द्युनिशम् = एक दिन-रात (अनध्याय)</Padartha>
         <Meaning lang="hi" source="ai-draft">सन्ध्या में मेघ-गर्जन, वज्रपात की ध्वनि, भूकम्प या उल्कापात होने पर; वेद (का पूरा पाठ) समाप्त करने पर और आरण्यक पढ़ने के बाद — एक दिन-रात अनध्याय रहता है।</Meaning>
         <Meaning lang="en" source="ai-draft">When there is thunder at twilight, a thunderclap, an earthquake or a falling meteor, and after completing (a recitation of) the Veda or studying an Āraṇyaka, study is suspended for a day and a night.</Meaning>
+        <Meaning lang="te" source="ai-draft">సంధ్యా సమయంలో ఉరుము, పిడుగు, భూకంపం, ఉల్కాపాతం జరిగినప్పుడు, వేద (పారాయణం) పూర్తి చేసిన తరువాత, ఆరణ్యకం చదివిన తరువాత ఒక పగలు, రాత్రి అధ్యయనం నిలిపివేయాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">अनध्याय — वे अवसर जब वेद का अध्ययन रोक दिया जाता है। श्लोक १.१४५–१.१५१ एक साथ पढ़े जाते हैं।</Explanation>
         <Explanation lang="en" source="ai-draft">Anadhyāya: occasions when Vedic study is suspended. Verses 1.145–1.151 are read together.</Explanation>
+        <Explanation lang="te" source="ai-draft">అనధ్యాయం: వేదాధ్యయనం నిలిపివేసే సందర్భాలు. 1.145–1.151 శ్లోకాలను కలిపి చదవాలి.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="संध्यागर्जितनिर्घातभूकंपोल्कानिपातने" type="सुबन्त" base="संध्यागर्जितनिर्घातभूकंपोल्कानिपातन" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
@@ -6966,8 +7038,10 @@
         <Padartha lang="hi" source="ai-draft">पञ्चदश्याम् = पूर्णिमा/अमावस्या को; चतुर्दश्याम् = चतुर्दशी को; अष्टम्याम् = अष्टमी को; राहुसूतके = ग्रहण के समय; ऋतुसंधिषु = ऋतुओं की सन्धि में; श्राद्धिकम् भुक्त्वा वा प्रतिगृह्य च = या श्राद्ध का अन्न खाकर अथवा (श्राद्ध का दान) लेकर (भी अनध्याय)</Padartha>
         <Meaning lang="hi" source="ai-draft">पूर्णिमा-अमावस्या, चतुर्दशी और अष्टमी को, ग्रहण के समय, ऋतुओं की सन्धि में, तथा श्राद्ध का भोजन करने या श्राद्ध का दान लेने पर (अनध्याय रहता है)।</Meaning>
         <Meaning lang="en" source="ai-draft">On the fifteenth, fourteenth and eighth days of the lunar fortnight, during an eclipse, at the junctions of the seasons, and after eating or accepting (food or gifts) at a śrāddha.</Meaning>
+        <Meaning lang="te" source="ai-draft">చాంద్ర పక్షంలో పదిహేనవ, పద్నాలుగవ, ఎనిమిదవ రోజులలో, గ్రహణ సమయంలో, ఋతు సంధులలో, శ్రాద్ధంలో భోజనం చేసిన లేదా (ఆహారం, దానం) స్వీకరించిన తరువాత.</Meaning>
         <Explanation lang="hi" source="ai-draft">अनध्याय — वे अवसर जब वेद का अध्ययन रोक दिया जाता है।</Explanation>
         <Explanation lang="en" source="ai-draft">Anadhyāya: occasions when Vedic study is suspended.</Explanation>
+        <Explanation lang="te" source="ai-draft">అనధ్యాయం: వేదాధ్యయనం నిలిపివేసే సందర్భాలు.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="पञ्चदश्याम्" type="सुबन्त" base="पञ्चदशी" linga="स्त्री" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण (काल)" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
@@ -7006,8 +7080,10 @@
         <Padartha lang="hi" source="ai-draft">पशुमण्डूकनकुलश्वाहिमार्जारमूषकैः = पशु, मेंढक, नेवला, कुत्ता, साँप, बिल्ली या चूहे द्वारा; अन्तरे कृते = (गुरु-शिष्य के) बीच से निकल जाने पर; तथा शक्रपाते उच्छ्रये = तथा इन्द्रध्वज के गिराने और उठाने पर; अहोरात्रम् तु = एक दिन-रात (अनध्याय)</Padartha>
         <Meaning lang="hi" source="ai-draft">(गुरु और शिष्य के) बीच से पशु, मेंढक, नेवला, कुत्ता, साँप, बिल्ली या चूहा निकल जाए, तथा इन्द्रध्वज (उत्सव) के उठाने और गिराने पर — एक दिन-रात अनध्याय रहता है।</Meaning>
         <Meaning lang="en" source="ai-draft">When an animal, a frog, a mongoose, a dog, a snake, a cat or a rat passes between (teacher and pupil), and at the raising and lowering of Indra's banner, study is suspended for a day and a night.</Meaning>
+        <Meaning lang="te" source="ai-draft">(గురుశిష్యుల) మధ్య నుండి పశువు, కప్ప, ముంగిస, కుక్క, పాము, పిల్లి, ఎలుక దాటినప్పుడు, ఇంద్రధ్వజాన్ని ఎత్తినప్పుడు, దించినప్పుడు ఒక పగలు, రాత్రి అధ్యయనం నిలిపివేయాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">अनध्याय — वे अवसर जब वेद का अध्ययन रोक दिया जाता है। ‘शक्र-ध्वज’ — इन्द्र-ध्वज का प्राचीन उत्सव। पाठ-टिप्पणी: मूल में ‘कृतेऽनन्तरे’ लिखा है, पर पदच्छेद ‘कृते अन्तरे’ है और ‘न’ के साथ पाद ९ अक्षरों का हो जाता है — मूल में ‘न’ अधिक प्रतीत होता है (मुद्रित संस्करण से मिलाएँ)।</Explanation>
         <Explanation lang="en" source="ai-draft">Anadhyāya: occasions when Vedic study is suspended. ‘Śakra’s banner’ refers to the ancient festival of Indra’s standard. Text note: the mūla reads ‘kṛte ’nantare’, but the padaccheda has ‘kṛte antare’ and the extra ‘na’ makes the pāda nine syllables long — probably an e-text error (check a printed edition).</Explanation>
+        <Explanation lang="te" source="ai-draft">అనధ్యాయం: వేదాధ్యయనం నిలిపివేసే సందర్భాలు. ‘శక్రధ్వజం’ ఇంద్రుని ధ్వజపు ప్రాచీన ఉత్సవాన్ని సూచిస్తుంది. పాఠ గమనిక: మూలంలో ‘కృతే ’నంతరే’ ఉంది, కానీ పదవిభాగంలో ‘కృతే అంతరే’ ఉంది, అదనపు ‘న’ పాదాన్ని తొమ్మిది అక్షరాలుగా చేస్తుంది — బహుశా ఈ-పాఠ దోషం (ముద్రిత సంస్కరణను పరిశీలించాలి).</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="पशुमण्डूकनकुलश्वाहिमार्जारमूषकैः" type="सुबन्त" base="पशुमण्डूकनकुलश्वाहिमार्जारमूषक" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="कर्ता (कर्मवाच्य में अनुक्त)" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
@@ -7042,8 +7118,10 @@
         <Padartha lang="hi" source="ai-draft">श्वक्रोष्टृगर्दभोलूकसामबाणार्तनिःस्वने = कुत्ते, सियार, गधे, उल्लू की आवाज़, साम-गान, बाण (की टंकार) और पीड़ित के क्रन्दन के समय; अमेध्यशवशूद्रान्त्यश्मशानपतितान्तिके = अपवित्र वस्तु, शव, शूद्र, अन्त्यज, श्मशान और पतित के निकट (अनध्याय)</Padartha>
         <Meaning lang="hi" source="ai-draft">कुत्ते, सियार, गधे या उल्लू की आवाज़, साम-गान, बाण की टंकार और पीड़ित के क्रन्दन के समय; तथा अपवित्र वस्तु, शव, शूद्र, अन्त्यज, श्मशान और पतित के निकट (अनध्याय रहता है)।</Meaning>
         <Meaning lang="en" source="ai-draft">(Study is suspended) at the sound of a dog, jackal, donkey or owl, of a Sāman chant, of an arrow or of someone in distress; and in the presence of something impure, a corpse, a Śūdra, an outcaste, a cremation ground or a fallen man.</Meaning>
+        <Meaning lang="te" source="ai-draft">కుక్క, నక్క, గాడిద, గుడ్లగూబ అరుపు, సామగానం, బాణం లేదా బాధలో ఉన్నవారి శబ్దం వినిపించినప్పుడు; అశుచి వస్తువు, శవం, శూద్రుడు, పతితుడు, శ్మశానం, భ్రష్టుడు సమీపంలో ఉన్నప్పుడు (అధ్యయనం నిలిపివేయాలి).</Meaning>
         <Explanation lang="hi" source="ai-draft">अनध्याय — वे अवसर जब वेद का अध्ययन रोक दिया जाता है। यह सूची ग्रन्थ-काल की शुद्धि-धारणा पर आधारित है; अनेक व्यवसायों और वर्गों के प्रति ऐसा भेद आज स्वीकार्य नहीं है।</Explanation>
         <Explanation lang="en" source="ai-draft">Anadhyāya: occasions when Vedic study is suspended. The list rests on the purity notions of the text's time; such discrimination against occupations and groups is not acceptable today.</Explanation>
+        <Explanation lang="te" source="ai-draft">అనధ్యాయం: వేదాధ్యయనం నిలిపివేసే సందర్భాలు. ఈ జాబితా గ్రంథకాలపు శౌచ భావనలపై ఆధారపడింది; వృత్తులు, సమూహాల పట్ల ఇలాంటి వివక్ష నేడు ఆమోదయోగ్యం కాదు.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="श्वक्रोष्टृगर्दभोलूकसामबाणार्तनिःस्वने" type="सुबन्त" base="श्वक्रोष्टृगर्दभोलूकसामबाणार्तनिःस्वन" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
@@ -7079,8 +7157,10 @@
         <Padartha lang="hi" source="ai-draft">अशुचौ देशे आत्मनि च = अपवित्र स्थान में या स्वयं अपवित्र होने पर; विद्युत्स्तनितसंप्लवे = बिजली, गर्जन और बाढ़ (एक साथ) होने पर; भुक्त्वा आर्द्रपाणिः = भोजन करके गीले हाथ रहते; अम्भोऽन्तः = जल के भीतर; अर्धरात्रे = आधी रात में; अतिमारुते = तेज़ आँधी में (अनध्याय)</Padartha>
         <Meaning lang="hi" source="ai-draft">अपवित्र स्थान में या स्वयं अपवित्र होने पर; बिजली, गर्जन और बाढ़ (एक साथ) होने पर; भोजन के बाद गीले हाथ रहते; जल के भीतर; आधी रात में; और तेज़ आँधी में (अनध्याय रहता है)।</Meaning>
         <Meaning lang="en" source="ai-draft">In an impure place or when oneself impure; when lightning, thunder and rain come together; after eating, while the hands are still wet; in water; at midnight; and in a strong wind.</Meaning>
+        <Meaning lang="te" source="ai-draft">అశుచి స్థలంలో లేదా తాను అశుచిగా ఉన్నప్పుడు; మెరుపు, ఉరుము, వర్షం కలిసి వచ్చినప్పుడు; భోజనం తరువాత చేతులు ఇంకా తడిగా ఉండగా; నీటిలో; అర్ధరాత్రి; బలమైన గాలిలో.</Meaning>
         <Explanation lang="hi" source="ai-draft">अनध्याय — वे अवसर जब वेद का अध्ययन रोक दिया जाता है।</Explanation>
         <Explanation lang="en" source="ai-draft">Anadhyāya: occasions when Vedic study is suspended.</Explanation>
+        <Explanation lang="te" source="ai-draft">అనధ్యాయం: వేదాధ్యయనం నిలిపివేసే సందర్భాలు.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="देशे" type="सुबन्त" base="देश" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
@@ -7123,8 +7203,10 @@
         <Padartha lang="hi" source="ai-draft">पांसुप्रवर्षे = धूल की वर्षा (आँधी) में; दिग्दाहे = दिशाओं के लाल-दीप्त होने पर; संध्यानीहारभीतिषु = सन्ध्या, कोहरे और भय (के समय) में; धावतः = दौड़ते हुए; पूतिगन्धे च = और दुर्गन्ध में; शिष्टे च गृहम् आगते = और शिष्ट (अतिथि) के घर आने पर (अनध्याय)</Padartha>
         <Meaning lang="hi" source="ai-draft">धूल की आँधी में, दिशाओं के लाल-दीप्त होने पर, सन्ध्या, कोहरे और भय के समय, दौड़ते हुए, दुर्गन्ध में, और किसी शिष्ट व्यक्ति के घर आने पर (अनध्याय रहता है)।</Meaning>
         <Meaning lang="en" source="ai-draft">During a dust storm, when the horizon glows red, at twilight, in fog and in times of danger, while running, amid a foul smell, and when a cultured person visits the house.</Meaning>
+        <Meaning lang="te" source="ai-draft">దుమ్ము తుఫానులో, దిక్కులు ఎర్రగా మెరిసినప్పుడు, సంధ్యా సమయంలో, పొగమంచులో, ప్రమాద సమయాలలో, పరిగెడుతున్నప్పుడు, దుర్వాసనలో, సంస్కారవంతుడు ఇంటికి వచ్చినప్పుడు.</Meaning>
         <Explanation lang="hi" source="ai-draft">अनध्याय — वे अवसर जब वेद का अध्ययन रोक दिया जाता है।</Explanation>
         <Explanation lang="en" source="ai-draft">Anadhyāya: occasions when Vedic study is suspended.</Explanation>
+        <Explanation lang="te" source="ai-draft">అనధ్యాయం: వేదాధ్యయనం నిలిపివేసే సందర్భాలు.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="पांसुप्रवर्षे" type="सुबन्त" base="पांसुप्रवर्ष" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
@@ -7162,8 +7244,10 @@
         <Padartha lang="hi" source="ai-draft">खरोष्ट्रयानहस्त्यश्वनौवृक्षेरिणरोहणे = गधे, ऊँट, (अन्य) वाहन, हाथी, घोड़े, नाव, वृक्ष और ऊसर-भूमि पर चढ़ने पर; एतान् सप्तत्रिंशत् अनध्यायान् = इन सैंतीस अनध्यायों को; तात्कालिकान् विदुः = तात्कालिक (उसी समय तक के) जानते हैं</Padartha>
         <Meaning lang="hi" source="ai-draft">गधे, ऊँट, (अन्य) वाहन, हाथी, घोड़े, नाव या वृक्ष पर चढ़े हुए, तथा ऊसर भूमि पर — (इन सहित) इन सैंतीस अनध्यायों को (विद्वान्) तात्कालिक (उस अवस्था तक रहने वाले) मानते हैं।</Meaning>
         <Meaning lang="en" source="ai-draft">When riding a donkey, a camel, a vehicle, an elephant, a horse, a boat or a tree, or on barren ground — these thirty-seven occasions are known as temporary suspensions of study.</Meaning>
+        <Meaning lang="te" source="ai-draft">గాడిద, ఒంటె, వాహనం, ఏనుగు, గుర్రం, పడవ లేదా చెట్టు ఎక్కినప్పుడు, బంజరు నేలపై — ఈ ముప్పై ఏడు సందర్భాలు తాత్కాలిక అనధ్యాయాలుగా తెలియబడతాయి.</Meaning>
         <Explanation lang="hi" source="ai-draft">अनध्याय — वे अवसर जब वेद का अध्ययन रोक दिया जाता है। ये ३७ अनध्याय ‘तात्कालिक’ हैं — कारण रहने तक ही; इनसे पहले के (१.१४४–१.१४७) निश्चित अवधि (तीन दिन, एक दिन-रात) के हैं।</Explanation>
         <Explanation lang="en" source="ai-draft">Anadhyāya: occasions when Vedic study is suspended. These thirty-seven are ‘temporary’: they last only while the cause lasts, unlike the fixed-period suspensions (three days, a day and night) in 1.144–1.147.</Explanation>
+        <Explanation lang="te" source="ai-draft">అనధ్యాయం: వేదాధ్యయనం నిలిపివేసే సందర్భాలు. ఈ ముప్పై ఏడు ‘తాత్కాలికం’: కారణం ఉన్నంత వరకే ఉంటాయి, 1.144–1.147లోని నిర్ణీత కాల (మూడు రోజులు, పగలు-రాత్రి) అనధ్యాయాలకు భిన్నంగా.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="खरोष्ट्रयानहस्त्यश्वनौवृक्षेरिणरोहणे" type="सुबन्त" base="खरोष्ट्रयानहस्त्यश्वनौवृक्षेरिणरोहण" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
@@ -7200,8 +7284,10 @@
         <Padartha lang="hi" source="ai-draft">देवर्त्विक्स्नातकाचार्यराज्ञाम् = देव (-मूर्ति), ऋत्विक्, स्नातक, आचार्य और राजा की; परस्त्रियाः = पराई स्त्री की; छायाम् = छाया को; रक्तविण्मूत्रष्ठीवनोद्वर्तनादि च = और रक्त, मल, मूत्र, थूक, उबटन (का मैल) आदि को; न आक्रामेत् = न लाँघे (पैर न रखे)</Padartha>
         <Meaning lang="hi" source="ai-draft">देव-मूर्ति, ऋत्विक्, स्नातक, आचार्य, राजा और पराई स्त्री की छाया पर पैर न रखे; और न रक्त, मल, मूत्र, थूक, उबटन के मैल आदि पर।</Meaning>
         <Meaning lang="en" source="ai-draft">He should not step on the shadow of a god (image), an officiating priest, a snātaka, a teacher, a king or another man's wife; nor on blood, excrement, urine, spittle, bath-scrapings and the like.</Meaning>
+        <Meaning lang="te" source="ai-draft">దేవతా (విగ్రహం), ఋత్విజుడు, స్నాతకుడు, ఆచార్యుడు, రాజు, పరస్త్రీ నీడను తొక్కకూడదు; రక్తం, మలం, మూత్రం, ఉమ్మి, స్నాన మలినం మొదలైనవాటిని కూడా.</Meaning>
         <Explanation lang="hi" source="ai-draft">आदरणीय व्यक्तियों के प्रति सम्मान और अशुद्ध वस्तुओं से बचाव।</Explanation>
         <Explanation lang="en" source="ai-draft">Respect for venerable persons and avoidance of impure matter.</Explanation>
+        <Explanation lang="te" source="ai-draft">పూజ్యుల పట్ల గౌరవం, అశుచి పదార్థాలను వర్జించడం.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="देवर्त्विक्स्नातकाचार्यराज्ञाम्" type="सुबन्त" base="देवर्त्विक्स्नातकाचार्यराजन्" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
@@ -7244,8 +7330,10 @@
         <Padartha lang="hi" source="ai-draft">विप्राहिक्षत्रियात्मानः = ब्राह्मण, साँप, क्षत्रिय और स्वयं (अपनी आत्मा); कदाचन न अवज्ञेयाः = कभी अवहेलना योग्य नहीं; आमृत्योः = मृत्यु तक; श्रियम् आकाङ्क्षेत् = समृद्धि की कामना करे; कंचित् मर्मणि न स्पृशेत् = किसी के मर्म को (कटु वचन से) न छुए</Padartha>
         <Meaning lang="hi" source="ai-draft">ब्राह्मण, साँप, क्षत्रिय और अपनी आत्मा — इनकी कभी अवहेलना न करे; मृत्यु तक समृद्धि की कामना करे (निराश न हो); और किसी के मर्म को (कटु वचन से) न छुए।</Meaning>
         <Meaning lang="en" source="ai-draft">A Brāhmaṇa, a snake, a Kṣatriya and oneself should never be despised; one should seek prosperity until death; and one should never wound anyone in a sensitive spot.</Meaning>
+        <Meaning lang="te" source="ai-draft">బ్రాహ్మణుని, పామును, క్షత్రియుని, తనను తాను ఎన్నడూ అవమానించకూడదు; మరణం వరకు సంపదను కోరాలి; ఎవరినీ మర్మస్థానంలో గాయపరచకూడదు.</Meaning>
         <Explanation lang="hi" source="ai-draft">‘आत्मा का अपमान न करना’ — आत्म-सम्मान; ‘मृत्यु तक श्री की कामना’ — निराशा का निषेध; ‘मर्म न छूना’ — दूसरों की दुखती रग न छेड़ना।</Explanation>
         <Explanation lang="en" source="ai-draft">‘Not despising oneself’ means self-respect; ‘seeking prosperity until death’ rejects despair; ‘not touching a sensitive spot’ means not hurting others where they are vulnerable.</Explanation>
+        <Explanation lang="te" source="ai-draft">‘తనను అవమానించకపోవడం’ — ఆత్మగౌరవం; ‘మరణం వరకు సంపద కోరడం’ — నిరాశను తిరస్కరించడం; ‘మర్మాన్ని తాకకపోవడం’ — ఇతరులను వారి బలహీన స్థానంలో గాయపరచకపోవడం.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="विप्राहिक्षत्रियात्मानः" type="सुबन्त" base="विप्राहिक्षत्रियात्मन्" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="कर्म (कर्मवाच्य में उक्त)" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -7287,8 +7375,10 @@
         <Padartha lang="hi" source="ai-draft">उच्छिष्टविण्मूत्रपादाम्भांसि = जूठन, मल, मूत्र और पैर धोने का जल; दूरात् समुत्सृजेत् = दूर ले जाकर डाले; श्रुतिस्मृत्युदितम् आचारम् = वेद और स्मृति में कहे आचार का; नित्यम् सम्यक् आचरेत् = सदा भली-भाँति पालन करे</Padartha>
         <Meaning lang="hi" source="ai-draft">जूठन, मल, मूत्र और पैर धोने का जल (घर से) दूर डाले; और वेद-स्मृति में कहे आचार का सदा भली-भाँति पालन करे।</Meaning>
         <Meaning lang="en" source="ai-draft">He should throw leftovers, excrement, urine and foot-washing water far away; and always properly follow the conduct taught in śruti and smṛti.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఎంగిలి, మలం, మూత్రం, కాళ్ళు కడిగిన నీటిని దూరంగా పారవేయాలి; శ్రుతి స్మృతులలో బోధించిన ఆచారాన్ని ఎల్లప్పుడూ సరిగా పాటించాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">स्वच्छता का नियम और आचार-पालन का सामान्य निर्देश।</Explanation>
         <Explanation lang="en" source="ai-draft">A rule of hygiene and a general instruction to follow prescribed conduct.</Explanation>
+        <Explanation lang="te" source="ai-draft">పరిశుభ్రత నియమం, నిర్దేశిత ఆచారాన్ని పాటించాలనే సాధారణ సూచన.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="दूरात्" type="सुबन्त" base="दूर" linga="नपुं" vibhakti="पञ्चमी" vachana="एक" karaka="अपादान (स्थान)" sutra="दूरान्तिकार्थेभ्यो द्वितीया च (२.३.३५)" />
@@ -7333,8 +7423,10 @@
         <Padartha lang="hi" source="ai-draft">उच्छिष्टः = जूठे (अशुद्ध) रहते; गोब्राह्मणानलान्नानि = गाय, ब्राह्मण, अग्नि और अन्न को; न स्पृशेत् = न छुए; न पदा = न पैर से; निन्दाताडने न कुर्यात् = (किसी की) निन्दा या मारपीट न करे; पुत्रम् शिष्यम् च ताडयेत् = (केवल) पुत्र और शिष्य को (शिक्षा हेतु) दण्डित करे</Padartha>
         <Meaning lang="hi" source="ai-draft">जूठे (अशुद्ध) रहते गाय, ब्राह्मण, अग्नि और अन्न को न छुए, न पैर से छुए; (किसी की) निन्दा या मारपीट न करे; (केवल) पुत्र और शिष्य को (शिक्षा के लिए) दण्ड दे सकता है।</Meaning>
         <Meaning lang="en" source="ai-draft">While impure he should not touch a cow, a Brāhmaṇa, fire or food, nor touch them with his foot; he should not reproach or strike (anyone), except that he may chastise a son or a pupil.</Meaning>
+        <Meaning lang="te" source="ai-draft">అశుచిగా ఉన్నప్పుడు ఆవును, బ్రాహ్మణుని, అగ్నిని, ఆహారాన్ని తాకకూడదు, కాలితో కూడా తాకకూడదు; (ఎవరినీ) నిందించకూడదు, కొట్టకూడదు — కుమారుని లేదా శిష్యుని శిక్షించవచ్చు అనేది మినహాయింపు.</Meaning>
         <Explanation lang="hi" source="ai-draft">दूसरों की निन्दा और हिंसा का निषेध; पुत्र-शिष्य के अनुशासन का अपवाद ग्रन्थ-काल की शिक्षा-पद्धति को दर्शाता है — आधुनिक विधि शारीरिक दण्ड का निषेध करती है।</Explanation>
         <Explanation lang="en" source="ai-draft">Reproaching or striking others is forbidden; the exception for disciplining a son or pupil reflects the education of the time — modern law prohibits corporal punishment.</Explanation>
+        <Explanation lang="te" source="ai-draft">ఇతరులను నిందించడం, కొట్టడం నిషిద్ధం; కుమారుడు లేదా శిష్యుని శిక్షించే మినహాయింపు ఆ కాలపు విద్యా విధానాన్ని ప్రతిబింబిస్తుంది — ఆధునిక చట్టం శారీరక దండనను నిషేధిస్తుంది.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="गोब्राह्मणानलान्नानि" type="सुबन्त" base="गोब्राह्मणानलान्न" linga="नपुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
@@ -7382,8 +7474,10 @@
         <Padartha lang="hi" source="ai-draft">कर्मणा मनसा वाचा = कर्म, मन और वाणी से; यत्नात् धर्मम् समाचरेत् = यत्नपूर्वक धर्म का आचरण करे; अस्वर्ग्यम् = स्वर्ग न देने वाला; लोकविद्विष्टम् = लोक में घृणित; धर्म्यम् अपि = धर्म-सम्मत होने पर भी; न तु आचरेत् = न करे</Padartha>
         <Meaning lang="hi" source="ai-draft">कर्म, मन और वाणी से यत्नपूर्वक धर्म का आचरण करे; पर जो (कार्य) स्वर्ग देने वाला न हो और लोक में घृणित हो, वह धर्म-सम्मत होने पर भी न करे।</Meaning>
         <Meaning lang="en" source="ai-draft">He should diligently practise dharma in deed, thought and word; but what does not lead to heaven and is hated by people he should not do, even if it is permitted by dharma.</Meaning>
+        <Meaning lang="te" source="ai-draft">కర్మ, మనస్సు, వాక్కులతో శ్రద్ధగా ధర్మాన్ని ఆచరించాలి; కానీ స్వర్గానికి దారితీయని, ప్రజలు ద్వేషించేదాన్ని ధర్మం అనుమతించినా చేయకూడదు.</Meaning>
         <Explanation lang="hi" source="ai-draft">लोकमत का महत्व: शास्त्र-सम्मत आचरण भी यदि समाज में घृणित हो जाए तो त्याज्य है — धर्मशास्त्र में परिवर्तन का एक सिद्धान्त।</Explanation>
         <Explanation lang="en" source="ai-draft">Public opinion matters: even a practice permitted by the texts should be given up if society has come to abhor it — a principle that allowed Dharmaśāstra to change.</Explanation>
+        <Explanation lang="te" source="ai-draft">ప్రజాభిప్రాయం ముఖ్యం: గ్రంథాలు అనుమతించిన ఆచారాన్ని కూడా సమాజం అసహ్యించుకుంటే విడిచిపెట్టాలి — ధర్మశాస్త్రం మారడానికి వీలు కల్పించిన సూత్రం.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="कर्मणा" type="सुबन्त" base="कर्मन्" linga="नपुं" vibhakti="तृतीया" vachana="एक" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
@@ -7421,8 +7515,10 @@
         <Padartha lang="hi" source="ai-draft">मातृपित्रतिथिभ्रातृजामिसंबन्धिमातुलैः = माता, पिता, अतिथि, भाई, जामि (बहन/कुल-स्त्री), सम्बन्धी और मामा के साथ; वृद्धबालातुराचार्यवैद्यसंश्रितबान्धवैः = वृद्ध, बालक, रोगी, आचार्य, वैद्य, आश्रित और बन्धुओं के साथ — (वाक्य अगले श्लोक में पूरा)</Padartha>
         <Meaning lang="hi" source="ai-draft">माता, पिता, अतिथि, भाई, बहन, सम्बन्धी, मामा, वृद्ध, बालक, रोगी, आचार्य, वैद्य, आश्रित और बन्धुओं के साथ — (वाक्य अगले श्लोक में पूरा होता है)।</Meaning>
         <Meaning lang="en" source="ai-draft">With mother, father, guest, brother, sister, relatives, maternal uncle, the old, children, the sick, the teacher, the physician, dependants and kinsmen — (the sentence continues in the next verse).</Meaning>
+        <Meaning lang="te" source="ai-draft">తల్లి, తండ్రి, అతిథి, సోదరుడు, సోదరి, బంధువులు, మేనమామ, వృద్ధులు, పిల్లలు, రోగులు, గురువు, వైద్యుడు, ఆశ్రితులు, జ్ఞాతులతో — (వాక్యం తదుపరి శ్లోకంలో కొనసాగుతుంది).</Meaning>
         <Explanation lang="hi" source="ai-draft">श्लोक १.१५७–१.१५८ एक वाक्य: इन सबसे विवाद न करने वाला गृहस्थ सब लोकों को जीतता है।</Explanation>
         <Explanation lang="en" source="ai-draft">Verses 1.157–1.158 form one sentence: the householder who avoids quarrels with all these wins all worlds.</Explanation>
+        <Explanation lang="te" source="ai-draft">1.157–1.158 ఒకే వాక్యం: వీరందరితో కలహాలను మానే గృహస్థుడు అన్ని లోకాలను జయిస్తాడు.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="मातृपित्रतिथिभ्रातृजामिसंबन्धिमातुलैः" type="सुबन्त" base="मातृपित्रतिथिभ्रातृजामिसंबन्धिमातुल" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="सह-योग (‘विवादम्’ के साथ)" sutra="सहयुक्तेऽप्रधाने (२.३.१९)" />
@@ -7454,8 +7550,10 @@
         <Padartha lang="hi" source="ai-draft">ऋत्विक्पुरोहितापत्यभार्यादाससनाभिभिः = ऋत्विक्, पुरोहित, सन्तान, पत्नी, दास और सगोत्रों के साथ (भी); विवादम् वर्जयित्वा तु = विवाद त्यागकर ही; गृही = गृहस्थ; सर्वान् लोकान् जयेत् = सब लोकों को जीत लेता है</Padartha>
         <Meaning lang="hi" source="ai-draft">(पिछले श्लोक में कहे लोगों सहित) ऋत्विक्, पुरोहित, सन्तान, पत्नी, दास और सगोत्रों के साथ विवाद त्यागकर गृहस्थ सब लोकों को जीत लेता है।</Meaning>
         <Meaning lang="en" source="ai-draft">By avoiding disputes with (those named before and with) officiating priests, the family priest, children, wife, servants and kinsmen, the householder conquers all worlds.</Meaning>
+        <Meaning lang="te" source="ai-draft">(ముందు చెప్పినవారితో, అలాగే) ఋత్విజులు, పురోహితుడు, పిల్లలు, భార్య, సేవకులు, జ్ఞాతులతో వివాదాలను మానడం ద్వారా గృహస్థుడు అన్ని లోకాలను జయిస్తాడు.</Meaning>
         <Explanation lang="hi" source="ai-draft">पारिवारिक और सामाजिक सामंजस्य को धर्म का फल-दायक साधन माना गया।</Explanation>
         <Explanation lang="en" source="ai-draft">Harmony in family and society is treated as a means of dharma that brings the highest reward.</Explanation>
+        <Explanation lang="te" source="ai-draft">కుటుంబంలో, సమాజంలో సామరస్యాన్ని అత్యున్నత ఫలాన్నిచ్చే ధర్మసాధనంగా పరిగణించారు.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="ऋत्विक्पुरोहितापत्यभार्यादाससनाभिभिः" type="सुबन्त" base="ऋत्विक्पुरोहितापत्यभार्यादाससनाभि" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="सह-योग" sutra="सहयुक्तेऽप्रधाने (२.३.१९)" />
@@ -7494,8 +7592,10 @@
         <Padartha lang="hi" source="ai-draft">परवारिषु = पराए जलाशयों में; पञ्च पिण्डान् अनुद्धृत्य = (मिट्टी के) पाँच पिण्ड निकाले बिना; न स्नायात् = स्नान न करे; नदीदेवखातह्रदप्रस्रवणेषु च = नदियों, देवखात (प्राकृतिक) जलाशयों, सरोवरों और झरनों में; स्नायात् = स्नान करे</Padartha>
         <Meaning lang="hi" source="ai-draft">पराए (निजी) जलाशय में (उसकी) मिट्टी के पाँच पिण्ड निकाले बिना स्नान न करे; नदियों, प्राकृतिक जलाशयों, सरोवरों और झरनों में (बिना ऐसा किए) स्नान करे।</Meaning>
         <Meaning lang="en" source="ai-draft">He should not bathe in another man's tank without first removing five lumps of earth (from it); he may bathe in rivers, natural ponds, lakes and springs.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఇతరుల చెరువు నుండి ముందుగా ఐదు మట్టి ముద్దలు తీయకుండా అందులో స్నానం చేయకూడదు; నదులు, సహజ సరస్సులు, సరోవరాలు, జలపాతాలలో స్నానం చేయవచ్చు.</Meaning>
         <Explanation lang="hi" source="ai-draft">दूसरे के बनवाए जलाशय का उपयोग करने से पहले उसकी मिट्टी निकालकर (उसकी सफ़ाई में योगदान देकर) ही स्नान — सार्वजनिक संसाधन के उपयोग का नैतिक नियम।</Explanation>
         <Explanation lang="en" source="ai-draft">Before using a tank dug by someone else, one removes some earth from it (contributing to its upkeep) — an ethical rule for using shared resources.</Explanation>
+        <Explanation lang="te" source="ai-draft">ఇతరులు తవ్విన చెరువును వాడే ముందు దాని నుండి కొంత మట్టి తీస్తారు (దాని నిర్వహణకు తోడ్పాటు) — ఉమ్మడి వనరుల వినియోగానికి నైతిక నియమం.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="पञ्च" type="सुबन्त (संख्या)" base="पञ्चन्" linga="त्रि" vibhakti="द्वितीया" vachana="बहु" karaka="विशेषण (पिण्डान्)" sutra="षड्भ्यो लुक् (७.१.२२)" />
@@ -7533,8 +7633,10 @@
         <Padartha lang="hi" source="ai-draft">अदत्तानि = (स्वामी द्वारा) न दिए गए; परशय्यासनोद्यानगृहयानानि = दूसरे की शय्या, आसन, उद्यान, घर और वाहन; वर्जयेत् = त्याग दे; अनापदि = आपत्ति न होने पर; अग्निहीनस्य = अग्नि न रखने वाले (अनाहिताग्नि) का; अन्नम् न अद्यात् = अन्न न खाए</Padartha>
         <Meaning lang="hi" source="ai-draft">दूसरे की शय्या, आसन, उद्यान, घर और वाहन बिना दिए (उपयोग) न करे; और आपत्ति न हो तो अग्नि न रखने वाले (गृहस्थ) का अन्न न खाए।</Meaning>
         <Meaning lang="en" source="ai-draft">He should not use another's bed, seat, garden, house or vehicle unless it is given; and except in distress he should not eat the food of one who keeps no sacred fire.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఇతరుల పడక, ఆసనం, తోట, ఇల్లు, వాహనాన్ని ఇవ్వకుండా వాడకూడదు; ఆపదలో తప్ప అగ్నిహోత్రం లేనివాని ఆహారం తినకూడదు.</Meaning>
         <Explanation lang="hi" source="ai-draft">पराई वस्तु के उपयोग में अनुमति का नियम।</Explanation>
         <Explanation lang="en" source="ai-draft">The rule of consent in using another's property.</Explanation>
+        <Explanation lang="te" source="ai-draft">ఇతరుల ఆస్తిని వాడటంలో అనుమతి నియమం.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="परशय्यासनोद्यानगृहयानानि" type="सुबन्त" base="परशय्यासनोद्यानगृहयान" linga="नपुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
@@ -7568,8 +7670,10 @@
         <Padartha lang="hi" source="ai-draft">कदर्य = कंजूस; बद्ध = बन्दी; चौर = चोर; क्लीब = नपुंसक; रङ्गावतारी = रंगमंच पर उतरने वाला (नट); वैण = बाँस का काम करने वाला; अभिशस्त = (महापातक का) आरोपी; वार्धुष्य = सूदखोर; गणिका = वेश्या; गणदीक्षी = समूह के लिए यज्ञ करने वाला — इनका (अन्न न खाए; वाक्य १.१६५ में पूरा)</Padartha>
         <Meaning lang="hi" source="ai-draft">कंजूस, बन्दी, चोर, नपुंसक, नट, बाँस का काम करने वाले, (महापातक के) आरोपी, सूदखोर, वेश्या और समूह के लिए यज्ञ करने वाले का — (अन्न न खाए; वाक्य १.१६५ में पूरा होता है)।</Meaning>
         <Meaning lang="en" source="ai-draft">Of a miser, a prisoner, a thief, a eunuch, an actor, a bamboo-worker, one accused (of grave sin), a usurer, a courtesan, one who sacrifices for a group — (the food should not be eaten; the sentence ends at 1.165).</Meaning>
+        <Meaning lang="te" source="ai-draft">లోభి, ఖైదీ, దొంగ, నపుంసకుడు, నటుడు, వెదురు పనివాడు, (మహాపాపం) ఆరోపించబడినవాడు, వడ్డీ వ్యాపారి, వేశ్య, సమూహానికి యజ్ఞం చేయించేవాడు — (వీరి ఆహారం తినకూడదు; వాక్యం 1.165 వద్ద ముగుస్తుంది).</Meaning>
         <Explanation lang="hi" source="ai-draft">श्लोक १.१६१–१.१६५: जिनका अन्न स्नातक को नहीं खाना चाहिए। यह सूची ग्रन्थ-काल की शुद्धि-धारणा पर आधारित है; अनेक व्यवसायों और वर्गों के प्रति ऐसा भेद आज स्वीकार्य नहीं है।</Explanation>
         <Explanation lang="en" source="ai-draft">Verses 1.161–1.165 list those whose food a snātaka should not eat. The list rests on the purity notions of the text's time; such discrimination against occupations and groups is not acceptable today.</Explanation>
+        <Explanation lang="te" source="ai-draft">1.161–1.165 శ్లోకాలు స్నాతకుడు ఎవరి ఆహారం తినకూడదో జాబితా చేస్తాయి. ఈ జాబితా గ్రంథకాలపు శౌచ భావనలపై ఆధారపడింది; వృత్తులు, సమూహాల పట్ల ఇలాంటి వివక్ష నేడు ఆమోదయోగ్యం కాదు.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="कदर्यबद्धचौराणाम्" type="सुबन्त" base="कदर्यबद्धचौर" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
@@ -7597,8 +7701,10 @@
         <Padartha lang="hi" source="ai-draft">चिकित्सक = वैद्य; आतुर = रोगी; क्रुद्ध = क्रोधी; पुंश्चली = व्यभिचारिणी; मत्त = मतवाला; विद्विष् = शत्रु; क्रूर = क्रूर; उग्र = हिंसक; पतित = पतित; व्रात्य = व्रात्य; दाम्भिक = दम्भी; उच्छिष्टभोजी = जूठन खाने वाला — इनका (अन्न न खाए)</Padartha>
         <Meaning lang="hi" source="ai-draft">वैद्य, रोगी, क्रोधी, व्यभिचारिणी, मतवाले, शत्रु, क्रूर, हिंसक, पतित, व्रात्य, दम्भी और जूठन खाने वाले का — (अन्न न खाए)।</Meaning>
         <Meaning lang="en" source="ai-draft">Of a physician, a sick man, an angry man, an unchaste woman, a drunkard, an enemy, a cruel man, a violent man, an outcaste, a vrātya, a hypocrite, one who eats leftovers — (the food should not be eaten).</Meaning>
+        <Meaning lang="te" source="ai-draft">వైద్యుడు, రోగి, కోపిష్ఠి, వ్యభిచారిణి, మత్తుడు, శత్రువు, క్రూరుడు, హింసాత్మకుడు, పతితుడు, వ్రాత్యుడు, కపటి, ఎంగిలి తినేవాడు — (వీరి ఆహారం తినకూడదు).</Meaning>
         <Explanation lang="hi" source="ai-draft">अभोज्य-अन्न सूची जारी। यह सूची ग्रन्थ-काल की शुद्धि-धारणा पर आधारित है; अनेक व्यवसायों और वर्गों के प्रति ऐसा भेद आज स्वीकार्य नहीं है।</Explanation>
         <Explanation lang="en" source="ai-draft">The list of those whose food is not to be eaten continues. The list rests on the purity notions of the text's time; such discrimination against occupations and groups is not acceptable today.</Explanation>
+        <Explanation lang="te" source="ai-draft">తినకూడని ఆహారం గల వారి జాబితా కొనసాగుతుంది. ఈ జాబితా గ్రంథకాలపు శౌచ భావనలపై ఆధారపడింది; వృత్తులు, సమూహాల పట్ల ఇలాంటి వివక్ష నేడు ఆమోదయోగ్యం కాదు.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="चिकित्सकातुरक्रुद्धपुंश्चलीमत्तविद्विषाम्" type="सुबन्त" base="चिकित्सकातुरक्रुद्धपुंश्चलीमत्तविद्विष्" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
@@ -7625,8 +7731,10 @@
         <Padartha lang="hi" source="ai-draft">अवीरास्त्री = पति और पुत्र-रहित स्त्री; स्वर्णकार = सुनार; स्त्रीजित = स्त्री के वश में रहने वाला; ग्रामयाजी = पूरे गाँव के लिए यज्ञ कराने वाला; शस्त्रविक्रयी = शस्त्र बेचने वाला; कर्मार = लोहार; तन्तुवाय = जुलाहा; श्ववृत्ति = कुत्ते जैसी (दास-)वृत्ति वाला — इनका (अन्न न खाए)</Padartha>
         <Meaning lang="hi" source="ai-draft">पति-पुत्र-रहित स्त्री, सुनार, स्त्री के वश में रहने वाले, पूरे गाँव के लिए यज्ञ कराने वाले, शस्त्र बेचने वाले, लोहार, जुलाहे और कुत्ते जैसी (दास-)वृत्ति से जीने वाले का — (अन्न न खाए)।</Meaning>
         <Meaning lang="en" source="ai-draft">Of a woman without husband or son, a goldsmith, a henpecked man, a priest for a whole village, a seller of weapons, a blacksmith, a weaver, one who lives like a dog (in servitude) — (the food should not be eaten).</Meaning>
+        <Meaning lang="te" source="ai-draft">భర్త, కుమారుడు లేని స్త్రీ, కంసాలి, భార్యకు లొంగినవాడు, గ్రామమంతటికీ పురోహితుడు, ఆయుధాలు అమ్మేవాడు, కమ్మరి, నేతగాడు, (దాస్యంలో) కుక్కలా జీవించేవాడు — (వీరి ఆహారం తినకూడదు).</Meaning>
         <Explanation lang="hi" source="ai-draft">अभोज्य-अन्न सूची जारी। यह सूची ग्रन्थ-काल की शुद्धि-धारणा पर आधारित है; अनेक व्यवसायों और वर्गों के प्रति ऐसा भेद आज स्वीकार्य नहीं है।</Explanation>
         <Explanation lang="en" source="ai-draft">The list continues. The list rests on the purity notions of the text's time; such discrimination against occupations and groups is not acceptable today.</Explanation>
+        <Explanation lang="te" source="ai-draft">జాబితా కొనసాగుతుంది. ఈ జాబితా గ్రంథకాలపు శౌచ భావనలపై ఆధారపడింది; వృత్తులు, సమూహాల పట్ల ఇలాంటి వివక్ష నేడు ఆమోదయోగ్యం కాదు.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="अवीरास्त्रीस्वर्णकारस्त्रीजितग्रामयाजिनाम्" type="सुबन्त" base="अवीरास्त्रीस्वर्णकारस्त्रीजितग्रामयाजिन्" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
@@ -7650,8 +7758,10 @@
         <Padartha lang="hi" source="ai-draft">नृशंस = निर्दयी; राज = (अधर्मी) राजा; रजक = धोबी; कृतघ्न = कृतघ्न; वधजीवी = हिंसा से जीने वाला; चैलधाव = वस्त्र धोने वाला; सुराजीव = मद्य से जीविका चलाने वाला; सहोपपतिवेश्म = जिसके घर में (पत्नी का) उपपति रहता हो — इनका (अन्न न खाए)</Padartha>
         <Meaning lang="hi" source="ai-draft">निर्दयी, (अधर्मी) राजा, धोबी, कृतघ्न, हिंसा से जीने वाले, वस्त्र धोने वाले, मद्य से जीविका चलाने वाले, और जिसके घर में (पत्नी का) उपपति साथ रहता हो — इनका (अन्न न खाए)।</Meaning>
         <Meaning lang="en" source="ai-draft">Of a cruel man, a king, a washerman, an ungrateful man, one who lives by killing, a launderer, a liquor-dealer, one in whose house a paramour lives — (the food should not be eaten).</Meaning>
+        <Meaning lang="te" source="ai-draft">క్రూరుడు, రాజు, చాకలి, కృతఘ్నుడు, హత్యతో జీవించేవాడు, రజకుడు, మద్యం అమ్మేవాడు, ఇంట్లో జారుడు నివసించేవాడు — (వీరి ఆహారం తినకూడదు).</Meaning>
         <Explanation lang="hi" source="ai-draft">अभोज्य-अन्न सूची जारी। यह सूची ग्रन्थ-काल की शुद्धि-धारणा पर आधारित है; अनेक व्यवसायों और वर्गों के प्रति ऐसा भेद आज स्वीकार्य नहीं है।</Explanation>
         <Explanation lang="en" source="ai-draft">The list continues. The list rests on the purity notions of the text's time; such discrimination against occupations and groups is not acceptable today.</Explanation>
+        <Explanation lang="te" source="ai-draft">జాబితా కొనసాగుతుంది. ఈ జాబితా గ్రంథకాలపు శౌచ భావనలపై ఆధారపడింది; వృత్తులు, సమూహాల పట్ల ఇలాంటి వివక్ష నేడు ఆమోదయోగ్యం కాదు.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="नृशंसराजरजककृतघ्नवधजीविनाम्" type="सुबन्त" base="नृशंसराजरजककृतघ्नवधजीविन्" linga="पुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
@@ -7686,8 +7796,10 @@
         <Padartha lang="hi" source="ai-draft">पिशुनानृतिनोः च एव = और चुगलखोर तथा झूठे के; तथा चाक्रिकबन्दिनाम् = तथा तेली और भाट (स्तुतिगायक) के; तथा सोमविक्रयिणः = तथा सोम बेचने वाले के; एषाम् अन्नम् = इन (सबका) अन्न; न भोक्तव्यम् = नहीं खाना चाहिए</Padartha>
         <Meaning lang="hi" source="ai-draft">चुगलखोर और झूठे के, तेली और भाट के, तथा सोम बेचने वाले के — इन सबका अन्न नहीं खाना चाहिए।</Meaning>
         <Meaning lang="en" source="ai-draft">Of a slanderer and a liar, of an oil-presser and a bard, and of a seller of soma — the food of all these should not be eaten.</Meaning>
+        <Meaning lang="te" source="ai-draft">చాడీకోరు, అబద్ధాలకోరు, నూనెవాడు, వందిమాగధుడు, సోమం అమ్మేవాడు — వీరందరి ఆహారం తినకూడదు.</Meaning>
         <Explanation lang="hi" source="ai-draft">अभोज्य-अन्न सूची का समापन (१.१६१ से आरम्भ)। यह सूची ग्रन्थ-काल की शुद्धि-धारणा पर आधारित है; अनेक व्यवसायों और वर्गों के प्रति ऐसा भेद आज स्वीकार्य नहीं है।</Explanation>
         <Explanation lang="en" source="ai-draft">The list begun at 1.161 ends here. The list rests on the purity notions of the text's time; such discrimination against occupations and groups is not acceptable today.</Explanation>
+        <Explanation lang="te" source="ai-draft">1.161లో ప్రారంభమైన జాబితా ఇక్కడ ముగుస్తుంది. ఈ జాబితా గ్రంథకాలపు శౌచ భావనలపై ఆధారపడింది; వృత్తులు, సమూహాల పట్ల ఇలాంటి వివక్ష నేడు ఆమోదయోగ్యం కాదు.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="पिशुनानृतिनोः" type="सुबन्त" base="पिशुनानृतिन्" linga="पुं" vibhakti="षष्ठी" vachana="द्वि" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
@@ -7731,8 +7843,10 @@
         <Padartha lang="hi" source="ai-draft">शूद्रेषु = शूद्रों में; दासगोपालकुलमित्रार्धसीरिणः = दास, ग्वाला, कुल-मित्र और अधिया (साझे) का किसान; नापितः च एव = और नाई; यः च आत्मानम् निवेदयेत् = और जो अपने को (सेवा में) समर्पित कर दे; भोज्यान्नाः = (इनका) अन्न खाया जा सकता है</Padartha>
         <Meaning lang="hi" source="ai-draft">शूद्रों में दास, ग्वाला, कुल-मित्र, अधिया का किसान, नाई, और जो अपने को (सेवा में) समर्पित कर दे — इनका अन्न खाया जा सकता है।</Meaning>
         <Meaning lang="en" source="ai-draft">Among Śūdras, one's slave, cowherd, family friend, share-cropper and barber, and one who places himself under one's protection — their food may be eaten.</Meaning>
+        <Meaning lang="te" source="ai-draft">శూద్రులలో తన దాసుడు, గోపాలకుడు, కుటుంబ మిత్రుడు, అర్ధసీరి (కౌలుదారు), క్షురకుడు, తన శరణు పొందినవాడు — వీరి ఆహారం తినవచ్చు.</Meaning>
         <Explanation lang="hi" source="ai-draft">पिछले निषेध का अपवाद: निकट सम्बन्ध या आश्रय वाले शूद्रों का अन्न ग्राह्य। स्नातक-धर्म प्रकरण यहाँ पूरा होता है। यह सूची ग्रन्थ-काल की शुद्धि-धारणा पर आधारित है; अनेक व्यवसायों और वर्गों के प्रति ऐसा भेद आज स्वीकार्य नहीं है।</Explanation>
         <Explanation lang="en" source="ai-draft">An exception to the previous rule: the food of Śūdras closely connected with one's household may be eaten. This ends the section on the snātaka. The list rests on the purity notions of the text's time; such discrimination against occupations and groups is not acceptable today.</Explanation>
+        <Explanation lang="te" source="ai-draft">మునుపటి నియమానికి మినహాయింపు: తన ఇంటితో సన్నిహిత సంబంధం గల శూద్రుల ఆహారం తినవచ్చు. దీనితో స్నాతక ప్రకరణం ముగుస్తుంది. ఈ జాబితా గ్రంథకాలపు శౌచ భావనలపై ఆధారపడింది; వృత్తులు, సమూహాల పట్ల ఇలాంటి వివక్ష నేడు ఆమోదయోగ్యం కాదు.</Explanation>
         <Topic key="duties">Duties (varṇa and āśrama)</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="शूद्रेषु" type="सुबन्त" base="शूद्र" linga="पुं" vibhakti="सप्तमी" vachana="बहु" karaka="निर्धारण" sutra="यतश्च निर्धारणम् (२.३.४१)" />
