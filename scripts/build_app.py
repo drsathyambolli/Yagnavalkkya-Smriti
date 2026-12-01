@@ -82,7 +82,6 @@ def main():
                 for tag in ('Vyakarana', 'Sandhi', 'Samasa'):
                     el = sh.find(tag)
                     lists[tag] = [dict(c.attrib) for c in el] if el is not None else []
-                srcs = {e.get('source') for e in sh if e.get('source')}
                 tel = sh.find('Topic')
                 tkey = tel.get('key', '') if tel is not None else ''
                 tname = (tel.text or '').strip() if tel is not None else ''
@@ -94,10 +93,9 @@ def main():
                     subject=sec.get('subject', ''),
                     mulam=mulam, iast=iast(mulam), anvaya=anvaya, anvaya_iast=iast(anvaya) if anvaya else '',
                     padas=[[w, iast(w)] for w in padas], padartha=padartha,
-                    hi=hi, hi_src=hi_at.get('source', ''), en=en, en_src=en_at.get('source', ''),
+                    hi=hi, en=en,
                     expl=expl, expl_en=expl_en, te=te, expl_te=expl_te, topic=tkey, chandas=chandas,
                     vyak=lists['Vyakarana'], sandhi=lists['Sandhi'], samasa=lists['Samasa'],
-                    draft='ai-draft' in srcs, padartha_src=text(sh, 'Padartha')[1].get('source', ''),
                     xref=[x.get('ref') for x in sh.findall('CrossRef') if x.get('ref')],
                     k_deva=deva_key(' '.join([mulam, anvaya, ' '.join(padas), ' '.join(w for w, _ in padartha)])),
                     k_rom=fold(' '.join([iast(mulam), iast(anvaya) if anvaya else '', ' '.join(iast(w) for w in padas)])),
