@@ -5,11 +5,11 @@ in the schema of the project proposal (Dharmashastra / Chapter / Section / Shlok
 
 Inputs (data/source/)
   Yajnavalkya_Smriti_padaccheda_anvaya.xml   verse text, word split and anvaya (all 1,011 verses)
-  yajnavalkya_prakarana1_tagged.xml          English meanings for 1.1-1.9 (team draft)
+  yajnavalkya_prakarana1_tagged.xml          English meanings for 1.1-1.9
   topics.csv                                  subject classification by prakarana
   ../verse_ids.csv                            stable verse ids
 
-Safe to run again: if the master file already exists, everything the team has
+Safe to run again: if the master file already exists, everything already
 written in it (Padartha, Meaning, Topic, Explanation) is kept; only the verse
 text, word split and anvaya are refreshed from the source file.
 
@@ -21,7 +21,7 @@ import xml.etree.ElementTree as ET
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'data', 'source')
 OUT = os.path.join(ROOT, 'data', 'Yajnavalkya_Smriti.xml')
-TEAM_FIELDS = ('Chandas', 'Padartha', 'Meaning', 'Explanation', 'Topic', 'Vyakarana', 'Sandhi', 'Samasa', 'CrossRef')
+KEEP_FIELDS = ('Chandas', 'Padartha', 'Meaning', 'Explanation', 'Topic', 'Vyakarana', 'Sandhi', 'Samasa', 'CrossRef')
 
 
 def t(el, tag):
@@ -58,8 +58,8 @@ def main():
                     ET.SubElement(pc, 'Pada').text = (p.text or '').strip()
                 ET.SubElement(sh, 'Anvaya').text = t(v, 'anvaya')
                 prev = old.get(sid)
-                if prev is not None:                       # keep the team's work
-                    for tag in TEAM_FIELDS:
+                if prev is not None:                       # keep existing entries
+                    for tag in KEEP_FIELDS:
                         for el in prev.findall(tag):
                             sh.append(el)
                     continue
@@ -68,7 +68,6 @@ def main():
                 en = ET.SubElement(sh, 'Meaning', lang='en')
                 if model.get((v.get('adhyaya'), v.get('sankhya'))):
                     en.text = model[(v.get('adhyaya'), v.get('sankhya'))]
-                    en.set('source', 'team-draft')
                 ET.SubElement(sh, 'Topic', key=tp['topic_key']).text = tp['topic_en']
                 ET.SubElement(sh, 'Explanation', lang='hi')
                 ET.SubElement(sh, 'Explanation', lang='en')
