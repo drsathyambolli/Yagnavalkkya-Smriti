@@ -7889,8 +7889,10 @@
         <Padartha lang="hi" source="ai-draft">अनर्चितम् = अनादर से दिया गया; वृथामांसम् = (देव-पितृ के लिए नहीं, केवल अपने लिए पकाया) व्यर्थ मांस; केशकीटसमन्वितम् = बाल या कीड़े से युक्त; शुक्तम् = खट्टा (सड़ा); पर्युषितोच्छिष्टम् = बासी और जूठा; श्वस्पृष्टम् = कुत्ते का छुआ; पतितेक्षितम् = पतित का देखा (अन्न) — (वाक्य अगले श्लोक में पूरा)</Padartha>
         <Meaning lang="hi" source="ai-draft">अनादर से दिया गया, केवल अपने लिए पकाया गया मांस, बाल या कीड़े वाला, सड़ा, बासी, जूठा, कुत्ते का छुआ, पतित की दृष्टि पड़ा (अन्न) — (अगले श्लोक के अनुसार त्याग दे)।</Meaning>
         <Meaning lang="en" source="ai-draft">Food given without respect, meat cooked for no (ritual) purpose, food containing hair or insects, soured, stale or left over, touched by a dog, or looked at by an outcaste — (the sentence continues in the next verse).</Meaning>
+        <Meaning lang="te" source="ai-draft">అగౌరవంగా ఇచ్చిన ఆహారం, (కర్మ) ప్రయోజనం లేకుండా వండిన మాంసం, వెంట్రుకలు లేదా పురుగులు ఉన్న ఆహారం, పులిసిన, చద్ది లేదా ఎంగిలి ఆహారం, కుక్క తాకినది, పతితుడు చూసినది — (వాక్యం తదుపరి శ్లోకంలో కొనసాగుతుంది).</Meaning>
         <Explanation lang="hi" source="ai-draft">भक्ष्य-अभक्ष्य प्रकरण का आरम्भ: अभोज्य अन्न के प्रकार। श्लोक १.१६७–१.१६८ एक वाक्य हैं।</Explanation>
         <Explanation lang="en" source="ai-draft">The section on permitted and forbidden food begins with kinds of unfit food. Verses 1.167–1.168 are one sentence.</Explanation>
+        <Explanation lang="te" source="ai-draft">భక్ష్యాభక్ష్య ప్రకరణం తినకూడని ఆహార రకాలతో ప్రారంభమవుతుంది. 1.167–1.168 ఒకే వాక్యం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="अनर्चितम्" type="सुबन्त" base="अनर्चित" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (अन्नम् अध्याहृत)" />
@@ -7932,8 +7934,10 @@
         <Padartha lang="hi" source="ai-draft">उदक्यास्पृष्टसंघुष्टम् = रजस्वला का छुआ और (‘कौन खाएगा?’ ऐसे) पुकारकर दिया गया; पर्यायान्नम् च = और (एक के लिए बना) दूसरे को दिया गया अन्न; गोघ्रातम् = गाय का सूँघा; शकुनोच्छिष्टम् = पक्षी का जूठा; कामतः पदा स्पृष्टम् च = और जान-बूझकर पैर से छुआ (अन्न); वर्जयेत् = त्याग दे</Padartha>
         <Meaning lang="hi" source="ai-draft">रजस्वला का छुआ, पुकारकर बाँटा गया, एक के लिए बनाकर दूसरे को दिया गया, गाय का सूँघा, पक्षी का जूठा, और जान-बूझकर पैर से छुआ अन्न — (पिछले श्लोक में कहे अन्न सहित) त्याग दे।</Meaning>
         <Meaning lang="en" source="ai-draft">He should avoid (also) food touched by a menstruating woman, food distributed by public call, food passed on from another, food smelled by a cow, pecked by birds, or deliberately touched with the foot.</Meaning>
+        <Meaning lang="te" source="ai-draft">రజస్వల తాకిన ఆహారం, బహిరంగంగా పిలిచి పంచిన ఆహారం, ఇతరుల నుండి వచ్చిన ఆహారం, ఆవు వాసన చూసినది, పక్షులు పొడిచినది, కావాలని కాలితో తాకినది (కూడా) మానాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">अभोज्य अन्न की सूची का समापन। ये नियम ग्रन्थ-काल की शुद्धि-धारणा पर आधारित हैं।</Explanation>
         <Explanation lang="en" source="ai-draft">The list of unfit food ends. These rules rest on the purity notions of the time.</Explanation>
+        <Explanation lang="te" source="ai-draft">తినకూడని ఆహార జాబితా ముగుస్తుంది. ఈ నియమాలు ఆ కాలపు శౌచ భావనలపై ఆధారపడ్డాయి.</Explanation>
         <Topic key="purity">Purity and food</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="उदक्यास्पृष्टसंघुष्टम्" type="सुबन्त" base="उदक्यास्पृष्टसंघुष्ट" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="विशेषण (अन्नम् अध्याहृत)" />
@@ -7975,8 +7979,10 @@
         <Padartha lang="hi" source="ai-draft">स्नेहाक्तम् = घी-तेल से युक्त; चिरसंस्थितम् = देर तक रखा हुआ; पर्युषितम् अन्नम् = बासी अन्न (भी); भोज्यम् = खाने योग्य (है); गोधूमयवगोरसविक्रियाः = गेहूँ, जौ और दूध से बने पदार्थ; अस्नेहाः अपि = बिना घी-तेल के भी (भोज्य)</Padartha>
         <Meaning lang="hi" source="ai-draft">घी-तेल से युक्त अन्न देर तक रखा होने पर भी बासी होकर खाने योग्य है; और गेहूँ, जौ तथा दूध से बने पदार्थ बिना घी-तेल के भी (बासी होने पर) खाने योग्य हैं।</Meaning>
         <Meaning lang="en" source="ai-draft">Stale food that has been prepared with fat is fit to eat even if kept a long time; so are preparations of wheat, barley and milk, even without fat.</Meaning>
+        <Meaning lang="te" source="ai-draft">కొవ్వు (నెయ్యి, నూనె)తో తయారు చేసిన చద్ది ఆహారం చాలాకాలం ఉంచినా తినదగినది; గోధుమ, యవ, పాలతో చేసిన పదార్థాలు కొవ్వు లేకపోయినా తినదగినవి.</Meaning>
         <Explanation lang="hi" source="ai-draft">बासी अन्न के निषेध का अपवाद — घृत-युक्त और गेहूँ-जौ-दूध के व्यंजन।</Explanation>
         <Explanation lang="en" source="ai-draft">An exception to the ban on stale food: dishes made with ghee or oil, and preparations of wheat, barley and milk.</Explanation>
+        <Explanation lang="te" source="ai-draft">చద్ది ఆహార నిషేధానికి మినహాయింపు: నెయ్యి లేదా నూనెతో చేసిన వంటకాలు, గోధుమ, యవ, పాల పదార్థాలు.</Explanation>
         <Topic key="purity">Purity and food</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="अन्नम्" type="सुबन्त" base="अन्न" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -8015,8 +8021,10 @@
         <Padartha lang="hi" source="ai-draft">संधिनी = ऋतुमती गाय; अनिर्दशा = ब्याने के दस दिन के भीतर वाली; अवत्सा = बछड़े-रहित; गोपयः = (इन) गायों का दूध; औष्ट्रम् = ऊँटनी का; ऐकशफम् = एक खुर वाले (घोड़ी आदि) का; स्त्रैणम् = स्त्री का; आरण्यकम् = जंगली (पशु) का; अथ आविकम् = और भेड़ का (दूध); परिवर्जयेत् = त्याग दे</Padartha>
         <Meaning lang="hi" source="ai-draft">ऋतुमती, ब्याने के दस दिन के भीतर की और बछड़े-रहित गाय का दूध त्याग दे; और ऊँटनी, एक खुर वाले पशु, स्त्री, जंगली पशु और भेड़ का दूध भी।</Meaning>
         <Meaning lang="en" source="ai-draft">He should avoid the milk of a cow in heat, of one within ten days of calving, or of one without a calf; and the milk of camels, one-hoofed animals, women, wild animals and sheep.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఎదకు వచ్చిన ఆవు, ఈనిన పది రోజులలోపు ఆవు, దూడ లేని ఆవు పాలను; ఒంటె, ఒంటిగిట్ట జంతువులు, స్త్రీలు, అడవి జంతువులు, గొర్రెల పాలను మానాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">अभक्ष्य दूध की सूची।</Explanation>
         <Explanation lang="en" source="ai-draft">Milk that may not be drunk.</Explanation>
+        <Explanation lang="te" source="ai-draft">తాగకూడని పాలు.</Explanation>
         <Topic key="purity">Purity and food</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="संधिन्यनिर्दशावत्सागोपयः" type="सुबन्त" base="संधिन्यनिर्दशावत्सागोपयस्" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
@@ -8057,8 +8065,10 @@
         <Padartha lang="hi" source="ai-draft">देवतार्थम् हविः = देवता के लिए (रखी) हवि (अर्पण से पहले); शिग्रुम् = सहजन; लोहितान् व्रश्चनान् तथा = तथा (वृक्ष के) कटे स्थान से निकले लाल रस; अनुपाकृतमांसानि = (यज्ञ में) संस्कार न किए गए मांस; विड्जानि कवकानि च = और गोबर आदि पर उगे कुकुरमुत्ते (वाक्य १.१७५ में पूरा)</Padartha>
         <Meaning lang="hi" source="ai-draft">देवता के लिए रखी हवि (अर्पण से पहले), सहजन, वृक्ष के कटे स्थान से निकले लाल रस, (यज्ञ में) संस्कार न किया गया मांस, और गोबर आदि पर उगे कुकुरमुत्ते — (श्लोक १.१७५ के अनुसार इन्हें खाने पर प्रायश्चित्त)।</Meaning>
         <Meaning lang="en" source="ai-draft">The oblation meant for a deity (before it is offered), drumstick plant, red exudations from cut trees, meat not consecrated (in a sacrifice), mushrooms growing on dung and (other) fungi — (the sentence ends at 1.175).</Meaning>
+        <Meaning lang="te" source="ai-draft">(అర్పించక ముందు) దేవతకు ఉద్దేశించిన హవిస్సు, మునగ, నరికిన చెట్ల నుండి కారే ఎర్రని స్రావాలు, (యజ్ఞంలో) సంస్కరించని మాంసం, పేడపై పెరిగే పుట్టగొడుగులు, (ఇతర) శిలీంధ్రాలు — (వాక్యం 1.175 వద్ద ముగుస్తుంది).</Meaning>
         <Explanation lang="hi" source="ai-draft">श्लोक १.१७१–१.१७५ एक वाक्य: इन वस्तुओं को जान-बूझकर खाने पर तीन दिन उपवास (१.१७५)।</Explanation>
         <Explanation lang="en" source="ai-draft">Verses 1.171–1.175 form one sentence: eating these deliberately requires a three-day fast (1.175).</Explanation>
+        <Explanation lang="te" source="ai-draft">1.171–1.175 ఒకే వాక్యం: వీటిని తెలిసి తింటే మూడు రోజుల ఉపవాసం (1.175).</Explanation>
         <Topic key="purity">Purity and food</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="देवतार्थम्" type="अव्यय" base="देवतार्थम्" karaka="तादर्थ्य (क्रियाविशेषण)" />
@@ -8098,8 +8108,10 @@
         <Padartha lang="hi" source="ai-draft">क्रव्यादपक्षी = मांसाहारी पक्षी; दात्यूह = जल-कुक्कुट (?); शुक = तोता; प्रतुद = चोंच मारकर खाने वाले पक्षी; टिट्टिभ = टिटहरी — इन्हें; सारसैकशफान् = सारस और एक खुर वाले पशुओं को; हंसान् = हंसों को; सर्वान् ग्रामवासिनः च = और गाँव में रहने वाले सब (पशु-पक्षियों) को</Padartha>
         <Meaning lang="hi" source="ai-draft">मांसाहारी पक्षी, जल-कुक्कुट, तोता, चोंच मारने वाले पक्षी, टिटहरी, सारस, एक खुर वाले पशु, हंस और गाँव में रहने वाले सब (पशु-पक्षी) — (इन्हें खाने पर प्रायश्चित्त, १.१७५)।</Meaning>
         <Meaning lang="en" source="ai-draft">Carnivorous birds, the gallinule(?), the parrot, pecking birds, the lapwing, the sārasa crane, one-hoofed animals, swans and all (animals and birds) that live in villages.</Meaning>
+        <Meaning lang="te" source="ai-draft">మాంసాహార పక్షులు, దాత్యూహం (?), చిలుక, పొడిచే పక్షులు, టిట్టిభం, సారస కొంగ, ఒంటిగిట్ట జంతువులు, హంసలు, గ్రామాలలో నివసించే అన్ని (జంతువులు, పక్షులు).</Meaning>
         <Explanation lang="hi" source="ai-draft">अभक्ष्य पक्षियों-पशुओं की सूची। पक्षियों-पशुओं के नामों की पहचान प्रचलित अर्थ के अनुसार है; कई नाम (जैसे दात्यूह, प्रतुद, रज्जुदालक) की पहचान अनिश्चित है।</Explanation>
         <Explanation lang="en" source="ai-draft">Birds and animals not to be eaten. Bird and animal names are identified by common usage; several (e.g. dātyūha, pratuda, rajjudālaka) are uncertain.</Explanation>
+        <Explanation lang="te" source="ai-draft">తినకూడని పక్షులు, జంతువులు. పక్షులు, జంతువుల పేర్లను సాధారణ వాడుకను బట్టి గుర్తించారు; కొన్ని (ఉదా. దాత్యూహ, ప్రతుద, రజ్జుదాలక) అనిశ్చితం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="क्रव्यादपक्षिदात्यूहशुकप्रतुदटिट्टिभान्" type="सुबन्त" base="क्रव्यादपक्षिदात्यूहशुकप्रतुदटिट्टिभ" linga="पुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
@@ -8130,8 +8142,10 @@
         <Padartha lang="hi" source="ai-draft">कोयष्टि = (एक प्रकार का) बगुला; प्लव = जल में तैरने-गोता लगाने वाला पक्षी; चक्राह्व = चकवा; बलाका = बगुली; बक = बगुला; विष्किरान् = (पंजों से) कुरेदकर खाने वाले पक्षी; वृथाकृसरसम्यावपायसापूपशष्कुलीः = (देव-पितृ के लिए नहीं, केवल अपने लिए बनाई) खिचड़ी, संयाव (हलवा), खीर, पुए और पूड़ी</Padartha>
         <Meaning lang="hi" source="ai-draft">कोयष्टि, गोताखोर पक्षी, चकवा, बगुली, बगुला और (पंजों से) कुरेदकर खाने वाले पक्षी; तथा केवल अपने लिए बनाई खिचड़ी, संयाव, खीर, पुए और पूड़ी — (इन्हें खाने पर प्रायश्चित्त, १.१७५)।</Meaning>
         <Meaning lang="en" source="ai-draft">The koyaṣṭi heron, diving birds, the ruddy goose, the female crane, the heron and scratching birds; and khichdi, saṃyāva, rice-pudding, cakes and fried breads made for no (ritual) purpose.</Meaning>
+        <Meaning lang="te" source="ai-draft">కోయష్టి కొంగ, మునిగే పక్షులు, చక్రవాకం, ఆడ కొంగ, బకం, గీరే పక్షులు; (కర్మ) ప్రయోజనం లేకుండా చేసిన కిచిడీ, సంయావం, పాయసం, అపూపాలు, శష్కులులు (వేయించిన రొట్టెలు).</Meaning>
         <Explanation lang="hi" source="ai-draft">‘वृथा’ — देवता, पितर या अतिथि के निमित्त नहीं, केवल अपने लिए बनाया गया पकवान अभक्ष्य माना गया। पक्षियों-पशुओं के नामों की पहचान प्रचलित अर्थ के अनुसार है; कई नाम (जैसे दात्यूह, प्रतुद, रज्जुदालक) की पहचान अनिश्चित है।</Explanation>
         <Explanation lang="en" source="ai-draft">‘Vṛthā’: sweet dishes made only for oneself, not for gods, ancestors or guests, were not to be eaten. Bird and animal names are identified by common usage; several (e.g. dātyūha, pratuda, rajjudālaka) are uncertain.</Explanation>
+        <Explanation lang="te" source="ai-draft">‘వృథా’: దేవతలు, పితరులు, అతిథుల కోసం కాకుండా కేవలం తన కోసం చేసిన మధుర వంటకాలు తినకూడదు. పక్షులు, జంతువుల పేర్లను సాధారణ వాడుకను బట్టి గుర్తించారు; కొన్ని (ఉదా. దాత్యూహ, ప్రతుద, రజ్జుదాలక) అనిశ్చితం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="कोयष्टिप्लवचक्राह्वबलाकाबकविष्किरान्" type="सुबन्त" base="कोयष्टिप्लवचक्राह्वबलाकाबकविष्किर" linga="पुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
@@ -8163,8 +8177,10 @@
         <Padartha lang="hi" source="ai-draft">सकाकोलम् कलविङ्कम् = काकोल (कौआ-जाति) सहित गौरैया; कुररम् = कुरर (मछलीमार पक्षी); रज्जुदालकम् = रज्जुदालक (कठफोड़वा?); जालपादान् = जालीदार पैर वाले (बत्तख आदि); खञ्जरीटान् = खंजन; अज्ञातान् च मृगद्विजान् = और अनजान पशु-पक्षियों को</Padartha>
         <Meaning lang="hi" source="ai-draft">गौरैया, काकोल, कुरर, रज्जुदालक, जालीदार पैर वाले पक्षी, खंजन और अनजान पशु-पक्षी — (इन्हें खाने पर प्रायश्चित्त, १.१७५)।</Meaning>
         <Meaning lang="en" source="ai-draft">The sparrow together with the raven, the osprey, the rajjudālaka (woodpecker?), web-footed birds, the wagtail, and unknown beasts and birds.</Meaning>
+        <Meaning lang="te" source="ai-draft">కాకితో పాటు పిచ్చుక, కురరం (ఆస్ప్రే), రజ్జుదాలకం (వడ్రంగిపిట్ట?), జాలపాద పక్షులు, ఖంజరీటం (వాగ్‌టెయిల్), తెలియని జంతువులు, పక్షులు.</Meaning>
         <Explanation lang="hi" source="ai-draft">अभक्ष्य पक्षियों की सूची जारी; ‘अज्ञात’ पशु-पक्षी भी वर्जित — सावधानी का सिद्धान्त। पक्षियों-पशुओं के नामों की पहचान प्रचलित अर्थ के अनुसार है; कई नाम (जैसे दात्यूह, प्रतुद, रज्जुदालक) की पहचान अनिश्चित है।</Explanation>
         <Explanation lang="en" source="ai-draft">The list of forbidden birds continues; unknown animals and birds are also forbidden, a precautionary principle. Bird and animal names are identified by common usage; several (e.g. dātyūha, pratuda, rajjudālaka) are uncertain.</Explanation>
+        <Explanation lang="te" source="ai-draft">నిషిద్ధ పక్షుల జాబితా కొనసాగుతుంది; తెలియని జంతువులు, పక్షులు కూడా నిషిద్ధం — ముందుజాగ్రత్త సూత్రం. పక్షులు, జంతువుల పేర్లను సాధారణ వాడుకను బట్టి గుర్తించారు; కొన్ని (ఉదా. దాత్యూహ, ప్రతుద, రజ్జుదాలక) అనిశ్చితం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="कलविङ्कम्" type="सुबन्त" base="कलविङ्क" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
@@ -8211,8 +8227,10 @@
         <Padartha lang="hi" source="ai-draft">चाषान् च = नीलकण्ठ को; रक्तपादान् च = लाल पैर वाले पक्षियों को; सौनम् = कसाईखाने का (मांस); वल्लूरम् एव च = और सूखा मांस; मत्स्यान् च = और मछलियों को; कामतः जग्ध्वा = जान-बूझकर खाकर; त्र्यहम् सोपवासः वसेत् = तीन दिन उपवास करे</Padartha>
         <Meaning lang="hi" source="ai-draft">नीलकण्ठ, लाल पैर वाले पक्षी, कसाईखाने का मांस, सूखा मांस और मछलियाँ — (तथा पिछले श्लोकों में कहे पदार्थ) जान-बूझकर खाने पर तीन दिन उपवास करे।</Meaning>
         <Meaning lang="en" source="ai-draft">Having knowingly eaten the blue jay, red-footed birds, meat from a slaughterhouse, dried meat or fish — (as well as the things named before) — he should fast for three days.</Meaning>
+        <Meaning lang="te" source="ai-draft">చాషం (నీలకంఠ పక్షి), ఎర్ర కాళ్ళ పక్షులు, కసాయిశాల మాంసం, ఎండిన మాంసం లేదా చేపలను — (ముందు చెప్పినవాటితో పాటు) — తెలిసి తింటే మూడు రోజులు ఉపవాసం చేయాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">१.१७१ से चली सूची का समापन और प्रायश्चित्त: तीन दिन उपवास। ध्यान दें — मछली सामान्यतः वर्जित है, पर १.१७७–१.१७८ में कुछ मछलियाँ भक्ष्य बताई गई हैं।</Explanation>
         <Explanation lang="en" source="ai-draft">The list from 1.171 ends with its penance, a three-day fast. Note that fish are generally forbidden here, but 1.177–1.178 permit certain kinds.</Explanation>
+        <Explanation lang="te" source="ai-draft">1.171 నుండి జాబితా దాని ప్రాయశ్చిత్తమైన మూడు రోజుల ఉపవాసంతో ముగుస్తుంది. ఇక్కడ చేపలు సాధారణంగా నిషిద్ధం, కానీ 1.177–1.178 కొన్ని రకాలను అనుమతిస్తాయి.</Explanation>
         <Topic key="purity">Purity and food</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="चाषान्" type="सुबन्त" base="चाष" linga="पुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
@@ -8262,8 +8280,10 @@
         <Padartha lang="hi" source="ai-draft">पलाण्डुम् = प्याज; विड्वराहम् च = और गाँव का सूअर; छत्राकम् = छत्रक (कुकुरमुत्ता); ग्रामकुक्कुटम् = गाँव का मुर्गा; लशुनम् = लहसुन; गृञ्जनम् च एव = और गृञ्जन (लाल लहसुन/गाजर?); जग्ध्वा = खाकर; चान्द्रायणम् चरेत् = चान्द्रायण व्रत करे</Padartha>
         <Meaning lang="hi" source="ai-draft">प्याज, गाँव का सूअर, कुकुरमुत्ता, गाँव का मुर्गा, लहसुन और गृञ्जन — (जान-बूझकर) खाने पर चान्द्रायण व्रत करे।</Meaning>
         <Meaning lang="en" source="ai-draft">Having eaten onion, the village pig, mushrooms, the village cock, garlic or gṛñjana, he should perform the cāndrāyaṇa penance.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఉల్లిపాయ, గ్రామ పంది, పుట్టగొడుగులు, గ్రామ కోడి, వెల్లుల్లి లేదా గృంజనం తింటే చాంద్రాయణ ప్రాయశ్చిత్తం చేయాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">इन पदार्थों के लिए कठोर प्रायश्चित्त — चान्द्रायण (चन्द्रमा की कला के अनुसार भोजन घटाना-बढ़ाना)। ‘गृञ्जन’ की पहचान अनिश्चित है।</Explanation>
         <Explanation lang="en" source="ai-draft">A severe penance for these: cāndrāyaṇa (increasing and decreasing food with the phases of the moon). The identity of ‘gṛñjana’ is uncertain.</Explanation>
+        <Explanation lang="te" source="ai-draft">వీటికి కఠిన ప్రాయశ్చిత్తం: చాంద్రాయణం (చంద్రకళలను బట్టి ఆహారం పెంచడం, తగ్గించడం). ‘గృంజనం’ ఏమిటో అనిశ్చితం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="पलाण्डुम्" type="सुबन्त" base="पलाण्डु" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
@@ -8307,8 +8327,10 @@
         <Padartha lang="hi" source="ai-draft">पञ्चनखाः = पाँच नख वाले (पशुओं में); सेधा = साही; गोधा = गोह; कच्छप = कछुआ; शल्लकाः = शल्लक (साही की जाति); शशः च = और खरगोश; भक्ष्याः = खाने योग्य (हैं); मत्स्येषु अपि हि = मछलियों में भी; सिंहतुण्डकरोहिताः = सिंहतुण्डक और रोहित (रोहू)</Padartha>
         <Meaning lang="hi" source="ai-draft">पाँच नख वाले (पशुओं) में साही, गोह, कछुआ, शल्लक और खरगोश खाने योग्य हैं; और मछलियों में सिंहतुण्डक और रोहित (रोहू)।</Meaning>
         <Meaning lang="en" source="ai-draft">Among five-nailed animals, the porcupine, the monitor lizard, the tortoise, the śallaka and the hare may be eaten; among fish, the siṃhatuṇḍa and the rohita.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఐదు గోళ్ళ జంతువులలో ముళ్ళపంది, ఉడుము, తాబేలు, శల్లకం, కుందేలు తినదగినవి; చేపలలో సింహతుండం, రోహితం (రోహు).</Meaning>
         <Explanation lang="hi" source="ai-draft">भक्ष्य पशुओं-मछलियों की सूची — पिछले निषेधों का अपवाद।</Explanation>
         <Explanation lang="en" source="ai-draft">Animals and fish that may be eaten — exceptions to the preceding bans.</Explanation>
+        <Explanation lang="te" source="ai-draft">తినదగిన జంతువులు, చేపలు — మునుపటి నిషేధాలకు మినహాయింపులు.</Explanation>
         <Topic key="purity">Purity and food</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="भक्ष्याः" type="सुबन्त" base="भक्ष्य" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="विधेय" sutra="ऋहलोर्ण्यत् (३.१.१२४)" />
@@ -8349,8 +8371,10 @@
         <Padartha lang="hi" source="ai-draft">तथा पाठीनराजीवसशल्काः च = तथा पाठीन, राजीव और शल्क (छिलके) वाली मछलियाँ; द्विजातिभिः = द्विजों द्वारा (भक्ष्य हैं); अतः = अब आगे; मांसस्य भक्षणवर्जने = मांस खाने और न खाने के विषय में; विधिम् शृणुध्वम् = विधि सुनो</Padartha>
         <Meaning lang="hi" source="ai-draft">तथा पाठीन, राजीव और छिलकेदार मछलियाँ द्विजों के लिए भक्ष्य हैं। अब मांस खाने और न खाने के विषय में विधि सुनो।</Meaning>
         <Meaning lang="en" source="ai-draft">Likewise the pāṭhīna, the rājīva and scaly fish may be eaten by the twice-born. Now hear the rule about eating and abstaining from meat.</Meaning>
+        <Meaning lang="te" source="ai-draft">అలాగే పాఠీనం, రాజీవం, పొలుసుల చేపలను ద్విజులు తినవచ్చు. ఇప్పుడు మాంసం తినడం, మానడం గురించిన నియమం వినండి.</Meaning>
         <Explanation lang="hi" source="ai-draft">भक्ष्य मछलियों की सूची का समापन; और अगले विषय (मांस-भक्षण के नियम) की प्रस्तावना — ‘शृणुध्वम्’ (तुम सब सुनो) से संवाद-शैली।</Explanation>
         <Explanation lang="en" source="ai-draft">The list of permitted fish ends, and the next topic (rules on meat) is introduced; ‘śṛṇudhvam’ (‘hear, all of you’) keeps the dialogue form.</Explanation>
+        <Explanation lang="te" source="ai-draft">అనుమతి చేపల జాబితా ముగిసి, తదుపరి విషయం (మాంస నియమాలు) పరిచయం చేయబడుతుంది; ‘శృణుధ్వం’ (‘మీరందరూ వినండి’) సంవాద రూపాన్ని కాపాడుతుంది.</Explanation>
         <Topic key="purity">Purity and food</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="तथा" type="अव्यय" base="तथा" karaka="समुच्चय" />
@@ -8394,8 +8418,10 @@
         <Padartha lang="hi" source="ai-draft">प्राणात्यये = प्राण-संकट में; तथा श्राद्धे = तथा श्राद्ध में; प्रोक्षिते = (यज्ञ में) प्रोक्षण से संस्कृत होने पर; द्विजकाम्यया = ब्राह्मणों की इच्छा से; देवान् पितॄन् समभ्यर्च्य = देवताओं और पितरों की पूजा करके; मांसम् खादन् = मांस खाता हुआ; न दोषभाक् = दोषी नहीं होता</Padartha>
         <Meaning lang="hi" source="ai-draft">प्राण-संकट में, श्राद्ध में, (यज्ञ में) प्रोक्षण से संस्कृत होने पर, ब्राह्मणों की इच्छा से, तथा देवताओं और पितरों की पूजा करके मांस खाने वाला दोषी नहीं होता।</Meaning>
         <Meaning lang="en" source="ai-draft">One who eats meat when his life is in danger, at a śrāddha, when it has been consecrated by sprinkling, at the wish of Brāhmaṇas, or after worshipping gods and ancestors, incurs no fault.</Meaning>
+        <Meaning lang="te" source="ai-draft">ప్రాణాపాయంలో, శ్రాద్ధంలో, ప్రోక్షణతో సంస్కరించినప్పుడు, బ్రాహ్మణుల కోరికపై, లేదా దేవతలు, పితరులను పూజించిన తరువాత మాంసం తినేవానికి దోషం లేదు.</Meaning>
         <Explanation lang="hi" source="ai-draft">मांस-भक्षण किन परिस्थितियों में अनुमत है — मुख्यतः यज्ञ और श्राद्ध से जुड़ा।</Explanation>
         <Explanation lang="en" source="ai-draft">When eating meat is allowed — mainly in connection with sacrifice and śrāddha.</Explanation>
+        <Explanation lang="te" source="ai-draft">మాంసం తినడానికి అనుమతి ఎప్పుడు — ప్రధానంగా యజ్ఞం, శ్రాద్ధాలకు సంబంధించి.</Explanation>
         <Topic key="purity">Purity and food</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="प्राणात्यये" type="सुबन्त" base="प्राणात्यय" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="भावलक्षण" sutra="यस्य च भावेन भावलक्षणम् (२.३.३७)" />
@@ -8442,8 +8468,10 @@
         <Padartha lang="hi" source="ai-draft">यः दुराचारः = जो दुराचारी; अविधिना = विधि के बिना; पशून् हन्ति = पशुओं को मारता है; सः = वह; पशुरोमभिः सम्मितानि दिनानि = पशु के रोमों के बराबर दिनों तक; घोरे नरके वसेत् = भयानक नरक में रहता है</Padartha>
         <Meaning lang="hi" source="ai-draft">जो दुराचारी विधि के बिना पशुओं को मारता है, वह पशु के रोमों के बराबर दिनों तक भयानक नरक में रहता है।</Meaning>
         <Meaning lang="en" source="ai-draft">The wicked man who kills animals without (ritual) sanction dwells in a terrible hell for as many days as there are hairs on the animal.</Meaning>
+        <Meaning lang="te" source="ai-draft">(కర్మ) విధి లేకుండా పశువులను చంపే దుష్టుడు ఆ పశువుకు ఎన్ని వెంట్రుకలు ఉన్నాయో అన్ని రోజులు ఘోర నరకంలో నివసిస్తాడు.</Meaning>
         <Explanation lang="hi" source="ai-draft">अविधि (यज्ञ-प्रयोजन के बिना) पशु-वध की कठोर निन्दा।</Explanation>
         <Explanation lang="en" source="ai-draft">A strong condemnation of killing animals without ritual sanction.</Explanation>
+        <Explanation lang="te" source="ai-draft">కర్మ విధి లేకుండా జంతువులను చంపడాన్ని తీవ్రంగా నిందించడం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="वसेत्" type="तिङन्त" base="वस्" dhatu="वस निवासे" gana="भ्वादि" pada="परस्मैपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
@@ -8489,8 +8517,10 @@
         <Padartha lang="hi" source="ai-draft">मांसविवर्जनात् = मांस त्यागने से; विप्रः = ब्राह्मण; सर्वान् कामान् = सब कामनाएँ; तथा हयमेधफलम् = तथा अश्वमेध का फल; अवाप्नोति = प्राप्त करता है; गृहे निवसन् अपि = घर में रहता हुआ भी; मुनिः = मुनि (होता है)</Padartha>
         <Meaning lang="hi" source="ai-draft">मांस का त्याग करने से ब्राह्मण सब कामनाएँ और अश्वमेध यज्ञ का फल प्राप्त करता है; और घर में रहता हुआ भी मुनि (के समान) होता है।</Meaning>
         <Meaning lang="en" source="ai-draft">By abstaining from meat a Brāhmaṇa obtains all his desires and the reward of a horse sacrifice; though living at home, he is a sage.</Meaning>
+        <Meaning lang="te" source="ai-draft">మాంసం మానడం ద్వారా బ్రాహ్మణుడు అన్ని కోరికలను, అశ్వమేధ ఫలాన్ని పొందుతాడు; ఇంట్లో నివసిస్తున్నా అతడు ముని.</Meaning>
         <Explanation lang="hi" source="ai-draft">मांस-त्याग की प्रशंसा: अनुमति (१.१७९) के बावजूद त्याग को श्रेष्ठ माना गया। भक्ष्याभक्ष्य प्रकरण यहाँ पूरा होता है।</Explanation>
         <Explanation lang="en" source="ai-draft">Praise of abstaining from meat: though meat is permitted in some cases (1.179), giving it up is held to be better. This ends the section on food.</Explanation>
+        <Explanation lang="te" source="ai-draft">మాంస వర్జనకు ప్రశంస: కొన్ని సందర్భాలలో మాంసం అనుమతించబడినా (1.179), దానిని వదలడం మెరుగని భావించబడింది. దీనితో భక్ష్య ప్రకరణం ముగుస్తుంది.</Explanation>
         <Topic key="purity">Purity and food</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="सर्वान्" type="सुबन्त (सर्वनाम)" base="सर्व" linga="पुं" vibhakti="द्वितीया" vachana="बहु" karaka="विशेषण (कामान्)" />
@@ -8528,8 +8558,10 @@
         <Padartha lang="hi" source="ai-draft">सौवर्णराजताब्जानाम् = सोने, चाँदी और शंख-सीप (जल से उत्पन्न) के (पात्रों) की; ऊर्ध्वपात्रग्रहाश्मनाम् = ऊर्ध्वपात्र (यज्ञ के ऊँचे पात्र), ग्रह (सोम-पात्र) और पत्थर (के पात्रों) की; शाकरज्जुमूलफलवासोविदलचर्मणाम् = साग, रस्सी, कन्द, फल, वस्त्र, बाँस की खपच्चियों (की टोकरी) और चमड़े की — (शुद्धि जल से, अगला श्लोक)</Padartha>
         <Meaning lang="hi" source="ai-draft">सोने, चाँदी, शंख-सीप, यज्ञ के ऊँचे पात्र, सोम-पात्र, पत्थर, साग, रस्सी, कन्द, फल, वस्त्र, बाँस की टोकरी और चमड़े (की वस्तुओं) की — (शुद्धि जल से होती है, १.१८३)।</Meaning>
         <Meaning lang="en" source="ai-draft">Of (vessels of) gold, silver and shell, of tall sacrificial vessels, soma-cups and stone, of vegetables, ropes, roots, fruits, cloth, split bamboo and leather — (purification is by water, 1.183).</Meaning>
+        <Meaning lang="te" source="ai-draft">బంగారం, వెండి, శంఖం (పాత్రలు), పొడవైన యజ్ఞపాత్రలు, సోమపాత్రలు, రాయి, కూరగాయలు, తాళ్ళు, వేర్లు, పండ్లు, వస్త్రం, చీల్చిన వెదురు, తోలు — (శుద్ధి నీటితో, 1.183).</Meaning>
         <Explanation lang="hi" source="ai-draft">द्रव्यशुद्धि प्रकरण का आरम्भ: विभिन्न वस्तुओं की शुद्धि के साधन। श्लोक १.१८२–१.१८३ एक वाक्य हैं।</Explanation>
         <Explanation lang="en" source="ai-draft">The section on purifying objects begins: how different materials are cleansed. Verses 1.182–1.183 are one sentence.</Explanation>
+        <Explanation lang="te" source="ai-draft">ద్రవ్య శుద్ధి ప్రకరణం ప్రారంభం: వివిధ పదార్థాలు ఎలా శుభ్రపరచబడతాయి. 1.182–1.183 ఒకే వాక్యం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="सौवर्णराजताब्जानाम्" type="सुबन्त" base="सौवर्णराजताब्ज" linga="नपुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध (शुद्धिः के साथ)" sutra="षष्ठी शेषे (२.३.५०)" />
@@ -8566,8 +8598,10 @@
         <Padartha lang="hi" source="ai-draft">पात्राणाम् = (इन) पात्रों की; चमसानाम् च = और चमसों (यज्ञ के प्याले) की; वारिणा = जल से; शुद्धिः इष्यते = शुद्धि मानी गई है; चरुस्रुक्स्रुवसस्नेहपात्राणि = चरु-पात्र, स्रुक्, स्रुव और घी लगे पात्र; उष्णेन वारिणा = गरम जल से (शुद्ध होते हैं)</Padartha>
         <Meaning lang="hi" source="ai-draft">(पूर्वोक्त) पात्रों और चमसों की शुद्धि जल से मानी गई है; चरु-पात्र, स्रुक्, स्रुव और घी लगे पात्र गरम जल से शुद्ध होते हैं।</Meaning>
         <Meaning lang="en" source="ai-draft">The purification of (these) vessels and of camasa cups is with water; the caru-pot, the sruc and sruva ladles and greasy vessels (are cleansed) with hot water.</Meaning>
+        <Meaning lang="te" source="ai-draft">(ఈ) పాత్రలు, చమసాల శుద్ధి నీటితో; చరుపాత్ర, స్రుక్, స్రువ గరిటెలు, జిడ్డు పాత్రలు వేడి నీటితో (శుభ్రపరచబడతాయి).</Meaning>
         <Explanation lang="hi" source="ai-draft">सामान्य पात्र जल से, और चिकनाई वाले यज्ञ-पात्र गरम जल से — व्यावहारिक स्वच्छता का नियम।</Explanation>
         <Explanation lang="en" source="ai-draft">Ordinary vessels are cleansed with water, greasy sacrificial vessels with hot water — a practical rule of cleaning.</Explanation>
+        <Explanation lang="te" source="ai-draft">సాధారణ పాత్రలను నీటితో, జిడ్డు యజ్ఞపాత్రలను వేడి నీటితో శుభ్రపరచాలి — ఆచరణాత్మక శుభ్రతా నియమం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="पात्राणाम्" type="सुबन्त" base="पात्र" linga="नपुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध (शुद्धिः के साथ)" sutra="षष्ठी शेषे (२.३.५०)" />
@@ -8605,8 +8639,10 @@
         <Padartha lang="hi" source="ai-draft">स्फ्यशूर्पाजिनधान्यानाम् = स्फ्य (यज्ञ की लकड़ी की तलवार), सूप, मृगचर्म और अनाज का; मुसलोलूखलानसाम् = मूसल, ओखली और गाड़ी का; संहतानाम् बहूनाम् धान्यवाससाम् च = और ढेर में रखे बहुत से अनाज और वस्त्रों का; प्रोक्षणम् = (जल) छिड़कना (शुद्धि है)</Padartha>
         <Meaning lang="hi" source="ai-draft">स्फ्य, सूप, मृगचर्म, अनाज, मूसल, ओखली, गाड़ी, और ढेर में रखे बहुत से अनाज और वस्त्रों की शुद्धि जल छिड़कने से होती है।</Meaning>
         <Meaning lang="en" source="ai-draft">For the sphya, winnowing basket, deerskin, grain, pestle, mortar and cart, and for large heaps of grain and cloth, sprinkling (with water) is the purification.</Meaning>
+        <Meaning lang="te" source="ai-draft">స్ఫ్యం, చేట, జింక చర్మం, ధాన్యం, రోకలి, రోలు, బండి, పెద్ద ధాన్యపు రాశులు, వస్త్రాలకు (నీటి) ప్రోక్షణే శుద్ధి.</Meaning>
         <Explanation lang="hi" source="ai-draft">बड़ी या भारी वस्तुएँ, जिन्हें धोना कठिन है, जल-प्रोक्षण से शुद्ध मानी गईं।</Explanation>
         <Explanation lang="en" source="ai-draft">Large or bulky things that are hard to wash are purified by sprinkling with water.</Explanation>
+        <Explanation lang="te" source="ai-draft">కడగడం కష్టమైన పెద్ద వస్తువులు నీరు చల్లడంతో శుద్ధమవుతాయి.</Explanation>
         <Topic key="purity">Purity and food</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="स्फ्यशूर्पाजिनधान्यानाम्" type="सुबन्त" base="स्फ्यशूर्पाजिनधान्य" linga="नपुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध (शुद्धिः के साथ)" sutra="षष्ठी शेषे (२.३.५०)" />
@@ -8645,8 +8681,10 @@
         <Padartha lang="hi" source="ai-draft">दारुशृङ्गास्थ्नाम् = लकड़ी, सींग और हड्डी (की वस्तुओं) का; तक्षणम् = छीलना; फलसंभुवाम् = फल (नारियल, लौकी आदि) से बने पात्रों का; गोवालैः = गाय के बालों से (रगड़ना); यज्ञकर्मणि = यज्ञ-कर्म में; यज्ञपात्राणाम् = यज्ञ-पात्रों का; पाणिना मार्जनम् = हाथ से पोंछना (शुद्धि है)</Padartha>
         <Meaning lang="hi" source="ai-draft">लकड़ी, सींग और हड्डी की वस्तुओं की शुद्धि छीलने से, फल से बने पात्रों की गाय के बालों से रगड़ने से, और यज्ञ-कर्म के समय यज्ञ-पात्रों की हाथ से पोंछने से होती है।</Meaning>
         <Meaning lang="en" source="ai-draft">Things of wood, horn and bone are purified by planing; vessels made from fruits (gourds, coconuts) by (rubbing with) cow-hair; and sacrificial vessels during the rite by wiping with the hand.</Meaning>
+        <Meaning lang="te" source="ai-draft">కర్ర, కొమ్ము, ఎముక వస్తువులు చెక్కడంతో శుద్ధమవుతాయి; పండ్ల నుండి చేసిన పాత్రలు (సొరకాయ, కొబ్బరి) ఆవు వెంట్రుకలతో (రుద్దడం); యజ్ఞపాత్రలు కర్మ సమయంలో చేతితో తుడవడంతో.</Meaning>
         <Explanation lang="hi" source="ai-draft">वस्तु के स्वभाव के अनुसार शुद्धि का साधन बदलता है।</Explanation>
         <Explanation lang="en" source="ai-draft">The means of purification varies with the nature of the material.</Explanation>
+        <Explanation lang="te" source="ai-draft">శుద్ధి సాధనం పదార్థ స్వభావాన్ని బట్టి మారుతుంది.</Explanation>
         <Topic key="purity">Purity and food</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="तक्षणम्" type="सुबन्त" base="तक्षण" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -8687,8 +8725,10 @@
         <Padartha lang="hi" source="ai-draft">आविककौशिकम् = ऊनी और रेशमी (वस्त्र); सोषरोदकगोमूत्रैः = खारी मिट्टी, जल और गोमूत्र से; शुध्यति = शुद्ध होता है; अंशुपट्टम् = महीन वस्त्र; सश्रीफलैः = बेल (बिल्व) फल के साथ; तथा कुतपम् = तथा कुतप (पहाड़ी बकरी के ऊन का कम्बल); सारिष्टैः = रीठे के साथ (शुद्ध होता है)</Padartha>
         <Meaning lang="hi" source="ai-draft">ऊनी और रेशमी वस्त्र खारी मिट्टी, जल और गोमूत्र से शुद्ध होता है; महीन वस्त्र बेल-फल से, और कुतप (कम्बल) रीठे से।</Meaning>
         <Meaning lang="en" source="ai-draft">Woollen and silk cloth is cleansed with saline earth, water and cow's urine; fine cloth with bilva fruit; and the kutapa blanket with soapnut.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఉన్ని, పట్టు వస్త్రాలు చవుడు మట్టి, నీరు, గోమూత్రంతో శుభ్రపడతాయి; సన్న వస్త్రం మారేడు పండుతో; కుతప కంబళి కుంకుడుకాయతో.</Meaning>
         <Explanation lang="hi" source="ai-draft">वस्त्र की प्रकृति के अनुसार प्राकृतिक प्रक्षालक — खारी मिट्टी, बेल-फल, रीठा।</Explanation>
         <Explanation lang="en" source="ai-draft">Natural cleansers matched to each fabric: saline earth, bilva fruit, soapnut.</Explanation>
+        <Explanation lang="te" source="ai-draft">ప్రతి వస్త్రానికి తగిన సహజ శుద్ధి సాధనాలు: చవుడు మట్టి, మారేడు పండు, కుంకుడుకాయ.</Explanation>
         <Topic key="purity">Purity and food</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="सोषरोदकगोमूत्रैः" type="सुबन्त" base="सोषरोदकगोमूत्र" linga="नपुं" vibhakti="तृतीया" vachana="बहु" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
@@ -8730,8 +8770,10 @@
         <Padartha lang="hi" source="ai-draft">क्षौमम् = अलसी का (लिनन) वस्त्र; सगौरसर्षपैः = पीली सरसों के साथ (शुद्ध होता है); महीमयम् = मिट्टी का (पात्र); पुनःपाकात् = फिर से पकाने से; कारुहस्तः = कारीगर का हाथ; पण्यम् = बिकने वाली वस्तु; भैक्षम् = भिक्षा का अन्न; तथा योषिन्मुखम् = तथा स्त्री का मुख; शुचिः = शुद्ध (हैं)</Padartha>
         <Meaning lang="hi" source="ai-draft">लिनन वस्त्र पीली सरसों से, मिट्टी का पात्र फिर से पकाने से शुद्ध होता है; कारीगर का हाथ, बिक्री की वस्तु, भिक्षा का अन्न और स्त्री का मुख सदा शुद्ध माने गए हैं।</Meaning>
         <Meaning lang="en" source="ai-draft">Linen is cleansed with white mustard; an earthen vessel by firing it again. A craftsman's hand, goods for sale, alms-food and a woman's mouth are pure.</Meaning>
+        <Meaning lang="te" source="ai-draft">నారబట్ట తెల్ల ఆవాలతో శుభ్రపడుతుంది; మట్టి పాత్ర మళ్ళీ కాల్చడంతో. చేతిపనివాని చేయి, అమ్మకపు వస్తువులు, భిక్షాన్నం, స్త్రీ ముఖం శుచి.</Meaning>
         <Explanation lang="hi" source="ai-draft">कुछ वस्तुएँ ‘स्वभावतः शुद्ध’ मानी गईं — कारीगर का हाथ और बाजार का माल, ताकि शिल्प और व्यापार में बाधा न हो।</Explanation>
         <Explanation lang="en" source="ai-draft">Some things are treated as pure by nature — a craftsman's hand and goods in the market — so that craft and trade are not hindered.</Explanation>
+        <Explanation lang="te" source="ai-draft">కొన్ని వస్తువులు స్వభావంగా శుచిగా పరిగణించబడతాయి — చేతిపనివాని చేయి, మార్కెట్ వస్తువులు — తద్వారా చేతివృత్తి, వాణిజ్యానికి ఆటంకం ఉండదు.</Explanation>
         <Topic key="purity">Purity and food</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="सगौरसर्षपैः" type="सुबन्त" base="सगौरसर्षप" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
@@ -8776,8 +8818,10 @@
         <Padartha lang="hi" source="ai-draft">भूशुद्धिः = भूमि की शुद्धि; मार्जनात् = झाड़ने से; दाहात् = जलाने से; कालात् = समय बीतने से; गोक्रमणात् = गायों के चलने से; तथा = तथा; सेकात् = (जल) सींचने से; उल्लेखनात् = खुरचने से; लेपात् = लीपने से; गृहम् = घर; मार्जनलेपनात् = झाड़ने और लीपने से (शुद्ध होता है)</Padartha>
         <Meaning lang="hi" source="ai-draft">भूमि की शुद्धि झाड़ने, जलाने, समय बीतने, गायों के चलने, जल सींचने, खुरचने और (गोबर से) लीपने से होती है; और घर झाड़ने-लीपने से शुद्ध होता है।</Meaning>
         <Meaning lang="en" source="ai-draft">Ground is purified by sweeping, burning, the passage of time, cattle walking over it, sprinkling, scraping and smearing (with cow-dung); a house by sweeping and smearing.</Meaning>
+        <Meaning lang="te" source="ai-draft">నేల ఊడ్చడం, కాల్చడం, కాలం గడవడం, పశువులు నడవడం, ప్రోక్షణ, గీకడం, (పేడతో) అలకడంతో శుద్ధమవుతుంది; ఇల్లు ఊడ్చడం, అలకడంతో.</Meaning>
         <Explanation lang="hi" source="ai-draft">भूमि और घर की शुद्धि के उपाय।</Explanation>
         <Explanation lang="en" source="ai-draft">Ways of purifying ground and houses.</Explanation>
+        <Explanation lang="te" source="ai-draft">నేల, ఇళ్ళ శుద్ధి విధానాలు.</Explanation>
         <Topic key="purity">Purity and food</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="भूशुद्धिः" type="सुबन्त" base="भूशुद्धि" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -8822,8 +8866,10 @@
         <Padartha lang="hi" source="ai-draft">गोघ्राते = गाय से सूँघे गए; तथा केशमक्षिकाकीटदूषिते = तथा बाल, मक्खी या कीड़े से दूषित; अन्ने = अन्न में; विशुद्धये = शुद्धि के लिए; सलिलम् भस्म मृत् वा अपि = जल, राख या मिट्टी; प्रक्षेप्तव्यम् = डालनी चाहिए</Padartha>
         <Meaning lang="hi" source="ai-draft">गाय से सूँघे गए अथवा बाल, मक्खी या कीड़े से दूषित अन्न में, शुद्धि के लिए जल, राख या मिट्टी डालनी चाहिए।</Meaning>
         <Meaning lang="en" source="ai-draft">Into food smelled by a cow, or spoiled by hair, flies or insects, water, ashes or earth should be sprinkled to purify it.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఆవు వాసన చూసిన, లేదా వెంట్రుకలు, ఈగలు, పురుగులతో చెడిన ఆహారంపై శుద్ధి కోసం నీరు, బూడిద లేదా మట్టి చల్లాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">१.१६८ में गोघ्रात अन्न अभोज्य कहा गया था; यहाँ उसकी शुद्धि का उपाय बताया गया है।</Explanation>
         <Explanation lang="en" source="ai-draft">1.168 called food smelled by a cow unfit; here a remedy for purifying it is given.</Explanation>
+        <Explanation lang="te" source="ai-draft">1.168 ఆవు వాసన చూసిన ఆహారాన్ని తినరానిదిగా చెప్పింది; ఇక్కడ దాని శుద్ధికి పరిహారం ఇవ్వబడింది.</Explanation>
         <Topic key="purity">Purity and food</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="गोघ्राते" type="कृदन्त" base="गो + घ्रा" dhatu="घ्रा गन्धोपादाने" gana="भ्वादि" pratyaya="क्त" linga="नपुं" vibhakti="सप्तमी" vachana="एक" karaka="विशेषण (अन्ने)" sutra="निष्ठा (३.२.१०२)" />
@@ -8864,8 +8910,10 @@
         <Padartha lang="hi" source="ai-draft">त्रपुसीसकताम्राणाम् = राँगा, सीसा और ताँबे की; क्षाराम्लोदकवारिभिः = क्षार, खटाई और जल से; कांस्यलोहानाम् = काँसे और लोहे की; भस्माद्भिः = राख और जल से; शुद्धिः = शुद्धि (होती है); द्रवस्य च = और तरल पदार्थ की; प्लावः = (ऊपर से) बहा देना</Padartha>
         <Meaning lang="hi" source="ai-draft">राँगा, सीसा और ताँबे की शुद्धि क्षार, खटाई और जल से; काँसे और लोहे की राख और जल से होती है; और तरल पदार्थ की शुद्धि (दूषित अंश को) ऊपर से बहा देने से।</Meaning>
         <Meaning lang="en" source="ai-draft">Tin, lead and copper are cleansed with alkali, acid and water; bronze and iron with ashes and water; and a liquid by pouring off (the spoiled top).</Meaning>
+        <Meaning lang="te" source="ai-draft">తగరం, సీసం, రాగి క్షారం, పులుపు, నీటితో శుభ్రపడతాయి; కంచు, ఇనుము బూడిద, నీటితో; ద్రవం (చెడిన పై భాగాన్ని) ఒలకబోయడంతో.</Meaning>
         <Explanation lang="hi" source="ai-draft">धातुओं की प्रकृति के अनुसार शोधन — आज के रसायन से भी मेल खाता व्यावहारिक नियम (ताँबे पर खटाई का प्रयोग)।</Explanation>
         <Explanation lang="en" source="ai-draft">Metals are cleaned according to their nature — a practical rule (acid on copper) that agrees with everyday chemistry.</Explanation>
+        <Explanation lang="te" source="ai-draft">లోహాలను వాటి స్వభావాన్ని బట్టి శుభ్రపరుస్తారు — దైనందిన రసాయనశాస్త్రానికి అనుగుణమైన ఆచరణాత్మక నియమం (రాగిపై పులుపు).</Explanation>
         <Topic key="purity">Purity and food</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="त्रपुसीसकताम्राणाम्" type="सुबन्त" base="त्रपुसीसकताम्र" linga="नपुं" vibhakti="षष्ठी" vachana="बहु" karaka="सम्बन्ध (शुद्धिः के साथ)" sutra="षष्ठी शेषे (२.३.५०)" />
@@ -8907,8 +8955,10 @@
         <Padartha lang="hi" source="ai-draft">अमेध्याक्तस्य = अशुद्ध पदार्थ से सनी (वस्तु) की; गन्धादिकर्षणात् = गन्ध आदि (लेप) हटने तक; मृत्तोयैः = मिट्टी और जल से; शुद्धिः = शुद्धि (होती है); वाक्शस्तम् = (ब्राह्मणों के) वचन से शुद्ध घोषित; अम्बुनिर्णिक्तम् = जल से धुला; अज्ञातम् च = और (जिसका दोष) अज्ञात हो; सदा शुचि = सदा शुद्ध (है)</Padartha>
         <Meaning lang="hi" source="ai-draft">अशुद्ध पदार्थ से सनी वस्तु की शुद्धि मिट्टी और जल से तब तक होती है जब तक उसकी गन्ध आदि न हट जाए; और जो वचन से शुद्ध घोषित हो, जल से धुला हो, या जिसका दोष ज्ञात न हो — वह सदा शुद्ध है।</Meaning>
         <Meaning lang="en" source="ai-draft">A thing smeared with something impure is cleansed with earth and water until the smell and the rest are removed. What has been declared pure by word, what is washed with water, and what is not known (to be defiled) is always pure.</Meaning>
+        <Meaning lang="te" source="ai-draft">అశుచి పూసిన వస్తువును వాసన మొదలైనవి పోయే వరకు మట్టి, నీటితో శుభ్రపరచాలి. మాటతో శుచి అని ప్రకటించినది, నీటితో కడిగినది, (దూషితమని) తెలియనిది ఎల్లప్పుడూ శుచి.</Meaning>
         <Explanation lang="hi" source="ai-draft">शुद्धि की कसौटी: गन्ध और दाग का हट जाना। ‘अज्ञात दोष’ वाली वस्तु शुद्ध मानी गई — अनावश्यक शंका से बचने का व्यावहारिक सिद्धान्त।</Explanation>
         <Explanation lang="en" source="ai-draft">The test of cleanness: removal of smell and stain. Things not known to be defiled count as pure — a practical principle against needless suspicion.</Explanation>
+        <Explanation lang="te" source="ai-draft">శుభ్రత పరీక్ష: వాసన, మరక తొలగింపు. దూషితమని తెలియని వస్తువులు శుచిగా పరిగణించబడతాయి — అనవసర అనుమానానికి వ్యతిరేకంగా ఆచరణాత్మక సూత్రం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="अमेध्याक्तस्य" type="सुबन्त" base="अमेध्याक्त" linga="नपुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
@@ -8950,8 +9000,10 @@
         <Padartha lang="hi" source="ai-draft">गोतृप्तिकृत् = गाय की प्यास बुझाने योग्य (पर्याप्त); प्रकृतिस्थम् = स्वाभाविक दशा में (गन्ध-रंग से अविकृत); महीगतम् = भूमि पर स्थित; तोयम् = जल; शुचि = शुद्ध (है); तथा = तथा; श्वचण्डालक्रव्यादादिनिपातितम् = कुत्ते, चाण्डाल, मांसाहारी पशु आदि द्वारा मारे गए (पशु) का; मांसम् = मांस (शुद्ध है)</Padartha>
         <Meaning lang="hi" source="ai-draft">भूमि पर स्थित जल, जो इतना हो कि गाय की प्यास बुझ जाए और अपनी स्वाभाविक दशा में हो, शुद्ध है; तथा कुत्ते, चाण्डाल या मांसाहारी पशु आदि द्वारा मारे गए (पशु) का मांस भी (शुद्ध माना गया)।</Meaning>
         <Meaning lang="en" source="ai-draft">Water on the ground, enough to quench a cow's thirst and in its natural state, is pure; so also is the meat of an animal killed by dogs, a caṇḍāla, carnivorous beasts and the like.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఆవు దాహం తీర్చేంత, సహజ స్థితిలో ఉన్న నేలపై నీరు శుచి; కుక్కలు, చండాలుడు, మాంసాహార జంతువులు మొదలైనవి చంపిన జంతువు మాంసం కూడా.</Meaning>
         <Explanation lang="hi" source="ai-draft">पर्याप्त और अविकृत भूमिगत जल शुद्ध है। ‘चाण्डाल’ आदि जाति-शब्द ग्रन्थ-काल की व्यवस्था के हैं। यह श्लोक ग्रन्थ-काल की शुद्धि-धारणा और सामाजिक व्यवस्था का वर्णन करता है; आधुनिक विधि और मूल्य इससे भिन्न हैं।</Explanation>
         <Explanation lang="en" source="ai-draft">Ample, unspoiled water on the ground is pure. Terms like ‘caṇḍāla’ belong to the social order of the text's time. The verse reflects the purity notions and social order of its own time; modern law and values are different.</Explanation>
+        <Explanation lang="te" source="ai-draft">నేలపై సమృద్ధిగా, చెడని నీరు శుచి. ‘చండాల’ వంటి పదాలు గ్రంథకాలపు సామాజిక వ్యవస్థకు చెందినవి. ఈ శ్లోకం దాని కాలపు శౌచ భావనలను, సామాజిక వ్యవస్థను ప్రతిబింబిస్తుంది; ఆధునిక చట్టం, విలువలు భిన్నమైనవి.</Explanation>
         <Topic key="purity">Purity and food</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="शुचि" type="सुबन्त" base="शुचि" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -8996,8 +9048,10 @@
         <Padartha lang="hi" source="ai-draft">रश्मिः = (सूर्य की) किरण; अग्निः = अग्नि; रजः = धूल; छाया = छाया; गौः = गाय; अश्वः = घोड़ा; वसुधा = पृथ्वी; अनिलः = वायु; विप्रुषः = (जल की) बूँदें; मक्षिकाः = मक्खियाँ; स्पर्शे = स्पर्श में (शुद्ध हैं); प्रस्नवने = (दूध) उतारने में; वत्सः = बछड़ा; शुचिः = शुद्ध (है)</Padartha>
         <Meaning lang="hi" source="ai-draft">किरण, अग्नि, धूल, छाया, गाय, घोड़ा, पृथ्वी, वायु, जल की बूँदें और मक्खियाँ — इनका स्पर्श शुद्ध है; और दूध उतारते समय बछड़ा (का मुख) शुद्ध है।</Meaning>
         <Meaning lang="en" source="ai-draft">Sunbeams, fire, dust, shade, a cow, a horse, the earth, the wind, droplets and flies are pure to the touch; and a calf is pure when it starts the flow of milk.</Meaning>
+        <Meaning lang="te" source="ai-draft">సూర్యకిరణాలు, అగ్ని, ధూళి, నీడ, ఆవు, గుర్రం, భూమి, గాలి, తుంపరలు, ఈగలు తాకడానికి శుచి; పాలను కదిలించే దూడ కూడా శుచి.</Meaning>
         <Explanation lang="hi" source="ai-draft">जिनसे बचना असम्भव है, उनके स्पर्श को शुद्ध माना गया — व्यावहारिक नियम।</Explanation>
         <Explanation lang="en" source="ai-draft">Things whose touch cannot be avoided are treated as pure — a practical rule.</Explanation>
+        <Explanation lang="te" source="ai-draft">తప్పించుకోలేని స్పర్శ గల వస్తువులు శుచిగా పరిగణించబడతాయి — ఆచరణాత్మక నియమం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="रश्मिः" type="सुबन्त" base="रश्मि" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -9042,8 +9096,10 @@
         <Padartha lang="hi" source="ai-draft">अजाश्वयोः = बकरी और घोड़े का; मुखम् = मुख; मेध्यम् = शुद्ध (है); गोः न = गाय का (मुख) नहीं; नरजाः मलाः न = मनुष्य के शरीर के मल (शुद्ध) नहीं; पन्थानः च = और मार्ग; सोमसूर्यांशुमारुतैः = चन्द्रमा और सूर्य की किरणों तथा वायु से; विशुध्यन्ति = शुद्ध होते हैं</Padartha>
         <Meaning lang="hi" source="ai-draft">बकरी और घोड़े का मुख शुद्ध है, गाय का (मुख) नहीं; मनुष्य के शरीर के मल शुद्ध नहीं; और मार्ग चन्द्रमा और सूर्य की किरणों तथा वायु से शुद्ध हो जाते हैं।</Meaning>
         <Meaning lang="en" source="ai-draft">The mouths of goats and horses are pure, not that of a cow; nor are the excretions of the human body. Roads are purified by the rays of the moon and sun and by the wind.</Meaning>
+        <Meaning lang="te" source="ai-draft">మేకలు, గుర్రాల నోళ్ళు శుచి, ఆవుది కాదు; మానవ శరీర మలాలు కూడా కాదు. దారులు చంద్ర సూర్య కిరణాలు, గాలితో శుద్ధమవుతాయి.</Meaning>
         <Explanation lang="hi" source="ai-draft">गाय का पृष्ठ भाग पवित्र माना गया, मुख नहीं — यह परम्परागत धारणा है। मार्गों की शुद्धि प्राकृतिक साधनों (धूप, वायु) से।</Explanation>
         <Explanation lang="en" source="ai-draft">Tradition held a cow's back, not its mouth, to be pure. Roads are purified by natural means — sunlight and wind.</Explanation>
+        <Explanation lang="te" source="ai-draft">సంప్రదాయం ఆవు వీపును శుచిగా భావించింది, నోటిని కాదు. దారులు సహజ సాధనాలతో — సూర్యకాంతి, గాలి — శుద్ధమవుతాయి.</Explanation>
         <Topic key="purity">Purity and food</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="अजाश्वयोः" type="सुबन्त" base="अजाश्व" linga="पुं" vibhakti="षष्ठी" vachana="द्वि" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
@@ -9091,8 +9147,10 @@
         <Padartha lang="hi" source="ai-draft">मुखजाः विप्रुषः = मुख से निकली (थूक की) बूँदें; तथा आचमनबिन्दवः = तथा आचमन के (जल की) बूँदें; मेध्याः = शुद्ध (हैं); आस्यगतम् श्मश्रु च = और मुख में गई मूँछ (के बाल); दन्तसक्तम् = दाँतों में फँसा (अन्न); त्यक्त्वा = निकालकर; ततः शुचिः = तब शुद्ध (होता है)</Padartha>
         <Meaning lang="hi" source="ai-draft">मुख से निकली बूँदें और आचमन के जल की बूँदें शुद्ध हैं; मुख में गई मूँछ भी (अशुद्धि नहीं करती); दाँतों में फँसा अन्न निकालकर (मनुष्य) तब शुद्ध होता है।</Meaning>
         <Meaning lang="en" source="ai-draft">Droplets from the mouth and drops of sipped water are pure; so is the moustache that goes into the mouth. After removing what sticks between the teeth, one is pure.</Meaning>
+        <Meaning lang="te" source="ai-draft">నోటి నుండి వచ్చే తుంపరలు, ఆచమన జల బిందువులు శుచి; నోటిలోకి వచ్చే మీసం కూడా. పళ్ళ మధ్య ఇరుక్కున్నది తీసివేసిన తరువాత శుచి.</Meaning>
         <Explanation lang="hi" source="ai-draft">आचमन से जुड़ी छोटी शंकाओं का समाधान — व्यक्तिगत स्वच्छता के नियम।</Explanation>
         <Explanation lang="en" source="ai-draft">Small doubts about ritual sipping are resolved — rules of personal cleanliness.</Explanation>
+        <Explanation lang="te" source="ai-draft">ఆచమనం గురించిన చిన్న సందేహాలకు పరిష్కారం — వ్యక్తిగత శుభ్రతా నియమాలు.</Explanation>
         <Topic key="purity">Purity and food</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="मुखजाः" type="सुबन्त" base="मुखज" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="विशेषण (विप्रुषः)" sutra="सप्तम्यां जनेर्डः (३.२.९७)" />
@@ -9140,8 +9198,10 @@
         <Padartha lang="hi" source="ai-draft">स्नात्वा = स्नान करके; पीत्वा = पीकर; क्षुते = छींकने पर; सुप्ते = सोने पर; भुक्त्वा = खाकर; रथ्योपसर्पणे = गली में घूमने पर; वासः विपरिधाय च = और वस्त्र बदलकर; आचान्तः = आचमन कर चुका (भी); पुनः आचामेत् = फिर आचमन करे</Padartha>
         <Meaning lang="hi" source="ai-draft">स्नान करके, पीकर, छींकने पर, सोकर उठने पर, खाकर, गली में घूमकर आने पर और वस्त्र बदलकर — पहले आचमन कर चुका व्यक्ति भी फिर से आचमन करे।</Meaning>
         <Meaning lang="en" source="ai-draft">After bathing, drinking, sneezing, sleeping, eating, walking in the street, or changing clothes, one should sip water again even if one has sipped before.</Meaning>
+        <Meaning lang="te" source="ai-draft">స్నానం, తాగడం, తుమ్మడం, నిద్ర, భోజనం, వీధిలో నడవడం, వస్త్రం మార్చడం తరువాత — ఇంతకు ముందు ఆచమనం చేసినా — మళ్ళీ ఆచమనం చేయాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">पुनः आचमन के अवसर — दैनिक स्वच्छता का नियम।</Explanation>
         <Explanation lang="en" source="ai-draft">Occasions for sipping water again — a rule of daily cleanliness.</Explanation>
+        <Explanation lang="te" source="ai-draft">మళ్ళీ ఆచమనం చేయవలసిన సందర్భాలు — దైనందిన శుభ్రతా నియమం.</Explanation>
         <Topic key="purity">Purity and food</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="स्नात्वा" type="कृदन्त" base="स्ना" dhatu="ष्णा शौचे" gana="अदादि" pratyaya="क्त्वा" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१)" />
@@ -9182,8 +9242,10 @@
         <Padartha lang="hi" source="ai-draft">अन्त्यश्ववायसैः = अन्त्यज, कुत्ते और कौओं द्वारा; स्पृष्टानि = छुए गए; रथ्याकर्दमतोयानि = गली का कीचड़ और जल; पक्वेष्टकचितानि च = और पक्की ईंटों से बने (भवन); मारुतेन एव = वायु से ही; शुध्यन्ति = शुद्ध हो जाते हैं</Padartha>
         <Meaning lang="hi" source="ai-draft">गली का कीचड़ और जल, चाहे अन्त्यज, कुत्ते या कौओं ने छुआ हो, और पक्की ईंटों से बने भवन — वायु से ही शुद्ध हो जाते हैं।</Meaning>
         <Meaning lang="en" source="ai-draft">Mud and water in the street, even if touched by an antya (outcaste), dogs or crows, and buildings of baked brick, are purified by the wind alone.</Meaning>
+        <Meaning lang="te" source="ai-draft">వీధిలోని బురద, నీరు — అంత్యుడు, కుక్కలు, కాకులు తాకినా — కాల్చిన ఇటుకల భవనాలు గాలితోనే శుద్ధమవుతాయి.</Meaning>
         <Explanation lang="hi" source="ai-draft">सार्वजनिक स्थानों के लिए व्यावहारिक नियम: वायु से शुद्धि मान ली गई। ‘अन्त्य’ शब्द ग्रन्थ-काल की जाति-व्यवस्था का है। यह श्लोक ग्रन्थ-काल की शुद्धि-धारणा और सामाजिक व्यवस्था का वर्णन करता है; आधुनिक विधि और मूल्य इससे भिन्न हैं। द्रव्यशुद्धि प्रकरण यहाँ पूरा होता है।</Explanation>
         <Explanation lang="en" source="ai-draft">A practical rule for public places: the wind is taken to purify them. The term ‘antya’ belongs to the caste order of the text's time. The verse reflects the purity notions and social order of its own time; modern law and values are different. This ends the section on purifying objects.</Explanation>
+        <Explanation lang="te" source="ai-draft">బహిరంగ స్థలాలకు ఆచరణాత్మక నియమం: గాలి వాటిని శుద్ధి చేస్తుందని భావించబడింది. ‘అంత్య’ పదం గ్రంథకాలపు కుల వ్యవస్థకు చెందినది. ఈ శ్లోకం దాని కాలపు శౌచ భావనలను, సామాజిక వ్యవస్థను ప్రతిబింబిస్తుంది; ఆధునిక చట్టం, విలువలు భిన్నమైనవి. దీనితో ద్రవ్య శుద్ధి ప్రకరణం ముగుస్తుంది.</Explanation>
         <Topic key="purity">Purity and food</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="रथ्याकर्दमतोयानि" type="सुबन्त" base="रथ्याकर्दमतोय" linga="नपुं" vibhakti="प्रथमा" vachana="बहु" karaka="कर्ता" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -9227,8 +9289,10 @@
         <Padartha lang="hi" source="ai-draft">ब्रह्मा = ब्रह्मा ने; तपः तप्त्वा = तप करके; वेदगुप्तये = वेद की रक्षा के लिए; पितृदेवानाम् तृप्त्यर्थम् = पितरों और देवताओं की तृप्ति के लिए; धर्मसंरक्षणाय च = और धर्म की रक्षा के लिए; ब्राह्मणान् असृजत् = ब्राह्मणों को रचा</Padartha>
         <Meaning lang="hi" source="ai-draft">ब्रह्मा ने तप करके वेद की रक्षा, पितरों और देवताओं की तृप्ति और धर्म की रक्षा के लिए ब्राह्मणों की रचना की।</Meaning>
         <Meaning lang="en" source="ai-draft">Brahmā, having performed austerity, created the Brāhmaṇas to guard the Veda, to satisfy the ancestors and gods, and to protect dharma.</Meaning>
+        <Meaning lang="te" source="ai-draft">బ్రహ్మ తపస్సు చేసి వేదరక్షణ కోసం, పితరులు, దేవతల తృప్తి కోసం, ధర్మరక్షణ కోసం బ్రాహ్మణులను సృష్టించాడు.</Meaning>
         <Explanation lang="hi" source="ai-draft">दान प्रकरण का आरम्भ: दान के पात्र (ब्राह्मण) की भूमिका का पौराणिक आधार। ग्रन्थ दान का ‘पात्र’ मुख्यतः विद्या, तप और सदाचार से युक्त ब्राह्मण को मानता है — यह ग्रन्थ-काल की दृष्टि है।</Explanation>
         <Explanation lang="en" source="ai-draft">The section on gifts begins with a mythic basis for the role of the recipient (the Brāhmaṇa). The text treats the worthy recipient (pātra) mainly as a Brāhmaṇa with learning, austerity and good conduct — the view of its time.</Explanation>
+        <Explanation lang="te" source="ai-draft">దాన ప్రకరణం దాన గ్రహీత (బ్రాహ్మణుని) పాత్రకు పౌరాణిక ఆధారంతో ప్రారంభమవుతుంది. గ్రంథం యోగ్య దాన గ్రహీత (పాత్రం)ను ప్రధానంగా విద్య, తపస్సు, సదాచారం గల బ్రాహ్మణునిగా పరిగణిస్తుంది — అది ఆ కాలపు దృక్పథం.</Explanation>
         <Topic key="ethics">Social ethics and charity</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="तपः" type="सुबन्त" base="तपस्" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" note="तपस् को ‘तप्’ क्रिया का सजातीय कर्म।" />
@@ -9272,8 +9336,10 @@
         <Padartha lang="hi" source="ai-draft">विप्राः = ब्राह्मण; सर्वस्य प्रभवः = सब (के धर्म) के मूल (हैं); श्रुताध्ययनशीलिनः = वेद पढ़ने में लगे रहने वाले (श्रेष्ठ); तेभ्यः क्रियापराः = उनसे (वेद-विहित) कर्म में तत्पर; तेभ्यः अपि अध्यात्मवित्तमाः = उनसे भी आत्मज्ञानियों में श्रेष्ठ; श्रेष्ठाः = श्रेष्ठ (हैं)</Padartha>
         <Meaning lang="hi" source="ai-draft">ब्राह्मण सबके मूल हैं; उनमें वेद पढ़ने वाले श्रेष्ठ, उनसे कर्म में तत्पर श्रेष्ठ, और उनसे भी आत्मज्ञानी सर्वश्रेष्ठ हैं।</Meaning>
         <Meaning lang="en" source="ai-draft">Brāhmaṇas are the source of all; among them those devoted to Vedic study are superior, those intent on rites more so, and those who best know the self are best of all.</Meaning>
+        <Meaning lang="te" source="ai-draft">బ్రాహ్మణులు అందరికీ మూలం; వారిలో వేదాధ్యయన నిరతులు శ్రేష్ఠులు, కర్మనిష్ఠులు ఇంకా శ్రేష్ఠులు, ఆత్మవేత్తలు అందరిలో ఉత్తములు.</Meaning>
         <Explanation lang="hi" source="ai-draft">दान-पात्रों का क्रम: अध्ययन &lt; कर्म &lt; आत्मज्ञान। ग्रन्थ दान का ‘पात्र’ मुख्यतः विद्या, तप और सदाचार से युक्त ब्राह्मण को मानता है — यह ग्रन्थ-काल की दृष्टि है।</Explanation>
         <Explanation lang="en" source="ai-draft">A ranking of worthy recipients: study &lt; ritual practice &lt; knowledge of the self. The text treats the worthy recipient (pātra) mainly as a Brāhmaṇa with learning, austerity and good conduct — the view of its time.</Explanation>
+        <Explanation lang="te" source="ai-draft">యోగ్య గ్రహీతల ర్యాంకింగ్: అధ్యయనం &lt; కర్మాచరణం &lt; ఆత్మజ్ఞానం. గ్రంథం యోగ్య దాన గ్రహీత (పాత్రం)ను ప్రధానంగా విద్య, తపస్సు, సదాచారం గల బ్రాహ్మణునిగా పరిగణిస్తుంది — అది ఆ కాలపు దృక్పథం.</Explanation>
         <Topic key="ethics">Social ethics and charity</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="सर्वस्य" type="सुबन्त (सर्वनाम)" base="सर्व" linga="नपुं" vibhakti="षष्ठी" vachana="एक" karaka="सम्बन्ध" sutra="षष्ठी शेषे (२.३.५०)" />
@@ -9322,8 +9388,10 @@
         <Padartha lang="hi" source="ai-draft">केवलया विद्यया = केवल विद्या से; तपसा वा अपि = या केवल तप से; पात्रता न = (दान की) पात्रता नहीं (होती); यत्र = जिसमें; वृत्तम् = सदाचार; इमे उभे च = और ये दोनों (विद्या और तप) हों; तत् हि पात्रम् प्रकीर्तितम् = वही पात्र कहा गया है</Padartha>
         <Meaning lang="hi" source="ai-draft">केवल विद्या से या केवल तप से (दान की) पात्रता नहीं होती; जिसमें सदाचार और ये दोनों (विद्या-तप) हों, वही पात्र कहा गया है।</Meaning>
         <Meaning lang="en" source="ai-draft">Worthiness to receive gifts comes neither from learning alone nor from austerity alone; one in whom there is good conduct and both of these is called a worthy recipient.</Meaning>
+        <Meaning lang="te" source="ai-draft">దానం స్వీకరించే యోగ్యత విద్యతో మాత్రమే గానీ తపస్సుతో మాత్రమే గానీ రాదు; సదాచారం, ఈ రెండూ గలవాడే పాత్రం అని చెప్పబడ్డాడు.</Meaning>
         <Explanation lang="hi" source="ai-draft">पात्रता की कसौटी: विद्या + तप + सदाचार — तीनों साथ।</Explanation>
         <Explanation lang="en" source="ai-draft">The test of worthiness: learning, austerity and good conduct together.</Explanation>
+        <Explanation lang="te" source="ai-draft">యోగ్యత పరీక్ష: విద్య, తపస్సు, సదాచారం కలిసి.</Explanation>
         <Topic key="ethics">Social ethics and charity</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="न" type="अव्यय" base="न" karaka="निषेध" />
@@ -9369,8 +9437,10 @@
         <Padartha lang="hi" source="ai-draft">गोभूतिलहिरण्यादि = गाय, भूमि, तिल, सोना आदि; अर्चितम् = (पात्र का) आदर करके; पात्रे दातव्यम् = योग्य पात्र को देना चाहिए; आत्मनः श्रेयः इच्छता = अपना कल्याण चाहने वाले; विदुषा = विद्वान् को; अपात्रे किंचित् न = अपात्र को कुछ भी नहीं (देना चाहिए)</Padartha>
         <Meaning lang="hi" source="ai-draft">गाय, भूमि, तिल, सोना आदि आदरपूर्वक योग्य पात्र को देना चाहिए; अपना कल्याण चाहने वाला विद्वान् अपात्र को कुछ भी न दे।</Meaning>
         <Meaning lang="en" source="ai-draft">Cows, land, sesame, gold and the like should be given with honour to a worthy recipient; a wise man who seeks his own good should give nothing to an unworthy one.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఆవులు, భూమి, నువ్వులు, బంగారం మొదలైనవి పాత్రునికి గౌరవంగా ఇవ్వాలి; తన హితం కోరే బుద్ధిమంతుడు అపాత్రునికి ఏమీ ఇవ్వకూడదు.</Meaning>
         <Explanation lang="hi" source="ai-draft">दान का मूल नियम — पात्र को, आदर से; अपात्र को नहीं।</Explanation>
         <Explanation lang="en" source="ai-draft">The basic rule of giving: to the worthy, with respect; not to the unworthy.</Explanation>
+        <Explanation lang="te" source="ai-draft">దాన ప్రాథమిక నియమం: యోగ్యునికి, గౌరవంతో; అయోగ్యునికి కాదు.</Explanation>
         <Topic key="ethics">Social ethics and charity</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="गोभूतिलहिरण्यादि" type="सुबन्त" base="गोभूतिलहिरण्यादि" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य (कृत्य-योग में)" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -9417,8 +9487,10 @@
         <Padartha lang="hi" source="ai-draft">विद्यातपोभ्याम् हीनेन तु = विद्या और तप से रहित (व्यक्ति) द्वारा तो; प्रतिग्रहः न ग्राह्यः = दान नहीं लेना चाहिए; गृह्णन् = (दान) लेता हुआ; प्रदातारम् = देने वाले को; आत्मानम् एव च = और अपने आप को भी; अधः नयति = नीचे गिराता है</Padartha>
         <Meaning lang="hi" source="ai-draft">विद्या और तप से रहित व्यक्ति को दान नहीं लेना चाहिए; (ऐसा व्यक्ति) दान लेकर देने वाले को और अपने को भी नीचे गिराता है।</Meaning>
         <Meaning lang="en" source="ai-draft">One lacking learning and austerity should not accept gifts; accepting them, he drags down both the giver and himself.</Meaning>
+        <Meaning lang="te" source="ai-draft">విద్య, తపస్సు లేనివాడు దానం స్వీకరించకూడదు; స్వీకరిస్తే దాతను, తనను ఇద్దరినీ కిందికి లాగుతాడు.</Meaning>
         <Explanation lang="hi" source="ai-draft">पात्रता का उल्टा पक्ष: अयोग्य का दान लेना दोनों के लिए हानिकारक।</Explanation>
         <Explanation lang="en" source="ai-draft">The other side of worthiness: an unworthy person accepting gifts harms both parties.</Explanation>
+        <Explanation lang="te" source="ai-draft">యోగ్యత యొక్క మరో వైపు: అయోగ్యుడు దానం స్వీకరిస్తే ఇరువురికీ హాని.</Explanation>
         <Topic key="ethics">Social ethics and charity</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="विद्यातपोभ्याम्" type="सुबन्त" base="विद्यातपस्" linga="नपुं" vibhakti="तृतीया" vachana="द्वि" karaka="करण (हीन के योग में)" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
@@ -9461,8 +9533,10 @@
         <Padartha lang="hi" source="ai-draft">प्रत्यहम् = प्रतिदिन; पात्रे दातव्यम् = पात्र को देना चाहिए; निमित्तेषु विशेषतः = विशेष अवसरों पर विशेष रूप से; याचितेन अपि = माँगे जाने पर भी; स्वशक्तितः = अपनी शक्ति के अनुसार; श्रद्धापूतम् दातव्यम् = श्रद्धा से पवित्र (दान) देना चाहिए</Padartha>
         <Meaning lang="hi" source="ai-draft">प्रतिदिन पात्र को दान देना चाहिए, विशेष अवसरों पर विशेष रूप से; और माँगे जाने पर भी अपनी शक्ति के अनुसार श्रद्धा से देना चाहिए।</Meaning>
         <Meaning lang="en" source="ai-draft">One should give to a worthy recipient every day, and especially on special occasions; and when asked, one should give with faith according to one's means.</Meaning>
+        <Meaning lang="te" source="ai-draft">పాత్రునికి ప్రతిరోజు, ముఖ్యంగా ప్రత్యేక సందర్భాలలో ఇవ్వాలి; అడిగినప్పుడు శ్రద్ధతో శక్తి మేరకు ఇవ్వాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">दान की नियमितता और श्रद्धा पर बल; शक्ति के अनुसार — अपनी सामर्थ्य से अधिक नहीं।</Explanation>
         <Explanation lang="en" source="ai-draft">Emphasis on regular giving with faith, according to one's means — not beyond them.</Explanation>
+        <Explanation lang="te" source="ai-draft">శ్రద్ధతో, శక్తి మేరకు — దానికి మించి కాదు — క్రమబద్ధ దానానికి ప్రాధాన్యం.</Explanation>
         <Topic key="ethics">Social ethics and charity</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="दातव्यम्" type="कृदन्त" base="दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pratyaya="तव्य" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विधेय" sutra="तव्यत्तव्यानीयरः (३.१.९६)" />
@@ -9505,8 +9579,10 @@
         <Padartha lang="hi" source="ai-draft">हेमशृङ्गी = सोने से मढ़े सींगों वाली; रौप्यैः शफैः = चाँदी (से मढ़े) खुरों से युक्त; सुशीला = सीधी; वस्त्रसंयुता = वस्त्र ओढ़ाई हुई; सकांस्यपात्रा = काँसे के (दोहन-) पात्र सहित; क्षीरिणी = दूध देने वाली; गौः = गाय; सदक्षिणा = दक्षिणा सहित; दातव्या = देनी चाहिए</Padartha>
         <Meaning lang="hi" source="ai-draft">सोने से मढ़े सींग और चाँदी से मढ़े खुरों वाली, सीधी, वस्त्र ओढ़ाई हुई, काँसे के दोहन-पात्र सहित, दूध देने वाली गाय दक्षिणा के साथ देनी चाहिए।</Meaning>
         <Meaning lang="en" source="ai-draft">A milch cow, gentle, with horns covered in gold and hooves in silver, draped with cloth, with a bronze milking pail, should be given together with a fee.</Meaning>
+        <Meaning lang="te" source="ai-draft">పాలిచ్చే, సాధువైన, కొమ్ములకు బంగారం, గిట్టలకు వెండి తొడిగిన, వస్త్రం కప్పిన ఆవును కంచు పాలపాత్రతో దక్షిణతో కలిపి ఇవ్వాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">गोदान की विधि।</Explanation>
         <Explanation lang="en" source="ai-draft">How a cow is to be given.</Explanation>
+        <Explanation lang="te" source="ai-draft">ఆవును ఎలా దానం చేయాలి.</Explanation>
         <Topic key="ethics">Social ethics and charity</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="हेमशृङ्गी" type="सुबन्त" base="हेमशृङ्गी" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (गौः)" note="स्वाङ्गाच्चोपसर्जनादसंयोगोपधात् (४.१.५४) — ङीष्।" />
@@ -9553,8 +9629,10 @@
         <Padartha lang="hi" source="ai-draft">अस्याः दाता = इस (गाय) का दाता; रोमसम्मितान् वत्सरान् = (गाय के) रोमों के बराबर वर्षों तक; स्वर्गम् आप्नोति = स्वर्ग प्राप्त करता है; कपिला चेत् = यदि (वह) कपिला (भूरी) गाय हो; भूयः च = तो और अधिक; आसप्तमम् कुलम् तारयति = सात पीढ़ियों तक कुल को तारती है</Padartha>
         <Meaning lang="hi" source="ai-draft">इस गाय का दाता उसके रोमों के बराबर वर्षों तक स्वर्ग पाता है; और यदि गाय कपिला (भूरी) हो, तो वह सात पीढ़ियों तक कुल को तार देती है।</Meaning>
         <Meaning lang="en" source="ai-draft">The giver of such a cow attains heaven for as many years as it has hairs; and if it is a tawny (kapilā) cow, it also saves his family to the seventh generation.</Meaning>
+        <Meaning lang="te" source="ai-draft">అలాంటి ఆవును ఇచ్చేవాడు దానికి ఎన్ని రోమాలు ఉన్నాయో అన్ని సంవత్సరాలు స్వర్గాన్ని పొందుతాడు; అది కపిల (గోధుమ రంగు) ఆవైతే ఏడు తరాల వరకు అతని కుటుంబాన్ని కూడా తరింపజేస్తుంది.</Meaning>
         <Explanation lang="hi" source="ai-draft">गोदान का फल — फलश्रुति (प्रशंसा-वचन)।</Explanation>
         <Explanation lang="en" source="ai-draft">The reward of giving a cow — a statement of merit (phalaśruti).</Explanation>
+        <Explanation lang="te" source="ai-draft">గోదాన ఫలం — ఫలశ్రుతి.</Explanation>
         <Topic key="ethics">Social ethics and charity</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="दाता" type="सुबन्त" base="दातृ" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="कर्ता" sutra="ण्वुल्तृचौ (३.१.१३३)" />
@@ -9599,8 +9677,10 @@
         <Padartha lang="hi" source="ai-draft">पूर्वेण विधिना = पहले कही विधि से; उभयतोमुखीम् = दोनों ओर मुख वाली (ब्याती हुई) गाय को; ददत् = देता हुआ; अस्याः दाता = इसका दाता; सवत्सारोमतुल्यानि युगानि = बछड़े सहित (गाय के) रोमों के बराबर युगों तक; स्वर्गम् आप्नोति = स्वर्ग पाता है</Padartha>
         <Meaning lang="hi" source="ai-draft">पहले कही विधि से ब्याती हुई (दोनों ओर मुख वाली) गाय का दान करने वाला, बछड़े सहित गाय के रोमों के बराबर युगों तक स्वर्ग पाता है।</Meaning>
         <Meaning lang="en" source="ai-draft">One who, by the rule given above, gives a cow while it is calving (‘facing both ways’) attains heaven for as many ages as there are hairs on the cow and calf.</Meaning>
+        <Meaning lang="te" source="ai-draft">పై విధి ప్రకారం ఈనుతున్న (‘ఉభయతోముఖి’) ఆవును ఇచ్చేవాడు ఆవు, దూడల రోమాలు ఎన్ని ఉన్నాయో అన్ని యుగాలు స్వర్గాన్ని పొందుతాడు.</Meaning>
         <Explanation lang="hi" source="ai-draft">‘उभयतोमुखी’ — ब्याते समय जब बछड़े का मुख बाहर दिखे; ऐसी गाय का दान विशेष फलदायी माना गया (देखें १.२०७)।</Explanation>
         <Explanation lang="en" source="ai-draft">‘Ubhayatomukhī’: a cow at the moment of calving, when the calf's head is visible; giving such a cow is held especially meritorious (see 1.207).</Explanation>
+        <Explanation lang="te" source="ai-draft">‘ఉభయతోముఖి’: ఈనే క్షణంలో, దూడ తల కనిపించేటప్పుడు ఆవు; అలాంటి ఆవు దానం విశేష పుణ్యప్రదం (1.207 చూడండి).</Explanation>
         <Topic key="ethics">Social ethics and charity</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="सवत्सारोमतुल्यानि" type="सुबन्त" base="सवत्सारोमतुल्य" linga="नपुं" vibhakti="द्वितीया" vachana="बहु" karaka="विशेषण (युगानि)" />
@@ -9650,8 +9730,10 @@
         <Padartha lang="hi" source="ai-draft">यावत् = जब तक; वत्सस्य द्वौ पादौ मुखम् च = बछड़े के दो पैर और मुख; योन्याम् दृश्यते = योनि में दिखाई देता है; यावत् गर्भम् न मुञ्चति = जब तक (गाय) गर्भ को पूरा बाहर नहीं निकालती; तावत् = तब तक; गौः पृथिवी ज्ञेया = गाय पृथ्वी (के समान) जाननी चाहिए</Padartha>
         <Meaning lang="hi" source="ai-draft">जब तक बछड़े के दो पैर और मुख योनि में दिखाई देते हैं और गाय गर्भ को पूरा बाहर नहीं निकालती, तब तक गाय को पृथ्वी (के समान) जानना चाहिए।</Meaning>
         <Meaning lang="en" source="ai-draft">As long as the calf's two feet and head are seen in the womb and the cow has not yet delivered it, so long the cow is to be regarded as the Earth itself.</Meaning>
+        <Meaning lang="te" source="ai-draft">దూడ రెండు కాళ్ళు, తల గర్భం నుండి కనిపిస్తూ, ఆవు ఇంకా ప్రసవించనంత వరకు ఆ ఆవును భూమిగానే భావించాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">१.२०६ की ‘उभयतोमुखी’ गाय की व्याख्या: उस क्षण का दान पृथ्वी-दान के समान।</Explanation>
         <Explanation lang="en" source="ai-draft">Explains the ‘ubhayatomukhī’ cow of 1.206: a gift at that moment equals a gift of the Earth.</Explanation>
+        <Explanation lang="te" source="ai-draft">1.206లోని ‘ఉభయతోముఖి’ ఆవును వివరిస్తుంది: ఆ క్షణంలో దానం భూదానంతో సమానం.</Explanation>
         <Topic key="ethics">Social ethics and charity</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="यावत्" type="अव्यय" base="यावत्" karaka="काल-परिमाण" />
@@ -9700,8 +9782,10 @@
         <Padartha lang="hi" source="ai-draft">अरोगाम् = नीरोग; अपरिक्लिष्टाम् = कष्ट में न पड़ी (दुबली नहीं); धेनुम् अधेनुम् एव वा = दूध देने वाली या न देने वाली; गाम् = गाय को; यथाकथंचित् दत्त्वा = किसी भी प्रकार देकर; दाता स्वर्गे महीयते = दाता स्वर्ग में सम्मानित होता है</Padartha>
         <Meaning lang="hi" source="ai-draft">नीरोग और स्वस्थ गाय — चाहे दूध देने वाली हो या न हो — किसी भी प्रकार (बिना पूरी विधि के भी) देकर दाता स्वर्ग में सम्मानित होता है।</Meaning>
         <Meaning lang="en" source="ai-draft">Having given a cow in any manner — milch or not — provided it is healthy and not ill-treated, the giver is honoured in heaven.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఏ విధంగానైనా — పాలిచ్చేది అయినా కాకపోయినా — ఆరోగ్యంగా, హింసించబడకుండా ఉన్న ఆవును ఇచ్చేవాడు స్వర్గంలో గౌరవించబడతాడు.</Meaning>
         <Explanation lang="hi" source="ai-draft">पूर्ण विधि न हो सके तब भी गोदान का फल; शर्त — गाय स्वस्थ हो।</Explanation>
         <Explanation lang="en" source="ai-draft">Even without the full rite, giving a cow brings merit — provided the cow is healthy.</Explanation>
+        <Explanation lang="te" source="ai-draft">పూర్తి విధి లేకపోయినా గోదానం పుణ్యప్రదం — ఆవు ఆరోగ్యంగా ఉంటే.</Explanation>
         <Topic key="ethics">Social ethics and charity</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="यथाकथंचित्" type="अव्यय" base="यथाकथंचित्" karaka="प्रकार" />
@@ -9743,8 +9827,10 @@
         <Padartha lang="hi" source="ai-draft">श्रान्तसंवाहनम् = थके हुए के पैर दबाना; रोगिपरिचर्या = रोगी की सेवा; सुरार्चनम् = देव-पूजा; पादशौचम् = (अतिथि के) पैर धुलाना; द्विजोच्छिष्टमार्जनम् = ब्राह्मण के जूठे स्थान की सफाई; गोप्रदानवत् = गोदान के समान (फलदायी है)</Padartha>
         <Meaning lang="hi" source="ai-draft">थके हुए की सेवा (पैर दबाना), रोगी की परिचर्या, देव-पूजा, (अतिथि के) पैर धुलाना और ब्राह्मण के भोजन के बाद जूठा स्थान साफ करना — ये गोदान के समान (फलदायी) हैं।</Meaning>
         <Meaning lang="en" source="ai-draft">Massaging the weary, nursing the sick, worshipping the gods, washing (a guest's) feet and cleaning up after a Brāhmaṇa has eaten are equal (in merit) to the gift of a cow.</Meaning>
+        <Meaning lang="te" source="ai-draft">అలసినవారికి మర్దన, రోగుల సేవ, దేవపూజ, (అతిథి) పాదప్రక్షాళన, బ్రాహ్మణుడు భోజనం చేసిన తరువాత శుభ్రపరచడం — ఇవి (పుణ్యంలో) గోదానంతో సమానం.</Meaning>
         <Explanation lang="hi" source="ai-draft">सेवा-कार्य को दान के समान फलदायी माना गया — जो धन से दान न कर सके, वह सेवा से कर सकता है।</Explanation>
         <Explanation lang="en" source="ai-draft">Acts of service are held equal in merit to a gift — one who cannot give wealth can give service.</Explanation>
+        <Explanation lang="te" source="ai-draft">సేవా కర్మలు దానంతో సమాన పుణ్యప్రదంగా పరిగణించబడ్డాయి — ధనం ఇవ్వలేనివాడు సేవను ఇవ్వగలడు.</Explanation>
         <Topic key="ethics">Social ethics and charity</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="श्रान्तसंवाहनम्" type="सुबन्त" base="श्रान्तसंवाहन" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -9783,8 +9869,10 @@
         <Padartha lang="hi" source="ai-draft">भूदीपान् च = भूमि और दीपक; अन्नवस्त्राम्भस्तिलसर्पिःप्रतिश्रयान् = अन्न, वस्त्र, जल, तिल, घी और आश्रय (धर्मशाला); नैवेशिकम् = विवाह (घर बसाने) के लिए सामग्री; स्वर्णधुर्यम् = सोना और (गाड़ी में जुतने वाला) बैल; दत्त्वा = देकर; स्वर्गे महीयते = स्वर्ग में सम्मानित होता है</Padartha>
         <Meaning lang="hi" source="ai-draft">भूमि, दीपक, अन्न, वस्त्र, जल, तिल, घी, आश्रय-स्थान, विवाह (घर बसाने) की सामग्री, सोना और बैल देकर (मनुष्य) स्वर्ग में सम्मानित होता है।</Meaning>
         <Meaning lang="en" source="ai-draft">Having given land, lamps, food, clothes, water, sesame, ghee, shelter, the means of setting up a household, gold and a draught ox, one is honoured in heaven.</Meaning>
+        <Meaning lang="te" source="ai-draft">భూమి, దీపాలు, అన్నం, వస్త్రాలు, నీరు, నువ్వులు, నెయ్యి, ఆశ్రయం, గృహస్థాపన సాధనాలు, బంగారం, బండి ఎద్దును ఇచ్చి స్వర్గంలో గౌరవించబడతాడు.</Meaning>
         <Explanation lang="hi" source="ai-draft">दान-योग्य वस्तुओं की सूची। ‘नैवेशिक’ — गृहस्थी बसाने (विवाह) में सहायता।</Explanation>
         <Explanation lang="en" source="ai-draft">A list of things worth giving. ‘Naiveśika’: help in setting up a household (marriage).</Explanation>
+        <Explanation lang="te" source="ai-draft">దానయోగ్య వస్తువుల జాబితా. ‘నైవేశికం’: గృహస్థాపన (వివాహం)కు సహాయం.</Explanation>
         <Topic key="ethics">Social ethics and charity</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="भूदीपान्" type="सुबन्त" base="भूदीप" linga="पुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
@@ -9824,8 +9912,10 @@
         <Padartha lang="hi" source="ai-draft">गृहधान्याभयोपानच्छत्रमाल्यानुलेपनम् = घर, अनाज, अभय (सुरक्षा), जूते, छाता, माला और चन्दन-लेप; यानम् = सवारी; वृक्षम् = वृक्ष; प्रियम् = प्रिय वस्तु; शय्याम् = शय्या; दत्त्वा = देकर; अत्यन्तम् सुखी भवेत् = अत्यन्त सुखी होता है</Padartha>
         <Meaning lang="hi" source="ai-draft">घर, अनाज, अभय (सुरक्षा का वचन), जूते, छाता, माला, चन्दन-लेप, सवारी, वृक्ष, (अपनी) प्रिय वस्तु और शय्या देकर (मनुष्य) अत्यन्त सुखी होता है।</Meaning>
         <Meaning lang="en" source="ai-draft">Having given a house, grain, protection (abhaya), shoes, an umbrella, garlands, unguents, a vehicle, a tree, something one holds dear, or a bed, one becomes exceedingly happy.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఇల్లు, ధాన్యం, అభయం (రక్షణ), చెప్పులు, గొడుగు, మాలలు, లేపనాలు, వాహనం, చెట్టు, తనకు ప్రియమైనది, లేదా పడకను ఇచ్చి అత్యంత సుఖవంతుడవుతాడు.</Meaning>
         <Explanation lang="hi" source="ai-draft">‘अभय-दान’ (किसी को सुरक्षा देना) भी दान माना गया।</Explanation>
         <Explanation lang="en" source="ai-draft">‘Abhaya-dāna’, giving someone protection, also counts as a gift.</Explanation>
+        <Explanation lang="te" source="ai-draft">‘అభయదానం’ — ఒకరికి రక్షణ ఇవ్వడం — కూడా దానంగా లెక్కించబడుతుంది.</Explanation>
         <Topic key="ethics">Social ethics and charity</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="गृहधान्याभयोपानच्छत्रमाल्यानुलेपनम्" type="सुबन्त" base="गृहधान्याभयोपानच्छत्रमाल्यानुलेपन" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" note="समाहार द्वन्द्व — एकवचन।" />
@@ -9866,8 +9956,10 @@
         <Padartha lang="hi" source="ai-draft">यतः = क्योंकि; सर्वधर्ममयम् ब्रह्म = सब धर्मों से युक्त ब्रह्म (वेद); प्रदानेभ्यः अधिकम् = (सब) दानों से बढ़कर (है); तत् ददत् = उसे (पढ़ाकर) देने वाला; अविच्युतम् ब्रह्मलोकम् = अविनाशी ब्रह्मलोक को; समवाप्नोति = प्राप्त करता है</Padartha>
         <Meaning lang="hi" source="ai-draft">क्योंकि सब धर्मों से युक्त वेद (का ज्ञान) सब दानों से बढ़कर है, इसलिए उसे (शिष्य को पढ़ाकर) देने वाला अविनाशी ब्रह्मलोक प्राप्त करता है।</Meaning>
         <Meaning lang="en" source="ai-draft">Since the Veda, which contains all dharma, surpasses all gifts, one who gives it (by teaching) attains the imperishable world of Brahman.</Meaning>
+        <Meaning lang="te" source="ai-draft">సర్వ ధర్మాలను కలిగిన వేదం అన్ని దానాలను మించినది కాబట్టి, దానిని (బోధనతో) ఇచ్చేవాడు అక్షయమైన బ్రహ్మలోకాన్ని పొందుతాడు.</Meaning>
         <Explanation lang="hi" source="ai-draft">विद्या-दान (वेद पढ़ाना) सबसे श्रेष्ठ दान।</Explanation>
         <Explanation lang="en" source="ai-draft">The gift of knowledge (teaching the Veda) is the highest gift.</Explanation>
+        <Explanation lang="te" source="ai-draft">విద్యాదానం (వేద బోధన) అత్యున్నత దానం.</Explanation>
         <Topic key="ethics">Social ethics and charity</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="सर्वधर्ममयम्" type="सुबन्त" base="सर्वधर्ममय" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (ब्रह्म)" note="मयट् प्राचुर्य-अर्थ में (तत्प्रकृतवचने मयट्, ५.४.२१)।" />
@@ -9913,8 +10005,10 @@
         <Padartha lang="hi" source="ai-draft">यः = जो; प्रतिग्रहसमर्थः अपि = दान लेने में समर्थ (योग्य) होकर भी; प्रतिग्रहम् न आदत्ते = दान नहीं लेता; दानशीलानाम् ये लोकाः = दानशील लोगों के जो लोक (हैं); सः तान् पुष्कलान् आप्नोति = वह उन विपुल लोकों को पाता है</Padartha>
         <Meaning lang="hi" source="ai-draft">जो दान लेने के योग्य होकर भी दान नहीं लेता, वह उन विपुल लोकों को पाता है जो दानशील लोगों को मिलते हैं।</Meaning>
         <Meaning lang="en" source="ai-draft">One who, though qualified to accept gifts, does not accept them, attains the abundant worlds that belong to generous givers.</Meaning>
+        <Meaning lang="te" source="ai-draft">దానం స్వీకరించే అర్హత ఉన్నా స్వీకరించనివాడు ఉదార దాతలకు చెందిన సమృద్ధ లోకాలను పొందుతాడు.</Meaning>
         <Explanation lang="hi" source="ai-draft">दान न लेना भी दान देने के समान पुण्य — संयम की प्रशंसा।</Explanation>
         <Explanation lang="en" source="ai-draft">Declining gifts is as meritorious as giving them — praise of restraint.</Explanation>
+        <Explanation lang="te" source="ai-draft">దానాన్ని తిరస్కరించడం దానం చేసినంత పుణ్యప్రదం — సంయమానికి ప్రశంస.</Explanation>
         <Topic key="ethics">Social ethics and charity</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="प्रतिग्रहसमर्थः" type="सुबन्त" base="प्रतिग्रहसमर्थ" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="विशेषण (यः)" />
@@ -9967,8 +10061,10 @@
         <Padartha lang="hi" source="ai-draft">कुशाः = कुश; शाकम् = साग; पयः = दूध; मत्स्याः = मछलियाँ; गन्धाः = सुगन्धित द्रव्य; पुष्पम् = फूल; दधि = दही; क्षितिः = भूमि; मांसम् = मांस; शय्या = शय्या; आसनम् = आसन; धानाः = भुने जौ; वारि च = और जल; न प्रत्याख्येयम् = (बिना माँगे मिलें तो) अस्वीकार नहीं करना चाहिए</Padartha>
         <Meaning lang="hi" source="ai-draft">कुश, साग, दूध, मछली, सुगन्ध, फूल, दही, भूमि, मांस, शय्या, आसन, भुने जौ और जल — (बिना माँगे मिलने पर) इन्हें अस्वीकार नहीं करना चाहिए।</Meaning>
         <Meaning lang="en" source="ai-draft">Kuśa grass, vegetables, milk, fish, perfumes, flowers, curds, land, meat, a bed, a seat, parched grain and water should not be refused (when offered).</Meaning>
+        <Meaning lang="te" source="ai-draft">దర్భలు, కూరగాయలు, పాలు, చేపలు, సుగంధాలు, పూలు, పెరుగు, భూమి, మాంసం, పడక, ఆసనం, పేలాలు, నీరు — (ఇచ్చినప్పుడు) తిరస్కరించకూడదు.</Meaning>
         <Explanation lang="hi" source="ai-draft">कुछ साधारण वस्तुएँ बिना माँगे मिलें तो लेने में दोष नहीं। मूल पाठ में ‘प्रत्याखेयं’ छपा है; पदच्छेद ‘प्रत्याख्येयम्’ के अनुसार है।</Explanation>
         <Explanation lang="en" source="ai-draft">Ordinary things offered unasked may be accepted without fault. The text reads ‘pratyākheyaṃ’; the word split follows ‘pratyākhyeyam’.</Explanation>
+        <Explanation lang="te" source="ai-draft">అడగకుండా ఇచ్చిన సాధారణ వస్తువులను దోషం లేకుండా స్వీకరించవచ్చు. మూలంలో ‘ప్రత్యాఖేయం’ ఉంది; పదవిభాగం ‘ప్రత్యాఖ్యేయమ్’ను అనుసరిస్తుంది.</Explanation>
         <Topic key="ethics">Social ethics and charity</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="कुशाः" type="सुबन्त" base="कुश" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -10010,8 +10106,10 @@
         <Padartha lang="hi" source="ai-draft">अयाचिताहृतम् = बिना माँगे लाया गया (दान); दुष्कृतकर्मणः अपि = पाप-कर्म करने वाले से भी; ग्राह्यम् = ग्रहण करने योग्य (है); कुलटाषण्ढपतितेभ्यः = कुलटा, नपुंसक और पतित से; तथा द्विषः = तथा शत्रु से; अन्यत्र = छोड़कर</Padartha>
         <Meaning lang="hi" source="ai-draft">बिना माँगे लाया गया दान पापी से भी लिया जा सकता है; पर कुलटा स्त्री, नपुंसक, पतित और शत्रु से नहीं।</Meaning>
         <Meaning lang="en" source="ai-draft">What is brought unasked may be accepted even from a wrongdoer — except from an unchaste woman, a eunuch, an outcaste or an enemy.</Meaning>
+        <Meaning lang="te" source="ai-draft">అడగకుండా తెచ్చినదాన్ని దుష్కర్మి నుండి కూడా స్వీకరించవచ్చు — వ్యభిచారిణి, నపుంసకుడు, పతితుడు, శత్రువు నుండి తప్ప.</Meaning>
         <Explanation lang="hi" source="ai-draft">अयाचित दान लेने का नियम और उसके अपवाद। यह श्लोक ग्रन्थ-काल की सामाजिक व्यवस्था का वर्णन करता है; आधुनिक विधि इससे भिन्न है।</Explanation>
         <Explanation lang="en" source="ai-draft">The rule on accepting unsolicited gifts and its exceptions. The verse describes the social order of its own time; modern law is different.</Explanation>
+        <Explanation lang="te" source="ai-draft">అడగని దానాలను స్వీకరించే నియమం, దాని మినహాయింపులు. ఈ శ్లోకం దాని కాలపు సామాజిక వ్యవస్థను వివరిస్తుంది; ఆధునిక చట్టం భిన్నమైనది.</Explanation>
         <Topic key="ethics">Social ethics and charity</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="अयाचिताहृतम्" type="सुबन्त" base="अयाचिताहृत" linga="नपुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -10051,8 +10149,10 @@
         <Padartha lang="hi" source="ai-draft">देवातिथ्यर्चनकृते = देवताओं और अतिथियों की पूजा के लिए; गुरुभृत्यार्थम् एव वा = या गुरु और आश्रितों (के पालन) के लिए; आत्मवृत्त्यर्थम् एव च = और अपनी जीविका के लिए भी; सर्वतः = सबसे; प्रतिगृह्णीयात् = (दान) ले सकता है</Padartha>
         <Meaning lang="hi" source="ai-draft">देवताओं और अतिथियों की पूजा के लिए, गुरु और आश्रितों के पालन के लिए, अथवा अपनी जीविका के लिए (आवश्यकता होने पर) सबसे दान लिया जा सकता है।</Meaning>
         <Meaning lang="en" source="ai-draft">For worshipping gods and guests, for supporting one's teacher and dependants, or for one's own livelihood, one may accept gifts from anyone.</Meaning>
+        <Meaning lang="te" source="ai-draft">దేవతలు, అతిథుల పూజ కోసం, గురువు, ఆశ్రితుల పోషణ కోసం, లేదా తన జీవనోపాధి కోసం ఎవరి నుండైనా దానం స్వీకరించవచ్చు.</Meaning>
         <Explanation lang="hi" source="ai-draft">आपत्ति या आवश्यकता में दान लेने के नियमों में ढील — दान प्रकरण का समापन।</Explanation>
         <Explanation lang="en" source="ai-draft">In need, the rules on accepting gifts are relaxed — the section on gifts ends here.</Explanation>
+        <Explanation lang="te" source="ai-draft">అవసరంలో దాన స్వీకార నియమాలు సడలించబడతాయి — దాన ప్రకరణం ఇక్కడ ముగుస్తుంది.</Explanation>
         <Topic key="ethics">Social ethics and charity</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="देवातिथ्यर्चनकृते" type="अव्यय" base="देवातिथ्यर्चनकृते" karaka="तादर्थ्य (अव्यय ‘कृते’ के साथ)" note="‘कृते’ — निमित्त-अर्थक अव्यय।" />
@@ -10096,8 +10196,10 @@
         <Padartha lang="hi" source="ai-draft">अमावास्या = अमावस्या; अष्टका = अष्टका (माघ आदि मासों की कृष्ण अष्टमी); वृद्धिः = वृद्धि (पुत्र-जन्म, विवाह आदि शुभ अवसर); कृष्णपक्षः = कृष्णपक्ष; अयनद्वयम् = दोनों अयन (उत्तरायण-दक्षिणायन का आरम्भ); द्रव्यम् = (उत्तम) द्रव्य की प्राप्ति; ब्राह्मणसंपत्तिः = योग्य ब्राह्मण का मिलना; विषुवत् = विषुव (दिन-रात बराबर); सूर्यसंक्रमः = सूर्य की संक्रान्ति — (वाक्य अगले श्लोक में पूरा)</Padartha>
         <Meaning lang="hi" source="ai-draft">अमावस्या, अष्टका, वृद्धि (शुभ अवसर), कृष्णपक्ष, दोनों अयन, उत्तम द्रव्य की प्राप्ति, योग्य ब्राह्मण का मिलना, विषुव और सूर्य-संक्रान्ति — (ये श्राद्ध के काल हैं, अगला श्लोक)।</Meaning>
         <Meaning lang="en" source="ai-draft">The new-moon day, the aṣṭakā days, occasions of prosperity, the dark fortnight, the two solstices, the availability of (good) materials or of a worthy Brāhmaṇa, the equinox, the sun's passage into a new sign — (are times for śrāddha; continued in the next verse).</Meaning>
+        <Meaning lang="te" source="ai-draft">అమావాస్య, అష్టకా దినాలు, వృద్ధి (శుభ) సందర్భాలు, కృష్ణ పక్షం, రెండు అయనాలు, (మంచి) ద్రవ్యాలు లేదా యోగ్య బ్రాహ్మణుడు లభించినప్పుడు, విషువత్తు, సూర్యుడు కొత్త రాశిలోకి ప్రవేశించినప్పుడు — (శ్రాద్ధ కాలాలు; తదుపరి శ్లోకంలో కొనసాగుతుంది).</Meaning>
         <Explanation lang="hi" source="ai-draft">श्राद्ध प्रकरण का आरम्भ: श्राद्ध के उपयुक्त काल। श्लोक १.२१७–१.२१८ एक वाक्य हैं।</Explanation>
         <Explanation lang="en" source="ai-draft">The section on śrāddha (rites for the ancestors) begins with its proper times. Verses 1.217–1.218 are one sentence.</Explanation>
+        <Explanation lang="te" source="ai-draft">శ్రాద్ధ (పితృకర్మ) ప్రకరణం దాని తగిన కాలాలతో ప్రారంభమవుతుంది. 1.217–1.218 ఒకే వాక్యం.</Explanation>
         <Topic key="rites">Rites and rituals</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="अमावास्या" type="सुबन्त" base="अमावास्या" linga="स्त्री" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -10142,8 +10244,10 @@
         <Padartha lang="hi" source="ai-draft">व्यतीपातः = व्यतीपात योग; गजच्छाया = गजच्छाया योग; चन्द्रसूर्ययोः ग्रहणम् = चन्द्र और सूर्य का ग्रहण; श्राद्धम् प्रति रुचिः च = और श्राद्ध के प्रति (मन में) रुचि (उत्पन्न होना); एते = ये; श्राद्धकालाः प्रकीर्तिताः = श्राद्ध के काल कहे गए हैं</Padartha>
         <Meaning lang="hi" source="ai-draft">व्यतीपात योग, गजच्छाया योग, चन्द्र और सूर्य का ग्रहण, और (मन में) श्राद्ध करने की इच्छा — ये (तथा पिछले श्लोक में कहे) श्राद्ध के काल कहे गए हैं।</Meaning>
         <Meaning lang="en" source="ai-draft">The vyatīpāta conjunction, the gajacchāyā conjunction, eclipses of the moon and sun, and a (sincere) wish to perform śrāddha — these are declared the times for śrāddha.</Meaning>
+        <Meaning lang="te" source="ai-draft">వ్యతీపాత యోగం, గజచ్ఛాయా యోగం, చంద్ర సూర్య గ్రహణాలు, శ్రాద్ధం చేయాలనే (నిష్కపట) కోరిక — ఇవి శ్రాద్ధ కాలాలుగా ప్రకటించబడ్డాయి.</Meaning>
         <Explanation lang="hi" source="ai-draft">व्यतीपात और गजच्छाया ज्योतिषीय योग हैं। ‘रुचि’ को भी काल माना गया — श्रद्धा उत्पन्न होना ही उपयुक्त अवसर।</Explanation>
         <Explanation lang="en" source="ai-draft">Vyatīpāta and gajacchāyā are astrological conjunctions. A sincere wish is itself counted as a proper time — the arising of faith is the occasion.</Explanation>
+        <Explanation lang="te" source="ai-draft">వ్యతీపాతం, గజచ్ఛాయ జ్యోతిష యోగాలు. నిష్కపట కోరికే తగిన కాలంగా లెక్కించబడింది — శ్రద్ధ పుట్టడమే సందర్భం.</Explanation>
         <Topic key="rites">Rites and rituals</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="व्यतीपातः" type="सुबन्त" base="व्यतीपात" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -10188,8 +10292,10 @@
         <Padartha lang="hi" source="ai-draft">सर्वेषु वेदेषु अग्र्यः = सब वेदों में अग्रणी; श्रोत्रियः = श्रोत्रिय (वेदपाठी); ब्रह्मवित् = ब्रह्मज्ञानी; युवा = युवा; वेदार्थवित् = वेद का अर्थ जानने वाला; ज्येष्ठसामा = ज्येष्ठसाम का गायक; त्रिमधुः = ‘मधु’ मन्त्रों का अध्येता; त्रिसुपर्णकः = ‘त्रिसुपर्ण’ मन्त्रों का अध्येता — (१.२२१ में वाक्य पूरा)</Padartha>
         <Meaning lang="hi" source="ai-draft">सब वेदों में अग्रणी, श्रोत्रिय, ब्रह्मज्ञानी, युवा, वेद का अर्थ जानने वाला, ज्येष्ठसाम का गायक, त्रिमधु और त्रिसुपर्ण मन्त्रों का अध्येता — (ये श्राद्ध के योग्य ब्राह्मण हैं, १.२२१)।</Meaning>
         <Meaning lang="en" source="ai-draft">One foremost in all the Vedas, a learned Vedic scholar, a knower of Brahman, a young man, one who knows the meaning of the Veda, a singer of the jyeṣṭha-sāman, one versed in the tri-madhu and tri-suparṇa texts — (are fit for śrāddha; the sentence ends at 1.221).</Meaning>
+        <Meaning lang="te" source="ai-draft">అన్ని వేదాలలో అగ్రగణ్యుడు, శ్రోత్రియుడు, బ్రహ్మవేత్త, యువకుడు, వేదార్థం తెలిసినవాడు, జ్యేష్ఠసామ గాయకుడు, త్రిమధు, త్రిసుపర్ణ పాఠాలలో నిపుణుడు — (శ్రాద్ధానికి అర్హులు; వాక్యం 1.221 వద్ద ముగుస్తుంది).</Meaning>
         <Explanation lang="hi" source="ai-draft">श्राद्ध के लिए निमन्त्रित किए जाने योग्य ब्राह्मण (श्राद्ध-सम्पद्)। श्लोक १.२१९–१.२२१ एक वाक्य हैं।</Explanation>
         <Explanation lang="en" source="ai-draft">Brāhmaṇas fit to be invited to a śrāddha. Verses 1.219–1.221 are one sentence.</Explanation>
+        <Explanation lang="te" source="ai-draft">శ్రాద్ధానికి ఆహ్వానించదగిన బ్రాహ్మణులు. 1.219–1.221 ఒకే వాక్యం.</Explanation>
         <Topic key="rites">Rites and rituals</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="अग्र्यः" type="सुबन्त" base="अग्र्य" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -10225,8 +10331,10 @@
         <Padartha lang="hi" source="ai-draft">स्वस्रीय = भानजा; ऋत्विक् = (अपना) ऋत्विज्; जामाता = दामाद; याज्य = यजमान (जिसके लिए यज्ञ कराया); श्वशुर = ससुर; मातुल = मामा; त्रिणाचिकेत = त्रिणाचिकेत (नाचिकेत अग्नि का ज्ञाता); दौहित्र = नाती (बेटी का बेटा); शिष्य = शिष्य; संबन्धी = सम्बन्धी; बान्धव = बन्धु-बान्धव — (१.२२१ में वाक्य पूरा)</Padartha>
         <Meaning lang="hi" source="ai-draft">भानजा, ऋत्विज्, दामाद, यजमान, ससुर, मामा, त्रिणाचिकेत, नाती, शिष्य, सम्बन्धी और बन्धु-बान्धव — (ये भी श्राद्ध के योग्य हैं, १.२२१)।</Meaning>
         <Meaning lang="en" source="ai-draft">A sister's son, an officiating priest, a son-in-law, one for whom one has sacrificed, a father-in-law, a maternal uncle, a triṇāciketa, a daughter's son, a pupil, relatives by marriage and kinsmen — (are also fit; the sentence ends at 1.221).</Meaning>
+        <Meaning lang="te" source="ai-draft">మేనల్లుడు, ఋత్విజుడు, అల్లుడు, తాను యజ్ఞం చేయించినవాడు, మామ, మేనమామ, త్రిణాచికేతుడు, మనుమడు (కుమార్తె కొడుకు), శిష్యుడు, సంబంధులు, బంధువులు — (వీరు కూడా అర్హులు; వాక్యం 1.221 వద్ద ముగుస్తుంది).</Meaning>
         <Explanation lang="hi" source="ai-draft">योग्य ब्राह्मणों में सम्बन्धी भी गिनाए गए। मूल पाठ ‘स्वस्रीयर्त्विज्जामातृ’ है; पदच्छेद ‘ऋत्विग्जामातृ’ (ग् → ज् सन्धि से पहले का रूप) देता है।</Explanation>
         <Explanation lang="en" source="ai-draft">Relatives are also counted among those fit to be invited. The text reads ‘svasrīyartvijjāmātṛ’; the word split gives ‘ṛtvigjāmātṛ’ (the form before g → j sandhi).</Explanation>
+        <Explanation lang="te" source="ai-draft">బంధువులు కూడా ఆహ్వానార్హుల్లో లెక్కించబడ్డారు. మూలంలో ‘స్వస్రీయర్త్విజ్జామాతృ’ ఉంది; పదవిభాగం ‘ఋత్విగ్జామాతృ’ ఇస్తుంది (గ్ → జ్ సంధికి ముందు రూపం).</Explanation>
         <Topic key="rites">Rites and rituals</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="स्वस्रीयर्त्विग्जामातृयाज्यश्वशुरमातुलाः" type="सुबन्त" base="स्वस्रीयर्त्विग्जामातृयाज्यश्वशुरमातुल" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -10259,8 +10367,10 @@
         <Padartha lang="hi" source="ai-draft">कर्मनिष्ठाः = (वैदिक) कर्म में निष्ठा वाले; तपोनिष्ठाः = तप में निष्ठा वाले; पञ्चाग्निः = पाँच अग्नियों का सेवन करने वाला; ब्रह्मचारिणः = ब्रह्मचारी; पितृमातृपराः च एव = और माता-पिता की सेवा में तत्पर; ब्राह्मणाः = ब्राह्मण; श्राद्धसंपदः = श्राद्ध की सम्पत्ति (श्राद्ध को सफल बनाने वाले) हैं</Padartha>
         <Meaning lang="hi" source="ai-draft">कर्म में निष्ठा वाले, तप में निष्ठा वाले, पञ्चाग्नि का सेवन करने वाले, ब्रह्मचारी और माता-पिता की सेवा में तत्पर ब्राह्मण — (और पिछले दो श्लोकों में कहे) श्राद्ध को सफल बनाने वाले हैं।</Meaning>
         <Meaning lang="en" source="ai-draft">Those devoted to rites, those devoted to austerity, one who keeps the five fires, celibate students, and those devoted to father and mother — such Brāhmaṇas make a śrāddha successful.</Meaning>
+        <Meaning lang="te" source="ai-draft">కర్మనిష్ఠులు, తపోనిష్ఠులు, పంచాగ్నులు నిర్వహించేవాడు, బ్రహ్మచారులు, తల్లిదండ్రుల భక్తులు — ఇలాంటి బ్రాహ్మణులు శ్రాద్ధాన్ని సఫలం చేస్తారు.</Meaning>
         <Explanation lang="hi" source="ai-draft">योग्य ब्राह्मणों की सूची का समापन; माता-पिता की सेवा भी योग्यता का गुण।</Explanation>
         <Explanation lang="en" source="ai-draft">The list of fit Brāhmaṇas ends; devotion to one's parents is also a qualification.</Explanation>
+        <Explanation lang="te" source="ai-draft">అర్హ బ్రాహ్మణుల జాబితా ముగుస్తుంది; తల్లిదండ్రుల భక్తి కూడా అర్హతే.</Explanation>
         <Topic key="rites">Rites and rituals</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="कर्मनिष्ठाः" type="सुबन्त" base="कर्मनिष्ठ" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -10303,8 +10413,10 @@
         <Padartha lang="hi" source="ai-draft">रोगी = रोगी; हीनातिरिक्ताङ्गः = कम या अधिक अंग वाला; काणः = एक आँख वाला; तथा पौनर्भवः = तथा पुनर्भू (पुनर्विवाहिता) का पुत्र; अवकीर्णी = व्रत भंग करने वाला ब्रह्मचारी; कुण्डगोलौ = कुण्ड और गोलक; कुनखी = बुरे नाखून वाला; श्यावदन्तकः = काले दाँत वाला — (१.२२४ में वाक्य पूरा)</Padartha>
         <Meaning lang="hi" source="ai-draft">रोगी, कम या अधिक अंग वाला, एक आँख वाला, पुनर्विवाहिता स्त्री का पुत्र, व्रत भंग करने वाला ब्रह्मचारी, कुण्ड और गोलक, बुरे नाखून वाला, काले दाँत वाला — (ये श्राद्ध में वर्जित हैं, १.२२४)।</Meaning>
         <Meaning lang="en" source="ai-draft">One who is ill, one with a missing or extra limb, one blind in an eye, the son of a remarried woman, a student who has broken his vow, the kuṇḍa and golaka, one with bad nails, one with black teeth — (are barred from śrāddha; the sentence ends at 1.224).</Meaning>
+        <Meaning lang="te" source="ai-draft">రోగి, అవయవం తక్కువ లేదా ఎక్కువ ఉన్నవాడు, ఒంటికన్నువాడు, పునర్భూ కుమారుడు, వ్రతభంగం చేసిన బ్రహ్మచారి, కుండుడు, గోలకుడు, చెడ్డ గోళ్ళవాడు, నల్ల పళ్ళవాడు — (శ్రాద్ధానికి వర్జ్యులు; వాక్యం 1.224 వద్ద ముగుస్తుంది).</Meaning>
         <Explanation lang="hi" source="ai-draft">श्राद्ध में वर्जित लोगों की सूची (१.२२२–१.२२४ एक वाक्य)। ‘कुण्ड’ और ‘गोलक’ — जन्म-सम्बन्धी परम्परागत वर्गीकरण। श्राद्ध में निमन्त्रण से वर्जित लोगों की यह सूची ग्रन्थ-काल की धारणाओं पर आधारित है — इसमें रोग या शारीरिक भिन्नता वाले लोग भी गिनाए गए हैं; आधुनिक मूल्य इससे भिन्न हैं।</Explanation>
         <Explanation lang="en" source="ai-draft">The list of those barred from śrāddha (1.222–1.224 are one sentence). ‘Kuṇḍa’ and ‘golaka’ are traditional classifications by birth. This list of people barred from being invited to a śrāddha reflects the notions of its time — it even includes people with illness or physical differences; modern values are different.</Explanation>
+        <Explanation lang="te" source="ai-draft">శ్రాద్ధానికి వర్జ్యుల జాబితా (1.222–1.224 ఒకే వాక్యం). ‘కుండ’, ‘గోలక’ జన్మ ఆధారిత సంప్రదాయ వర్గీకరణలు. శ్రాద్ధానికి ఆహ్వానించకూడని వారి ఈ జాబితా ఆ కాలపు భావనలను ప్రతిబింబిస్తుంది — దీనిలో రోగులు, శారీరక భేదాలు గలవారు కూడా ఉన్నారు; ఆధునిక విలువలు భిన్నమైనవి.</Explanation>
         <Topic key="rites">Rites and rituals</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="रोगी" type="सुबन्त" base="रोगिन्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -10345,8 +10457,10 @@
         <Padartha lang="hi" source="ai-draft">भृतकाध्यापकः = वेतन लेकर पढ़ाने वाला; क्लीबः = नपुंसक; कन्यादूषी = कन्या को दूषित करने वाला; अभिशस्तकः = (महापातक के) आरोप से युक्त; मित्रध्रुक् = मित्र-द्रोही; पिशुनः = चुगलखोर; सोमविक्रयी = सोम बेचने वाला; परिविन्दकः = बड़े भाई से पहले विवाह करने वाला — (१.२२४ में वाक्य पूरा)</Padartha>
         <Meaning lang="hi" source="ai-draft">वेतन लेकर पढ़ाने वाला, नपुंसक, कन्या को दूषित करने वाला, महापातक के आरोप वाला, मित्र-द्रोही, चुगलखोर, सोम बेचने वाला, बड़े भाई से पहले विवाह करने वाला — (ये भी श्राद्ध में वर्जित हैं)।</Meaning>
         <Meaning lang="en" source="ai-draft">One who teaches for wages, a eunuch, one who has defiled a maiden, one accused (of a grave sin), one who betrays a friend, a slanderer, a seller of soma, a younger brother who marries before the elder — (are also barred).</Meaning>
+        <Meaning lang="te" source="ai-draft">జీతం తీసుకుని బోధించేవాడు, నపుంసకుడు, కన్యను దూషించినవాడు, (మహాపాపం) ఆరోపించబడినవాడు, మిత్రద్రోహి, చాడీకోరు, సోమం అమ్మేవాడు, అన్న కంటే ముందు వివాహమాడిన తమ్ముడు — (వీరు కూడా వర్జ్యులు).</Meaning>
         <Explanation lang="hi" source="ai-draft">वर्जित लोगों की सूची जारी — अधिकतर दोष आचरण से जुड़े हैं। श्राद्ध में निमन्त्रण से वर्जित लोगों की यह सूची ग्रन्थ-काल की धारणाओं पर आधारित है — इसमें रोग या शारीरिक भिन्नता वाले लोग भी गिनाए गए हैं; आधुनिक मूल्य इससे भिन्न हैं।</Explanation>
         <Explanation lang="en" source="ai-draft">The list of those barred continues — most faults concern conduct. This list of people barred from being invited to a śrāddha reflects the notions of its time — it even includes people with illness or physical differences; modern values are different.</Explanation>
+        <Explanation lang="te" source="ai-draft">వర్జ్యుల జాబితా కొనసాగుతుంది — చాలా దోషాలు ప్రవర్తనకు సంబంధించినవి. శ్రాద్ధానికి ఆహ్వానించకూడని వారి ఈ జాబితా ఆ కాలపు భావనలను ప్రతిబింబిస్తుంది — దీనిలో రోగులు, శారీరక భేదాలు గలవారు కూడా ఉన్నారు; ఆధునిక విలువలు భిన్నమైనవి.</Explanation>
         <Topic key="rites">Rites and rituals</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="भृतकाध्यापकः" type="सुबन्त" base="भृतकाध्यापक" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -10386,8 +10500,10 @@
         <Padartha lang="hi" source="ai-draft">मातापितृगुरुत्यागी = माता, पिता और गुरु को त्यागने वाला; कुण्डाशी = कुण्ड का अन्न खाने वाला; वृषलात्मजः = शूद्र-पत्नी का पुत्र; परपूर्वापतिः = पहले दूसरे की पत्नी रही स्त्री का पति; स्तेनः = चोर; कर्मदुष्टाः च = और कर्म से दूषित; निन्दिताः = (श्राद्ध में) निन्दित (वर्जित) हैं</Padartha>
         <Meaning lang="hi" source="ai-draft">माता, पिता और गुरु को त्यागने वाला, कुण्ड का अन्न खाने वाला, शूद्र-पत्नी का पुत्र, पहले दूसरे की पत्नी रही स्त्री का पति, चोर और (निषिद्ध) कर्मों से दूषित लोग — (और पिछले दो श्लोकों में कहे) श्राद्ध में वर्जित हैं।</Meaning>
         <Meaning lang="en" source="ai-draft">One who abandons mother, father or teacher, one who eats a kuṇḍa's food, the son of a Śūdra wife, the husband of a woman previously married to another, a thief, and those corrupted by (forbidden) deeds are censured (for śrāddha).</Meaning>
+        <Meaning lang="te" source="ai-draft">తల్లిని, తండ్రిని లేదా గురువును విడిచిపెట్టేవాడు, కుండుని అన్నం తినేవాడు, శూద్ర భార్య కుమారుడు, ఇతరునికి ముందు భార్య అయిన స్త్రీ భర్త, దొంగ, (నిషిద్ధ) కర్మలతో భ్రష్టులు — (శ్రాద్ధానికి) నిందితులు.</Meaning>
         <Explanation lang="hi" source="ai-draft">वर्जित लोगों की सूची का समापन। श्राद्ध में निमन्त्रण से वर्जित लोगों की यह सूची ग्रन्थ-काल की धारणाओं पर आधारित है — इसमें रोग या शारीरिक भिन्नता वाले लोग भी गिनाए गए हैं; आधुनिक मूल्य इससे भिन्न हैं।</Explanation>
         <Explanation lang="en" source="ai-draft">The list of those barred ends. This list of people barred from being invited to a śrāddha reflects the notions of its time — it even includes people with illness or physical differences; modern values are different.</Explanation>
+        <Explanation lang="te" source="ai-draft">వర్జ్యుల జాబితా ముగుస్తుంది. శ్రాద్ధానికి ఆహ్వానించకూడని వారి ఈ జాబితా ఆ కాలపు భావనలను ప్రతిబింబిస్తుంది — దీనిలో రోగులు, శారీరక భేదాలు గలవారు కూడా ఉన్నారు; ఆధునిక విలువలు భిన్నమైనవి.</Explanation>
         <Topic key="rites">Rites and rituals</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="मातापितृगुरुत्यागी" type="सुबन्त" base="मातापितृगुरुत्यागिन्" linga="पुं" vibhakti="प्रथमा" vachana="एक" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -10432,8 +10548,10 @@
         <Padartha lang="hi" source="ai-draft">आत्मवान् = संयमी; शुचिः = पवित्र (श्राद्धकर्ता); पूर्वेद्युः = (श्राद्ध के) पहले दिन; ब्राह्मणान् निमन्त्रयेत = ब्राह्मणों को निमन्त्रित करे; तैः च अपि = और उन्हें भी; मनोवाक्कायकर्मभिः = मन, वाणी, शरीर और कर्म से; संयतैः भाव्यम् = संयमित रहना चाहिए</Padartha>
         <Meaning lang="hi" source="ai-draft">संयमी और पवित्र (श्राद्धकर्ता) श्राद्ध से एक दिन पहले ब्राह्मणों को निमन्त्रण दे; और उन (निमन्त्रित ब्राह्मणों) को भी मन, वाणी, शरीर और कर्म से संयमित रहना चाहिए।</Meaning>
         <Meaning lang="en" source="ai-draft">Self-restrained and pure, (the performer) should invite the Brāhmaṇas on the previous day; and they too should be restrained in mind, speech, body and action.</Meaning>
+        <Meaning lang="te" source="ai-draft">సంయమి, శుచి అయిన (కర్త) ముందు రోజు బ్రాహ్మణులను ఆహ్వానించాలి; వారు కూడా మనస్సు, వాక్కు, శరీరం, కర్మలలో సంయమంతో ఉండాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">श्राद्ध की विधि का आरम्भ: पूर्व दिन निमन्त्रण और दोनों पक्षों का संयम।</Explanation>
         <Explanation lang="en" source="ai-draft">The procedure begins: invitation on the previous day, and restraint on both sides.</Explanation>
+        <Explanation lang="te" source="ai-draft">విధానం ప్రారంభం: ముందు రోజు ఆహ్వానం, ఇరువైపులా సంయమం.</Explanation>
         <Topic key="rites">Rites and rituals</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="निमन्त्रयेत" type="तिङन्त" base="नि + मन्त्र्" dhatu="मत्रि गुप्तपरिभाषणे" gana="चुरादि" pada="आत्मनेपद" lakara="विधिलिङ्" purusha="प्रथम" vachana="एक" karaka="क्रिया" sutra="विधिनिमन्त्रणामन्त्रणाधीष्टसम्प्रश्नप्रार्थनेषु लिङ् (३.३.१६१)" />
@@ -10476,8 +10594,10 @@
         <Padartha lang="hi" source="ai-draft">अपराह्णे = दोपहर बाद; आगतान् तान् तु = आए हुए उन (ब्राह्मणों) का; स्वागतेन समभ्यर्च्य = स्वागत से सत्कार करके; पवित्रपाणिः = हाथ में पवित्र (कुश) लिए; आचान्तान् = आचमन किए हुए (उन्हें); आसनेषु उपवेशयेत् = आसनों पर बिठाए</Padartha>
         <Meaning lang="hi" source="ai-draft">दोपहर बाद आए हुए उन ब्राह्मणों का स्वागत-सत्कार करके, हाथ में कुश की पवित्री लिए (श्राद्धकर्ता) आचमन किए हुए उन्हें आसनों पर बिठाए।</Meaning>
         <Meaning lang="en" source="ai-draft">In the afternoon, having honoured them with a welcome when they arrive, (the performer), with kuśa (pavitra) in hand, should seat them, after they have sipped water, on their seats.</Meaning>
+        <Meaning lang="te" source="ai-draft">మధ్యాహ్నం తరువాత, వారు వచ్చినప్పుడు స్వాగతంతో సత్కరించి, (కర్త) పవిత్రం (దర్భ) చేతిలో పట్టుకుని, వారు ఆచమనం చేసిన తరువాత ఆసనాలపై కూర్చోబెట్టాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">श्राद्ध का समय — अपराह्ण (पितृ-कर्म के लिए उपयुक्त)।</Explanation>
         <Explanation lang="en" source="ai-draft">The time of śrāddha is the afternoon, suitable for rites to the ancestors.</Explanation>
+        <Explanation lang="te" source="ai-draft">శ్రాద్ధ సమయం అపరాహ్ణం, పితృ కర్మలకు తగినది.</Explanation>
         <Topic key="rites">Rites and rituals</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="अपराह्णे" type="सुबन्त" base="अपराह्ण" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण (काल)" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
@@ -10522,8 +10642,10 @@
         <Padartha lang="hi" source="ai-draft">परिस्तृते = (कुश) बिछे; शुचौ = पवित्र; तथा दक्षिणाप्रवणे = तथा दक्षिण की ओर ढलान वाले; देशे = स्थान पर; यथाशक्ति = शक्ति के अनुसार; दैवे युग्मान् = देव-पक्ष में सम संख्या में; तथा एव पित्र्ये च अयुग्मान् = और पितृ-पक्ष में विषम संख्या में (ब्राह्मणों को बिठाए)</Padartha>
         <Meaning lang="hi" source="ai-draft">कुश बिछे, पवित्र और दक्षिण की ओर ढलान वाले स्थान पर, शक्ति के अनुसार देव-पक्ष में सम संख्या और पितृ-पक्ष में विषम संख्या में ब्राह्मणों को बिठाए।</Meaning>
         <Meaning lang="en" source="ai-draft">On a clean place strewn (with kuśa) and sloping to the south, he should seat, according to his means, an even number (of Brāhmaṇas) for the gods and an odd number for the ancestors.</Meaning>
+        <Meaning lang="te" source="ai-draft">(దర్భలు) పరచిన, దక్షిణానికి వాలిన శుచి స్థలంలో, శక్తి మేరకు దేవతల కోసం సరి సంఖ్యలో, పితరుల కోసం బేసి సంఖ్యలో (బ్రాహ్మణులను) కూర్చోబెట్టాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">दक्षिण दिशा पितरों से जुड़ी मानी जाती है; देव-कर्म में सम और पितृ-कर्म में विषम संख्या का नियम।</Explanation>
         <Explanation lang="en" source="ai-draft">The south is associated with the ancestors; even numbers for the gods and odd numbers for the ancestors.</Explanation>
+        <Explanation lang="te" source="ai-draft">దక్షిణ దిశ పితరులతో సంబంధం కలది; దేవతలకు సరి సంఖ్య, పితరులకు బేసి సంఖ్య.</Explanation>
         <Topic key="rites">Rites and rituals</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="युग्मान्" type="सुबन्त" base="युग्म" linga="पुं" vibhakti="द्वितीया" vachana="बहु" karaka="कर्म (उपवेशयेत्)" sutra="कर्मणि द्वितीया (२.३.२)" />
@@ -10573,8 +10695,10 @@
         <Padartha lang="hi" source="ai-draft">दैवे द्वौ प्राक् = देव-पक्ष में दो (ब्राह्मण) पूर्वमुख; पित्र्ये त्रयः उदक् = पितृ-पक्ष में तीन उत्तरमुख; एकैकम् एव वा = या (दोनों में) एक-एक ही; मातामहानाम् अपि एवम् = नाना आदि (के श्राद्ध) में भी ऐसा ही; वैश्वदेविकम् तन्त्रम् वा = या वैश्वदेव-कर्म (दोनों के लिए) एक साथ</Padartha>
         <Meaning lang="hi" source="ai-draft">देव-पक्ष में दो ब्राह्मण पूर्वमुख और पितृ-पक्ष में तीन उत्तरमुख बिठाए, या दोनों में एक-एक ही; नाना आदि के श्राद्ध में भी ऐसा ही; अथवा वैश्वदेव-कर्म (दोनों पक्षों के लिए) एक साथ हो सकता है।</Meaning>
         <Meaning lang="en" source="ai-draft">Two facing east for the gods, three facing north for the ancestors, or just one for each; likewise for the maternal grandfathers; or the Vaiśvadeva part may be shared (by both).</Meaning>
+        <Meaning lang="te" source="ai-draft">దేవతలకు తూర్పు ముఖంగా ఇద్దరు, పితరులకు ఉత్తర ముఖంగా ముగ్గురు, లేదా ఒక్కొక్కరికి ఒక్కరే; మాతామహులకు కూడా అలాగే; లేదా వైశ్వదేవ భాగం (ఇరువురికీ) ఉమ్మడిగా ఉండవచ్చు.</Meaning>
         <Explanation lang="hi" source="ai-draft">संख्या और दिशा का नियम; ‘तन्त्र’ — एक कर्म से दोनों प्रयोजनों की पूर्ति।</Explanation>
         <Explanation lang="en" source="ai-draft">Rules of number and direction; ‘tantra’ means one performance serving both purposes.</Explanation>
+        <Explanation lang="te" source="ai-draft">సంఖ్య, దిశ నియమాలు; ‘తంత్రం’ అంటే ఒకే ఆచరణ రెండు ప్రయోజనాలకు ఉపయోగపడటం.</Explanation>
         <Topic key="rites">Rites and rituals</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="द्वौ" type="सुबन्त (संख्या)" base="द्वि" linga="पुं" vibhakti="प्रथमा" vachana="द्वि" karaka="उद्देश्य" sutra="प्रातिपदिकार्थलिङ्गपरिमाणवचनमात्रे प्रथमा (२.३.४६)" />
@@ -10622,8 +10746,10 @@
         <Padartha lang="hi" source="ai-draft">पाणिप्रक्षालनम् = हाथ धोने का (जल); विष्टरार्थम् कुशान् अपि = और आसन के लिए कुश; दत्त्वा = देकर; अनुज्ञातः = (ब्राह्मणों से) अनुमति पाकर; ‘विश्वे देवासः’ इति ऋचा = ‘विश्वे देवासः’ इस ऋचा से; आवाहयेत् = (विश्वेदेवों का) आवाहन करे</Padartha>
         <Meaning lang="hi" source="ai-draft">हाथ धोने का जल और आसन के लिए कुश देकर, (ब्राह्मणों की) अनुमति पाकर ‘विश्वे देवासः’ ऋचा से (विश्वेदेवों का) आवाहन करे।</Meaning>
         <Meaning lang="en" source="ai-draft">Having given water for washing hands and kuśa grass for seats, and having obtained permission, he should invoke (the Viśvedevas) with the verse ‘viśve devāsaḥ’.</Meaning>
+        <Meaning lang="te" source="ai-draft">చేతులు కడుక్కోవడానికి నీరు, ఆసనాలకు దర్భలు ఇచ్చి, అనుమతి పొంది, ‘విశ్వే దేవాసః’ అనే ఋక్కుతో (విశ్వేదేవతలను) ఆవాహనం చేయాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">देव-पक्ष का आवाहन। उद्धृत शब्द वैदिक मन्त्रों के प्रतीक (आरम्भिक शब्द) हैं।</Explanation>
         <Explanation lang="en" source="ai-draft">Invocation for the divine side. The quoted words are pratīkas (opening words) of Vedic mantras.</Explanation>
+        <Explanation lang="te" source="ai-draft">దైవ పక్షానికి ఆవాహనం. ఉదహరించిన పదాలు వైదిక మంత్రాల ప్రతీకాలు (ప్రారంభ పదాలు).</Explanation>
         <Topic key="rites">Rites and rituals</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="पाणिप्रक्षालनम्" type="सुबन्त" base="पाणिप्रक्षालन" linga="नपुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
@@ -10671,8 +10797,10 @@
         <Padartha lang="hi" source="ai-draft">यवैः अन्ववकीर्य = जौ बिखेरकर; अथ = फिर; सपवित्रके भाजने = कुश-पवित्री रखे पात्र में; ‘शं नो देवीः’ (इति) = ‘शं नो देवीः’ मन्त्र से; पयः क्षिप्त्वा = जल डालकर; तथा ‘यवोऽसि’ इति = तथा ‘यवोऽसि’ मन्त्र से; यवान् = जौ (डाले)</Padartha>
         <Meaning lang="hi" source="ai-draft">जौ बिखेरकर, फिर कुश-पवित्री रखे पात्र में ‘शं नो देवीः’ मन्त्र से जल डालकर, ‘यवोऽसि’ मन्त्र से जौ डाले।</Meaning>
         <Meaning lang="en" source="ai-draft">Having scattered barley, then poured water into a vessel holding a kuśa strainer with the mantra ‘śaṃ no devīḥ’, he should put in barley with ‘yavo'si’.</Meaning>
+        <Meaning lang="te" source="ai-draft">యవలు చల్లి, తరువాత ‘శం నో దేవీః’ మంత్రంతో దర్భ పవిత్రం ఉన్న పాత్రలో నీరు పోసి, ‘యవోఽసి’తో యవలు వేయాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">अर्घ्य-पात्र की तैयारी। उद्धृत शब्द वैदिक मन्त्रों के प्रतीक (आरम्भिक शब्द) हैं। पदच्छेद ‘देव्याः’ देता है; मन्त्र का पाठ ‘शं नो देवीः’ है।</Explanation>
         <Explanation lang="en" source="ai-draft">Preparing the arghya vessel. The quoted words are pratīkas (opening words) of Vedic mantras. The word split gives ‘devyāḥ’; the mantra reads ‘śaṃ no devīḥ’.</Explanation>
+        <Explanation lang="te" source="ai-draft">అర్ఘ్య పాత్ర తయారీ. ఉదహరించిన పదాలు వైదిక మంత్రాల ప్రతీకాలు (ప్రారంభ పదాలు). పదవిభాగం ‘దేవ్యాః’ ఇస్తుంది; మంత్రం ‘శం నో దేవీః’ అని చదువుతుంది.</Explanation>
         <Topic key="rites">Rites and rituals</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="यवैः" type="सुबन्त" base="यव" linga="पुं" vibhakti="तृतीया" vachana="बहु" karaka="करण" sutra="कर्तृकरणयोस्तृतीया (२.३.१८)" />
@@ -10721,8 +10849,10 @@
         <Padartha lang="hi" source="ai-draft">‘या दिव्याः’ इति मन्त्रेण = ‘या दिव्याः’ मन्त्र से; हस्तेषु = (ब्राह्मणों के) हाथों में; अर्घ्यम् विनिक्षिपेत् = अर्घ्य दे; उदकम् = जल; गन्धमाल्यम् = गन्ध और माला; सदीपकम् धूपदानम् = दीपक सहित धूप; दत्त्वा = देकर — (वाक्य अगले श्लोक में जारी)</Padartha>
         <Meaning lang="hi" source="ai-draft">‘या दिव्याः’ मन्त्र से (ब्राह्मणों के) हाथों में अर्घ्य दे; फिर जल, गन्ध, माला, धूप और दीपक देकर — (अगले श्लोक में जारी)।</Meaning>
         <Meaning lang="en" source="ai-draft">With the mantra ‘yā divyāḥ’ he should pour the arghya into (the Brāhmaṇas') hands; having given water, perfume and garlands, incense and a lamp — (continued in the next verse).</Meaning>
+        <Meaning lang="te" source="ai-draft">‘యా దివ్యాః’ మంత్రంతో అర్ఘ్యాన్ని (బ్రాహ్మణుల) చేతులలో పోయాలి; నీరు, గంధం, మాలలు, ధూపం, దీపం ఇచ్చి — (తదుపరి శ్లోకంలో కొనసాగుతుంది).</Meaning>
         <Explanation lang="hi" source="ai-draft">अर्घ्य और पूजा-सामग्री। ‘दत्त्वा उदकम्’ में सन्धि न होना आर्ष प्रयोग है। उद्धृत शब्द वैदिक मन्त्रों के प्रतीक (आरम्भिक शब्द) हैं।</Explanation>
         <Explanation lang="en" source="ai-draft">Arghya and articles of worship. The absence of sandhi in ‘dattvā udakam’ is an ārṣa usage. The quoted words are pratīkas (opening words) of Vedic mantras.</Explanation>
+        <Explanation lang="te" source="ai-draft">అర్ఘ్యం, పూజా సామగ్రి. ‘దత్త్వా ఉదకమ్’లో సంధి లేకపోవడం ఆర్ష ప్రయోగం. ఉదహరించిన పదాలు వైదిక మంత్రాల ప్రతీకాలు (ప్రారంభ పదాలు).</Explanation>
         <Topic key="rites">Rites and rituals</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="याः" type="सुबन्त (सर्वनाम)" base="यद्" linga="स्त्री" vibhakti="प्रथमा" vachana="बहु" karaka="मन्त्र-प्रतीक" />
@@ -10768,8 +10898,10 @@
         <Padartha lang="hi" source="ai-draft">तथा आच्छादनदानम् च = तथा वस्त्र-दान; करशौचार्थम् अम्बु च = और हाथ धोने के लिए जल (देकर); ततः = तब; अपसव्यम् कृत्वा = यज्ञोपवीत को दाहिने कन्धे पर (अपसव्य) करके; पितॄणाम् अप्रदक्षिणम् = पितरों का (कर्म) वामावर्त (बाएँ से) करे</Padartha>
         <Meaning lang="hi" source="ai-draft">तथा वस्त्र और हाथ धोने का जल देकर, तब यज्ञोपवीत को अपसव्य (दाहिने कन्धे पर) करके पितरों का कर्म उल्टी दिशा (वामावर्त) में करे।</Meaning>
         <Meaning lang="en" source="ai-draft">Likewise (having given) clothing and water for washing the hands, he should then put his sacred thread over the right shoulder (apasavya) and perform the rites for the ancestors in the counter-clockwise direction.</Meaning>
+        <Meaning lang="te" source="ai-draft">అలాగే వస్త్రం, చేతులు కడుక్కోవడానికి నీరు (ఇచ్చి), తరువాత యజ్ఞోపవీతాన్ని కుడి భుజంపై (అపసవ్యంగా) వేసుకుని, అప్రదక్షిణ దిశలో పితృ కర్మలు చేయాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">देव-पक्ष से पितृ-पक्ष की ओर: अपसव्य और अप्रदक्षिण — पितृ-कर्म के विशिष्ट चिह्न।</Explanation>
         <Explanation lang="en" source="ai-draft">From the divine to the ancestral side: apasavya and counter-clockwise movement mark rites to the ancestors.</Explanation>
+        <Explanation lang="te" source="ai-draft">దైవ పక్షం నుండి పితృ పక్షానికి: అపసవ్యం, అప్రదక్షిణ గమనం పితృ కర్మల చిహ్నాలు.</Explanation>
         <Topic key="rites">Rites and rituals</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="तथा" type="अव्यय" base="तथा" karaka="समुच्चय" />
@@ -10819,8 +10951,10 @@
         <Padartha lang="hi" source="ai-draft">द्विगुणान् तु कुशान् दत्त्वा = दोहरे मोड़े हुए कुश देकर; ‘उशन्तस्त्वा’ इति ऋचा = ‘उशन्तस्त्वा’ ऋचा से; पितॄन् आवाह्य = पितरों का आवाहन करके; तदनुज्ञातः = उनकी (ब्राह्मणों की) अनुमति पाकर; ततः = तब; ‘आयन्तु नः’ जपेत् = ‘आयन्तु नः’ मन्त्र का जप करे</Padartha>
         <Meaning lang="hi" source="ai-draft">दोहरे मोड़े हुए कुश देकर, ‘उशन्तस्त्वा’ ऋचा से पितरों का आवाहन करके, (ब्राह्मणों की) अनुमति पाकर ‘आयन्तु नः’ मन्त्र का जप करे।</Meaning>
         <Meaning lang="en" source="ai-draft">Having given kuśa folded double, and invoked the ancestors with the verse ‘uśantas tvā’, he should, with their permission, then murmur ‘āyantu naḥ’.</Meaning>
+        <Meaning lang="te" source="ai-draft">రెండుగా మడిచిన దర్భలు ఇచ్చి, ‘ఉశంతస్త్వా’ ఋక్కుతో పితరులను ఆవాహనం చేసి, వారి అనుమతితో తరువాత ‘ఆయంతు నః’ జపించాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">पितृ-पक्ष का आवाहन। उद्धृत शब्द वैदिक मन्त्रों के प्रतीक (आरम्भिक शब्द) हैं।</Explanation>
         <Explanation lang="en" source="ai-draft">Invocation for the ancestral side. The quoted words are pratīkas (opening words) of Vedic mantras.</Explanation>
+        <Explanation lang="te" source="ai-draft">పితృ పక్షానికి ఆవాహనం. ఉదహరించిన పదాలు వైదిక మంత్రాల ప్రతీకాలు (ప్రారంభ పదాలు).</Explanation>
         <Topic key="rites">Rites and rituals</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="द्विगुणान्" type="सुबन्त" base="द्विगुण" linga="पुं" vibhakti="द्वितीया" vachana="बहु" karaka="विशेषण (कुशान्)" />
@@ -10872,8 +11006,10 @@
         <Padartha lang="hi" source="ai-draft">‘अपहताः’ इति = ‘अपहताः’ मन्त्र से; समन्ततः तिलान् विकीर्य च = चारों ओर तिल बिखेरकर; यवार्थाः तु = जौ से होने वाले कार्य (पितृ-पक्ष में); तिलैः कार्याः = तिलों से करने चाहिए; अर्घ्यादि पूर्ववत् कुर्यात् = अर्घ्य आदि पहले की तरह करे</Padartha>
         <Meaning lang="hi" source="ai-draft">‘अपहताः’ मन्त्र से चारों ओर तिल बिखेरकर — (पितृ-पक्ष में) जौ से होने वाले कार्य तिलों से करने चाहिए — अर्घ्य आदि पहले (देव-पक्ष) की तरह करे।</Meaning>
         <Meaning lang="en" source="ai-draft">Having scattered sesame all around with the mantra ‘apahatāḥ’ — (for the ancestors) whatever is done with barley is to be done with sesame — he should perform the arghya and the rest as before.</Meaning>
+        <Meaning lang="te" source="ai-draft">‘అపహతాః’ మంత్రంతో చుట్టూ నువ్వులు చల్లి — (పితరులకు) యవలతో చేసేదంతా నువ్వులతో చేయాలి — మునుపటిలాగే అర్ఘ్యం మొదలైనవి చేయాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">पितृ-पक्ष में जौ के स्थान पर तिल — देव और पितृ कर्म में अन्तर। उद्धृत शब्द वैदिक मन्त्रों के प्रतीक (आरम्भिक शब्द) हैं।</Explanation>
         <Explanation lang="en" source="ai-draft">For the ancestors sesame replaces barley — a contrast between divine and ancestral rites. The quoted words are pratīkas (opening words) of Vedic mantras.</Explanation>
+        <Explanation lang="te" source="ai-draft">పితరులకు యవల స్థానంలో నువ్వులు — దైవ, పితృ కర్మల మధ్య వ్యత్యాసం. ఉదహరించిన పదాలు వైదిక మంత్రాల ప్రతీకాలు (ప్రారంభ పదాలు).</Explanation>
         <Topic key="rites">Rites and rituals</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="अपहताः" type="कृदन्त" base="अप + हन्" dhatu="हन हिंसागत्योः" gana="अदादि" pratyaya="क्त" linga="पुं" vibhakti="प्रथमा" vachana="बहु" karaka="मन्त्र-प्रतीक" sutra="निष्ठा (३.२.१०२)" />
@@ -10924,8 +11060,10 @@
         <Padartha lang="hi" source="ai-draft">अर्घ्यम् दत्त्वा = अर्घ्य देकर; तेषाम् संस्रवान् = उनके (अर्घ्य के) बचे जल-बिन्दुओं को; विधानतः पात्रे कृत्वा = विधि से (एक) पात्र में इकट्ठा करके; ‘पितृभ्यः स्थानमसि’ इति = ‘पितृभ्यः स्थानमसि’ मन्त्र से; पात्रम् अधः न्युब्जम् करोति = पात्र को नीचे औंधा कर देता है</Padartha>
         <Meaning lang="hi" source="ai-draft">अर्घ्य देकर, उसके बचे जल-बिन्दुओं को विधि से एक पात्र में इकट्ठा करके, ‘पितृभ्यः स्थानमसि’ मन्त्र से (कर्ता) उस पात्र को नीचे की ओर औंधा रख देता है।</Meaning>
         <Meaning lang="en" source="ai-draft">Having given the arghya and collected the remaining drops in a vessel according to rule, he turns the vessel face down with the mantra ‘pitṛbhyaḥ sthānam asi’.</Meaning>
+        <Meaning lang="te" source="ai-draft">అర్ఘ్యం ఇచ్చి, మిగిలిన బిందువులను విధిగా ఒక పాత్రలో సేకరించి, ‘పితృభ్యః స్థానమసి’ మంత్రంతో ఆ పాత్రను బోర్లిస్తాడు.</Meaning>
         <Explanation lang="hi" source="ai-draft">पितृ-अर्घ्य का समापन। ‘करोति’ (लट्) विधि के अर्थ में प्रयुक्त है। उद्धृत शब्द वैदिक मन्त्रों के प्रतीक (आरम्भिक शब्द) हैं।</Explanation>
         <Explanation lang="en" source="ai-draft">The ancestral arghya ends. ‘Karoti’ (present tense) is used in the sense of an injunction. The quoted words are pratīkas (opening words) of Vedic mantras.</Explanation>
+        <Explanation lang="te" source="ai-draft">పితృ అర్ఘ్యం ముగుస్తుంది. ‘కరోతి’ (వర్తమాన కాలం) విధి అర్థంలో వాడబడింది. ఉదహరించిన పదాలు వైదిక మంత్రాల ప్రతీకాలు (ప్రారంభ పదాలు).</Explanation>
         <Topic key="rites">Rites and rituals</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="दत्त्वा" type="कृदन्त" base="दा" dhatu="डुदाञ् दाने" gana="जुहोत्यादि" pratyaya="क्त्वा" karaka="पूर्वकालिक क्रिया" sutra="समानकर्तृकयोः पूर्वकाले (३.४.२१); दो दद् घोः (७.४.४६)" />
@@ -10972,8 +11110,10 @@
         <Padartha lang="hi" source="ai-draft">घृतप्लुतम् अन्नम् आदाय = घी में डूबा अन्न लेकर; ‘अग्नौ करिष्ये’ (इति) पृच्छति = ‘अग्नि में (होम) करूँगा’ — ऐसा पूछता है; ‘कुरुष्व’ इति अभ्यनुज्ञातः = ‘करो’ — ऐसी अनुमति पाकर; पितृयज्ञवत् अग्नौ हुत्वा = पितृयज्ञ की तरह अग्नि में होम करके — (वाक्य अगले श्लोक में)</Padartha>
         <Meaning lang="hi" source="ai-draft">घी में डूबा अन्न लेकर (कर्ता) पूछता है — ‘अग्नि में होम करूँगा?’; ‘करो’ ऐसी अनुमति पाकर, पितृयज्ञ की तरह अग्नि में होम करके — (अगले श्लोक में जारी)।</Meaning>
         <Meaning lang="en" source="ai-draft">Taking food soaked in ghee, he asks, ‘I shall offer it in the fire?’; permitted with ‘do so’, having offered it in the fire as in the ancestral sacrifice — (continued in the next verse).</Meaning>
+        <Meaning lang="te" source="ai-draft">నెయ్యిలో తడిపిన అన్నం తీసుకుని ‘అగ్నిలో హోమం చేయనా?’ అని అడుగుతాడు; ‘చేయి’ అని అనుమతి పొంది, పితృయజ్ఞంలో వలె అగ్నిలో హోమం చేసి — (తదుపరి శ్లోకంలో కొనసాగుతుంది).</Meaning>
         <Explanation lang="hi" source="ai-draft">अग्नौकरण होम — ब्राह्मणों से पूछकर। ‘करिष्यन्’ (शतृ, लृट्) — ‘करने वाला’ के अर्थ में; पूर्ण वाक्य ‘अग्नौ करिष्ये’ है।</Explanation>
         <Explanation lang="en" source="ai-draft">The agnaukaraṇa offering, made after asking the Brāhmaṇas. ‘Kariṣyan’ is a future participle; the full formula is ‘agnau kariṣye’ (I shall offer in the fire).</Explanation>
+        <Explanation lang="te" source="ai-draft">బ్రాహ్మణులను అడిగి చేసే అగ్నౌకరణ హోమం. ‘కరిష్యన్’ భవిష్యత్ కృదంతం; పూర్తి సూత్రం ‘అగ్నౌ కరిష్యే’ (అగ్నిలో హోమం చేస్తాను).</Explanation>
         <Topic key="rites">Rites and rituals</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="अग्नौ" type="सुबन्त" base="अग्नि" linga="पुं" vibhakti="सप्तमी" vachana="एक" karaka="अधिकरण" sutra="सप्तम्यधिकरणे च (२.३.३६)" />
@@ -11018,8 +11158,10 @@
         <Padartha lang="hi" source="ai-draft">समाहितः = एकाग्रचित्त होकर; हुतशेषम् = होम से बचा (अन्न); यथालाभोपपन्नेषु भाजनेषु = जैसे भी उपलब्ध हों उन पात्रों में; रौप्येषु च विशेषतः = और विशेष रूप से चाँदी के पात्रों में; प्रदद्यात् तु = (ब्राह्मणों को) परोसे</Padartha>
         <Meaning lang="hi" source="ai-draft">एकाग्रचित्त होकर होम से बचा अन्न, जो भी पात्र उपलब्ध हों उनमें, और विशेष रूप से चाँदी के पात्रों में, (ब्राह्मणों को) परोसे।</Meaning>
         <Meaning lang="en" source="ai-draft">With a collected mind he should serve the remainder of the offering in whatever vessels are available, and especially in silver ones.</Meaning>
+        <Meaning lang="te" source="ai-draft">ఏకాగ్ర చిత్తంతో హోమ శేషాన్ని లభ్యమైన పాత్రలలో, ముఖ్యంగా వెండి పాత్రలలో వడ్డించాలి.</Meaning>
         <Explanation lang="hi" source="ai-draft">होम-शेष को भोजन के रूप में परोसना; चाँदी के पात्र को पितृ-कर्म में श्रेष्ठ माना गया।</Explanation>
         <Explanation lang="en" source="ai-draft">The remainder of the offering is served as food; silver vessels are preferred for rites to the ancestors.</Explanation>
+        <Explanation lang="te" source="ai-draft">హోమ శేషాన్ని భోజనంగా వడ్డిస్తారు; పితృ కర్మలకు వెండి పాత్రలు ప్రాధాన్యం.</Explanation>
         <Topic key="rites">Rites and rituals</Topic>
         <Vyakarana source="ai-draft">
           <Pada form="हुतशेषम्" type="सुबन्त" base="हुतशेष" linga="पुं" vibhakti="द्वितीया" vachana="एक" karaka="कर्म" sutra="कर्मणि द्वितीया (२.३.२)" />
