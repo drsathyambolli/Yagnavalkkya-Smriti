@@ -11,8 +11,7 @@ Each JSON file maps a shloka reference ("1.1") to any of:
                lakara, purusha, pratyaya, karaka, sutra, note}]
   sandhi     [{result, split, type, sutra}]
   samasa     [{word, vigraha, type, sutra}]
-Without --force, a field that already has text in the XML (for example the
-team's own English meaning) is left as it is.
+Without --force, a field that already has text in the XML is left as it is.
 """
 import argparse, glob, json, os
 import xml.etree.ElementTree as ET
@@ -39,7 +38,10 @@ def set_text(sh, tag, lang, text, force, src):
     if (el.text or '').strip() and not force:
         return 0
     el.text = text
-    el.set('source', src)
+    if src:
+        el.set('source', src)
+    elif 'source' in el.attrib:
+        del el.attrib['source']
     return 1
 
 
@@ -49,7 +51,7 @@ def set_list(sh, tag, child, items, force, src):
         return 0
     if el is not None:
         sh.remove(el)
-    el = ET.SubElement(sh, tag, source=src)
+    el = ET.SubElement(sh, tag, {'source': src} if src else {})
     for it in items:
         ET.SubElement(el, child, {k: v for k, v in it.items() if v})
     return 1
@@ -87,7 +89,7 @@ def main():
             if sh is None:
                 print(f"  {os.path.basename(f)}: no shloka {ref}")
                 continue
-            s = d.get('source', 'ai-draft')
+            s = d.get('source')
             n = 0
             if d.get('padartha'): n += set_text(sh, 'Padartha', 'hi', d['padartha'], a.force, s)
             if d.get('hi'): n += set_text(sh, 'Meaning', 'hi', d['hi'], a.force, s)

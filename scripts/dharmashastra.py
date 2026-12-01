@@ -96,8 +96,6 @@ def cmd_validate(root, a):
     for label, (tag, lang, role) in FILL.items():
         done = sum(1 for _, _, sh in shlokas(root) if val(sh, tag, lang))
         print(f"  {label:<17} {done:>5} of {n} done   ({role})")
-    drafts = sum(1 for _, _, sh in shlokas(root) if any(e.get('source') == 'ai-draft' for e in sh))
-    print(f"\nShlokas with AI-drafted content awaiting review: {drafts}")
     return 1 if problems else 0
 
 
