@@ -32,7 +32,7 @@ All 1,011 shlokas of the Yājñavalkya Smṛti (3 adhyāyas, 43 prakaraṇas) en
 | Chandas (metre) | 1,011 / 1,011 (computed by `scripts/chandas.py`) | — |
 | Padartha, Hindi meaning, explanation | 1,011 / 1,011 (complete) | Ravi Sharma |
 | English meaning | 1,011 / 1,011 (complete) | Ravi Sharma |
-| Telugu meaning and explanation | 811 / 1,011 (1.1–1.109, 1.309–1.368, chapters 2 and 3; 1.110–1.308A pending) | Ravi Sharma |
+| Telugu meaning and explanation | 868 / 1,011 (1.1–1.166, 1.309–1.368, chapters 2 and 3; 1.167–1.308A pending) | Ravi Sharma |
 | Dhāturūpa / śabdarūpa, kāraka, Pāṇinian sūtras, sandhi, samāsa | 1,011 / 1,011 (complete) | Bolli Sathyam |
 
 Run `python scripts/dharmashastra.py validate data/Yajnavalkya_Smriti.xml` for current numbers.
