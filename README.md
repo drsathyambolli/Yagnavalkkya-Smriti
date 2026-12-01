@@ -12,28 +12,17 @@
 
 All 1,011 shlokas of the Yājñavalkya Smṛti (3 adhyāyas, 43 prakaraṇas) encoded in XML, with Python tools to validate and query the corpus and a web app to read, search and browse the text by topic.
 
-## Project team
-
-| Member | Role | Responsibilities |
-| --- | --- | --- |
-| Rooma | Text Collection | Selection, verification, and collection of authentic Dharmashastra source texts. |
-| Tejaswini | Text Classification | Segmenting selected texts systematically into chapters (Adhyayas), sections, and verses. |
-| Bolli Sathyam | XML Tagging | Designing the XML schema, creating tags, and structuring the Sanskrit corpus. |
-| Ravi Sharma | Meaning & Translation | Compiling accurate word-by-word meanings (Padartha) and clear Hindi/English translations. |
-| Vishnu Narayana | Subject Classification | Identifying and tagging verses across thematic categories (Dharma, Vyavahara, etc.). |
-| G. Naveen Chary | Testing & Documentation | Validating XML well-formedness, organizing final datasets, and compiling documentation. |
-
 ## Progress
 
-| Element | Done | Responsible |
-| --- | --- | --- |
-| SanskritText (mūla), Padaccheda, Anvaya | 1,011 / 1,011 | Rooma · Tejaswini · Bolli Sathyam |
-| Topic | 1,011 / 1,011 (assigned by prakaraṇa; to be refined) | Vishnu Narayana |
-| Chandas (metre) | 1,011 / 1,011 (computed by `scripts/chandas.py`) | — |
-| Padartha, Hindi meaning, explanation | 1,011 / 1,011 (complete) | Ravi Sharma |
-| English meaning | 1,011 / 1,011 (complete) | Ravi Sharma |
-| Telugu meaning and explanation | 1,011 / 1,011 (complete) | Ravi Sharma |
-| Dhāturūpa / śabdarūpa, kāraka, Pāṇinian sūtras, sandhi, samāsa | 1,011 / 1,011 (complete) | Bolli Sathyam |
+| Element | Done |
+| --- | --- |
+| SanskritText (mūla), Padaccheda, Anvaya | 1,011 / 1,011 |
+| Topic | 1,011 / 1,011 (assigned by prakaraṇa; to be refined) |
+| Chandas (metre) | 1,011 / 1,011 (computed by `scripts/chandas.py`) |
+| Padartha, Hindi meaning, explanation | 1,011 / 1,011 (complete) |
+| English meaning | 1,011 / 1,011 (complete) |
+| Telugu meaning and explanation | 1,011 / 1,011 (complete) |
+| Dhāturūpa / śabdarūpa, kāraka, Pāṇinian sūtras, sandhi, samāsa | 1,011 / 1,011 (complete) |
 
 Run `python scripts/dharmashastra.py validate data/Yajnavalkya_Smriti.xml` for current numbers.
 
@@ -43,7 +32,7 @@ Run `python scripts/dharmashastra.py validate data/Yajnavalkya_Smriti.xml` for c
 docs/
   Dharmshastra_Project_Proposal.pdf / .docx   the project proposal
 data/
-  Yajnavalkya_Smriti.xml        MASTER FILE – all 1,011 shlokas; the team edits this file
+  Yajnavalkya_Smriti.xml        MASTER FILE – all 1,011 shlokas; edit this file
   verse_ids.csv                 stable shloka ids (ys-0001 …) – never change existing rows
   source/                       inputs the master file was made from
     yajnavalkyasmrti_iast.txt                  digital e-text (IAST)
@@ -56,7 +45,7 @@ data/
 scripts/
   dharmashastra.py      validate · stats · search · topic · csv   (standard library only)
   build_app.py          build app/data/verses.json from the master file
-  make_master_xml.py    rebuild the master file from data/source (keeps the team's entries)
+  make_master_xml.py    rebuild the master file from data/source (keeps existing entries)
   add_analysis.py       merge data/source/analysis/*.json into the master file (never overwrites without --force)
   chandas.py            compute the metre of every shloka and store it as <Chandas>
 app/                    the web app (static site): index.html, app.js, style.css, data/verses.json
@@ -80,7 +69,7 @@ app/                    the web app (static site): index.html, app.js, style.css
         <Topic key="dharma">Dharma</Topic>
         <Explanation lang="hi">…</Explanation>
         <Explanation lang="en">…</Explanation>
-        <Vyakarana source="ai-draft">
+        <Vyakarana>
           <Pada form="अब्रुवन्" type="तिङन्त" base="ब्रू" dhatu="ब्रूञ् व्यक्तायां वाचि" gana="अदादि" lakara="लङ्"
                 purusha="प्रथम" vachana="बहु" karaka="क्रिया" sutra="अनद्यतने लङ् (३.२.१११)"/>
         </Vyakarana>
@@ -129,8 +118,8 @@ It is published with GitHub Pages: turn on **Settings → Pages → Source: GitH
 
 ## Source
 
-Text: Yājñavalkyasmṛti, plain-text digital edition in Roman (IAST) script, converted to Devanagari; to be proofread against a printed edition (to be named by the team). Conversion: indic_transliteration (Python).
+Text: Yājñavalkyasmṛti, plain-text digital edition in Roman (IAST) script, converted to Devanagari; to be proofread against a printed edition. Conversion: indic_transliteration (Python).
 
 ## How to cite
 
-PGDSCL Project Team (Rooma, Tejaswini, Bolli Sathyam, Ravi Sharma, Vishnu Narayana, G. Naveen Chary). *Digital Encoding and Computational Analysis of Yajnavalkya Smriti Using XML and Python.* 2026. https://github.com/drsathyambolli/Yagnavalkkya-Smriti
+*Digital Encoding and Computational Analysis of Yajnavalkya Smriti Using XML and Python.* PGDSCL Dharmashastra Project, 2026. https://github.com/drsathyambolli/Yagnavalkkya-Smriti
