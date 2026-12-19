@@ -6,7 +6,7 @@
 
 ॥ याज्ञवल्क्यस्मृतिः — धर्मशास्त्रस्य डिजिटल-संरक्षणं विश्लेषणं च ॥
 
-📄 **Project proposal:** [PDF](docs/Dharmshastra_Project_Proposal.pdf) · [Word](docs/Dharmshastra_Project_Proposal.docx) — submitted 30 November 2026
+📄 **Project proposal:** [PDF](docs/Dharmshastra_Project_Proposal.pdf) · [Word](docs/Dharmshastra_Project_Proposal.docx) — submitted 19 December 2026
 
 🌐 **Web app:** https://drsathyambolli.github.io/Yagnavalkkya-Smriti/
 
