@@ -11,9 +11,5 @@
     {"title": "Yajnavalkya Smriti, with the Commentary of Vijñāneśvara called the Mitākṣarā and Notes from the Gloss of Bālambhaṭṭa. Book I: The Ācāra Adhyāya", "by": "Śrīśa Chandra Vidyārṇava (tr.)", "pub": "Allahabad: Pāṇini Office, 1918 (Sacred Books of the Hindus, vol. 21)", "note": "English translation of the first adhyāya with the Mitākṣarā; published before 1929."},
     {"title": "Yajnavalkya: A Treatise on Dharma", "by": "Patrick Olivelle (ed. and tr.)", "pub": "Cambridge, MA: Harvard University Press, 2019 (Murty Classical Library of India, 20)", "note": "New critical edition with English translation. Its verse numbering differs from the vulgate used here. Copyrighted: cite, do not copy."},
     {"title": "The Mitākṣarā (complete English translation)", "by": "J. R. Gharpure (tr.)", "pub": "", "note": "Complete translation of the Mitākṣarā."}
-  ],
-  "digital": [
-    {"title": "Yājñavalkyasmṛti, plain-text digital edition (IAST)", "note": "Source of the verse text in this project (data/source/yajnavalkyasmrti_iast.txt), converted to Devanagari."},
-    {"title": "University of Texas at Austin, Sanskrit e-texts: Mitākṣarā, Bālakrīḍā and Aparārka", "url": "https://sites.utexas.edu/sanskrit/resources/dharmasastra/", "note": "Roman-script e-texts of the main commentaries."}
   ]
 }

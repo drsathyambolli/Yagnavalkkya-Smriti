@@ -688,8 +688,7 @@
       </tbody></table></div></div>
       <div class="card" id="sandarbhah">${blockT('३', 'सन्दर्भग्रन्थाः स्रोतांसि च')}
         <h3>टीकाः भाष्याणि च</h3><ul class="refs">${(R.commentaries || []).map(c => `<li><b lang="sa">${esc(c.name)}</b> — <span lang="sa">${esc(c.author)}</span><br><span lang="en">${esc(c.note)}</span></li>`).join('')}</ul>
-        <h3>संस्करणानि अनुवादाः च</h3><ul class="refs" lang="en">${(R.editions_translations || []).map(c => `<li><i>${esc(c.title)}</i>${c.by ? '. ' + esc(c.by) : ''}${c.pub ? '. ' + esc(c.pub) : ''}.<br><small>${esc(c.note)}</small></li>`).join('')}</ul>
-        <h3>डिजिटल-स्रोतांसि</h3><ul class="refs" lang="en">${(R.digital || []).map(c => `<li>${c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a>` : esc(c.title)}<br><small>${esc(c.note)}</small></li>`).join('')}</ul></div>
+        <h3>संस्करणानि अनुवादाः च</h3><ul class="refs" lang="en">${(R.editions_translations || []).map(c => `<li><i>${esc(c.title)}</i>${c.by ? '. ' + esc(c.by) : ''}${c.pub ? '. ' + esc(c.pub) : ''}.<br><small>${esc(c.note)}</small></li>`).join('')}</ul></div>
       <div class="card">${blockT('४', 'XML-संरचना')}<pre class="xml" lang="en">${esc(sampleXml())}</pre>
         <p><a class="btn" href="${REPO}" target="_blank" rel="noopener">GitHub — XML data &amp; source</a> <a class="btn" href="${REPO}/blob/main/docs/Dharmshastra_Project_Proposal.pdf" target="_blank" rel="noopener">परियोजनाप्रस्तावः (PDF)</a></p></div>`;
     if (location.hash.includes('sandarbhah')) $('#sandarbhah').scrollIntoView();
