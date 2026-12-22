@@ -48,6 +48,17 @@
       </div>
     </div>
     <div class="set-row">
+      <span class="set-l">लिपिः</span>
+      <div class="seg seg-wrap" role="radiogroup" aria-label="लिपिः">
+        <button type="button" role="radio" data-lipi="deva">देवनागरी</button>
+        <button type="button" role="radio" data-lipi="iast" lang="sa-Latn">IAST</button>
+        <button type="button" role="radio" data-lipi="te" lang="te">తెలుగు</button>
+        <button type="button" role="radio" data-lipi="kn" lang="kn">ಕನ್ನಡ</button>
+        <button type="button" role="radio" data-lipi="ml" lang="ml">മലയാളം</button>
+        <button type="button" role="radio" data-lipi="gu" lang="gu">ગુજરાતી</button>
+      </div>
+    </div>
+    <div class="set-row">
       <span class="set-l">अक्षराकारः</span>
       <div class="seg"><button type="button" id="fMinus" aria-label="लघुतरम्">अ−</button><button type="button" id="fPlus" aria-label="बृहत्तरम्">अ+</button></div>
     </div>
@@ -65,6 +76,11 @@
   <div id="status" class="loading" role="status" aria-live="polite"><span class="spin" aria-hidden="true">✺</span> ग्रन्थः आनीयते…</div>
   <div id="view"></div>
 </main>
+
+<dialog id="sutraDlg" class="sutra-dlg" aria-labelledby="sutraTitle">
+  <div class="sd-bar"><span>सूत्रविवरणम्</span><button type="button" class="sd-x" data-close aria-label="पिधत्ताम् (close)">×</button></div>
+  <div id="sutraBody" class="sd-body"></div>
+</dialog>
 
 <footer class="colophon">
   <div class="band" aria-hidden="true"></div>

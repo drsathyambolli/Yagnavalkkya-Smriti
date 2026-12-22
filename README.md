@@ -45,6 +45,7 @@ data/
 scripts/
   dharmashastra.py      validate · stats · search · topic · csv   (standard library only)
   build_app.py          build app/data/verses.json from the master file
+  build_sutras.py       build app/data/sutras.json (sūtra panel) from the ashtadhyayi.com data
   make_master_xml.py    rebuild the master file from data/source (keeps existing entries)
   add_analysis.py       merge data/source/analysis/*.json into the master file (never overwrites without --force)
   chandas.py            compute the metre of every shloka and store it as <Chandas>
@@ -99,6 +100,7 @@ python scripts/dharmashastra.py csv      data/Yajnavalkya_Smriti.xml     # outpu
 # update and open the web app after editing the XML
 pip install indic_transliteration
 python scripts/build_app.py
+python scripts/build_sutras.py /path/to/ashtadhyayi-data/sutraani   # git clone https://github.com/ashtadhyayi-com/data
 python -m http.server -d app        # then open http://localhost:8000
 ```
 

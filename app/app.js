@@ -1,6 +1,7 @@
 /* याज्ञवल्क्यस्मृतिः — reading site.
    Static. Data: data/verses.json, built by scripts/build_app.py from data/Yajnavalkya_Smriti.xml.
-   Sanskrit is shown in Devanagari only; explanations in हिन्दी, English and తెలుగు. */
+   Sanskrit is stored in Devanagari and can be shown in other scripts (लिपिः); explanations in हिन्दी, English and తెలుగు.
+   Sūtra panel data: data/sutras.json, built by scripts/build_sutras.py. */
 (function () {
   'use strict';
   const REPO = 'https://github.com/drsathyambolli/Yagnavalkkya-Smriti';
@@ -27,7 +28,7 @@
   const view = $('#view'), statusEl = $('#status');
   const pref = {
     lang: store.get('lang', 'hi'), theme: store.get('theme', matchMedia('(prefers-color-scheme: dark)').matches ? 'night' : 'day'),
-    fs: Number(store.get('fs', '17')), gtab: store.get('gtab', 'rupa')
+    fs: Number(store.get('fs', '17')), gtab: store.get('gtab', 'rupa'), lipi: store.get('lipi', 'deva')
   };
 
   /* ---------- settings ---------- */
@@ -36,6 +37,7 @@
     document.documentElement.style.setProperty('--fs', pref.fs + 'px');
     $$('#settings [data-lang]').forEach(b => b.setAttribute('aria-checked', b.dataset.lang === pref.lang));
     $$('#settings [data-theme]').forEach(b => b.setAttribute('aria-checked', b.dataset.theme === pref.theme));
+    $$('#settings [data-lipi]').forEach(b => b.setAttribute('aria-checked', b.dataset.lipi === pref.lipi));
   }
   applyPrefs();
   $('#setBtn').addEventListener('click', () => {
@@ -45,10 +47,11 @@
     const b = e.target.closest('button'); if (!b) return;
     if (b.dataset.lang) { pref.lang = b.dataset.lang; store.set('lang', pref.lang); }
     if (b.dataset.theme) { pref.theme = b.dataset.theme; store.set('theme', pref.theme); }
+    if (b.dataset.lipi) { pref.lipi = b.dataset.lipi; store.set('lipi', pref.lipi); }
     if (b.id === 'fMinus') pref.fs = Math.max(14, pref.fs - 1);
     if (b.id === 'fPlus') pref.fs = Math.min(24, pref.fs + 1);
     store.set('fs', pref.fs); applyPrefs();
-    if (b.dataset.lang && DATA) route();
+    if ((b.dataset.lang || b.dataset.lipi) && DATA) route();
   });
   $('#menuBtn').addEventListener('click', () => {
     const n = $('#mainnav'), open = !n.classList.contains('open');
@@ -138,6 +141,80 @@
     set(id, rec) { const o = this.all(); if (rec) o[id] = rec; else delete o[id]; return this.save(o); }
   };
   const done = (idx, k) => idx.filter(i => k(DATA.verses[i])).length;
+
+  /* ---------- लिपिः: show Sanskrit in another script (display only; data stays Devanagari) ---------- */
+  const OFFSET = { te: 0x300, kn: 0x380, ml: 0x400, gu: 0x180 };   // Brahmic blocks parallel to Devanagari
+  const IV = { 'अ': 'a', 'आ': 'ā', 'इ': 'i', 'ई': 'ī', 'उ': 'u', 'ऊ': 'ū', 'ऋ': 'ṛ', 'ॠ': 'ṝ', 'ऌ': 'ḷ', 'ॡ': 'ḹ', 'ए': 'e', 'ऐ': 'ai', 'ओ': 'o', 'औ': 'au' };
+  const MV = { 'ा': 'ā', 'ि': 'i', 'ी': 'ī', 'ु': 'u', 'ू': 'ū', 'ृ': 'ṛ', 'ॄ': 'ṝ', 'ॢ': 'ḷ', 'ॣ': 'ḹ', 'े': 'e', 'ै': 'ai', 'ो': 'o', 'ौ': 'au' };
+  const CO = { 'क': 'k', 'ख': 'kh', 'ग': 'g', 'घ': 'gh', 'ङ': 'ṅ', 'च': 'c', 'छ': 'ch', 'ज': 'j', 'झ': 'jh', 'ञ': 'ñ', 'ट': 'ṭ', 'ठ': 'ṭh', 'ड': 'ḍ', 'ढ': 'ḍh', 'ण': 'ṇ',
+    'त': 't', 'थ': 'th', 'द': 'd', 'ध': 'dh', 'न': 'n', 'प': 'p', 'फ': 'ph', 'ब': 'b', 'भ': 'bh', 'म': 'm', 'य': 'y', 'र': 'r', 'ल': 'l', 'व': 'v', 'श': 'ś', 'ष': 'ṣ', 'स': 's', 'ह': 'h', 'ळ': 'ḷ' };
+  const SG = { 'ं': 'ṃ', 'ः': 'ḥ', 'ँ': 'm̐', 'ऽ': "'", '।': '|', '॥': '||', 'ॐ': 'oṃ', '॰': '.' };
+  function devaToIAST(t) {
+    let o = '';
+    for (let i = 0; i < t.length; i++) {
+      const c = t[i], n = t[i + 1];
+      if (CO[c] !== undefined) { o += CO[c]; if (n === '्') i++; else if (MV[n] !== undefined) { o += MV[n]; i++; } else o += 'a'; }
+      else if (IV[c] !== undefined) o += IV[c];
+      else if (SG[c] !== undefined) o += SG[c];
+      else if (c >= '०' && c <= '९') o += DIG.indexOf(c);
+      else if (c !== '़') o += c;
+    }
+    return o;
+  }
+  function devaTo(t, lipi) {
+    if (lipi === 'iast') return devaToIAST(t);
+    const off = OFFSET[lipi]; if (!off) return t;
+    return t.replace(/ॐ/g, lipi === 'gu' ? 'ॐ' : 'ओं').replace(/[\u0901-\u0963\u0966-\u096F]/g, c => {
+      if (/[ऑॉ॒॑]/.test(c)) return c;   // no equivalent in these scripts
+      return String.fromCharCode(c.charCodeAt(0) + off);
+    });
+  }
+  function lipiFix(root) {   // convert Sanskrit text nodes (lang="sa" by inheritance) below root
+    if (pref.lipi === 'deva' || !root) return;
+    const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    for (let n = w.nextNode(); n; n = w.nextNode()) {
+      const el = n.parentElement;
+      if (!/[\u0900-\u097F]/.test(n.nodeValue) || el.closest('textarea, script, [data-deva]')) continue;
+      const l = el.closest('[lang]'); if (l && l.getAttribute('lang') === 'sa') n.nodeValue = devaTo(n.nodeValue, pref.lipi);
+    }
+  }
+  new MutationObserver(ms => ms.forEach(m => m.addedNodes.forEach(n => lipiFix(n.nodeType === 1 ? n : n.parentElement)))).observe(view, { childList: true, subtree: true });
+
+  /* ---------- सूत्रविवरणम्: sūtra detail panel ---------- */
+  let SUTRAS = null;
+  const toAscii = n => n.replace(/[०-९]/g, d => DIG.indexOf(d));
+  // "कर्मणि द्वितीया (२.३.२)" -> sūtra number becomes a button that opens the panel
+  const sutLink = t => esc(t).replace(/\(([०-९0-9]+\.[०-९0-9]+\.[०-९0-9]+)\)/g, (m, n) =>
+    `(<button type="button" class="sutra-link" data-sutra="${toAscii(n)}" aria-haspopup="dialog" title="सूत्रविवरणम्">${n}</button>)`);
+  const vib = (v, n) => v === '0' ? 'अव्ययम्' : `${dn(v)}/${dn(n)}`;
+  const tika = t => esc(t).replace(/&lt;&lt;(.*?)&gt;&gt;/g, '«$1»').replace(/\[\[(.*?)\]\]/g, '($1)').split(/\n\s*\n/).map(p => `<p>${p}</p>`).join('');
+  const sref = ([w, n]) => `<span class="sd-ref"><span>${esc(w)}</span> <small>(${(SUTRAS[n] ? `<button type="button" class="sutra-link" data-sutra="${n}">${dn(n)}</button>` : dn(n))})</small></span>`;
+  async function openSutra(n) {
+    const dlg = $('#sutraDlg'), body = $('#sutraBody');
+    try { if (!SUTRAS) SUTRAS = (await fetch('data/sutras.json').then(r => { if (!r.ok) throw r.status; return r.json(); })).sutras; }
+    catch (e) { body.innerHTML = '<p>सूत्रदत्तांशः न लब्धः (data/sutras.json).</p>'; if (!dlg.open) dlg.showModal(); return; }
+    const x = SUTRAS[n];
+    body.innerHTML = !x ? `<p>सूत्रम् ${dn(n)} — विवरणं न लब्धम् ।</p>` : `
+      <div class="sd-top"><span class="sd-no">${dn(n)}</span><span class="sd-tag">${esc(x.t)}${x.tn ? ' · ' + esc(x.tn) : ''}</span></div>
+      <h2 id="sutraTitle" class="sd-s">${esc(x.s)}</h2>
+      ${pref.lipi === 'iast' ? '' : `<p class="sd-iast" lang="sa-Latn">${esc(devaToIAST(x.s))}</p>`}
+      <div class="sd-pc">${x.pc.map(([w, v, c]) => `<span class="sd-chip">${esc(w)} <small>${vib(v, c)}</small></span>`).join('')}</div>
+      ${x.ss ? `<p class="sd-row"><b>सम्पूर्णसूत्रम्</b> ${esc(x.ss)}</p>` : ''}
+      ${x.an.length ? `<p class="sd-row"><b>अनुवृत्तिः</b> ${x.an.map(sref).join(' · ')}</p>` : ''}
+      ${x.ad.length ? `<p class="sd-row"><b>अधिकारः</b> ${x.ad.map(sref).join(' · ')}</p>` : ''}
+      ${x.en ? `<div class="sd-mean"><p lang="en">${esc(x.en)}</p><small lang="en">SŪTRĀRTHA (ENGLISH)</small></div>` : ''}
+      ${x.ka ? `<details class="sd-fold"><summary>काशिकावृत्तिः</summary>${tika(x.ka)}</details>` : ''}
+      ${x.sk ? `<details class="sd-fold"><summary>सिद्धान्तकौमुदी</summary>${tika(x.sk)}</details>` : ''}
+      <p class="sd-src" lang="en">Sūtra text and commentaries: <a href="https://ashtadhyayi.com/sutraani/${n.replace(/\./g, '/')}" target="_blank" rel="noopener">ashtadhyayi.com</a></p>`;
+    lipiFix(body);
+    if (!dlg.open) dlg.showModal();
+    body.scrollTop = 0;
+  }
+  document.addEventListener('click', e => {
+    const b = e.target.closest('.sutra-link'); if (b) { openSutra(b.dataset.sutra); return; }
+    const d = $('#sutraDlg');
+    if (e.target.closest('[data-close]') || e.target === d) d.close();
+  });
 
   /* ---------- मुखपृष्ठम् ---------- */
   function renderHome() {
@@ -354,12 +431,12 @@
   function sandhiTable(v) {
     if (!v.sandhi.length) return v.vyak.length ? '<p class="muted">अस्मिन् श्लोके विशेषसन्धिः नोक्तः ।</p>' : soon('सन्धिविश्लेषणम्');
     return `<div class="tablewrap"><table><thead><tr><th>सन्धिरूपम्</th><th>विच्छेदः</th><th>प्रकारः</th><th>सूत्रम्</th></tr></thead><tbody>${v.sandhi.map(s =>
-      `<tr><td class="w" lang="sa">${esc(s.result)}</td><td lang="sa">${esc(s.split)}</td><td lang="sa">${dash(s.type)}</td><td lang="sa">${dash(s.sutra)}</td></tr>`).join('')}</tbody></table></div>`;
+      `<tr><td class="w" lang="sa">${esc(s.result)}</td><td lang="sa">${esc(s.split)}</td><td lang="sa">${dash(s.type)}</td><td lang="sa">${s.sutra ? sutLink(s.sutra) : dash()}</td></tr>`).join('')}</tbody></table></div>`;
   }
   function samasaTable(v) {
     if (!v.samasa.length) return v.vyak.length ? '<p class="muted">अस्मिन् श्लोके समासः नास्ति ।</p>' : soon('समासविश्लेषणम्');
     return `<div class="tablewrap"><table><thead><tr><th>समस्तपदम्</th><th>विग्रहः</th><th>समासः</th><th>सूत्रम्</th></tr></thead><tbody>${v.samasa.map(s =>
-      `<tr><td class="w" lang="sa">${esc(s.word)}</td><td lang="sa">${esc(s.vigraha)}</td><td lang="sa">${dash(s.type)}</td><td lang="sa">${dash(s.sutra)}</td></tr>`).join('')}</tbody></table></div>`;
+      `<tr><td class="w" lang="sa">${esc(s.word)}</td><td lang="sa">${esc(s.vigraha)}</td><td lang="sa">${dash(s.type)}</td><td lang="sa">${s.sutra ? sutLink(s.sutra) : dash()}</td></tr>`).join('')}</tbody></table></div>`;
   }
   function sutraList(v) {
     const m = new Map();
@@ -369,7 +446,7 @@
     const num = k => { const x = /\(([०-९0-9.]+)\)/.exec(k); return x ? x[1] : ''; };
     const rows = [...m.entries()].sort((a, b) => num(a[0]).localeCompare(num(b[0]), 'hi', { numeric: true }));
     return `<div class="tablewrap"><table><thead><tr><th>सूत्रम् (अष्टाध्यायी)</th><th>प्रयोगः</th></tr></thead><tbody>${rows.map(([k, w]) =>
-      `<tr><td lang="sa">${esc(k)}</td><td lang="sa">${[...w].map(esc).join(', ')}</td></tr>`).join('')}</tbody></table></div>`;
+      `<tr><td lang="sa">${sutLink(k)}</td><td lang="sa">${[...w].map(esc).join(', ')}</td></tr>`).join('')}</tbody></table></div>`;
   }
   function chandasBlock(v) {
     const c = v.chandas; if (!c) return soon('छन्दोविचारः');
@@ -613,7 +690,7 @@
       <div class="card" id="sandarbhah">${blockT('३', 'सन्दर्भग्रन्थाः स्रोतांसि च')}
         <h3>टीकाः भाष्याणि च</h3><ul class="refs">${(R.commentaries || []).map(c => `<li><b lang="sa">${esc(c.name)}</b> — <span lang="sa">${esc(c.author)}</span><br><span lang="en">${esc(c.note)}</span></li>`).join('')}</ul>
         <h3>संस्करणानि अनुवादाः च</h3><ul class="refs" lang="en">${(R.editions_translations || []).map(c => `<li><i>${esc(c.title)}</i>${c.by ? '. ' + esc(c.by) : ''}${c.pub ? '. ' + esc(c.pub) : ''}.<br><small>${esc(c.note)}</small></li>`).join('')}</ul>
-        <h3>डिजिटल-स्रोतांसि</h3><ul class="refs" lang="en">${(R.digital || []).map(c => `<li>${c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a>` : esc(c.title)}<br><small>${esc(c.note)}</small></li>`).join('')}</ul></div>
+        <h3>डिजिटल-स्रोतांसि</h3><ul class="refs" lang="en">${[...(R.digital || []), { title: 'ashtadhyayi.com — sūtra data', url: 'https://ashtadhyayi.com', note: 'Sūtra text, word split, anuvṛtti, English meaning, Kāśikā and Siddhāntakaumudī shown in the sūtra panel (github.com/ashtadhyayi-com/data).' }].map(c => `<li>${c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a>` : esc(c.title)}<br><small>${esc(c.note)}</small></li>`).join('')}</ul></div>
       <div class="card">${blockT('४', 'XML-संरचना')}<pre class="xml" lang="en">${esc(sampleXml())}</pre>
         <p><a class="btn" href="${REPO}" target="_blank" rel="noopener">GitHub — XML data &amp; source</a> <a class="btn" href="${REPO}/blob/main/docs/Dharmshastra_Project_Proposal.pdf" target="_blank" rel="noopener">परियोजनाप्रस्तावः (PDF)</a></p></div>`;
     if (location.hash.includes('sandarbhah')) $('#sandarbhah').scrollIntoView();
